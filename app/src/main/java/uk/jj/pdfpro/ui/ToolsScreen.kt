@@ -9,6 +9,8 @@ import androidx.compose.material.icons.filled.*
 import androidx.compose.material3.Icon
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.heightIn
+import androidx.compose.foundation.verticalScroll
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.material3.Button
@@ -247,6 +249,32 @@ fun ToolsTab(shortcut: String? = null, consumed: () -> Unit = {}, scanHub: Boole
                         .addOnFailureListener { ctx.toast("The scanner could not start. It needs Google Play services and may be downloading on first use. Try again in a minute.") }
                 }
     }
+    var workflows by remember { mutableStateOf(uk.jj.pdfpro.pdf.Workflows.all()) }
+    var runWorkflow by remember { mutableStateOf<uk.jj.pdfpro.pdf.Workflows.Workflow?>(null) }
+    var editWorkflow by remember { mutableStateOf<Int?>(null) } // -1 = new
+    runWorkflow?.let { wf ->
+        FilePickerDialog("Run “${wf.name}” on…", multi = true, onDismiss = { runWorkflow = null }) { files ->
+            runWorkflow = null
+            inputRequest = PdfInputRequest(files.map { File(it.path) }, warnSigned = true) { passwords ->
+                run(wf.name) { p ->
+                    val done = ArrayList<File>(); val failed = ArrayList<String>()
+                    files.forEachIndexed { i, f ->
+                        val target = named(f, wf.name.lowercase(Locale.UK))
+                        try { withContext(MuBg) { uk.jj.pdfpro.pdf.Workflows.run(wf, File(f.path), target, passwords[f.path]) { step, steps -> p(i * steps + step, files.size * steps) } }; done.add(target) }
+                        catch (stop: kotlinx.coroutines.CancellationException) { target.delete(); throw stop }
+                        catch (e: Exception) { target.delete(); failed.add("${f.name}: ${e.message ?: "failed"}") }
+                    }
+                    if (done.isEmpty()) error(failed.joinToString("\n"))
+                    Result(done, "${wf.name}: ${done.size} of ${files.size} done." + if (failed.isEmpty()) "" else "\n" + failed.joinToString("\n"))
+                }
+            }
+        }
+    }
+    editWorkflow?.let { index ->
+        WorkflowEditor(if (index >= 0) workflows[index] else null, onDismiss = { editWorkflow = null },
+            onDelete = if (index >= 0) ({ workflows = workflows.filterIndexed { i, _ -> i != index }; uk.jj.pdfpro.pdf.Workflows.save(workflows); editWorkflow = null }) else null,
+        ) { wf -> workflows = if (index >= 0) workflows.mapIndexed { i, o -> if (i == index) wf else o } else workflows + wf; uk.jj.pdfpro.pdf.Workflows.save(workflows); editWorkflow = null }
+    }
     var editShortcut by remember { mutableStateOf(false) }
     androidx.compose.runtime.LaunchedEffect(shortcut) {
         if (shortcut == "EDIT") editShortcut = true else T.entries.firstOrNull { it.name == shortcut }?.let { start(it) }
@@ -276,6 +304,27 @@ fun ToolsTab(shortcut: String? = null, consumed: () -> Unit = {}, scanHub: Boole
             item(span = { full }) { ProHeader("Tools", "${T.entries.size} tools, all included") }
             item(span = { full }) { SearchField(filter, { filter = it }, "Find a tool") }
             if (notificationsOff) item(span = { full }) { TextButton(onClick = openNotificationSettings) { Text("Turn on progress notifications for long jobs") } }
+            if (filter.isBlank()) {
+                item(span = { full }) { ProSection("Workflows", Modifier.padding(start = 0.dp), action = { TextButton(onClick = { editWorkflow = -1 }) { Text("New") } }) }
+                item(span = { full }) {
+                    Row(Modifier.horizontalScroll(rememberScrollState()), horizontalArrangement = Arrangement.spacedBy(12.dp)) {
+                        workflows.forEachIndexed { i, wf ->
+                            GlassCard(Modifier.width(220.dp), padding = 14.dp) {
+                                Row(verticalAlignment = Alignment.CenterVertically) {
+                                    IconBadge(ProIcons.Bolt, Hue.Gold, 36.dp, 18.dp); Spacer(Modifier.width(10.dp))
+                                    Text(wf.name, Modifier.weight(1f), style = MaterialTheme.typography.titleSmall, maxLines = 1)
+                                }
+                                Spacer(Modifier.height(8.dp))
+                                Text(wf.steps.joinToString(" → ") { it.title }, style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant, maxLines = 3, minLines = 3)
+                                Row {
+                                    TextButton(onClick = { runWorkflow = wf }) { Text("Run") }
+                                    TextButton(onClick = { editWorkflow = i }) { Text("Edit") }
+                                }
+                            }
+                        }
+                    }
+                }
+            }
             for (section in shown.map { it.section }.distinct()) {
                 item(span = { full }) { ProSection(section, Modifier.padding(start = 0.dp)) }
                 items(shown.filter { it.section == section }.size) { i ->
@@ -528,4 +577,60 @@ private fun ScanHub(paper: String, colour: String, script: String, onScan: () ->
         if (scans.isNotEmpty()) item { ProSection("Recent scans") }
         items(scans.size) { i -> FileRow(scans[i], { Reader.open(scans[i].path) }, null) }
     }
+}
+
+
+/** Builds or edits a workflow: a name and an ordered list of steps with their settings. */
+@Composable
+private fun WorkflowEditor(start: uk.jj.pdfpro.pdf.Workflows.Workflow?, onDismiss: () -> Unit, onDelete: (() -> Unit)?, onSave: (uk.jj.pdfpro.pdf.Workflows.Workflow) -> Unit) {
+    var name by remember { mutableStateOf(start?.name ?: "") }
+    val steps = remember { androidx.compose.runtime.mutableStateListOf<uk.jj.pdfpro.pdf.Workflows.Step>().apply { start?.steps?.let(::addAll) } }
+    var tick by remember { mutableIntStateOf(0) }
+    androidx.compose.material3.AlertDialog(
+        onDismissRequest = onDismiss, title = { Text(if (start == null) "New workflow" else "Edit workflow") },
+        text = {
+            Column(Modifier.heightIn(max = 520.dp).verticalScroll(rememberScrollState()), verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                androidx.compose.material3.OutlinedTextField(name, { name = it }, Modifier.fillMaxWidth(), singleLine = true, label = { Text("Name") })
+                tick.let {
+                    steps.forEachIndexed { i, step ->
+                        GlassCard(Modifier.fillMaxWidth(), padding = 10.dp) {
+                            Row(verticalAlignment = Alignment.CenterVertically) {
+                                Text("${i + 1}. ${step.title}", Modifier.weight(1f), style = MaterialTheme.typography.bodyMedium)
+                                TextButton(enabled = i > 0, onClick = { steps.add(i - 1, steps.removeAt(i)) }) { Text("↑") }
+                                TextButton(onClick = { steps.removeAt(i) }) { Text("✕") }
+                            }
+                            val p = step.params
+                            when (step.kind) {
+                                "ocr" -> Row(Modifier.horizontalScroll(rememberScrollState()), horizontalArrangement = Arrangement.spacedBy(6.dp)) {
+                                    for (sc in Ocr.scripts) FilterChip(p.optString("script", "Latin") == sc, { p.put("script", sc); tick++ }, { Text(sc) })
+                                }
+                                "compress" -> Row(horizontalArrangement = Arrangement.spacedBy(6.dp)) {
+                                    listOf("Light", "Balanced", "Smallest").forEachIndexed { k, l -> FilterChip(p.optInt("level", 1) == k, { p.put("level", k); tick++ }, { Text(l) }) }
+                                }
+                                "watermark" -> androidx.compose.material3.OutlinedTextField(p.optString("text", "DRAFT"), { p.put("text", it); tick++ }, Modifier.fillMaxWidth(), singleLine = true, label = { Text("Watermark text") })
+                                "numbers" -> androidx.compose.material3.OutlinedTextField(p.optString("format", "Page {n} of {total}"), { p.put("format", it); tick++ }, Modifier.fillMaxWidth(), singleLine = true, label = { Text("Format") })
+                                "headerfooter" -> {
+                                    androidx.compose.material3.OutlinedTextField(p.optString("header"), { p.put("header", it); tick++ }, Modifier.fillMaxWidth(), singleLine = true, label = { Text("Header") })
+                                    androidx.compose.material3.OutlinedTextField(p.optString("footer"), { p.put("footer", it); tick++ }, Modifier.fillMaxWidth(), singleLine = true, label = { Text("Footer") })
+                                }
+                                "clean" -> Row(verticalAlignment = Alignment.CenterVertically) { Text("Remove comments too", Modifier.weight(1f)); Switch(p.optBoolean("comments"), { p.put("comments", it); tick++ }) }
+                                "protect" -> androidx.compose.material3.OutlinedTextField(p.optString("password"), { p.put("password", it); tick++ }, Modifier.fillMaxWidth(), singleLine = true,
+                                    label = { Text("Password for the result") }, visualTransformation = androidx.compose.ui.text.input.PasswordVisualTransformation())
+                            }
+                        }
+                    }
+                }
+                Text("Add a step", style = MaterialTheme.typography.labelLarge)
+                Row(Modifier.horizontalScroll(rememberScrollState()), horizontalArrangement = Arrangement.spacedBy(6.dp)) {
+                    for ((k, l) in uk.jj.pdfpro.pdf.Workflows.KINDS) androidx.compose.material3.AssistChip(onClick = { steps.add(uk.jj.pdfpro.pdf.Workflows.Step(k)); tick++ }, label = { Text(l) })
+                }
+            }
+        },
+        confirmButton = {
+            TextButton(enabled = name.isNotBlank() && steps.isNotEmpty() && steps.none { it.kind == "protect" && it.params.optString("password").length < 4 }, onClick = {
+                onSave(uk.jj.pdfpro.pdf.Workflows.Workflow(name.trim(), steps.map { uk.jj.pdfpro.pdf.Workflows.Step(it.kind, org.json.JSONObject(it.params.toString())) }))
+            }) { Text("Save") }
+        },
+        dismissButton = { Row { onDelete?.let { TextButton(onClick = it) { Text("Delete") } }; TextButton(onClick = onDismiss) { Text("Cancel") } } },
+    )
 }
