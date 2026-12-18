@@ -83,6 +83,7 @@ import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
 import uk.jj.pdfpro.App
+import androidx.compose.ui.graphics.asComposePath
 import uk.jj.pdfpro.MuBg
 import uk.jj.pdfpro.data.Bookmark
 import uk.jj.pdfpro.data.Library
@@ -432,28 +433,34 @@ private fun AiPanel(s: Session, onClose: () -> Unit) {
 private fun SignaturesPanel(s: Session, onClose: () -> Unit) {
     val ctx = LocalContext.current
     var tick by remember { mutableIntStateOf(0) }
+    var kind by remember { mutableStateOf("sig") }
     var drawing by remember { mutableStateOf(false) }
     var typing by remember { mutableStateOf(false) }
-    val files = remember(tick) { signatureDir().listFiles()?.sortedByDescending { it.lastModified() } ?: emptyList() }
+    val files = remember(tick, kind) { signatureDir().listFiles { f -> f.name.startsWith("$kind-") }?.sortedByDescending { it.lastModified() } ?: emptyList() }
+    val noun = if (kind == "sig") "signature" else "initials"
     val pick = rememberLauncherForActivityResult(ActivityResultContracts.GetContent()) { uri ->
-        uri?.let { ctx.readBytes(it) }?.let { File(signatureDir(), "sig-${System.currentTimeMillis()}.png").writeBytes(it); tick++ }
+        uri?.let { ctx.readBytes(it) }?.let { File(signatureDir(), "$kind-${System.currentTimeMillis()}.png").writeBytes(it); tick++ }
     }
     fun use(f: File) {
         val bytes = f.readBytes()
         val o = BitmapFactory.Options().apply { inJustDecodeBounds = true }
         BitmapFactory.decodeByteArray(bytes, 0, bytes.size, o)
         if (o.outWidth <= 0) return
-        s.pendingImage = bytes; s.pendingImageAspect = o.outWidth.toFloat() / o.outHeight; s.pendingLabel = "Signature"
+        s.pendingImage = bytes; s.pendingImageAspect = o.outWidth.toFloat() / o.outHeight; s.pendingLabel = if (kind == "sig") "Signature" else "Initials"
         if (s.tool != RTool.SIGN) s.pickTool(RTool.SIGN)
-        ctx.toast("Tap the page where you want to sign.")
+        ctx.toast("Tap the page where you want to place your $noun. Tap again to place it more than once.")
         onClose()
     }
-    Sheet(onClose, "My signatures") {
-        if (files.isEmpty()) Text("No signatures saved yet. Draw one, type one, or use a photo of your signature.")
+    Sheet(onClose, "Sign") {
+        Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+            FilterChip(kind == "sig", { kind = "sig" }, { Text("Signatures") })
+            FilterChip(kind == "ini", { kind = "ini" }, { Text("Initials") })
+        }
+        if (files.isEmpty()) Text("No $noun saved yet. Draw, type or use a photo. Saved ones stay on this phone only.", Modifier.padding(vertical = 8.dp))
         for (f in files) {
             val bmp = remember(f) { BitmapFactory.decodeFile(f.absolutePath)?.asImageBitmap() }
             Row(Modifier.fillMaxWidth().padding(vertical = 4.dp), verticalAlignment = Alignment.CenterVertically) {
-                Box(Modifier.weight(1f).height(64.dp).clip(RoundedCornerShape(8.dp)).background(Color.White).clickable { use(f) }, Alignment.Center) { bmp?.let { Image(it, "Signature", Modifier.padding(6.dp)) } }
+                Box(Modifier.weight(1f).height(if (kind == "sig") 64.dp else 52.dp).clip(RoundedCornerShape(12.dp)).background(Color.White).clickable { use(f) }, Alignment.Center) { bmp?.let { Image(it, noun, Modifier.padding(6.dp)) } }
                 TextButton(onClick = { f.delete(); tick++ }) { Text("Delete") }
             }
         }
@@ -463,47 +470,80 @@ private fun SignaturesPanel(s: Session, onClose: () -> Unit) {
             TextButton(onClick = { pick.launch("image/*") }) { Text("From a picture") }
         }
     }
-    if (drawing) SignaturePad(onClose = { drawing = false }) { png -> File(signatureDir(), "sig-${System.currentTimeMillis()}.png").writeBytes(png); drawing = false; tick++ }
+    if (drawing) SignaturePad(if (kind == "sig") "Draw your signature" else "Draw your initials", onClose = { drawing = false }) { png -> File(signatureDir(), "$kind-${System.currentTimeMillis()}.png").writeBytes(png); drawing = false; tick++ }
     if (typing) {
-        val f = remember { Field("Your name") }
-        FormDialog("Typed signature", listOf(f), "Save", onDismiss = { typing = false }) {
+        val f = remember { Field(if (kind == "sig") "Your name" else "Your initials", if (kind == "ini") App.prefs.author.split(' ').filter { it.isNotBlank() }.joinToString("") { it.take(1).uppercase() } else App.prefs.author) }
+        var style by remember { mutableIntStateOf(0) }
+        var ink by remember { mutableIntStateOf(0) }
+        val styles = listOf("Script" to Typeface.create("cursive", Typeface.NORMAL), "Italic" to Typeface.create(Typeface.SERIF, Typeface.ITALIC), "Formal" to Typeface.create(Typeface.SERIF, Typeface.BOLD_ITALIC))
+        FormDialog("Typed $noun", listOf(f), "Save", onDismiss = { typing = false }, extra = {
+            Row(horizontalArrangement = Arrangement.spacedBy(6.dp)) { styles.forEachIndexed { i, (l, _) -> FilterChip(style == i, { style = i }, { Text(l) }) } }
+            Row(horizontalArrangement = Arrangement.spacedBy(6.dp)) { INKS.forEachIndexed { i, (l, _) -> FilterChip(ink == i, { ink = i }, { Text(l) }) } }
+        }) {
             typing = false
             if (f.value.isNotBlank()) {
-                val p = Paint(Paint.ANTI_ALIAS_FLAG).apply { textSize = 120f; typeface = Typeface.create("cursive", Typeface.ITALIC); color = android.graphics.Color.rgb(20, 30, 90) }
+                val p = Paint(Paint.ANTI_ALIAS_FLAG).apply { textSize = 120f; typeface = styles[style].second; color = INKS[ink].second }
                 val w = p.measureText(f.value).toInt() + 40
                 val bmp = Bitmap.createBitmap(w, 190, Bitmap.Config.ARGB_8888)
                 Canvas(bmp).drawText(f.value, 20f, 130f, p)
-                FileOutputStream(File(signatureDir(), "sig-${System.currentTimeMillis()}.png")).use { bmp.compress(Bitmap.CompressFormat.PNG, 100, it) }
+                FileOutputStream(File(signatureDir(), "$kind-${System.currentTimeMillis()}.png")).use { bmp.compress(Bitmap.CompressFormat.PNG, 100, it) }
                 tick++
             }
         }
     }
 }
 
+private val INKS = listOf("Navy" to android.graphics.Color.rgb(20, 30, 90), "Black" to android.graphics.Color.rgb(17, 17, 17), "Blue" to android.graphics.Color.rgb(29, 78, 216))
+
 @Composable
-private fun SignaturePad(onClose: () -> Unit, onSave: (ByteArray) -> Unit) {
+private fun SignaturePad(title: String, onClose: () -> Unit, onSave: (ByteArray) -> Unit) {
     val strokes = remember { mutableStateListOf<List<Offset>>() }
     var current by remember { mutableStateOf<List<Offset>>(emptyList()) }
-    FullScreen(onClose, "Draw your signature", actions = {
+    var ink by remember { mutableIntStateOf(0) }
+    var weight by remember { mutableIntStateOf(1) }
+    val widths = listOf(4f, 6.5f, 9f)
+    fun smooth(st: List<Offset>, path: android.graphics.Path, dx: Float = 0f, dy: Float = 0f) {
+        if (st.isEmpty()) return
+        path.moveTo(st[0].x - dx, st[0].y - dy)
+        for (i in 1 until st.size) {
+            val a = st[i - 1]; val b = st[i]
+            path.quadTo(a.x - dx, a.y - dy, (a.x + b.x) / 2f - dx, (a.y + b.y) / 2f - dy)
+        }
+        path.lineTo(st.last().x - dx, st.last().y - dy)
+    }
+    FullScreen(onClose, title, actions = {
         TextButton(onClick = { strokes.clear(); current = emptyList() }) { Text("Clear") }
+        TextButton(enabled = strokes.isNotEmpty(), onClick = { if (strokes.isNotEmpty()) strokes.removeAt(strokes.lastIndex) }) { Text("Undo") }
         TextButton(enabled = strokes.isNotEmpty(), onClick = {
             val all = strokes.flatten()
-            val minX = all.minOf { it.x } - 12f; val minY = all.minOf { it.y } - 12f
-            val w = (all.maxOf { it.x } - minX + 12f).toInt().coerceAtLeast(8); val h = (all.maxOf { it.y } - minY + 12f).toInt().coerceAtLeast(8)
+            val m = widths[weight] * 2
+            val minX = all.minOf { it.x } - m; val minY = all.minOf { it.y } - m
+            val w = (all.maxOf { it.x } - minX + m).toInt().coerceAtLeast(8); val h = (all.maxOf { it.y } - minY + m).toInt().coerceAtLeast(8)
             val bmp = Bitmap.createBitmap(w, h, Bitmap.Config.ARGB_8888)
             val c = Canvas(bmp)
-            val p = Paint(Paint.ANTI_ALIAS_FLAG).apply { style = Paint.Style.STROKE; strokeWidth = 6f; strokeCap = Paint.Cap.ROUND; strokeJoin = Paint.Join.ROUND; color = android.graphics.Color.rgb(20, 30, 90) }
-            for (st in strokes) { val path = android.graphics.Path(); st.forEachIndexed { i, o -> if (i == 0) path.moveTo(o.x - minX, o.y - minY) else path.lineTo(o.x - minX, o.y - minY) }; c.drawPath(path, p) }
+            val p = Paint(Paint.ANTI_ALIAS_FLAG).apply { style = Paint.Style.STROKE; strokeWidth = widths[weight]; strokeCap = Paint.Cap.ROUND; strokeJoin = Paint.Join.ROUND; color = INKS[ink].second }
+            for (st in strokes) { val path = android.graphics.Path(); smooth(st, path, minX, minY); c.drawPath(path, p) }
             val bos = ByteArrayOutputStream(); bmp.compress(Bitmap.CompressFormat.PNG, 100, bos)
             onSave(bos.toByteArray())
         }) { Text("Save") }
     }) {
-        Box(Modifier.fillMaxSize().padding(16.dp).clip(RoundedCornerShape(12.dp)).background(Color.White).pointerInput(Unit) {
-            detectDragGestures(onDragStart = { current = listOf(it) }, onDragEnd = { if (current.size > 1) strokes.add(current); current = emptyList() }, onDragCancel = { current = emptyList() }) { change, _ -> current = current + change.position }
-        }) {
-            androidx.compose.foundation.Canvas(Modifier.fillMaxSize()) {
-                val ink = Color(0xFF141E5A)
-                for (st in strokes + listOf(current)) for (i in 1 until st.size) drawLine(ink, st[i - 1], st[i], strokeWidth = 6f, cap = StrokeCap.Round)
+        Column(Modifier.fillMaxSize()) {
+            Row(Modifier.padding(horizontal = 16.dp), horizontalArrangement = Arrangement.spacedBy(6.dp)) {
+                INKS.forEachIndexed { i, (l, _) -> FilterChip(ink == i, { ink = i }, { Text(l) }) }
+                listOf("Fine", "Medium", "Bold").forEachIndexed { i, l -> FilterChip(weight == i, { weight = i }, { Text(l) }) }
+            }
+            Box(Modifier.weight(1f).fillMaxWidth().padding(16.dp).clip(RoundedCornerShape(16.dp)).background(Color.White).pointerInput(Unit) {
+                detectDragGestures(onDragStart = { current = listOf(it) }, onDragEnd = { if (current.size > 1) strokes.add(current); current = emptyList() }, onDragCancel = { current = emptyList() }) { change, _ -> current = current + change.position }
+            }) {
+                androidx.compose.foundation.Canvas(Modifier.fillMaxSize()) {
+                    val y = size.height * 0.72f
+                    drawLine(Color(0xFFCBD5E1), Offset(32f, y), Offset(size.width - 32f, y), strokeWidth = 2f)
+                    val ink2 = Color(INKS[ink].second)
+                    for (st in strokes + listOf(current)) {
+                        val path = android.graphics.Path(); smooth(st, path)
+                        drawPath(path.asComposePath(), ink2, style = androidx.compose.ui.graphics.drawscope.Stroke(widths[weight], cap = StrokeCap.Round, join = androidx.compose.ui.graphics.StrokeJoin.Round))
+                    }
+                }
             }
         }
     }

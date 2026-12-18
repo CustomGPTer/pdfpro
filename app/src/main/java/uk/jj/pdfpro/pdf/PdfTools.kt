@@ -428,6 +428,43 @@ object PdfTools {
         } finally { font.destroy() }
     }
 
+    /** Width of [text] in points when drawn at [size] in one of the standard PDF fonts (or the closest Android font for other characters). */
+    fun measure(text: String, size: Float, fontName: String): Float {
+        if (text.any { it.code > 126 }) {
+            val paint = android.graphics.Paint().apply {
+                textSize = size
+                typeface = android.graphics.Typeface.create(if (fontName.contains("Times")) "serif" else if (fontName.contains("Courier")) "monospace" else "sans-serif", if (fontName.contains("Bold")) android.graphics.Typeface.BOLD else android.graphics.Typeface.NORMAL)
+            }
+            return paint.measureText(text)
+        }
+        val font = Font(fontName)
+        try { return text.sumOf { font.advanceGlyph(font.encodeCharacter(it.code), false).toDouble() }.toFloat() * size }
+        finally { font.destroy() }
+    }
+
+    /** Draws several lines of text in one go: the font is added once and every line goes in one content stream. */
+    fun drawLines(doc: PDFDocument, pageNo: Int, lines: List<Triple<String, Float, Float>>, size: Float, color: Int, fontName: String) {
+        if (lines.isEmpty()) return
+        if (lines.any { (t, _, _) -> t.any { it.code > 126 } }) {
+            textOverlay(doc, pageNo) { canvas ->
+                val paint = android.graphics.Paint(android.graphics.Paint.ANTI_ALIAS_FLAG).apply {
+                    this.color = color; textSize = size
+                    typeface = android.graphics.Typeface.create(if (fontName.contains("Times")) "serif" else if (fontName.contains("Courier")) "monospace" else "sans-serif", if (fontName.contains("Bold")) android.graphics.Typeface.BOLD else android.graphics.Typeface.NORMAL)
+                }
+                for ((t, x, y) in lines) canvas.drawText(t, x, y, paint)
+            }
+            return
+        }
+        val font = Font(fontName)
+        try {
+            val fo = doc.addSimpleFont(font, 0)
+            val res = resources(doc, doc.findPage(pageNo))
+            val key = "PdfPro" + fontName.filter { it.isLetterOrDigit() }
+            subDict(doc, res, "Font").put(key, fo)
+            appendContent(doc, pageNo, lines.joinToString("") { (t, x, y) -> textCmd(t, size, x, y, color.toRgb(), font = key) })
+        } finally { font.destroy() }
+    }
+
     // ---------- Security ----------
 
     fun protect(input: String, out: String, openPw: String, ownerPw: String, print: Boolean, copy: Boolean, edit: Boolean, annotate: Boolean, password: String? = null) {
@@ -468,6 +505,57 @@ object PdfTools {
     fun flatten(input: String, out: String, password: String? = null) {
         val doc = openPdf(input, password)
         try { doc.bake(true, true); doc.saveChecked(out, "garbage=2,compress,encrypt=keep", password) } finally { doc.destroy() }
+    }
+
+    /** What [sanitise] removed, for the summary shown afterwards. */
+    class Sanitised(val removed: List<String>)
+
+    /**
+     * Strips hidden data: document properties, XMP metadata, JavaScript, embedded files, page
+     * thumbnails, the author on comments, and (optionally) all comments and form data. The saved
+     * file is fully rewritten, so nothing removed survives in older revisions inside the file.
+     */
+    fun sanitise(input: String, out: String, password: String?, removeComments: Boolean): Sanitised {
+        val doc = openPdf(input, password)
+        val removed = linkedSetOf<String>()
+        try {
+            val trailer = doc.trailer
+            val info = trailer.get("Info")
+            if (info != null && info.isDictionary && info.size() > 0) { trailer.delete("Info"); removed.add("Document properties (title, author, software, dates)") }
+            val root = trailer.get("Root")
+            if (root.get("Metadata").isStream) { root.delete("Metadata"); removed.add("XMP metadata") }
+            if (root.get("OpenAction").let { it.isDictionary && it.get("S").asName() == "JavaScript" }) { root.delete("OpenAction"); removed.add("JavaScript that runs on opening") }
+            if (root.get("AA").isDictionary) { root.delete("AA"); removed.add("Document actions") }
+            val names = root.get("Names")
+            if (names.isDictionary) {
+                if (names.get("JavaScript").isDictionary) { names.delete("JavaScript"); removed.add("JavaScript") }
+                if (names.get("EmbeddedFiles").isDictionary) { names.delete("EmbeddedFiles"); removed.add("Attached files") }
+            }
+            if (root.get("PieceInfo").isDictionary) { root.delete("PieceInfo"); removed.add("Private application data") }
+            for (i in 0 until doc.countPages()) {
+                val pg = doc.findPage(i)
+                if (pg.get("Thumb").isStream) { pg.delete("Thumb"); removed.add("Page thumbnails") }
+                if (pg.get("PieceInfo").isDictionary) { pg.delete("PieceInfo"); removed.add("Private application data") }
+                if (pg.get("AA").isDictionary) { pg.delete("AA"); removed.add("Page actions") }
+                val annots = pg.get("Annots")
+                if (annots.isArray) {
+                    if (removeComments) {
+                        var kept = 0
+                        for (k in annots.size() - 1 downTo 0) {
+                            val a = annots.get(k)
+                            if (a.get("Subtype").asName() == "Widget") { kept++; continue }
+                            annots.delete(k); removed.add("Comments and markup")
+                        }
+                        if (kept == 0) pg.delete("Annots")
+                    } else for (k in 0 until annots.size()) {
+                        val a = annots.get(k)
+                        if (a.get("T").isString) { a.delete("T"); removed.add("Names on comments") }
+                    }
+                }
+            }
+            doc.saveChecked(out, "garbage=4,compress,clean,encrypt=keep", password)
+        } finally { doc.destroy() }
+        return Sanitised(removed.toList())
     }
 
     fun setMetadata(input: String, out: String, title: String, author: String, subject: String, keywords: String) {

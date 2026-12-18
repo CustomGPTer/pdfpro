@@ -12,6 +12,7 @@ import androidx.compose.foundation.background
 import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.horizontalScroll
+import androidx.compose.foundation.verticalScroll
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
@@ -104,7 +105,7 @@ enum class Group(val label: String, val tools: List<RTool>) {
     ANNOTATE("Annotate", listOf(RTool.HIGHLIGHT, RTool.UNDERLINE, RTool.STRIKE, RTool.SQUIGGLE, RTool.PEN, RTool.MARKER, RTool.ERASER, RTool.TEXT, RTool.CALLOUT, RTool.NOTE, RTool.RECT, RTool.ELLIPSE, RTool.CLOUD, RTool.LINE, RTool.ARROW, RTool.STAMP, RTool.IMAGE, RTool.REDACT_TEXT, RTool.REDACT)),
     SIGN("Fill & sign", listOf(RTool.SIGN, RTool.TICK, RTool.CROSS, RTool.DATE, RTool.TEXT, RTool.CERT_SIGN)),
     FORMS("Forms", listOf(RTool.FIELD_TEXT, RTool.FIELD_CHECK, RTool.FIELD_SIGN)),
-    EDIT("Edit", listOf(RTool.EDIT_TEXT, RTool.EDIT_IMAGE, RTool.TEXT, RTool.IMAGE)),
+    EDIT("Edit", listOf(RTool.EDIT_TEXT, RTool.ADD_TEXT, RTool.EDIT_IMAGE, RTool.TEXT, RTool.IMAGE)),
     MEASURE("Measure", listOf(RTool.MEASURE, RTool.MEASURE_PATH, RTool.MEASURE_AREA, RTool.CALIBRATE)),
 }
 
@@ -122,6 +123,7 @@ fun ReaderScreen(s: Session, speaker: Speaker, onBack: () -> Unit) {
     var tabs by remember { mutableStateOf(false) }
     val wide = androidx.compose.ui.platform.LocalConfiguration.current.screenWidthDp >= 720
     var confirmRedact by remember { mutableStateOf(false) }
+    var versions by remember(s) { mutableStateOf(false) }
     var copySignatureWarning by remember(s) { mutableStateOf<Boolean?>(null) }
     fun makeCopy(flatten: Boolean) {
         copyDialog(s, flatten) { ok, f ->
@@ -200,6 +202,7 @@ fun ReaderScreen(s: Session, speaker: Speaker, onBack: () -> Unit) {
                                 item("Save a flattened copy") { requestCopy(true) }
                                 item("Share") { s.save { ctx.shareFiles(listOf(File(s.path))) } }
                                 item("Print", s.doc?.printAllowed == true) { s.save { s.printFrom(ctx) } }
+                                item("Version history") { s.save { versions = true } }
                                 item("Properties") { panel = Panel.PROPERTIES }
                                 item("Manage tabs") { tabs = true }
                                 item("Close this tab") { Reader.closeTab(s); if (Reader.current == null) onBack() }
@@ -287,6 +290,7 @@ fun ReaderScreen(s: Session, speaker: Speaker, onBack: () -> Unit) {
             makeCopy(flatten)
         }
     }
+    if (versions) uk.jj.pdfpro.ui.VersionsDialog(s.path, s.name, true) { versions = false }
     if (confirmRedact) ConfirmDialog("Apply redactions?", "Everything under the redaction marks in this document is removed for good and replaced with black boxes. This cannot be undone after you save.", "Redact", { confirmRedact = false }) {
         scope.launch {
             val n = s.read { it.applyRedactions(-1, true) } ?: 0
@@ -350,6 +354,13 @@ fun Swatch(color: Int, selected: Boolean, onClick: () -> Unit) {
 private fun ToolStrip(s: Session, group: Group, onDone: () -> Unit, onPanel: (Panel) -> Unit, onPickImage: () -> Unit, onRedact: () -> Unit) {
     val ctx = LocalContext.current
     val t = s.tool
+    var proDialog by remember { mutableStateOf("") }
+    when (proDialog) {
+        "redact" -> FindRedactDialog(s) { proDialog = "" }
+        "fill" -> FillDetailsDialog(s, { proDialog = "" }) { proDialog = "details" }
+        "blanks" -> FindBlanksDialog(s) { proDialog = "" }
+        "details" -> DetailsEditor { proDialog = "" }
+    }
     Column {
         // settings row for the active tool
         val showColours = t in listOf(RTool.HIGHLIGHT, RTool.UNDERLINE, RTool.STRIKE, RTool.SQUIGGLE, RTool.PEN, RTool.MARKER, RTool.RECT, RTool.ELLIPSE, RTool.CLOUD, RTool.LINE, RTool.ARROW, RTool.TEXT, RTool.CALLOUT, RTool.NOTE, RTool.MEASURE, RTool.MEASURE_PATH, RTool.MEASURE_AREA, RTool.TICK, RTool.CROSS, RTool.DATE)
@@ -384,7 +395,8 @@ private fun ToolStrip(s: Session, group: Group, onDone: () -> Unit, onPanel: (Pa
             RTool.LINE, RTool.ARROW, RTool.MEASURE, RTool.CALIBRATE -> "Drag from one end to the other."
             RTool.MEASURE_PATH, RTool.MEASURE_AREA -> "Tap each corner in turn, then Finish."
             RTool.NOTE, RTool.STAMP, RTool.SIGN, RTool.IMAGE, RTool.TICK, RTool.CROSS, RTool.DATE -> "Tap the page where it should go."
-            RTool.EDIT_TEXT -> "Tap a line of text to change it."
+            RTool.EDIT_TEXT -> "Tap a paragraph to edit it. It reflows to fit."
+            RTool.ADD_TEXT -> "Drag out where the new text should go."
             RTool.EDIT_IMAGE -> "Tap a picture to move, replace or delete it."
             RTool.ERASER -> "Rub over pen strokes to remove them."
             else -> ""
@@ -402,8 +414,16 @@ private fun ToolStrip(s: Session, group: Group, onDone: () -> Unit, onPanel: (Pa
                         else -> s.pickTool(tool)
                     }
                 })
-                if (group == Group.ANNOTATE) FilterChip(false, onClick = onRedact, label = { Text("Apply redactions", fontSize = 13.sp) })
-                if (group == Group.FORMS) FilterChip(s.view?.formHighlight != false, onClick = { s.view?.let { it.formHighlight = !it.formHighlight; it.invalidate(); s.changeTick++ } }, label = { Text("Show fields", fontSize = 13.sp) })
+                if (group == Group.ANNOTATE) {
+                    FilterChip(false, onClick = { proDialog = "redact" }, label = { Text("Find and redact", fontSize = 13.sp) })
+                    FilterChip(false, onClick = onRedact, label = { Text("Apply redactions", fontSize = 13.sp) })
+                }
+                if (group == Group.FORMS) {
+                    FilterChip(false, onClick = { proDialog = "fill" }, label = { Text("Fill from my details", fontSize = 13.sp) })
+                    FilterChip(false, onClick = { proDialog = "blanks" }, label = { Text("Find blanks", fontSize = 13.sp) })
+                    FilterChip(false, onClick = { proDialog = "details" }, label = { Text("My details", fontSize = 13.sp) })
+                    FilterChip(s.view?.formHighlight != false, onClick = { s.view?.let { it.formHighlight = !it.formHighlight; it.invalidate(); s.changeTick++ } }, label = { Text("Show fields", fontSize = 13.sp) })
+                }
             }
             TextButton(onClick = onDone) { Text("Done") }
         }
@@ -481,6 +501,13 @@ private fun ReaderDialogs(s: Session, onPanel: (Panel) -> Unit) {
                 if (real != null && real > 0 && d.points > 0 && (real / d.points).isFinite()) { s.setScale(real / d.points, unit, d.page); close(); s.pickTool(RTool.MEASURE) } else ctx.toast("Enter a number greater than zero.")
             }
         }
+        is RDialog.EditParagraph -> TextStyleDialog(
+            "Edit paragraph", d.para.text, "sans", d.para.bold, d.para.size, d.para.color, d.para.align, "Replace",
+            "The paragraph is reset in a standard font, wrapped to its original width.", close,
+        ) { text, family, bold, size, color, align -> close(); s.edit(d.para.page) { uk.jj.pdfpro.pdf.Editor.replaceParagraph(it, d.para, text, family, bold, size, color, align) } }
+        is RDialog.AddText -> TextStyleDialog("Add text", "", "sans", false, 11f, android.graphics.Color.BLACK, "left", "Add", "The text becomes part of the page, not a note.", close) { text, family, bold, size, color, align ->
+            close(); if (text.isNotBlank()) s.edit(d.page) { uk.jj.pdfpro.pdf.Editor.addText(it, d.page, d.rect.left, d.rect.top, d.rect.width().coerceAtLeast(40f), text, family, bold, size, color, align) }
+        }
         is RDialog.EditLine -> {
             val f = remember(d) { Field("Text", d.line.text, lines = 2) }
             var family by remember { mutableStateOf("sans") }
@@ -500,7 +527,10 @@ private fun ReaderDialogs(s: Session, onPanel: (Panel) -> Unit) {
                 }
             }
         }
-        is RDialog.StampPick -> ChoiceDialog("Stamp", STAMPS.map { it.replace(Regex("([a-z])([A-Z])"), "$1 $2") }, -1, close) { i -> s.edit(d.page) { it.addStamp(d.page, RectF(d.x - 70f, d.y - 20f, d.x + 70f, d.y + 20f), STAMPS[i]) } }
+        is RDialog.StampPick -> uk.jj.pdfpro.ui.StampLibraryDialog(STAMPS, close, onCustom = { png, aspect, label ->
+            close(); val w = 150f; val h = w / aspect
+            s.edit(d.page) { it.addImageStamp(d.page, RectF(d.x - w / 2, d.y - h / 2, d.x + w / 2, d.y + h / 2), png, label) }
+        }) { i -> close(); s.edit(d.page) { it.addStamp(d.page, RectF(d.x - 70f, d.y - 20f, d.x + 70f, d.y + 20f), STAMPS[i]) } }
         is RDialog.CertSign -> {
             val pw = remember(d) { Field("Digital ID password", password = true) }
             val reason = remember(d) { Field("Reason (optional)") }
@@ -538,4 +568,51 @@ private fun ReaderDialogs(s: Session, onPanel: (Panel) -> Unit) {
         )
         is RDialog.Message -> ConfirmDialog(d.title, d.text, "Close", close) {}
     }
+}
+
+
+/** Text with its font, weight, size, colour and alignment: used for editing paragraphs and adding page text. */
+@Composable
+fun TextStyleDialog(
+    title: String, initial: String, family0: String, bold0: Boolean, size0: Float, color0: Int, align0: String,
+    confirm: String, note: String, onDismiss: () -> Unit,
+    onDone: (text: String, family: String, bold: Boolean, size: Float, color: Int, align: String) -> Unit,
+) {
+    var text by remember { mutableStateOf(initial) }
+    var family by remember { mutableStateOf(family0) }
+    var bold by remember { mutableStateOf(bold0) }
+    var size by remember { mutableStateOf((Math.round(size0 * 2) / 2f).coerceIn(4f, 96f)) }
+    var color by remember { mutableStateOf(color0) }
+    var align by remember { mutableStateOf(align0) }
+    androidx.compose.material3.AlertDialog(
+        onDismissRequest = onDismiss, title = { Text(title) },
+        text = {
+            Column(Modifier.verticalScroll(rememberScrollState()), verticalArrangement = Arrangement.spacedBy(10.dp)) {
+                Text(note, style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                androidx.compose.material3.OutlinedTextField(text, { text = it }, Modifier.fillMaxWidth(), minLines = 4, label = { Text("Text") })
+                Row(Modifier.horizontalScroll(rememberScrollState()), horizontalArrangement = Arrangement.spacedBy(6.dp)) {
+                    for ((k, l) in listOf("sans" to "Sans", "serif" to "Serif", "mono" to "Mono")) FilterChip(family == k, { family = k }, { Text(l) })
+                    FilterChip(bold, { bold = !bold }, { Text("Bold") })
+                }
+                Row(verticalAlignment = Alignment.CenterVertically) {
+                    Text("Size", Modifier.weight(1f))
+                    TextButton(onClick = { size = (size - 0.5f).coerceAtLeast(4f) }) { Text("–", fontSize = 20.sp) }
+                    Text("${if (size % 1f == 0f) size.toInt().toString() else size.toString()} pt", Modifier.width(56.dp), textAlign = androidx.compose.ui.text.style.TextAlign.Center)
+                    TextButton(onClick = { size = (size + 0.5f).coerceAtMost(96f) }) { Text("+", fontSize = 20.sp) }
+                }
+                Row(Modifier.horizontalScroll(rememberScrollState()), horizontalArrangement = Arrangement.spacedBy(6.dp)) {
+                    for ((k, l) in listOf("left" to "Left", "centre" to "Centre", "right" to "Right")) FilterChip(align == k, { align = k }, { Text(l) })
+                }
+                Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
+                    for (c in listOf(color0, android.graphics.Color.BLACK, 0xFF1F3A8A.toInt(), 0xFFB91C1C.toInt(), 0xFF166534.toInt(), 0xFF6B7280.toInt()).distinct()) {
+                        Box(Modifier.size(30.dp).clip(androidx.compose.foundation.shape.CircleShape).background(androidx.compose.ui.graphics.Color(c))
+                            .border(if (c == color) 3.dp else 1.dp, if (c == color) MaterialTheme.colorScheme.primary else MaterialTheme.colorScheme.outline, androidx.compose.foundation.shape.CircleShape)
+                            .clickable { color = c })
+                    }
+                }
+            }
+        },
+        confirmButton = { TextButton(onClick = { onDone(text, family, bold, size, color, align) }) { Text(confirm) } },
+        dismissButton = { TextButton(onClick = onDismiss) { Text("Cancel") } },
+    )
 }

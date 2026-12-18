@@ -45,7 +45,7 @@ enum class RTool(val label: String, val view: ViewTool) {
     REDACT("Redact", ViewTool.DRAG_RECT), REDACT_TEXT("Redact text", ViewTool.MARKUP),
     MEASURE("Length", ViewTool.DRAG_LINE), MEASURE_PATH("Path", ViewTool.POINTS), MEASURE_AREA("Area", ViewTool.POINTS), CALIBRATE("Set scale", ViewTool.DRAG_LINE),
     FIELD_TEXT("Text field", ViewTool.DRAG_RECT), FIELD_CHECK("Tick box", ViewTool.DRAG_RECT), FIELD_SIGN("Signature box", ViewTool.DRAG_RECT), CERT_SIGN("Digital signature", ViewTool.DRAG_RECT),
-    EDIT_TEXT("Edit text", ViewTool.TAP), EDIT_IMAGE("Edit picture", ViewTool.TAP),
+    EDIT_TEXT("Edit text", ViewTool.TAP), ADD_TEXT("Add text", ViewTool.DRAG_RECT), EDIT_IMAGE("Edit picture", ViewTool.TAP),
 }
 
 sealed class RDialog {
@@ -58,6 +58,8 @@ sealed class RDialog {
     class SignatureField(val w: WidgetInfo) : RDialog()
     class Calibrate(val page: Int, val points: Float) : RDialog()
     class EditLine(val line: TextLineInfo) : RDialog()
+    class EditParagraph(val para: uk.jj.pdfpro.pdf.ParagraphInfo) : RDialog()
+    class AddText(val page: Int, val rect: RectF) : RDialog()
     class Picture(val hit: ImageHit) : RDialog()
     class StampPick(val page: Int, val x: Float, val y: Float) : RDialog()
     class CertSign(val page: Int, val rect: RectF, val existing: Int = -1) : RDialog()
@@ -543,6 +545,7 @@ class Session(val path: String, private val scope: CoroutineScope) : PdfViewList
             RTool.ELLIPSE -> edit(page) { it.addShape(page, PDFAnnotation.TYPE_CIRCLE, rect, c, Color.TRANSPARENT, w, 1f) }
             RTool.CLOUD -> edit(page) { it.addShape(page, PDFAnnotation.TYPE_SQUARE, rect, c, Color.TRANSPARENT, w, 1f, cloudy = true) }
             RTool.TEXT -> dialog = RDialog.TextBox(page, rect, null)
+            RTool.ADD_TEXT -> dialog = RDialog.AddText(page, rect)
             RTool.REDACT -> edit(page) { it.addRedactMark(page, rect, null) }
             RTool.FIELD_TEXT -> edit(page) { Editor.addTextField(it, page, rect, rect.height() > 40f) }
             RTool.FIELD_CHECK -> edit(page) { val s = minOf(rect.width(), rect.height()); Editor.addCheckbox(it, page, RectF(rect.left, rect.top, rect.left + s, rect.top + s)) }
@@ -579,7 +582,7 @@ class Session(val path: String, private val scope: CoroutineScope) : PdfViewList
             RTool.TICK -> edit(page) { it.addInk(page, listOf(floatArrayOf(x - 6f, y, x - 2f, y + 5f, x + 7f, y - 7f)), textColor, 1.6f, 1f) }
             RTool.CROSS -> edit(page) { it.addInk(page, listOf(floatArrayOf(x - 6f, y - 6f, x + 6f, y + 6f), floatArrayOf(x + 6f, y - 6f, x - 6f, y + 6f)), textColor, 1.6f, 1f) }
             RTool.DATE -> { val t = java.text.SimpleDateFormat("d MMM yyyy", Locale.UK).format(java.util.Date()); edit(page) { it.addFreeText(page, RectF(x, y - 8f, x + 90f, y + 8f), t, textSize, textColor) } }
-            RTool.EDIT_TEXT -> scope.launch { read { Editor.lineAt(it, page, x, y) }?.let { dialog = RDialog.EditLine(it) } ?: run { toast = "No text found there. Scanned pages need OCR first." } }
+            RTool.EDIT_TEXT -> scope.launch { read { Editor.paragraphAt(it, page, x, y) }?.let { dialog = RDialog.EditParagraph(it) } ?: run { toast = "No text found there. Scanned pages need OCR first." } }
             RTool.EDIT_IMAGE -> scope.launch { read { Editor.imageAt(it, page, x, y, false) }?.let { dialog = RDialog.Picture(it) } ?: run { toast = "No picture found there." } }
             else -> {}
         }

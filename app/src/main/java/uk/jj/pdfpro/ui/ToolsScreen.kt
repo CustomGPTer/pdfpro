@@ -77,6 +77,7 @@ private enum class T(val title: String, val about: String, val section: String) 
     WATERMARK("Watermark", "Print faint text such as DRAFT across every page.", "Pages"),
     PROTECT("Add a password", "Lock a PDF so it needs a password to open, and choose what others may do with it.", "Protect"),
     UNLOCK("Remove a password", "Save an unlocked copy of a PDF whose password you know.", "Protect"),
+    SANITISE("Remove hidden data", "Strip properties, metadata, scripts, attachments and names on comments before you share.", "Protect"),
     PDF2DOCX("PDF to Word", "Basic: the text and headings come across, the page layout does not.", "Convert"),
     PDF2XLSX("PDF to Excel", "Basic: simple tables come across as rows and columns, one sheet per page.", "Convert"),
     PDF2IMG("PDF to pictures", "Save each page as a JPG or PNG.", "Convert"),
@@ -87,7 +88,7 @@ private enum class T(val title: String, val about: String, val section: String) 
         BLANK -> ProIcons.Blank; SCAN -> ProIcons.Scan; IMG2PDF -> ProIcons.Image; ANY2PDF -> ProIcons.Convert
         OCR -> ProIcons.Ocr; COMPRESS -> ProIcons.Compress; FLATTEN -> ProIcons.Layers; MERGE -> ProIcons.Merge
         COMPARE -> ProIcons.Compare; SPLIT -> ProIcons.Split; NUMBERS -> ProIcons.Hash; HEADFOOT -> ProIcons.Text
-        WATERMARK -> ProIcons.Drop; PROTECT -> ProIcons.Shield; UNLOCK -> ProIcons.Unlock; PDF2DOCX -> ProIcons.Word
+        WATERMARK -> ProIcons.Drop; PROTECT -> ProIcons.Shield; UNLOCK -> ProIcons.Unlock; SANITISE -> ProIcons.Redact; PDF2DOCX -> ProIcons.Word
         PDF2XLSX -> ProIcons.Sheet; PDF2IMG -> ProIcons.Image; PDF2TXT -> ProIcons.Lines
     }
     val hue: androidx.compose.ui.graphics.Color get() = when (section) {
@@ -399,6 +400,18 @@ fun ToolsTab(shortcut: String? = null, consumed: () -> Unit = {}, scanHub: Boole
                 }) {
                     if (open.value.isEmpty() && owner.value.isEmpty()) ctx.toast("Enter at least one password.")
                     else { close(); run("Protecting") { p -> batch(files, "protected", progress = p) { input, target -> PdfTools.protect(input.path, target.path, open.value, owner.value, print, copy, edit, annotate, passwords[input.path]) } } }
+                }
+            }
+            T.SANITISE -> {
+                var comments by remember { mutableStateOf(false) }
+                FormDialog("Remove hidden data", emptyList(), "Clean", "A cleaned copy is saved next to the original. Visible page content is not changed.", onDismiss = close, extra = {
+                    Row(verticalAlignment = Alignment.CenterVertically) { Text("Also remove comments, notes and markup", Modifier.weight(1f)); Switch(comments, { comments = it }) }
+                }) {
+                    close(); run("Removing hidden data") {
+                        val target = named(f, "cleaned")
+                        val r = withContext(MuBg) { PdfTools.sanitise(f.path, target.absolutePath, passwords[f.path], comments) }
+                        Result(listOf(target), if (r.removed.isEmpty()) "Nothing hidden was found. A clean copy was saved anyway." else "Removed: " + r.removed.joinToString(", ") + ".")
+                    }
                 }
             }
             T.UNLOCK -> {

@@ -489,11 +489,14 @@ fun FilePickerDialog(title: String, multi: Boolean, onDismiss: () -> Unit, onPic
 
 /** Earlier saved versions of a document, with restore, save-as-copy and delete. */
 @Composable
-fun VersionsDialog(f: PdfFile, onDismiss: () -> Unit) {
+fun VersionsDialog(f: PdfFile, onDismiss: () -> Unit) = VersionsDialog(f.path, f.name, false, onDismiss)
+
+@Composable
+fun VersionsDialog(path: String, name: String, reopen: Boolean, onDismiss: () -> Unit) {
     val ctx = LocalContext.current
     val scope = rememberCoroutineScope()
     var tick by remember { mutableIntStateOf(0) }
-    val versions by produceState(emptyList<uk.jj.pdfpro.pdf.VersionHistory.Version>(), tick) { value = withContext(Dispatchers.IO) { uk.jj.pdfpro.pdf.VersionHistory.list(f.path) } }
+    val versions by produceState(emptyList<uk.jj.pdfpro.pdf.VersionHistory.Version>(), tick) { value = withContext(Dispatchers.IO) { uk.jj.pdfpro.pdf.VersionHistory.list(path) } }
     var confirm by remember { mutableStateOf<uk.jj.pdfpro.pdf.VersionHistory.Version?>(null) }
     val fmt = remember { java.text.SimpleDateFormat("EEE d MMM yyyy, HH:mm", java.util.Locale.UK) }
     androidx.compose.material3.AlertDialog(
@@ -501,7 +504,7 @@ fun VersionsDialog(f: PdfFile, onDismiss: () -> Unit) {
         title = { Text("Version history") },
         text = {
             LazyColumn(Modifier.height(380.dp)) {
-                item { Text(f.name, style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant, modifier = Modifier.padding(bottom = 8.dp)) }
+                item { Text(name, style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant, modifier = Modifier.padding(bottom = 8.dp)) }
                 if (versions.isEmpty()) item { Text("No earlier versions yet. One is kept each time PDF Pro saves changes to this document.", style = MaterialTheme.typography.bodyMedium) }
                 items(versions.size) { i ->
                     val v = versions[i]
@@ -510,7 +513,7 @@ fun VersionsDialog(f: PdfFile, onDismiss: () -> Unit) {
                         Text("${v.label} · ${humanSize(v.size)}", style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
                         Row {
                             TextButton(onClick = { confirm = v }) { Text("Restore") }
-                            TextButton(onClick = { scope.launch { val out = withContext(Dispatchers.IO) { runCatching { uk.jj.pdfpro.pdf.VersionHistory.saveCopy(f.path, v) }.getOrNull() }; if (out != null) { Library.register(out); ctx.toast("Saved as ${out.name}.") } else ctx.toast("Could not save a copy.") } }) { Text("Save copy") }
+                            TextButton(onClick = { scope.launch { val out = withContext(Dispatchers.IO) { runCatching { uk.jj.pdfpro.pdf.VersionHistory.saveCopy(path, v) }.getOrNull() }; if (out != null) { Library.register(out); ctx.toast("Saved as ${out.name}.") } else ctx.toast("Could not save a copy.") } }) { Text("Save copy") }
                             TextButton(onClick = { uk.jj.pdfpro.pdf.VersionHistory.delete(v); tick++ }) { Text("Delete") }
                         }
                     }
@@ -522,9 +525,10 @@ fun VersionsDialog(f: PdfFile, onDismiss: () -> Unit) {
     )
     confirm?.let { v ->
         ConfirmDialog("Restore this version?", "The document goes back to how it was on ${fmt.format(java.util.Date(v.savedAt))}. The current version is kept in the history, so this can be undone.", "Restore", { confirm = null }) {
-            Reader.prepareFileOperation(f.path) { scope.launch {
-                val ok = withContext(Dispatchers.IO) { runCatching { uk.jj.pdfpro.pdf.VersionHistory.restore(f.path, v) }.isSuccess }
-                if (ok) { Library.register(File(f.path)); tick++; ctx.toast("Version restored.") } else ctx.toast("The version could not be restored.")
+            Reader.prepareFileOperation(path) { scope.launch {
+                val ok = withContext(Dispatchers.IO) { runCatching { uk.jj.pdfpro.pdf.VersionHistory.restore(path, v) }.isSuccess }
+                if (ok) { Library.register(File(path)); tick++; ctx.toast("Version restored.") } else ctx.toast("The version could not be restored.")
+                if (reopen) { onDismiss(); Reader.open(path) }
             } }
         }
     }

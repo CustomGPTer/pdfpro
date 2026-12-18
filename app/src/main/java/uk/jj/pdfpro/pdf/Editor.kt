@@ -24,6 +24,12 @@ import kotlin.math.min
 class TextLineInfo(val page: Int, val rect: RectF, val text: String, val size: Float, val color: Int, val baseline: Float, val bold: Boolean)
 class ImageHit(val page: Int, val rect: RectF, val png: ByteArray?)
 
+/** A paragraph found on a page: its lines' boxes, the text with line breaks joined, and how it was set. */
+class ParagraphInfo(
+    val page: Int, val rect: RectF, val lineRects: List<RectF>, val text: String, val size: Float, val color: Int,
+    val firstBaseline: Float, val leading: Float, val bold: Boolean, val align: String,
+)
+
 /** Basic content editing: replace a line of text, lift or delete a picture, add form fields. Runs on the reader thread. */
 object Editor {
 
@@ -43,6 +49,114 @@ object Editor {
             return TextLineInfo(page, bb.toRectF(), text, max(4f, h * 0.86f), Color.rgb(Color.red(argb), Color.green(argb), Color.blue(argb)), base, bold)
         }
         return null
+    }
+
+    /** The whole paragraph (text block) under a point, or null if there is no text there. */
+    fun paragraphAt(d: PdfDoc, page: Int, x: Float, y: Float): ParagraphInfo? {
+        val blocks = runCatching { d.text(page).blocks }.getOrNull() ?: return null
+        for (b in blocks) {
+            val lines = b.lines?.filter { l -> l.chars?.any { !it.isWhitespace } == true } ?: continue
+            if (lines.isEmpty()) continue
+            val bb = b.bbox
+            if (x < bb.x0 - 3 || x > bb.x1 + 3 || y < bb.y0 - 3 || y > bb.y1 + 3) continue
+            // Only horizontal, left-to-right text can be re-laid out safely.
+            if (lines.any { abs(it.dir.y) > 0.05f || it.dir.x < 0.9f }) return lineAt(d, page, x, y)?.let { l ->
+                ParagraphInfo(page, l.rect, listOf(l.rect), l.text, l.size, l.color, l.baseline, l.size * 1.2f, l.bold, "left")
+            }
+            val chars = lines.flatMap { l -> l.chars.filter { !it.isWhitespace } }
+            val heights = chars.map { abs(it.quad.ll_y - it.quad.ul_y) }.sorted()
+            val size = max(4f, heights[heights.size / 2] * 0.86f)
+            val baselines = lines.map { l -> l.chars.filter { !it.isWhitespace }.map { it.origin.y }.sorted().let { it[it.size / 2] } }
+            val gaps = baselines.zipWithNext { a, b2 -> b2 - a }.filter { it > size * 0.6f }.sorted()
+            val leading = if (gaps.isEmpty()) size * 1.2f else gaps[gaps.size / 2]
+            val text = buildString {
+                lines.forEachIndexed { i, l ->
+                    val t = buildString { l.chars.forEach { appendCodePoint(it.c) } }.trim()
+                    if (i > 0) { if (endsWith("-") && t.firstOrNull()?.isLowerCase() == true) setLength(length - 1) else append(' ') }
+                    append(t)
+                }
+            }
+            val argb = chars[0].argb
+            val bold = chars.count { it.flags and 8 != 0 } > chars.size / 2
+            val left = lines.map { it.bbox.x0 }; val right = lines.map { it.bbox.x1 }
+            val spread = { v: List<Float> -> (v.maxOrNull() ?: 0f) - (v.minOrNull() ?: 0f) }
+            val centres = lines.map { (it.bbox.x0 + it.bbox.x1) / 2f }
+            val align = when {
+                lines.size < 2 || spread(left) < size * 0.6f -> "left"
+                spread(centres) < size * 0.6f -> "centre"
+                spread(right) < size * 0.6f -> "right"
+                else -> "left"
+            }
+            return ParagraphInfo(page, bb.toRectF(), lines.map { it.bbox.toRectF() }, text, size, Color.rgb(Color.red(argb), Color.green(argb), Color.blue(argb)), baselines.first(), leading, bold, align)
+        }
+        return null
+    }
+
+    /** Standard font for a family and weight. */
+    fun fontFor(family: String, bold: Boolean): String = when (family) {
+        "serif" -> if (bold) "Times-Bold" else "Times-Roman"
+        "mono" -> if (bold) "Courier-Bold" else "Courier"
+        else -> if (bold) "Helvetica-Bold" else "Helvetica"
+    }
+
+    /** Breaks [text] into lines no wider than [width], keeping the writer's own line breaks. */
+    fun wrap(text: String, width: Float, size: Float, fontName: String): List<String> {
+        val out = ArrayList<String>()
+        for (para in text.split('\n')) {
+            var line = ""
+            for (word in para.split(' ').filter { it.isNotEmpty() }) {
+                val trial = if (line.isEmpty()) word else "$line $word"
+                if (line.isNotEmpty() && PdfTools.measure(trial, size, fontName) > width) { out.add(line); line = word } else line = trial
+            }
+            out.add(line)
+        }
+        return out
+    }
+
+    /**
+     * Removes the paragraph's text (pictures and drawings underneath stay) and sets [newText] in its
+     * place, wrapped to the paragraph's width with the same size, spacing and alignment unless changed.
+     */
+    fun replaceParagraph(d: PdfDoc, para: ParagraphInfo, newText: String, family: String, bold: Boolean, size: Float, color: Int, align: String): Boolean {
+        val font = fontFor(family, bold)
+        val ok = d.operation("Edit text") { pdf ->
+            val pg = d.pdfPage(para.page) ?: return@operation false
+            for (r in para.lineRects) {
+                val a = pg.createAnnotation(PDFAnnotation.TYPE_REDACT)
+                a.rect = Rect(r.left + 0.3f, r.top + r.height() * 0.12f, r.right - 0.3f, r.bottom - r.height() * 0.12f)
+                a.update()
+            }
+            pg.applyRedactions(false, 0, 0, 0)
+            pg.update()
+            d.invalidate()
+            val width = para.rect.width().coerceAtLeast(size * 4)
+            val leading = para.leading * (size / para.size)
+            val lines = if (newText.isBlank()) emptyList() else wrap(newText.trim(), width, size, font)
+            val placed = lines.mapIndexed { i, t ->
+                val w = PdfTools.measure(t, size, font)
+                val x = when (align) { "centre" -> para.rect.left + (width - w) / 2f; "right" -> para.rect.left + width - w; else -> para.rect.left }
+                Triple(t, x, para.firstBaseline + i * leading)
+            }
+            PdfTools.drawLines(pdf, para.page, placed, size, color, font)
+            true
+        } == true
+        d.invalidate()
+        return ok
+    }
+
+    /** Adds new text to the page itself (not as a note), wrapped to [width], starting at the top-left corner given. */
+    fun addText(d: PdfDoc, page: Int, x: Float, top: Float, width: Float, text: String, family: String, bold: Boolean, size: Float, color: Int, align: String): Boolean {
+        val font = fontFor(family, bold)
+        return d.operation("Add text") { pdf ->
+            val lines = wrap(text.trim(), width, size, font)
+            val placed = lines.mapIndexed { i, t ->
+                val w = PdfTools.measure(t, size, font)
+                val lx = when (align) { "centre" -> x + (width - w) / 2f; "right" -> x + width - w; else -> x }
+                Triple(t, lx, top + size * 0.9f + i * size * 1.25f)
+            }
+            PdfTools.drawLines(pdf, page, placed, size, color, font)
+            true
+        } == true
     }
 
     /** Removes the original line and draws [newText] in its place with a standard font. */
@@ -180,11 +294,12 @@ object Editor {
         return "$base ${n + 1}"
     }
 
-    fun addTextField(d: PdfDoc, page: Int, rect: RectF, multiline: Boolean): Boolean {
+    fun addTextField(d: PdfDoc, page: Int, rect: RectF, multiline: Boolean, label: String = ""): Boolean {
         val ok = d.operation("Add text field") { pdf ->
             val w = pdf.newDictionary()
             w.put("Type", pdf.newName("Annot")); w.put("Subtype", pdf.newName("Widget")); w.put("FT", pdf.newName("Tx"))
-            w.put("T", uniqueName(pdf, "Text")); w.put("Rect", pdfRect(d, page, rect)); w.put("F", 4)
+            w.put("T", uniqueName(pdf, label.ifBlank { "Text" })); w.put("Rect", pdfRect(d, page, rect)); w.put("F", 4)
+            if (label.isNotBlank()) w.put("TU", label)
             w.put("DA", "/Helv 0 Tf 0 g")
             if (multiline) w.put("Ff", 4096)
             val mk = pdf.newDictionary(); val bc = pdf.newArray(); bc.push(0.4f); bc.push(0.4f); bc.push(0.4f); mk.put("BC", bc); w.put("MK", mk)
