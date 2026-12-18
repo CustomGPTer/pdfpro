@@ -1,12 +1,18 @@
 # Publishes a release with the app file held on the dist branch.
-# Run it from the Actions tab and give the version, such as 1.0.1.
+# Run it from the Actions tab and give the version, such as 1.0.
 name: Release
 on:
+  push:
+    branches: [dist]
   workflow_dispatch:
     inputs:
       version:
-        description: Version to release, such as 1.0.1
+        description: Version to release, such as 1.0
         required: true
+      prerelease:
+        description: Mark as a test build
+        type: boolean
+        default: false
 permissions:
   contents: write
 jobs:
@@ -16,9 +22,28 @@ jobs:
       - uses: actions/checkout@v4
         with:
           ref: dist
-      - name: Check the file
+      - name: Join any split files
+        run: |
+          for f in *.part-aa; do
+            [ -e "$f" ] || continue
+            name="${f%.part-aa}"
+            cat "$name".part-* > "$name"
+            rm "$name".part-*
+          done
+      - name: Check the files
         run: sha256sum -c SHA256SUMS
+      - name: Read the version
+        id: v
+        run: |
+          v="${{ inputs.version }}"
+          [ -n "$v" ] || v=$(cat VERSION)
+          echo "version=$v" >> "$GITHUB_OUTPUT"
       - name: Publish the release
-        run: gh release create "v${{ inputs.version }}" PDFPlus.apk --target main --title "PDF+ ${{ inputs.version }}" --notes-file NOTES.md
+        run: |
+          if gh release view "v${{ steps.v.outputs.version }}" >/dev/null 2>&1; then echo "Already released"; exit 0; fi
+          files=$(awk '{print $2}' SHA256SUMS)
+          extra=""
+          if [ "${{ inputs.prerelease }}" = "true" ]; then extra="--prerelease"; fi
+          gh release create "v${{ steps.v.outputs.version }}" $files --target main --title "PDF Pro ${{ steps.v.outputs.version }}" --notes-file NOTES.md $extra
         env:
           GH_TOKEN: ${{ github.token }}

@@ -2,70 +2,54 @@
 
 <h1 align="center">PDF Pro</h1>
 
-<p align="center"><b>A PDF reader, editor and scanner.</b><br>A free Android app. No adverts, no tracking.</p>
+<p align="center"><b>The premium PDF app, private by design.</b><br>A free Android app for Android 10 and later. No adverts, no tracking, no account.</p>
 
-<p align="center"><a href="https://torusapps.com/pdfpro/"><b>Download PDF Pro APK</b></a> &nbsp;·&nbsp; <a href="https://torusapps.com/apps/">All Torus apps</a> &nbsp;·&nbsp; <a href="https://torusapps.com/pdfpro/privacy/">Privacy policy</a></p>
+<p align="center"><a href="https://torusapps.com/pdfpro/"><b>Download PDF Pro</b></a> &nbsp;·&nbsp; <a href="https://torusapps.com/">All Torus apps</a> &nbsp;·&nbsp; <a href="https://torusapps.com/privacy/">Privacy</a></p>
 
-<p align="center"><img src="screens/pdfpro-1.webp" width="220" alt="PDF Pro screen 1"> <img src="screens/pdfpro-2.webp" width="220" alt="PDF Pro screen 2"> <img src="screens/pdfpro-3.webp" width="220" alt="PDF Pro screen 3"></p>
+<p align="center"><img src="screens/pdfpro-1.webp" width="220" alt="PDF Pro opening screen"> <img src="screens/pdfpro-2.webp" width="220" alt="PDF Pro welcome"> <img src="screens/pdfpro-3.webp" width="220" alt="PDF Pro tools"></p>
 
-## About PDF Pro
+## What it does
 
-Read, annotate, fill and sign, edit, scan, convert, compress and redact. PDF Pro brings the tools other PDF apps charge for into one free app.
+### Read
+- Scroll, single page or two-page spreads, deep zoom, and day, night, sepia or custom colours.
+- Reading view that reflows text to the screen, and read-aloud with the phone's voices.
+- Up to six documents open as tabs, and two side by side.
+- Search names and the words inside every PDF on the phone.
 
-### Reading
+### Edit and sign
+- Edit whole paragraphs: the text reflows to fit, in your choice of font, size, colour and alignment.
+- Add text to the page itself, move or remove pictures, highlight, draw, add notes, shapes and stamps.
+- Design your own stamps (Approved, Received, Paid…) with today's date and your name.
+- Saved signatures and initials, drawn or typed, and certificate signing with a digital ID.
 
-- **Read comfortably:** Scroll, one page or two-page spreads, deep zoom, and day, night, sepia and custom colours.
-- **Reading view and read aloud:** Text re-laid to fit the screen, and read aloud with your phone's voices.
-- **Find anything:** Folders, favourites, tags and collections, and search inside your documents.
+### Forms
+- Fill any form, and fill it from **My details** (kept encrypted on the phone).
+- **Find blanks** turns underlines and dotted lines on flat forms into fillable fields.
 
-### Working
+### Scan and convert
+- Scan to a clean PDF with edges found and straightened. Modes for documents, ID cards (both sides on one page at real size), receipts and whiteboards.
+- On-device OCR to make scans searchable.
+- Convert PDF to Word, Excel, PowerPoint, EPUB, web page, pictures and plain text, and other files to PDF.
+- Archive copies in PDF/A-2b.
 
-- **Mark up:** Highlight, underline, draw, type, notes, shapes, stamps and pictures.
-- **Fill and sign:** Forms, tick boxes, drawn or typed signatures, or a certificate-based digital ID.
-- **Edit:** Change a line of text, move or remove a picture, add text, images and form fields.
-- **Measure drawings:** Set the scale, then measure lengths, routes and areas, and switch layers.
+### Protect
+- True redaction, with **Find and redact** for emails, phone numbers, NI numbers, card numbers, postcodes and more.
+- Remove hidden data (properties, metadata, scripts, attachments) before sharing.
+- Passwords and permissions, a PIN, password or fingerprint app lock, and an **encrypted vault** (AES-256) for private documents.
 
-### Tools
+### Pro extras
+- **Version history:** every save keeps the copy before it, so any change can be undone later.
+- **Saved workflows:** chain steps such as OCR → compress → remove hidden data and run them on many files.
+- Open PDFs from Google Drive and other apps through the phone's file picker, and save straight back.
+- Optional AI (your own key): summaries, questions answered with page links, dates and actions, translation.
+- Home-screen widget, app shortcuts and a Quick Settings scan tile.
 
-- **Organise pages:** Reorder, rotate, delete, extract, crop and insert pages. Merge and split files.
-- **Scan and convert:** Scan paper to PDF, on-device OCR, compress for email, and convert to and from pictures, text, Word and Excel.
-- **Protect:** True redaction, passwords and permissions, an app lock and a private folder.
+## Download
 
-### Across devices
+Get the APK from [torusapps.com/pdfpro](https://torusapps.com/pdfpro/) or the [Releases](https://github.com/CustomGPTer/pdfpro/releases) page. The Torus Apps app keeps it up to date.
 
-- **Google Drive, if you want it:** Open PDFs from Drive folders you choose, and keep your place the same on all your Android devices.
-- **New-version notice:** PDF Pro tells you when a newer version is out.
+## Licence
 
-## Download the PDF Pro APK
+PDF Pro is free software under the GNU Affero General Public License v3 (see `LICENSE`). It is built on MuPDF by Artifex Software (AGPL v3), PdfBox-Android (Apache 2.0), Bouncy Castle (MIT), Google ML Kit and the Android Jetpack libraries (Apache 2.0). The sRGB colour profile is from Compact ICC Profiles (CC0).
 
-- **Official download:** [torusapps.com/pdfpro](https://torusapps.com/pdfpro/), with the app's screens, release notes and privacy X-ray.
-- **From GitHub:** the APK is attached to each release on the [Releases page](https://github.com/CustomGPTer/pdfpro/releases).
-- **Needs:** Android 11 or later. **Works on:** phones, tablets, foldables.
-- **Updates:** the free [Torus Apps](https://torusapps.com/torusapps/) app installs every Torus app and keeps them up to date.
-
-## Privacy
-
-| Adverts | Trackers | Internet access |
-| :---: | :---: | :---: |
-| None | None | Yes |
-
-Full details: [privacy policy](https://torusapps.com/pdfpro/privacy/) and [terms of use](https://torusapps.com/pdfpro/terms/).
-
-## Source code and licences
-
-- Package: `uk.jj.pdfpro`
-- Works on Android 11 and later (64-bit ARM phones and tablets, including Galaxy S23 and S25)
-- Licence: GNU Affero General Public License v3 (see `LICENSE`)
-
-- [MuPDF](https://mupdf.com) by Artifex Software – AGPL v3
-- [Bouncy Castle](https://www.bouncycastle.org) – MIT licence
-- Google ML Kit (text recognition, document scanner) and Google Play services
-- Android Jetpack and Jetpack Compose – Apache 2.0
-
-Because PDF Pro includes MuPDF under the AGPL, the complete source of PDF Pro is published under the same licence.
-
----
-
-PDF Pro is developed by Jonathan Jackson and is one of the free Android apps at [Torus Apps](https://torusapps.com/), all with no adverts and no tracking. Questions: [hello@torusapps.com](mailto:hello@torusapps.com).
-
-If it's useful to you, you can [buy me a coffee](https://torusapps.com/coffee?from=github). Even one helps, and nothing is ever locked.
+Published by Jonathan Jackson · [Torus Apps](https://torusapps.com/)
