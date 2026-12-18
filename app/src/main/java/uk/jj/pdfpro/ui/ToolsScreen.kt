@@ -83,6 +83,10 @@ private enum class T(val title: String, val about: String, val section: String) 
     PDF2DOCX("PDF to Word", "Basic: the text and headings come across, the page layout does not.", "Convert"),
     PDF2XLSX("PDF to Excel", "Basic: simple tables come across as rows and columns, one sheet per page.", "Convert"),
     PDF2IMG("PDF to pictures", "Save each page as a JPG or PNG.", "Convert"),
+    PDF2PPTX("PDF to PowerPoint", "One slide per page, each page kept exactly as it looks.", "Convert"),
+    PDF2EPUB("PDF to ebook (EPUB)", "Reflowable text for any e-reader, with headings kept.", "Convert"),
+    PDF2HTML("PDF to web page", "One tidy HTML page that reads well on any screen.", "Convert"),
+    PDFA("Archive copy (PDF/A)", "A long-term archive version with its colour profile and details built in.", "Convert"),
     PDF2TXT("PDF to plain text", "Save just the words as a text file.", "Convert"),
     ;
 
@@ -92,6 +96,7 @@ private enum class T(val title: String, val about: String, val section: String) 
         COMPARE -> ProIcons.Compare; SPLIT -> ProIcons.Split; NUMBERS -> ProIcons.Hash; HEADFOOT -> ProIcons.Text
         WATERMARK -> ProIcons.Drop; PROTECT -> ProIcons.Shield; UNLOCK -> ProIcons.Unlock; SANITISE -> ProIcons.Redact; PDF2DOCX -> ProIcons.Word
         PDF2XLSX -> ProIcons.Sheet; PDF2IMG -> ProIcons.Image; PDF2TXT -> ProIcons.Lines
+        PDF2PPTX -> ProIcons.Pages; PDF2EPUB -> ProIcons.Doc; PDF2HTML -> ProIcons.Text; PDFA -> ProIcons.Vault
     }
     val hue: androidx.compose.ui.graphics.Color get() = when (section) {
         "Create" -> Hue.Gold; "Improve" -> Hue.Green; "Pages" -> Hue.Blue; "Protect" -> Hue.Coral; else -> Hue.Violet
@@ -124,6 +129,7 @@ fun ToolsTab(shortcut: String? = null, consumed: () -> Unit = {}, scanHub: Boole
     var dpi by androidx.compose.runtime.saveable.rememberSaveable { mutableIntStateOf(200) }
     var quality by androidx.compose.runtime.saveable.rememberSaveable { mutableIntStateOf(85) }
     var scanScript by androidx.compose.runtime.saveable.rememberSaveable { mutableStateOf("Latin") }
+    var scanMode by androidx.compose.runtime.saveable.rememberSaveable { mutableStateOf("Document") }
 
     fun run(label: String, work: suspend ((Int, Int) -> Unit) -> Result) {
         if (ToolJobs.busy != null || pendingJob != null) return
@@ -174,8 +180,9 @@ fun ToolsTab(shortcut: String? = null, consumed: () -> Unit = {}, scanHub: Boole
                     ctx.importUri(page.imageUri, dir, "jpg") ?: error("A scanned page could not be read")
                 } }
                 val raw = File(dir, "scan.pdf")
-                withContext(MuBg) { PdfTools.imagesToPdf(images.map { it.path }, raw.path, paper != "Image size", quality, paper, dpi, colour, progress) }
-                val target = Library.uniqueFile(out, "Scan " + SimpleDateFormat("yyyy-MM-dd HHmm", Locale.UK).format(Date()) + ".pdf")
+                val pagesIn = if (scanMode == "ID card") listOf(withContext(kotlinx.coroutines.Dispatchers.Default) { composeIdCard(images, File(dir, "card.jpg")) }) else images
+                withContext(MuBg) { PdfTools.imagesToPdf(pagesIn.map { it.path }, raw.path, paper != "Image size", quality, paper, dpi, colour, progress) }
+                val target = Library.uniqueFile(out, "Scan " + (if (scanMode == "Document") "" else "$scanMode ") + SimpleDateFormat("yyyy-MM-dd HHmm", Locale.UK).format(Date()) + ".pdf")
                 val message = if (scanScript == "Off") {
                     raw.copyTo(target)
                     "Scan saved."
@@ -234,6 +241,11 @@ fun ToolsTab(shortcut: String? = null, consumed: () -> Unit = {}, scanHub: Boole
             Text(label, style = MaterialTheme.typography.labelLarge)
             Row(Modifier.horizontalScroll(rememberScrollState())) { values.forEach { FilterChip(it == selected, { choose(it) }, { Text(it) }) } }
         }
+        options("Type", listOf("Document", "ID card", "Receipt", "Whiteboard"), scanMode) {
+            scanMode = it
+            when (it) { "Receipt" -> { paper = "Image size"; colour = "Greyscale" }; "Whiteboard" -> { paper = "Image size"; colour = "Colour" }; else -> paper = "A4" }
+        }
+        if (scanMode == "ID card") Text("Scan the front, then the back. Both sides go on one A4 page at their real size.", style = MaterialTheme.typography.bodySmall)
         options("Paper", listOf("A4", "A3", "Letter", "Image size"), paper) { paper = it }
         options("Colour", listOf("Colour", "Greyscale", "Black and white"), colour) { colour = it }
         options("Resolution limit (dpi)", listOf("150", "200", "300"), dpi.toString()) { dpi = it.toInt() }
@@ -241,7 +253,7 @@ fun ToolsTab(shortcut: String? = null, consumed: () -> Unit = {}, scanHub: Boole
         options("Searchable text", listOf("Off") + Ocr.scripts, scanScript) { scanScript = it }
     }) {
         scanOptions = false
-                val opts = GmsDocumentScannerOptions.Builder().setGalleryImportAllowed(true).setPageLimit(60)
+                val opts = GmsDocumentScannerOptions.Builder().setGalleryImportAllowed(true).setPageLimit(if (scanMode == "ID card") 2 else 60)
                     .setResultFormats(GmsDocumentScannerOptions.RESULT_FORMAT_JPEG).setScannerMode(GmsDocumentScannerOptions.SCANNER_MODE_FULL).build()
                 if (activity == null) ctx.toast("The scanner could not open from this screen.") else {
                     GmsDocumentScanning.getClient(opts).getStartScanIntent(activity)
@@ -381,6 +393,10 @@ fun ToolsTab(shortcut: String? = null, consumed: () -> Unit = {}, scanHub: Boole
                 T.FLATTEN -> run("Flattening") { val target = named(f, "flattened"); withContext(MuBg) { PdfTools.flatten(f.path, target.absolutePath, passwords[f.path]) }; Result(listOf(target), "Flattened copy saved.") }
                 T.PDF2DOCX -> run("Converting to Word") { p -> batch(files, "text", "docx", "application/vnd.openxmlformats-officedocument.wordprocessingml.document", p) { input, target -> Office.toDocx(input.path, target.path, passwords[input.path]) } }
                 T.PDF2XLSX -> run("Converting to Excel") { p -> batch(files, "tables", "xlsx", "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet", p) { input, target -> Office.toXlsx(input.path, target.path, passwords[input.path]) } }
+                T.PDF2PPTX -> run("Converting to PowerPoint") { p -> batch(files, "slides", "pptx", "application/vnd.openxmlformats-officedocument.presentationml.presentation", p) { input, target -> Office.toPptx(input.path, target.path, passwords[input.path]) } }
+                T.PDF2EPUB -> run("Making an ebook") { p -> batch(files, "ebook", "epub", "application/epub+zip", p) { input, target -> Office.toEpub(input.path, target.path, passwords[input.path]) } }
+                T.PDF2HTML -> run("Making a web page") { p -> batch(files, "web page", "html", "text/html", p) { input, target -> Office.toHtml(input.path, target.path, passwords[input.path]) } }
+                T.PDFA -> run("Making archive copies") { p -> batch(files, "PDF-A", progress = p) { input, target -> uk.jj.pdfpro.pdf.Archive.toPdfA(input.path, target.path, passwords[input.path]) } }
                 T.PDF2TXT -> run("Saving text") { p -> batch(files, "text", "txt", "text/plain", p) { input, target -> PdfTools.toText(input.path, target.path, passwords[input.path]) } }
                     else -> params = Triple(t, files, passwords)
                 }
@@ -633,4 +649,25 @@ private fun WorkflowEditor(start: uk.jj.pdfpro.pdf.Workflows.Workflow?, onDismis
         },
         dismissButton = { Row { onDelete?.let { TextButton(onClick = it) { Text("Delete") } }; TextButton(onClick = onDismiss) { Text("Cancel") } } },
     )
+}
+
+
+/** Puts the front and back of an ID-sized card (85.6 × 54 mm) at real size on one A4 page, at 200 dpi. */
+private fun composeIdCard(sides: List<File>, out: File): File {
+    val dpi = 200f
+    val pageW = (210f / 25.4f * dpi).toInt(); val pageH = (297f / 25.4f * dpi).toInt()
+    val cardW = (85.6f / 25.4f * dpi); val cardH = (54f / 25.4f * dpi)
+    val page = android.graphics.Bitmap.createBitmap(pageW, pageH, android.graphics.Bitmap.Config.ARGB_8888)
+    val c = android.graphics.Canvas(page); c.drawColor(android.graphics.Color.WHITE)
+    val paint = android.graphics.Paint(android.graphics.Paint.FILTER_BITMAP_FLAG or android.graphics.Paint.ANTI_ALIAS_FLAG)
+    sides.take(2).forEachIndexed { i, f ->
+        val bmp = PdfTools.loadUpright(f.path, 2000) ?: return@forEachIndexed
+        // Cards photographed upright are turned to landscape first.
+        val src = if (bmp.height > bmp.width) android.graphics.Bitmap.createBitmap(bmp, 0, 0, bmp.width, bmp.height, android.graphics.Matrix().apply { postRotate(90f) }, true) else bmp
+        val left = (pageW - cardW) / 2f; val top = pageH * 0.12f + i * (cardH + pageH * 0.06f)
+        c.drawBitmap(src, null, android.graphics.RectF(left, top, left + cardW, top + cardH), paint)
+    }
+    java.io.FileOutputStream(out).use { page.compress(android.graphics.Bitmap.CompressFormat.JPEG, 92, it) }
+    page.recycle()
+    return out
 }

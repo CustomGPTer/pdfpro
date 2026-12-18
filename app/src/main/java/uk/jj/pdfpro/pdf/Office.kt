@@ -157,4 +157,72 @@ object Office {
             }
         } finally { d.close() }
     }
+
+    /** Each page's paragraphs, with larger text marked as headings ("#"), for EPUB and web-page export. */
+    private fun chapters(d: PdfDoc, progress: (Int, Int) -> Unit): List<Packages.Chapter> {
+        val pages = ArrayList<List<Pair<String, Float>>>()
+        val sizes = ArrayList<Float>()
+        for (i in 0 until d.pageCount) {
+            progress(i, d.pageCount * 2)
+            val paras = ArrayList<Pair<String, Float>>()
+            for (b in runCatching { d.text(i).blocks }.getOrNull() ?: emptyArray()) {
+                val lines = b.lines ?: continue
+                val sb = StringBuilder(); var hs = 0f; var hn = 0
+                for (line in lines) {
+                    val cs = line.chars ?: continue
+                    val t = buildString { cs.forEach { appendCodePoint(it.c) } }.trim()
+                    if (t.isEmpty()) continue
+                    cs.forEach { hs += abs(it.quad.ll_y - it.quad.ul_y); hn++ }
+                    if (sb.isNotEmpty()) { if (sb.endsWith("-") && sb.length > 1 && sb[sb.length - 2].isLetter()) sb.setLength(sb.length - 1) else sb.append(' ') }
+                    sb.append(t)
+                }
+                if (sb.isBlank() || hn == 0) continue
+                val h = hs / hn; paras.add(sb.toString() to h); sizes.add(h)
+            }
+            pages.add(paras)
+        }
+        val body = sizes.sorted().getOrElse(sizes.size / 2) { 10f }
+        return pages.mapIndexed { i, paras ->
+            Packages.Chapter("Page ${i + 1}", paras.map { (t, h) -> if (h > body * 1.3f && t.length < 140) "# $t" else t })
+        }
+    }
+
+    fun toEpub(input: String, out: String, password: String? = null, progress: (Int, Int) -> Unit = { _, _ -> }) {
+        val d = PdfDoc.open(input, password, trackRevision = false)
+        try {
+            require(d.copyAllowed) { "This PDF restricts copying" }
+            Packages.writeEpub(File(out), d.title.ifBlank { File(input).name.removeSuffix(".pdf") }, chapters(d, progress))
+        } finally { d.close() }
+    }
+
+    fun toHtml(input: String, out: String, password: String? = null, progress: (Int, Int) -> Unit = { _, _ -> }) {
+        val d = PdfDoc.open(input, password, trackRevision = false)
+        try {
+            require(d.copyAllowed) { "This PDF restricts copying" }
+            Packages.writeHtml(File(out), d.title.ifBlank { File(input).name.removeSuffix(".pdf") }, chapters(d, progress))
+        } finally { d.close() }
+    }
+
+    /** One slide per page, each a sharp picture of the page, so the layout comes across exactly. */
+    fun toPptx(input: String, out: String, password: String? = null, progress: (Int, Int) -> Unit = { _, _ -> }) {
+        val d = PdfDoc.open(input, password, trackRevision = false)
+        try {
+            require(d.copyAllowed) { "This PDF restricts copying" }
+            require(d.pageCount <= 300) { "PowerPoint export is limited to 300 pages" }
+            val slides = ArrayList<Packages.Slide>()
+            for (i in 0 until d.pageCount) {
+                progress(i, d.pageCount)
+                uk.jj.pdfpro.ui.ToolJobs.checkpoint()
+                d.measureMore(i, 1)
+                val sz = d.sizes[i]
+                val scale = 1920f / maxOf(sz[0], sz[1])
+                val w = (sz[0] * scale).toInt().coerceAtLeast(1); val h = (sz[1] * scale).toInt().coerceAtLeast(1)
+                val bmp = d.render(i, scale, 0, 0, w, h, false)
+                val bytes = java.io.ByteArrayOutputStream().also { bmp.compress(android.graphics.Bitmap.CompressFormat.JPEG, 88, it) }.toByteArray()
+                bmp.recycle()
+                slides.add(Packages.Slide(bytes, w, h))
+            }
+            Packages.writePptx(File(out), slides)
+        } finally { d.close() }
+    }
 }

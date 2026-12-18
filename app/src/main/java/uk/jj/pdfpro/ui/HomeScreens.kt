@@ -258,7 +258,11 @@ fun HomeTab(needsAccess: Boolean, onGrant: () -> Unit, onFiles: () -> Unit, onTo
     val openPdf = rememberLauncherForActivityResult(ActivityResultContracts.OpenDocument()) { uri ->
         if (uri != null) scope.launch {
             val file = withContext(Dispatchers.IO) { ctx.importUri(uri, File(App.outputDir(), "Opened"), "pdf") }
-            if (file != null) { Library.register(file); Reader.open(file.absolutePath) } else ctx.toast("Could not open this PDF.")
+            if (file != null) {
+                val writable = runCatching { ctx.contentResolver.takePersistableUriPermission(uri, android.content.Intent.FLAG_GRANT_READ_URI_PERMISSION or android.content.Intent.FLAG_GRANT_WRITE_URI_PERMISSION) }.isSuccess
+                if (writable) uk.jj.pdfpro.extras.WriteBack.register(file.absolutePath, uri)
+                Library.register(file); Reader.open(file.absolutePath)
+            } else ctx.toast("Could not open this PDF.")
         }
     }
     val greeting = remember {

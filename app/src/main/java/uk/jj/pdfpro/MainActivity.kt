@@ -210,7 +210,11 @@ class MainActivity : FragmentActivity() {
         uri ?: return
         App.instance.scope.launch {
             val file = withContext(Dispatchers.IO) { resolve(uri) }
-            if (file == null) toast("That file could not be opened.") else { Library.register(file); Reader.open(file.absolutePath) }
+            if (file == null) toast("That file could not be opened.") else {
+                // Opened from Drive or another app with permission to change it: saves go back there too.
+                if (uri.scheme == "content" && intent.flags and Intent.FLAG_GRANT_WRITE_URI_PERMISSION != 0 && file.absolutePath.startsWith(File(App.outputDir(), "Opened").absolutePath)) uk.jj.pdfpro.extras.WriteBack.register(file.absolutePath, uri)
+                Library.register(file); Reader.open(file.absolutePath)
+            }
         }
     }
 

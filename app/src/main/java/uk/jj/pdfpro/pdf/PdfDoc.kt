@@ -749,6 +749,7 @@ class PdfDoc private constructor(val path: String, private var doc: Document, pr
                 VersionHistory.keep(dest)
                 Files.move(tmp.toPath(), dest.toPath(), StandardCopyOption.ATOMIC_MOVE, StandardCopyOption.REPLACE_EXISTING)
                 revision = savedRevision
+                uk.jj.pdfpro.extras.WriteBack.saved(dest.path)
                 dropCaches()
                 doc.destroy()
                 reopen()
