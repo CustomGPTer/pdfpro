@@ -73,6 +73,7 @@ class Selection(val page: Int, val quads: List<FloatArray>, val a: FloatArray, v
 /** One open document (a tab). Holds the engine handle, the page view and everything the toolbars change. */
 class Session(val path: String, private val scope: CoroutineScope) : PdfViewListener {
     var startEditing = false
+    var startSigning = false
     val name: String get() = File(path).name
     val isPrivate: Boolean get() = runCatching { File(path).canonicalPath.startsWith(App.privateDir().canonicalPath + File.separator) }.getOrDefault(true)
     var doc by mutableStateOf<PdfDoc?>(null)
@@ -610,6 +611,8 @@ class Session(val path: String, private val scope: CoroutineScope) : PdfViewList
 /** The set of open tabs. */
 object Reader {
     val sessions = mutableStateListOf<Session>()
+    /** The second document shown beside the current one, or null for a single document. */
+    var split by mutableStateOf<Session?>(null)
     var current by mutableStateOf<Session?>(null)
 
     private val activePaths = mutableSetOf<String>()
@@ -629,6 +632,10 @@ object Reader {
         synchronized(activePaths) { activePaths.add(canonical) }
         sessions.add(s); current = s
         s.open(atPage = page)
+        if (!s.isPrivate) {
+            App.prefs.set("lastOpenedPath", canonical); App.prefs.set("lastOpenedName", File(canonical).name)
+            runCatching { uk.jj.pdfpro.QuickWidget.refresh(App.instance) }
+        }
     }
 
     fun closeTab(s: Session, discard: Boolean = false, finished: () -> Unit = {}) {

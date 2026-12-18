@@ -1,4 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">PDF Pro</string>
+    <string name="widget_description">Scan, open your last document or sign in one tap.</string>
+    <string name="shortcut_scan">Scan</string>
+    <string name="shortcut_recent">Last document</string>
+    <string name="tile_scan">Scan to PDF</string>
 </resources>

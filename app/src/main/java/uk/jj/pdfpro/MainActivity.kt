@@ -14,6 +14,7 @@ import androidx.compose.foundation.layout.BoxWithConstraints
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.statusBarsPadding
 import androidx.compose.material.icons.Icons
@@ -87,6 +88,7 @@ class MainActivity : FragmentActivity() {
     private var vaultSetup by mutableStateOf(false)
     private var vaultBusy by mutableStateOf<String?>(null)
     private var relockJob: kotlinx.coroutines.Job? = null
+    private var launchAction by mutableStateOf<String?>(null)
 
     override fun onCreate(savedInstanceState: Bundle?) {
         enableEdgeToEdge()
@@ -202,6 +204,14 @@ class MainActivity : FragmentActivity() {
 
     private fun handleIntent(intent: Intent?) {
         intent ?: return
+        when (intent.action) {
+            "uk.jj.pdfpro.SCAN", "uk.jj.pdfpro.SIGN" -> { launchAction = intent.action; Reader.hide(); return }
+            "uk.jj.pdfpro.RECENT" -> {
+                val last = File(App.prefs.str("lastOpenedPath"))
+                if (last.isFile) Reader.open(last.path) else toast("No recent document yet.")
+                return
+            }
+        }
         val uri: Uri? = when (intent.action) {
             Intent.ACTION_VIEW -> intent.data
             Intent.ACTION_SEND -> @Suppress("DEPRECATION") (intent.getParcelableExtra(Intent.EXTRA_STREAM) as? Uri)
@@ -272,6 +282,17 @@ class MainActivity : FragmentActivity() {
                     Button(onClick = { openVault() }) { Text("Unlock") }
                     TextButton(onClick = { Reader.hide() }) { Text("Back") }
                 }
+                current != null && Reader.split?.let { it !== current && it in Reader.sessions && (!it.isPrivate || privateUnlocked) } == true -> {
+                    val other = Reader.split!!
+                    BoxWithConstraints {
+                        val across = maxWidth > maxHeight
+                        val pane: @Composable (androidx.compose.ui.Modifier, uk.jj.pdfpro.reader.Session) -> Unit = { m, sess ->
+                            Box(m) { androidx.compose.runtime.key(sess) { ReaderScreen(sess, speaker) { Reader.split = null; Reader.hide() } } }
+                        }
+                        if (across) Row(Modifier.fillMaxSize()) { pane(Modifier.weight(1f).fillMaxSize(), current); androidx.compose.material3.VerticalDivider(); pane(Modifier.weight(1f).fillMaxSize(), other) }
+                        else Column(Modifier.fillMaxSize()) { pane(Modifier.weight(1f).fillMaxWidth(), current); HorizontalDivider(); pane(Modifier.weight(1f).fillMaxWidth(), other) }
+                    }
+                }
                 current != null -> ReaderScreen(current, speaker) { Reader.hide() }
                 else -> Home()
             }
@@ -292,6 +313,10 @@ class MainActivity : FragmentActivity() {
         var shortcut by remember { mutableStateOf<String?>(null) }
         val tabs = listOf("Home" to ProIcons.Home, "Files" to ProIcons.Folder, "Scan" to ProIcons.Scan, "Tools" to ProIcons.Grid, "Settings" to ProIcons.Sliders)
         val grant = { Storage.request(this) }
+        LaunchedEffect(launchAction) {
+            when (launchAction) { "uk.jj.pdfpro.SCAN" -> { tab = 2; shortcut = "SCAN" }; "uk.jj.pdfpro.SIGN" -> { tab = 3; shortcut = "SIGN" } }
+            launchAction = null
+        }
         val body: @Composable () -> Unit = {
             when (tab) {
                 0 -> HomeTab(!hasAccess, grant, { tab = 1 }) { if (it == "SCAN") tab = 2 else { shortcut = it; tab = 3 } }

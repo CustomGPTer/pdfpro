@@ -288,8 +288,13 @@ fun ToolsTab(shortcut: String? = null, consumed: () -> Unit = {}, scanHub: Boole
         ) { wf -> workflows = if (index >= 0) workflows.mapIndexed { i, o -> if (i == index) wf else o } else workflows + wf; uk.jj.pdfpro.pdf.Workflows.save(workflows); editWorkflow = null }
     }
     var editShortcut by remember { mutableStateOf(false) }
+    var signShortcut by remember { mutableStateOf(false) }
+    if (signShortcut) FilePickerDialog("Choose a PDF to sign", multi = false, onDismiss = { signShortcut = false }) { files ->
+        signShortcut = false
+        files.firstOrNull()?.let { Reader.open(it.path); Reader.current?.startSigning = true }
+    }
     androidx.compose.runtime.LaunchedEffect(shortcut) {
-        if (shortcut == "EDIT") editShortcut = true else T.entries.firstOrNull { it.name == shortcut }?.let { start(it) }
+        if (shortcut == "EDIT") editShortcut = true else if (shortcut == "SIGN") signShortcut = true else T.entries.firstOrNull { it.name == shortcut }?.let { start(it) }
         if (shortcut != null) consumed()
     }
     if (editShortcut) FilePickerDialog("Choose a PDF to edit", multi = false, onDismiss = { editShortcut = false }) { files ->

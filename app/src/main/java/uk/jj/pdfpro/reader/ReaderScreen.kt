@@ -115,8 +115,8 @@ enum class Panel { NONE, CONTENTS, VIEW, ANNOTS, PAGES, AI, SIGNATURES, LAYERS, 
 fun ReaderScreen(s: Session, speaker: Speaker, onBack: () -> Unit) {
     val ctx = LocalContext.current
     val scope = rememberCoroutineScope()
-    var group by remember(s) { mutableStateOf(if (s.startEditing) Group.EDIT else Group.NONE) }
-    LaunchedEffect(s) { s.startEditing = false }
+    var group by remember(s) { mutableStateOf(if (s.startEditing) Group.EDIT else if (s.startSigning) Group.SIGN else Group.NONE) }
+    LaunchedEffect(s) { s.startEditing = false; s.startSigning = false }
     var panel by remember(s) { mutableStateOf(Panel.NONE) }
     var searching by remember(s) { mutableStateOf(false) }
     var menu by remember { mutableStateOf(false) }
@@ -124,6 +124,7 @@ fun ReaderScreen(s: Session, speaker: Speaker, onBack: () -> Unit) {
     val wide = androidx.compose.ui.platform.LocalConfiguration.current.screenWidthDp >= 720
     var confirmRedact by remember { mutableStateOf(false) }
     var versions by remember(s) { mutableStateOf(false) }
+    var sideBySide by remember(s) { mutableStateOf(false) }
     var copySignatureWarning by remember(s) { mutableStateOf<Boolean?>(null) }
     fun makeCopy(flatten: Boolean) {
         copyDialog(s, flatten) { ok, f ->
@@ -205,6 +206,8 @@ fun ReaderScreen(s: Session, speaker: Speaker, onBack: () -> Unit) {
                                 item("Version history") { s.save { versions = true } }
                                 item("Properties") { panel = Panel.PROPERTIES }
                                 item("Manage tabs") { tabs = true }
+                                if (Reader.split != null) item("Close side by side") { Reader.split = null }
+                                else item("Side by side", Reader.sessions.size > 1) { sideBySide = true }
                                 item("Close this tab") { Reader.closeTab(s); if (Reader.current == null) onBack() }
                             }
                         }
@@ -289,6 +292,10 @@ fun ReaderScreen(s: Session, speaker: Speaker, onBack: () -> Unit) {
             copySignatureWarning = null
             makeCopy(flatten)
         }
+    }
+    if (sideBySide) {
+        val others = Reader.sessions.filter { it !== s }
+        ChoiceDialog("Show beside this document", others.map { it.name }, -1, { sideBySide = false }) { i -> Reader.split = others[i] }
     }
     if (versions) uk.jj.pdfpro.ui.VersionsDialog(s.path, s.name, true) { versions = false }
     if (confirmRedact) ConfirmDialog("Apply redactions?", "Everything under the redaction marks in this document is removed for good and replaced with black boxes. This cannot be undone after you save.", "Redact", { confirmRedact = false }) {

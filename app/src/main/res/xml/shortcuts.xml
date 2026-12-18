@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut android:shortcutId="scan" android:enabled="true" android:icon="@drawable/ic_scan"
+        android:shortcutShortLabel="@string/shortcut_scan">
+        <intent android:action="uk.jj.pdfpro.SCAN" android:targetPackage="uk.jj.pdfpro" android:targetClass="uk.jj.pdfpro.MainActivity" />
+    </shortcut>
+    <shortcut android:shortcutId="recent" android:enabled="true" android:icon="@drawable/ic_open"
+        android:shortcutShortLabel="@string/shortcut_recent">
+        <intent android:action="uk.jj.pdfpro.RECENT" android:targetPackage="uk.jj.pdfpro" android:targetClass="uk.jj.pdfpro.MainActivity" />
+    </shortcut>
+</shortcuts>

@@ -416,15 +416,31 @@ private fun AiPanel(s: Session, onClose: () -> Unit) {
     }
     Sheet(onClose, "Ask AI") {
         Text("The document's text is sent to ${Ai.PROVIDERS.firstOrNull { it.first == App.prefs.aiProvider }?.second ?: "your AI provider"} using your own key. Nothing is sent until you press a button.", style = MaterialTheme.typography.bodySmall)
+        var language by remember { mutableStateOf("French") }
         Row(Modifier.horizontalScroll(rememberScrollState()), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-            TextButton(enabled = !busy, onClick = { run("Summarise this document in a short paragraph followed by the key points as a list.", -1) }) { Text("Summarise document") }
-            TextButton(enabled = !busy, onClick = { run("Summarise this page in plain language.", s.page) }) { Text("Summarise this page") }
+            FilterChip(false, enabled = !busy, onClick = { run("Summarise this document in a short paragraph followed by the key points as a list. Give the page number for each point as (page N).", -1) }, label = { Text("Summarise document") })
+            FilterChip(false, enabled = !busy, onClick = { run("Summarise this page in plain language.", s.page) }, label = { Text("Summarise this page") })
+            FilterChip(false, enabled = !busy, onClick = { run("List every date, deadline, amount of money and action someone must take, each with its page number as (page N).", -1) }, label = { Text("Dates and actions") })
+            FilterChip(false, enabled = !busy, onClick = { run("Explain this page simply, as if to someone new to the subject.", s.page) }, label = { Text("Explain simply") })
+        }
+        Row(verticalAlignment = Alignment.CenterVertically) {
+            Row(Modifier.weight(1f).horizontalScroll(rememberScrollState()), horizontalArrangement = Arrangement.spacedBy(6.dp)) {
+                for (l in listOf("French", "Spanish", "German", "Italian", "Polish", "Portuguese", "Romanian", "Arabic", "Urdu", "Chinese")) FilterChip(language == l, { language = l }, { Text(l) })
+            }
+            TextButton(enabled = !busy, onClick = { run("Translate this page into $language. Keep headings and lists.", s.page) }) { Text("Translate page") }
         }
         OutlinedTextField(question, { question = it }, Modifier.fillMaxWidth(), label = { Text("Ask a question about the document") }, minLines = 2)
-        Button(enabled = !busy && question.isNotBlank(), onClick = { run("Question: $question", -1) }, modifier = Modifier.padding(vertical = 8.dp)) { Text("Ask") }
+        Button(enabled = !busy && question.isNotBlank(), onClick = { run("Question: $question\nAnswer from the document and give the page numbers you used as (page N).", -1) }, modifier = Modifier.padding(vertical = 8.dp)) { Text("Ask") }
         if (busy) CircularProgressIndicator()
-        if (answer.isNotBlank()) androidx.compose.foundation.text.selection.SelectionContainer {
-            Text(answer, Modifier.heightIn(max = 360.dp).verticalScroll(rememberScrollState()))
+        if (answer.isNotBlank()) {
+            androidx.compose.foundation.text.selection.SelectionContainer {
+                Text(answer, Modifier.heightIn(max = 340.dp).verticalScroll(rememberScrollState()))
+            }
+            // Page numbers in the answer become buttons that jump to the page.
+            val pages = remember(answer) { Regex("""(?i)\bpages?\s+(\d{1,4})""").findAll(answer).mapNotNull { it.groupValues[1].toIntOrNull() }.filter { it in 1..s.pageCount }.distinct().take(12).toList() }
+            if (pages.isNotEmpty()) Row(Modifier.horizontalScroll(rememberScrollState()), horizontalArrangement = Arrangement.spacedBy(6.dp)) {
+                for (n in pages) androidx.compose.material3.AssistChip(onClick = { s.goTo(n - 1); onClose() }, label = { Text("Go to page $n") })
+            }
         }
     }
 }
