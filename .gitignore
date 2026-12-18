@@ -1,0 +1,10 @@
+# Never publish the signing key: anyone holding it could ship updates that install over PDF Pro.
+pdfpro-release.jks
+pdfpro-keystore-passwords.txt
+signing.properties
+local.properties
+.gradle/
+.kotlin/
+build/
+app/build/
+*.apk
