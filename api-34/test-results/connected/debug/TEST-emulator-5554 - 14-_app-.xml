@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<testsuite name="uk.jj.pdfpro.EditSequenceTest" tests="1" failures="0" errors="0" skipped="0" time="1.045" timestamp="2026-12-19T00:53:46" hostname="localhost">
+  <properties>
+    <property name="device" value="emulator-5554 - 14" />
+    <property name="flavor" value="" />
+    <property name="project" value=":app" />
+  </properties>
+  <testcase name="sequences" classname="uk.jj.pdfpro.EditSequenceTest" time="0.421" />
+</testsuite>

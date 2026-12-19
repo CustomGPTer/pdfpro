@@ -1,0 +1,32 @@
+--------- beginning of main
+12-19 00:53:44.859  7026  7048 I EditSeq : == edit
+12-19 00:53:44.875  7026  7048 I EditSeq :   start contents=[ref6:stream,ref7:stream,ref8:stream,ref9:stream,ref10:stream,ref11:stream,ref12:stream,ref13:stream,ref14:stream,ref15:stream,ref16:stream,ref17:stream,ref18:stream,ref19:stream,ref20:stream]
+12-19 00:53:44.994  7026  7048 I EditSeq :   edit ok=true note=The new text is longer than the space the paragraph had and runs into the text below. Shorten it, or undo.
+12-19 00:53:44.998  7026  7048 I EditSeq :   after e contents=[ref59:stream,ref57:stream,ref60:stream] render=ok
+12-19 00:53:45.001  7026  7048 I EditSeq :   save: ok
+12-19 00:53:45.002  7026  7048 I EditSeq : == fields
+12-19 00:53:45.004  7026  7048 I EditSeq :   start contents=[ref6:stream,ref7:stream,ref8:stream,ref9:stream,ref10:stream,ref11:stream,ref12:stream,ref13:stream,ref14:stream,ref15:stream,ref16:stream,ref17:stream,ref18:stream,ref19:stream,ref20:stream]
+12-19 00:53:45.023  7026  7048 I EditSeq :   fields found=6 added=6
+12-19 00:53:45.026  7026  7048 I EditSeq :   after f contents=[ref6:stream,ref7:stream,ref8:stream,ref9:stream,ref10:stream,ref11:stream,ref12:stream,ref13:stream,ref14:stream,ref15:stream,ref16:stream,ref17:stream,ref18:stream,ref19:stream,ref20:stream] render=ok
+12-19 00:53:45.030  7026  7048 I EditSeq :   save: ok
+12-19 00:53:45.030  7026  7048 I EditSeq : == editfields
+12-19 00:53:45.032  7026  7048 I EditSeq :   start contents=[ref6:stream,ref7:stream,ref8:stream,ref9:stream,ref10:stream,ref11:stream,ref12:stream,ref13:stream,ref14:stream,ref15:stream,ref16:stream,ref17:stream,ref18:stream,ref19:stream,ref20:stream]
+12-19 00:53:45.099  7026  7048 I EditSeq :   edit ok=true note=The new text is longer than the space the paragraph had and runs into the text below. Shorten it, or undo.
+12-19 00:53:45.102  7026  7048 I EditSeq :   after e contents=[ref59:stream,ref57:stream,ref60:stream] render=ok
+12-19 00:53:45.116  7026  7048 I EditSeq :   fields found=6 added=6
+12-19 00:53:45.117  7026  7048 I EditSeq :   after f contents=[ref59:stream,ref57:stream,ref60:stream] render=ok
+12-19 00:53:45.120  7026  7048 I EditSeq :   save: ok
+12-19 00:53:45.121  7026  7048 I EditSeq : == fieldsedit
+12-19 00:53:45.123  7026  7048 I EditSeq :   start contents=[ref6:stream,ref7:stream,ref8:stream,ref9:stream,ref10:stream,ref11:stream,ref12:stream,ref13:stream,ref14:stream,ref15:stream,ref16:stream,ref17:stream,ref18:stream,ref19:stream,ref20:stream]
+12-19 00:53:45.137  7026  7048 I EditSeq :   fields found=6 added=6
+12-19 00:53:45.139  7026  7048 I EditSeq :   after f contents=[ref6:stream,ref7:stream,ref8:stream,ref9:stream,ref10:stream,ref11:stream,ref12:stream,ref13:stream,ref14:stream,ref15:stream,ref16:stream,ref17:stream,ref18:stream,ref19:stream,ref20:stream] render=ok
+12-19 00:53:45.202  7026  7048 I EditSeq :   edit ok=true note=The new text is longer than the space the paragraph had and runs into the text below. Shorten it, or undo.
+12-19 00:53:45.204  7026  7048 I EditSeq :   after e contents=[ref66:stream,ref65:stream,ref67:stream] render=ok
+12-19 00:53:45.208  7026  7048 I EditSeq :   save: ok
+12-19 00:53:45.208  7026  7048 I EditSeq : == editedit
+12-19 00:53:45.210  7026  7048 I EditSeq :   start contents=[ref6:stream,ref7:stream,ref8:stream,ref9:stream,ref10:stream,ref11:stream,ref12:stream,ref13:stream,ref14:stream,ref15:stream,ref16:stream,ref17:stream,ref18:stream,ref19:stream,ref20:stream]
+12-19 00:53:45.274  7026  7048 I EditSeq :   edit ok=true note=The new text is longer than the space the paragraph had and runs into the text below. Shorten it, or undo.
+12-19 00:53:45.277  7026  7048 I EditSeq :   after e contents=[ref59:stream,ref57:stream,ref60:stream] render=ok
+12-19 00:53:45.312  7026  7048 I EditSeq :   edit ok=true note=The text was set at 9.9 pt so it fits the paragraph's space.
+12-19 00:53:45.313  7026  7048 I EditSeq :   after e contents=[ref66:stream,ref65:stream,ref67:stream] render=ok
+12-19 00:53:45.316  7026  7048 I EditSeq :   save: ok
