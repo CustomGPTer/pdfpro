@@ -1,132 +1,111 @@
-12-19 06:00:11.655  5216  5588 I TestRunner: started: vaultSealsOpensAndSurvivesAStopPartWay(uk.jj.pdfpro.ProFeaturesTest)
-12-19 06:00:11.671  5216  5227 I uk.jj.pdfpro: Background concurrent copying GC freed 150526(8350KB) AllocSpace objects, 16(1520KB) LOS objects, 41% free, 8490KB/14MB, paused 412us total 168.979ms
-12-19 06:00:11.693  1760  1760 I keystore: del USRPKEY_pdfpro-fingerprint 10146
-12-19 06:00:11.693  1760  1760 I keystore: del USRSKEY_pdfpro-fingerprint 10146
-12-19 06:00:11.693  1760  1760 I keystore: del USRCERT_pdfpro-fingerprint 10146
-12-19 06:00:11.693  1760  1760 I keystore: del CACERT_pdfpro-fingerprint 10146
-12-19 06:00:11.716  1910  1935 E memtrack: Couldn't load memtrack module
-12-19 06:00:11.716  1910  1935 W android.os.Debug: failed to get memory consumption info: -1
-12-19 06:00:11.720  1910  1935 E memtrack: Couldn't load memtrack module
-12-19 06:00:11.720  1910  1935 W android.os.Debug: failed to get memory consumption info: -1
-12-19 06:00:11.810  5861  5891 W android.youtub: Long monitor contention with owner initCrit2-2 (5893) at void sun.misc.Unsafe.park(boolean, long)(Unsafe.java:-2) waiters=0 in asyf abcc.d() for 260ms
-12-19 06:00:11.848  1664  1664 I Zygote  : Process 4954 exited due to signal 9 (Killed)
-12-19 06:00:11.869  5861  5895 W DynamiteModule: Local module descriptor class for providerinstaller not found.
-12-19 06:00:11.880  5861  5893 I android.youtub: The ClassLoaderContext is a special shared library.
-12-19 06:00:11.888  2059  2370 W ProviderHelper: Unknown dynamite feature providerinstaller
-12-19 06:00:11.895  2213  2367 I Icing   : updateResources: need to parse acek{com.google.android.gms}
-12-19 06:00:11.897  5861  5895 W ProviderInstaller: Failed to load providerinstaller module: No acceptable module found. Local version is 0 and remote version is 0.
-12-19 06:00:11.898  1910  1935 E system_server: No package ID 7f found for ID 0x7f020117.
-12-19 06:00:11.898  1910  1935 E system_server: No package ID 7f found for ID 0x7f13034f.
-12-19 06:00:11.898  1910  1935 E system_server: No package ID 7f found for ID 0x7f13034c.
-12-19 06:00:11.898  1910  1935 E system_server: No package ID 7f found for ID 0x7f020119.
-12-19 06:00:11.898  1910  1935 E system_server: No package ID 7f found for ID 0x7f130350.
-12-19 06:00:11.898  1910  1935 E system_server: No package ID 7f found for ID 0x7f13034d.
-12-19 06:00:11.898  1910  1935 E system_server: No package ID 7f found for ID 0x7f02011b.
-12-19 06:00:11.898  1910  1935 E system_server: No package ID 7f found for ID 0x7f130351.
-12-19 06:00:11.898  1910  1935 E system_server: No package ID 7f found for ID 0x7f13034e.
-12-19 06:00:11.900  1910  1938 I libprocessgroup: Successfully killed process cgroup uid 10137 pid 4954 in 45ms
-12-19 06:00:11.905  5216  5227 I uk.jj.pdfpro: Background young concurrent copying GC freed 24489(1111KB) AllocSpace objects, 9(532KB) LOS objects, 0% free, 22MB/22MB, paused 388us total 111.804ms
-12-19 06:00:11.913  5861  5893 I android.youtub: The ClassLoaderContext is a special shared library.
-12-19 06:00:11.915  5216  5921 D ProfileInstaller: Installing profile for uk.jj.pdfpro
-12-19 06:00:11.937  5861  5901 E GEL_DELAYED_EVENT_DEBUG: Failed delayed event dispatch, no dispatchers.
-12-19 06:00:11.999  5861  5893 I android.youtub: The ClassLoaderContext is a special shared library.
-12-19 06:00:12.017  5216  5227 I uk.jj.pdfpro: Background concurrent copying GC freed 62458(1743KB) AllocSpace objects, 4(856KB) LOS objects, 13% free, 37MB/43MB, paused 1.324ms total 111.780ms
-12-19 06:00:12.113  5861  5893 W android.youtub: Unsupported class loader
-12-19 06:00:12.115  1910  2021 D WifiNetworkFactory: got request NetworkRequest [ TRACK_DEFAULT id=25, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10145] ] with score 60 and serial -1
-12-19 06:00:12.115  1910  2021 D UntrustedWifiNetworkFactory: got request NetworkRequest [ TRACK_DEFAULT id=25, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10145] ] with score 60 and serial -1
-12-19 06:00:12.116  2392  2392 D PhoneSwitcherNetworkRequstListener: got request NetworkRequest [ TRACK_DEFAULT id=25, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10145] ] with score 60 and serial -1
-12-19 06:00:12.182  1760  1760 I keystore: del USRPKEY_pdfpro-fingerprint 10146
-12-19 06:00:12.183  1760  1760 I keystore: del USRSKEY_pdfpro-fingerprint 10146
-12-19 06:00:12.183  1760  1760 I keystore: del USRCERT_pdfpro-fingerprint 10146
-12-19 06:00:12.183  1760  1760 I keystore: del CACERT_pdfpro-fingerprint 10146
-12-19 06:00:12.229  2059  5405 E PhenotypeFlagCommitter: Retrieving snapshot for com.google.android.gms.lockbox failed
-12-19 06:00:12.229  2059  5405 E PhenotypeFlagCommitter: java.util.concurrent.TimeoutException: Timed out waiting for Task
-12-19 06:00:12.229  2059  5405 E PhenotypeFlagCommitter: 	at avmp.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):22)
-12-19 06:00:12.229  2059  5405 E PhenotypeFlagCommitter: 	at aomh.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):23)
-12-19 06:00:12.229  2059  5405 E PhenotypeFlagCommitter: 	at aomh.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):16)
-12-19 06:00:12.229  2059  5405 E PhenotypeFlagCommitter: 	at aomh.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):27)
-12-19 06:00:12.229  2059  5405 E PhenotypeFlagCommitter: 	at com.google.android.gms.lockbox.LockboxChimeraService.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):9)
-12-19 06:00:12.229  2059  5405 E PhenotypeFlagCommitter: 	at com.google.android.gms.framework.tracing.wrapper.TracingIntentService.onHandleIntent(:com.google.android.gms@202414023@20.24.14 (040800-319035315):1)
-12-19 06:00:12.229  2059  5405 E PhenotypeFlagCommitter: 	at crt.handleMessage(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
-12-19 06:00:12.229  2059  5405 E PhenotypeFlagCommitter: 	at android.os.Handler.dispatchMessage(Handler.java:107)
-12-19 06:00:12.229  2059  5405 E PhenotypeFlagCommitter: 	at android.os.Looper.loop(Looper.java:214)
-12-19 06:00:12.229  2059  5405 E PhenotypeFlagCommitter: 	at android.os.HandlerThread.run(HandlerThread.java:67)
-12-19 06:00:12.274  2213  2367 I Icing   : updateResources: need to parse acek{com.google.android.gms}
-12-19 06:00:12.294  5775  5857 E PhenotypeFlagCommitter: Retrieving snapshot for com.google.android.videos failed
-12-19 06:00:12.294  5775  5857 E PhenotypeFlagCommitter: java.util.concurrent.TimeoutException: Timed out waiting for Task
-12-19 06:00:12.294  5775  5857 E PhenotypeFlagCommitter: 	at com.google.android.gms.tasks.Tasks.await(Unknown Source:50)
-12-19 06:00:12.294  5775  5857 E PhenotypeFlagCommitter: 	at com.google.android.gms.phenotype.PhenotypeFlagCommitter.zzA(Unknown Source:50)
-12-19 06:00:12.294  5775  5857 E PhenotypeFlagCommitter: 	at com.google.android.gms.phenotype.PhenotypeFlagCommitter.commitForUser(Unknown Source:4)
-12-19 06:00:12.294  5775  5857 E PhenotypeFlagCommitter: 	at com.google.android.apps.play.movies.common.VideosInitializer.commitToFlagSnapshot(SourceFile:78)
-12-19 06:00:12.294  5775  5857 E PhenotypeFlagCommitter: 	at com.google.android.apps.play.movies.common.VideosInitializer$2.run(SourceFile:2)
-12-19 06:00:12.304  5861  5893 I DynamiteModule: Considering local module com.google.android.gms.ads.dynamite:0 and remote module com.google.android.gms.ads.dynamite:21400
-12-19 06:00:12.304  5861  5893 I DynamiteModule: Selected remote version of com.google.android.gms.ads.dynamite, version >= 21400
-12-19 06:00:12.317  2059  5170 I LockboxService: Completed task: true [CONTEXT service_id=26 ]
-12-19 06:00:12.419  2059  4373 W aorp    : Retrieving snapshot for com.google.android.gms.settings.platform failed [CONTEXT service_id=204 ]
-12-19 06:00:12.419  2059  4373 W aorp    : java.util.concurrent.TimeoutException: Timed out waiting for Task
-12-19 06:00:12.419  2059  4373 W aorp    : 	at avmp.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):22)
-12-19 06:00:12.419  2059  4373 W aorp    : 	at aorp.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):3)
-12-19 06:00:12.419  2059  4373 W aorp    : 	at aorp.d(:com.google.android.gms@202414023@20.24.14 (040800-319035315):3)
-12-19 06:00:12.419  2059  4373 W aorp    : 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):5)
-12-19 06:00:12.419  2059  4373 W aorp    : 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.onHandleIntent(:com.google.android.gms@202414023@20.24.14 (040800-319035315):16)
-12-19 06:00:12.419  2059  4373 W aorp    : 	at com.google.android.chimera.IntentOperation.onHandleIntent(:com.google.android.gms@202414023@20.24.14 (040800-319035315):2)
-12-19 06:00:12.419  2059  4373 W aorp    : 	at qlx.onHandleIntent(:com.google.android.gms@202414023@20.24.14 (040800-319035315):4)
-12-19 06:00:12.419  2059  4373 W aorp    : 	at cuo.run(:com.google.android.gms@202414023@20.24.14 (040800-319035315):5)
-12-19 06:00:12.419  2059  4373 W aorp    : 	at cun.run(:com.google.android.gms@202414023@20.24.14 (040800-319035315):10)
-12-19 06:00:12.419  2059  4373 W aorp    : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
-12-19 06:00:12.419  2059  4373 W aorp    : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
-12-19 06:00:12.419  2059  4373 W aorp    : 	at java.lang.Thread.run(Thread.java:919)
-12-19 06:00:12.477  5861  5953 W LibraryVersion: Failed to get app version for libraryName: firebase-iid
-12-19 06:00:12.520  5216  5227 I uk.jj.pdfpro: Background concurrent copying GC freed 1963(106KB) AllocSpace objects, 258(33MB) LOS objects, 13% free, 37MB/43MB, paused 427us total 111.496ms
-12-19 06:00:12.543  5861  5861 V MediaRouter: Selecting route: RouteInfo{ name=Phone, description=null, status=null, category=RouteCategory{ name=System types=ROUTE_TYPE_LIVE_AUDIO ROUTE_TYPE_LIVE_VIDEO  groupable=false }, supportedTypes=ROUTE_TYPE_LIVE_AUDIO ROUTE_TYPE_LIVE_VIDEO , presentationDisplay=null }
-12-19 06:00:12.569  5861  5926 W android.youtub: Long monitor contention with owner yt-background1-9 (5913) at boolean android.os.BinderProxy.transactNative(int, android.os.Parcel, android.os.Parcel, int)(BinderProxy.java:-2) waiters=0 in java.lang.Object bfyf.get() for 547ms
-12-19 06:00:12.573  5861  5895 V NativeCrypto: Registering com/google/android/gms/org/conscrypt/NativeCrypto's 286 native methods...
-12-19 06:00:12.645  5861  5861 W YT.MDX.aeto: CastAppId for type 0 not found. Defaulting to mainCastAppId.
-12-19 06:00:12.646  5861  5861 W YT.MDX.aeto: CastAppId for type 0 not found. Defaulting to mainCastAppId.
-12-19 06:00:12.687  2059  4300 E PhenotypeFlagCommitter: Retrieving snapshot for com.google.android.gms.phenotype failed
-12-19 06:00:12.687  2059  4300 E PhenotypeFlagCommitter: java.util.concurrent.TimeoutException: Timed out waiting for Task
-12-19 06:00:12.687  2059  4300 E PhenotypeFlagCommitter: 	at avmp.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):22)
-12-19 06:00:12.687  2059  4300 E PhenotypeFlagCommitter: 	at aomh.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):23)
-12-19 06:00:12.687  2059  4300 E PhenotypeFlagCommitter: 	at aomh.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):16)
-12-19 06:00:12.687  2059  4300 E PhenotypeFlagCommitter: 	at aomh.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):27)
-12-19 06:00:12.687  2059  4300 E PhenotypeFlagCommitter: 	at aonn.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):5)
-12-19 06:00:12.687  2059  4300 E PhenotypeFlagCommitter: 	at com.google.android.gms.phenotype.sync.HeterodyneSyncTaskChimeraService.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):68)
-12-19 06:00:12.687  2059  4300 E PhenotypeFlagCommitter: 	at com.google.android.gms.phenotype.sync.HeterodyneSyncTaskChimeraService.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):76)
-12-19 06:00:12.687  2059  4300 E PhenotypeFlagCommitter: 	at aeme.call(Unknown Source:0)
-12-19 06:00:12.687  2059  4300 E PhenotypeFlagCommitter: 	at java.util.concurrent.FutureTask.run(FutureTask.java:266)
-12-19 06:00:12.687  2059  4300 E PhenotypeFlagCommitter: 	at soy.b(:com.google.android.gms@202414023@20.24.14 (040800-319035315):12)
-12-19 06:00:12.687  2059  4300 E PhenotypeFlagCommitter: 	at soy.run(:com.google.android.gms@202414023@20.24.14 (040800-319035315):7)
-12-19 06:00:12.687  2059  4300 E PhenotypeFlagCommitter: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
-12-19 06:00:12.687  2059  4300 E PhenotypeFlagCommitter: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
-12-19 06:00:12.687  2059  4300 E PhenotypeFlagCommitter: 	at sux.run(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
-12-19 06:00:12.687  2059  4300 E PhenotypeFlagCommitter: 	at java.lang.Thread.run(Thread.java:919)
-12-19 06:00:12.731  5861  5895 D NetworkSecurityConfig: Using Network Security Config from resource network_security_config debugBuild: false
-12-19 06:00:12.791  5861  5893 W android.youtub: Verification of void ag.<clinit>() took 174.246ms
-12-19 06:00:12.892  5861  5893 I DynamiteLoaderV2: [71] AdsFdrDynamite.integ
-12-19 06:00:12.895  5861  5910 W android.youtub: Long monitor contention with owner yt-background1-10 (5914) at bgc bgc.a(android.content.Context)(PG:29) waiters=2 in java.lang.Object dov.a() for 182ms
-12-19 06:00:12.895  5861  5861 W android.youtub: Long monitor contention with owner yt-background1-10 (5914) at bgc bgc.a(android.content.Context)(PG:29) waiters=4 in java.lang.Object dov.a() for 182ms
-12-19 06:00:12.905  5861  5893 W android.youtub: Unsupported class loader
-12-19 06:00:12.907  5861  5932 I android.youtub: IncrementDisableThreadFlip blocked for 8.346ms
-12-19 06:00:12.946  5861  5893 W android.youtub: Skipping duplicate class check due to unsupported classloader
-12-19 06:00:12.964  5861  5893 I android.youtub: Waiting for a blocking GC ClassLinker
-12-19 06:00:12.965  5861  5895 I ProviderInstaller: Installed default security provider GmsCore_OpenSSL
-12-19 06:00:12.968  5861  5861 V MediaRouter: Selecting route: RouteInfo{ name=Phone, description=null, status=null, category=RouteCategory{ name=System types=ROUTE_TYPE_LIVE_AUDIO ROUTE_TYPE_LIVE_VIDEO  groupable=false }, supportedTypes=ROUTE_TYPE_LIVE_AUDIO ROUTE_TYPE_LIVE_VIDEO , presentationDisplay=null }
-12-19 06:00:12.994  5216  5227 I uk.jj.pdfpro: Background concurrent copying GC freed 58(32KB) AllocSpace objects, 258(33MB) LOS objects, 13% free, 37MB/43MB, paused 438us total 317.709ms
-12-19 06:00:13.047  1910  1921 I system_server: ThreadFlipBegin blocked for 34.467ms
-12-19 06:00:13.048  1910  3473 I system_server: IncrementDisableThreadFlip blocked for 34.422ms
-12-19 06:00:13.049  1910  5014 I system_server: IncrementDisableThreadFlip blocked for 34.137ms
-12-19 06:00:13.084  5861  5893 I android.youtub: WaitForGcToComplete blocked ClassLinker on ClassLinker for 120.323ms
-12-19 06:00:13.087  1665  1665 I Zygote  : Process 4487 exited due to signal 9 (Killed)
-12-19 06:00:13.099  4201  4201 I BgTaskExecutorImpl: Starting EXCLUSIVE background task FETCH_CONFIGS_FROM_PHENOTYPE.
-12-19 06:00:13.109  1910  1938 I libprocessgroup: Successfully killed process cgroup uid 10131 pid 4487 in 42ms
-12-19 06:00:13.111  3446  3446 I Dialer  : VvmTaskReceiver - task received
-12-19 06:00:13.111  3446  3446 I Dialer  : VvmTaskReceiver - TaskExecutor already running
-12-19 06:00:13.112  3446  3446 I Dialer  : Task.createTask - create task:com.android.voicemail.impl.ActivationTask
-12-19 06:00:13.113  3446  3446 I Dialer  : TaskQueue.add - duplicated task added
-12-19 06:00:13.114  3446  3446 I Dialer  : VvmTaskExecutor - com.android.voicemail.impl.ActivationTask@351ecd0 added
-12-19 06:00:13.172  1760  1760 I keystore: del USRPKEY_pdfpro-fingerprint 10146
-12-19 06:00:13.172  1760  1760 I keystore: del USRSKEY_pdfpro-fingerprint 10146
-12-19 06:00:13.172  1760  1760 I keystore: del USRCERT_pdfpro-fingerprint 10146
-12-19 06:00:13.172  1760  1760 I keystore: del CACERT_pdfpro-fingerprint 10146
-12-19 06:00:13.172  5216  5588 I ProTest : vault ok
-12-19 06:00:13.173  5216  5588 I TestRunner: finished: vaultSealsOpensAndSurvivesAStopPartWay(uk.jj.pdfpro.ProFeaturesTest)
+12-19 06:08:52.066  5527  5682 I TestRunner: started: vaultSealsOpensAndSurvivesAStopPartWay(uk.jj.pdfpro.ProFeaturesTest)
+12-19 06:08:52.081  1762  1762 I keystore: del USRPKEY_pdfpro-fingerprint 10146
+12-19 06:08:52.082  1762  1762 I keystore: del USRSKEY_pdfpro-fingerprint 10146
+12-19 06:08:52.082  1762  1762 I keystore: del USRCERT_pdfpro-fingerprint 10146
+12-19 06:08:52.082  1762  1762 I keystore: del CACERT_pdfpro-fingerprint 10146
+12-19 06:08:52.119  5940  5969 D libEGL  : loaded /vendor/lib64/egl/libGLESv2_emulation.so
+12-19 06:08:52.176  2208  2537 I Icing   : updateResources: need to parse acek{com.google.android.gms}
+12-19 06:08:51.870  5940  5940 W DefaultPool3: type=1400 audit(0.0:53): avc: denied { write } for name="property_service" dev="tmpfs" ino=6844 scontext=u:r:untrusted_app:s0:c139,c256,c512,c768 tcontext=u:object_r:property_socket:s0 tclass=sock_file permissive=0 app=com.google.android.apps.maps
+12-19 06:08:52.211  5940  5973 W droid.apps.map: Long monitor contention with owner DefaultPool2 (5968) at void java.util.LinkedHashMap.afterNodeInsertion(boolean)(LinkedHashMap.java:323) waiters=1 in byhf aomq.getGroup(byhh) for 265ms
+12-19 06:08:52.245  1913  2003 I InputReader: Reconfiguring input devices.  changes=0x00000010
+12-19 06:08:52.288  5527  5556 I uk.jj.pdfpro: Background young concurrent copying GC freed 46817(2294KB) AllocSpace objects, 14(824KB) LOS objects, 0% free, 32MB/32MB, paused 524us total 137.223ms
+12-19 06:08:52.322  2386  2386 D CarrierSvcBindHelper: No carrier app for: 0
+12-19 06:08:52.364  2056  5910 I GCoreUlr: WorldUpdater:init: Ensuring that reporting is stopped because of reasons: (no Google accounts)
+12-19 06:08:52.412  5527  5556 I uk.jj.pdfpro: Background concurrent copying GC freed 58044(1944KB) AllocSpace objects, 4(532KB) LOS objects, 13% free, 39MB/45MB, paused 31.227ms total 109.458ms
+12-19 06:08:52.465  2056  5910 I GCoreUlr: Unbound from all signal providers.
+12-19 06:08:52.475  5527  5987 D ProfileInstaller: Installing profile for uk.jj.pdfpro
+12-19 06:08:52.516  2208  2221 W System  : A resource failed to call close.
+12-19 06:08:52.544  2056  2056 I GCoreUlr: Unbound from all signal providers.
+12-19 06:08:52.544  2056  2056 I GCoreUlr: Stopping handler for UlrDispSvcFast
+12-19 06:08:52.545  2056  5927 I Fitness : OnPackageChangedOperation got intent: Intent { act=android.intent.action.PACKAGE_CHANGED dat=package:com.google.android.gms flg=0x45000010 cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) } [CONTEXT service_id=17 ]
+12-19 06:08:52.565  1762  1762 I keystore: del USRPKEY_pdfpro-fingerprint 10146
+12-19 06:08:52.565  1762  1762 I keystore: del USRSKEY_pdfpro-fingerprint 10146
+12-19 06:08:52.565  1762  1762 I keystore: del USRCERT_pdfpro-fingerprint 10146
+12-19 06:08:52.565  1762  1762 I keystore: del CACERT_pdfpro-fingerprint 10146
+12-19 06:08:52.650  4201  4210 I id.gms.unstabl: Background concurrent copying GC freed 13721(1094KB) AllocSpace objects, 13(724KB) LOS objects, 49% free, 2551KB/5103KB, paused 494us total 226.491ms
+12-19 06:08:52.656  2056  5932 I Fitness : FitCleanupIntentOperation received Intent android.intent.action.PACKAGE_CHANGED [CONTEXT service_id=17 ]
+12-19 06:08:52.681  1762  1762 I keystore: del USRPKEY_unstable.c7202ece89390c490b1b94d5b71225e1.A6293155444889129316 10118
+12-19 06:08:52.681  1762  1762 I keystore: del USRSKEY_unstable.c7202ece89390c490b1b94d5b71225e1.A6293155444889129316 10118
+12-19 06:08:52.681  1762  1762 I keystore: del USRCERT_unstable.c7202ece89390c490b1b94d5b71225e1.A6293155444889129316 10118
+12-19 06:08:52.681  1762  1762 I keystore: del CACERT_unstable.c7202ece89390c490b1b94d5b71225e1.A6293155444889129316 10118
+12-19 06:08:52.695  1762  5989 D DropBoxManager: About to call service->add()
+12-19 06:08:52.698  1762  5989 D DropBoxManager: service->add returned No error
+12-19 06:08:52.729  1762  1762 I keystore: del USRPKEY_unstable.c7202ece89390c490b1b94d5b71225e1.A6293155444889129316 10118
+12-19 06:08:52.729  1762  1762 I keystore: del USRCERT_unstable.c7202ece89390c490b1b94d5b71225e1.A6293155444889129316 10118
+12-19 06:08:52.730  1762  1762 I keystore: del CACERT_unstable.c7202ece89390c490b1b94d5b71225e1.A6293155444889129316 10118
+12-19 06:08:52.731  1762  1762 I keystore: del USRPKEY_unstable.c7202ece89390c490b1b94d5b71225e1.B6293155444889129316 10118
+12-19 06:08:52.731  1762  1762 I keystore: del USRSKEY_unstable.c7202ece89390c490b1b94d5b71225e1.B6293155444889129316 10118
+12-19 06:08:52.731  1762  1762 I keystore: del USRCERT_unstable.c7202ece89390c490b1b94d5b71225e1.B6293155444889129316 10118
+12-19 06:08:52.731  1762  1762 I keystore: del CACERT_unstable.c7202ece89390c490b1b94d5b71225e1.B6293155444889129316 10118
+12-19 06:08:52.844  1913  1924 I system_server: Background concurrent copying GC freed 86496(4890KB) AllocSpace objects, 22(1228KB) LOS objects, 34% free, 11MB/17MB, paused 521us total 459.117ms
+12-19 06:08:52.912  5593  5909 W YouTube : Could not register for notifications with InnerTube:
+12-19 06:08:52.912  5593  5909 W YouTube : abwi: java.util.concurrent.ExecutionException: aacl: Precondition check failed.
+12-19 06:08:52.912  5593  5909 W YouTube : 	at abwa.b(PG:18)
+12-19 06:08:52.912  5593  5909 W YouTube : 	at aicr.f(PG:65)
+12-19 06:08:52.912  5593  5909 W YouTube : 	at aicr.g(PG:133)
+12-19 06:08:52.912  5593  5909 W YouTube : 	at aicr.b(PG:99)
+12-19 06:08:52.912  5593  5909 W YouTube : 	at ahyh.run(Unknown Source:1)
+12-19 06:08:52.912  5593  5909 W YouTube : 	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:462)
+12-19 06:08:52.912  5593  5909 W YouTube : 	at java.util.concurrent.FutureTask.run(FutureTask.java:266)
+12-19 06:08:52.912  5593  5909 W YouTube : 	at aosv.run(Unknown Source:1)
+12-19 06:08:52.912  5593  5909 W YouTube : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
+12-19 06:08:52.912  5593  5909 W YouTube : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
+12-19 06:08:52.912  5593  5909 W YouTube : 	at zdm.run(PG:13)
+12-19 06:08:52.912  5593  5909 W YouTube : 	at java.lang.Thread.run(Thread.java:919)
+12-19 06:08:52.912  5593  5909 W YouTube : Caused by: java.util.concurrent.ExecutionException: aacl: Precondition check failed.
+12-19 06:08:52.912  5593  5909 W YouTube : 	at apmr.a(PG:135)
+12-19 06:08:52.912  5593  5909 W YouTube : 	at apmr.get(PG:89)
+12-19 06:08:52.912  5593  5909 W YouTube : 	at abwa.b(PG:17)
+12-19 06:08:52.912  5593  5909 W YouTube : 	... 11 more
+12-19 06:08:52.912  5593  5909 W YouTube : Caused by: aacl: Precondition check failed.
+12-19 06:08:52.912  5593  5909 W YouTube : 	at abuo.c(PG:106)
+12-19 06:08:52.912  5593  5909 W YouTube : 	at znq.a(PG:62)
+12-19 06:08:52.912  5593  5909 W YouTube : 	at zmp.run(Unknown Source:18)
+12-19 06:08:52.912  5593  5909 W YouTube : 	... 4 more
+12-19 06:08:52.912  5593  5909 W YouTube : Caused by: btc
+12-19 06:08:52.912  5593  5909 W YouTube : 	at zmp.run(Unknown Source:6)
+12-19 06:08:52.912  5593  5909 W YouTube : 	... 4 more
+12-19 06:08:52.912  2208  2537 W Icing   : No valid account for uploading user actions
+12-19 06:08:52.970  2208  2537 I Icing   : Usage reports ok 0, Failed Usage reports 0, indexed 0, rejected 0
+12-19 06:08:52.984  4201  5790 D EGL_emulation: eglCreateContext: 0x7c265be2a760: maj 3 min 0 rcv 3
+12-19 06:08:52.985  4201  5790 D EGL_emulation: eglMakeCurrent: 0x7c265be2a760: ver 3 0 (tinfo 0x7c260dacda00)
+12-19 06:08:53.020  1913  1942 E memtrack: Couldn't load memtrack module
+12-19 06:08:53.020  1913  1942 W android.os.Debug: failed to get memory consumption info: -1
+12-19 06:08:53.344  2208  2537 I Icing   : updateResources: need to parse acek{com.google.android.gms}
+12-19 06:08:53.429  5940  5969 D HostConnection: HostConnection::get() New Host Connection established 0x7c265c24a720, tid 5969
+12-19 06:08:53.430  5940  5969 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0
+12-19 06:08:53.450  5527  5556 I uk.jj.pdfpro: Background concurrent copying GC freed 39005(1016KB) AllocSpace objects, 260(33MB) LOS objects, 19% free, 24MB/30MB, paused 1.303ms total 107.498ms
+12-19 06:08:53.577  5940  5940 W droid.apps.map: Long monitor contention with owner NativeLibLoader (5960) at java.lang.String java.lang.Runtime.nativeLoad(java.lang.String, java.lang.ClassLoader, java.lang.Class)(Runtime.java:-2) waiters=0 in void com.google.android.apps.gmm.map.util.jni.NativeHelper.a() for 1.170s
+12-19 06:08:53.587  5940  5968 W droid.apps.map: Long monitor contention with owner main (5940) at void com.google.android.apps.gmm.map.util.jni.NativeHelper.a()(PG:2) waiters=0 in vvp eeu.b() for 1.173s
+12-19 06:08:53.634  5940  5969 D EGL_emulation: eglCreateContext: 0x7c265c24a900: maj 3 min 0 rcv 3
+12-19 06:08:53.635  5940  5969 D EGL_emulation: eglMakeCurrent: 0x7c265c24a900: ver 3 0 (tinfo 0x7c265c218e80)
+12-19 06:08:53.665  5527  5556 I uk.jj.pdfpro: Background concurrent copying GC freed 51(17KB) AllocSpace objects, 0(0B) LOS objects, 13% free, 37MB/43MB, paused 781us total 127.581ms
+12-19 06:08:53.707  1913  1942 E memtrack: Couldn't load memtrack module
+12-19 06:08:53.707  1913  1942 W android.os.Debug: failed to get memory consumption info: -1
+12-19 06:08:53.720  2208  2537 I Icing   : Indexing com.google.android.gms-internal.3p:MobileApplication from com.google.android.gms
+12-19 06:08:53.775  5940  5997 E BluetoothAdapter: Bluetooth binder is null
+12-19 06:08:53.781  1666  1666 D Zygote  : Forked child process 6003
+12-19 06:08:53.830  6003  6003 W s.messaging:rc: Unexpected CPU variant for X86 using defaults: x86_64
+12-19 06:08:53.867  4201  5790 W SystemServiceRegistry: No service published for: persistent_data_block
+12-19 06:08:53.882  6003  6003 D ApplicationLoaders: Returning zygote-cached class loader: /system/framework/android.hidl.base-V1.0-java.jar
+12-19 06:08:53.882  6003  6003 D ApplicationLoaders: Returning zygote-cached class loader: /system/framework/android.hidl.manager-V1.0-java.jar
+12-19 06:08:53.882  6003  6003 D ApplicationLoaders: Returning zygote-cached class loader: /system/framework/android.hidl.base-V1.0-java.jar
+12-19 06:08:53.882  6003  6003 I s.messaging:rc: The ClassLoaderContext is a special shared library.
+12-19 06:08:53.896  6003  6003 I s.messaging:rc: The ClassLoaderContext is a special shared library.
+12-19 06:08:53.937  6003  6003 I MultiDex: VM with version 2.1.0 has multidex support
+12-19 06:08:53.937  6003  6003 I MultiDex: install
+12-19 06:08:53.937  6003  6003 I MultiDex: VM has multidex support, MultiDex support library is disabled.
+12-19 06:08:53.985  5527  5556 I uk.jj.pdfpro: Background concurrent copying GC freed 73(37KB) AllocSpace objects, 258(33MB) LOS objects, 13% free, 37MB/43MB, paused 484us total 271.839ms
+12-19 06:08:54.113  2208  5451 I CheckinRequestBuilder: Checkin reason type: 1 attempt count: 3 [CONTEXT service_id=130 ]
+12-19 06:08:54.125  6003  6024 I Bugle   : GServicesValues:
+12-19 06:08:54.125  6003  6024 I Bugle   : bugle_enable_primes_crash_metrics: true
+12-19 06:08:54.125  6003  6024 I Bugle   : bugle_max_telemetry_upload_retries: 10
+12-19 06:08:54.125  6003  6024 I Bugle   : bugle_sticker_set_list_version: 3
+12-19 06:08:54.129  6003  6003 W BugleStartup: StartupHandler: ContentProvider startup tasks did not execute before Application onCreate(), executed in onApplicationCreated().
+12-19 06:08:54.130  6003  6003 I Bugle   : BugleApplicationBase: Bugle version: 4.1.067 (ettin_rc12_alldpi.x86.phone)
+12-19 06:08:54.184  1762  1762 I keystore: del USRPKEY_pdfpro-fingerprint 10146
+12-19 06:08:54.184  1762  1762 I keystore: del USRSKEY_pdfpro-fingerprint 10146
+12-19 06:08:54.184  1762  1762 I keystore: del USRCERT_pdfpro-fingerprint 10146
+12-19 06:08:54.184  1762  1762 I keystore: del CACERT_pdfpro-fingerprint 10146
+12-19 06:08:54.184  5527  5682 I ProTest : vault ok
+12-19 06:08:54.184  5527  5682 I TestRunner: finished: vaultSealsOpensAndSurvivesAStopPartWay(uk.jj.pdfpro.ProFeaturesTest)

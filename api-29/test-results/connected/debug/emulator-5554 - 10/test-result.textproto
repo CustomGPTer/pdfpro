@@ -1,5 +1,5 @@
 # proto-message: google.testing.platform.proto.api.core.TestSuiteResult
-# 2026-12-19T06:00:14.172657489Z:
+# 2026-12-19T06:08:55.290884652Z:
 test_suite_meta_data {
   scheduled_test_case_count: 8
   device {
@@ -14,12 +14,12 @@ test_result {
     test_package: "uk.jj.pdfpro"
     test_method: "sequences"
     start_time {
-      seconds: 1797660006
-      nanos: 848000000
+      seconds: 1797660527
+      nanos: 43000000
     }
     end_time {
-      seconds: 1797660010
-      nanos: 717000000
+      seconds: 1797660530
+      nanos: 685000000
     }
     device {
       id: "emulator-5554"
@@ -70,12 +70,12 @@ test_result {
     test_package: "uk.jj.pdfpro"
     test_method: "conversionsMakeReadableFiles"
     start_time {
-      seconds: 1797660010
-      nanos: 735000000
+      seconds: 1797660530
+      nanos: 704000000
     }
     end_time {
-      seconds: 1797660011
-      nanos: 118000000
+      seconds: 1797660531
+      nanos: 6000000
     }
     device {
       id: "emulator-5554"
@@ -126,12 +126,12 @@ test_result {
     test_package: "uk.jj.pdfpro"
     test_method: "versionHistoryKeepsAndRestores"
     start_time {
-      seconds: 1797660011
-      nanos: 121000000
+      seconds: 1797660531
+      nanos: 9000000
     }
     end_time {
-      seconds: 1797660011
-      nanos: 198000000
+      seconds: 1797660531
+      nanos: 60000000
     }
     device {
       id: "emulator-5554"
@@ -182,12 +182,12 @@ test_result {
     test_package: "uk.jj.pdfpro"
     test_method: "archiveCopies"
     start_time {
-      seconds: 1797660011
-      nanos: 201000000
+      seconds: 1797660531
+      nanos: 65000000
     }
     end_time {
-      seconds: 1797660011
-      nanos: 804000000
+      seconds: 1797660532
+      nanos: 273000000
     }
     device {
       id: "emulator-5554"
@@ -196,9 +196,9 @@ test_result {
   }
   test_status: FAILED
   error {
-    error_message: "java.lang.IllegalArgumentException: These fonts aren\'t built into the PDF, so it can\'t be made into PDF/A: Helvetica. Print it to PDF again with fonts embedded, then try once more.\nat uk.jj.pdfpro.pdf.Archive.toPdfA(Archive.kt:48)\nat uk.jj.pdfpro.ProFeaturesTest.archiveCopies(ProFeaturesTest.kt:123)\n"
+    error_message: "java.lang.IllegalArgumentException: These fonts aren\'t built into the PDF, so it can\'t be made into PDF/A: ZapfDingbats. Print it to PDF again with fonts embedded, then try once more.\nat uk.jj.pdfpro.pdf.Archive.toPdfA(Archive.kt:65)\nat uk.jj.pdfpro.ProFeaturesTest.archiveCopies(ProFeaturesTest.kt:123)\n"
     error_type: "java.lang.IllegalArgumentException"
-    stack_trace: "java.lang.IllegalArgumentException: These fonts aren\'t built into the PDF, so it can\'t be made into PDF/A: Helvetica. Print it to PDF again with fonts embedded, then try once more.\nat uk.jj.pdfpro.pdf.Archive.toPdfA(Archive.kt:48)\nat uk.jj.pdfpro.ProFeaturesTest.archiveCopies(ProFeaturesTest.kt:123)\n"
+    stack_trace: "java.lang.IllegalArgumentException: These fonts aren\'t built into the PDF, so it can\'t be made into PDF/A: ZapfDingbats. Print it to PDF again with fonts embedded, then try once more.\nat uk.jj.pdfpro.pdf.Archive.toPdfA(Archive.kt:65)\nat uk.jj.pdfpro.ProFeaturesTest.archiveCopies(ProFeaturesTest.kt:123)\n"
   }
   output_artifact {
     label {
@@ -243,12 +243,12 @@ test_result {
     test_package: "uk.jj.pdfpro"
     test_method: "hiddenDataCleanKeepsFieldNames"
     start_time {
-      seconds: 1797660011
-      nanos: 808000000
+      seconds: 1797660532
+      nanos: 279000000
     }
     end_time {
-      seconds: 1797660011
-      nanos: 834000000
+      seconds: 1797660532
+      nanos: 330000000
     }
     device {
       id: "emulator-5554"
@@ -299,12 +299,12 @@ test_result {
     test_package: "uk.jj.pdfpro"
     test_method: "starterWorkflowsRun"
     start_time {
-      seconds: 1797660011
-      nanos: 838000000
+      seconds: 1797660532
+      nanos: 334000000
     }
     end_time {
-      seconds: 1797660011
-      nanos: 918000000
+      seconds: 1797660532
+      nanos: 436000000
     }
     device {
       id: "emulator-5554"
@@ -355,12 +355,12 @@ test_result {
     test_package: "uk.jj.pdfpro"
     test_method: "findAndRedactRemovesTheText"
     start_time {
-      seconds: 1797660011
-      nanos: 920000000
+      seconds: 1797660532
+      nanos: 441000000
     }
     end_time {
-      seconds: 1797660012
-      nanos: 21000000
+      seconds: 1797660532
+      nanos: 518000000
     }
     device {
       id: "emulator-5554"
@@ -411,12 +411,12 @@ test_result {
     test_package: "uk.jj.pdfpro"
     test_method: "vaultSealsOpensAndSurvivesAStopPartWay"
     start_time {
-      seconds: 1797660012
-      nanos: 24000000
+      seconds: 1797660532
+      nanos: 522000000
     }
     end_time {
-      seconds: 1797660013
-      nanos: 537000000
+      seconds: 1797660534
+      nanos: 656000000
     }
     device {
       id: "emulator-5554"

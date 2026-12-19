@@ -1,3 +1,9 @@
-12-19 06:00:10.735  5216  5588 I TestRunner: started: versionHistoryKeepsAndRestores(uk.jj.pdfpro.ProFeaturesTest)
-12-19 06:00:10.797  5216  5588 I ProTest : versions: 1
-12-19 06:00:10.817  5216  5588 I TestRunner: finished: versionHistoryKeepsAndRestores(uk.jj.pdfpro.ProFeaturesTest)
+12-19 06:08:50.542  5527  5682 I TestRunner: started: versionHistoryKeepsAndRestores(uk.jj.pdfpro.ProFeaturesTest)
+12-19 06:08:50.546  2056  2056 I ExposureNotification: User turn off scanning. [CONTEXT service_id=236 ]
+12-19 06:08:50.546  2056  2056 I ExposureNotification: Not scanning! [CONTEXT service_id=236 ]
+12-19 06:08:50.546  2056  2056 W ExposureNotification: stopTracing called but Scanner failed to stop! [CONTEXT service_id=236 ]
+12-19 06:08:50.584  2056  2056 I ExposureNotification: ThreadSafeLevelDbWrapper: do open LevelDb contact-tracing-self-tracing-key-db [CONTEXT service_id=236 ]
+12-19 06:08:50.584  2056  2056 I ExposureNotification: ThreadSafeLevelDbWrapper:contact-tracing-self-tracing-key-db instance ajdk@4bb04e7 created [CONTEXT service_id=236 ]
+12-19 06:08:50.587  2056  3732 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+12-19 06:08:50.590  5527  5682 I ProTest : versions: 1
+12-19 06:08:50.602  5527  5682 I TestRunner: finished: versionHistoryKeepsAndRestores(uk.jj.pdfpro.ProFeaturesTest)

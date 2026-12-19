@@ -1,4 +1,5 @@
-12-19 06:00:11.436  5216  5588 I TestRunner: started: hiddenDataCleanKeepsFieldNames(uk.jj.pdfpro.ProFeaturesTest)
-12-19 06:00:11.472  5216  5588 I ProTest : clean removed []
-12-19 06:00:11.473  5216  5588 I ProTest : fields after clean: [Name, Date, Name, Date, Name, Date]
-12-19 06:00:11.473  5216  5588 I TestRunner: finished: hiddenDataCleanKeepsFieldNames(uk.jj.pdfpro.ProFeaturesTest)
+12-19 06:08:51.825  5527  5682 I TestRunner: started: hiddenDataCleanKeepsFieldNames(uk.jj.pdfpro.ProFeaturesTest)
+12-19 06:08:51.841  1664  5978 E ResolverController: No valid NAT64 prefix (100, <unspecified>/0)
+12-19 06:08:51.861  5527  5682 I ProTest : clean removed []
+12-19 06:08:51.863  5527  5682 I ProTest : fields after clean: [Name, Date, Name, Date, Name, Date]
+12-19 06:08:51.863  5527  5682 I TestRunner: finished: hiddenDataCleanKeepsFieldNames(uk.jj.pdfpro.ProFeaturesTest)

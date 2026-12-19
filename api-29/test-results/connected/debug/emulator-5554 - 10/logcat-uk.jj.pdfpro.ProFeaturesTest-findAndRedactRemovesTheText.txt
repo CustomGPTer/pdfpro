@@ -1,3 +1,4 @@
-12-19 06:00:11.553  5216  5588 I TestRunner: started: findAndRedactRemovesTheText(uk.jj.pdfpro.ProFeaturesTest)
-12-19 06:00:11.606  5216  5588 I ProTest : redact found 6: [jon@example.com, 07700 900123, jon@example.com, 07700 900123, jon@example.com, 07700 900123]
-12-19 06:00:11.654  5216  5588 I TestRunner: finished: findAndRedactRemovesTheText(uk.jj.pdfpro.ProFeaturesTest)
+12-19 06:08:51.988  5527  5682 I TestRunner: started: findAndRedactRemovesTheText(uk.jj.pdfpro.ProFeaturesTest)
+12-19 06:08:52.040  5527  5682 I ProTest : redact found 6: [jon@example.com, 07700 900123, jon@example.com, 07700 900123, jon@example.com, 07700 900123]
+12-19 06:08:52.055  5940  5969 D libEGL  : loaded /vendor/lib64/egl/libGLESv1_CM_emulation.so
+12-19 06:08:52.063  5527  5682 I TestRunner: finished: findAndRedactRemovesTheText(uk.jj.pdfpro.ProFeaturesTest)

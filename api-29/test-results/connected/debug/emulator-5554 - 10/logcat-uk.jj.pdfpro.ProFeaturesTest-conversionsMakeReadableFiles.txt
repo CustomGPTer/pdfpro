@@ -1,13 +1,25 @@
-12-19 06:00:10.352  5216  5588 I TestRunner: started: conversionsMakeReadableFiles(uk.jj.pdfpro.ProFeaturesTest)
-12-19 06:00:10.443  4382  5074 I CarrierServices: [111] cut.a: KEY_CONFIG_IMS_PACKAGE_OVERRIDE_STRING: com.google.android.ims
-12-19 06:00:10.527  5775  5843 W .android.video: Verification of void com.android.org.conscrypt.KeyManagerFactoryImpl.<init>() took 194.572ms
-12-19 06:00:10.569  2059  4300 W .gms.persisten: Long monitor contention with owner lowpool[3] (3182) at boolean android.app.ActivityThread.releaseProvider(android.content.IContentProvider, boolean)(ActivityThread.java:6697) waiters=0 in android.content.IContentProvider android.app.ActivityThread.acquireExistingProvider(android.content.Context, java.lang.String, int, boolean) for 150ms
-12-19 06:00:10.592  1664  1664 D Zygote  : Forked child process 5861
-12-19 06:00:10.636  1664  1664 I Zygote  : Process 4947 exited due to signal 9 (Killed)
-12-19 06:00:10.641  5861  5861 W android.youtub: Unexpected CPU variant for X86 using defaults: x86_64
-12-19 06:00:10.643  1910  1938 I libprocessgroup: Successfully killed process cgroup uid 10117 pid 4947 in 91ms
-12-19 06:00:10.683  5861  5861 I android.youtub: The ClassLoaderContext is a special shared library.
-12-19 06:00:10.693  5775  5843 D NetworkSecurityConfig: No Network Security Config specified, using platform default
-12-19 06:00:10.703  5861  5861 I android.youtub: The ClassLoaderContext is a special shared library.
-12-19 06:00:10.733  5216  5588 I ProTest : pptx 474084 epub 2978 html 4732
-12-19 06:00:10.733  5216  5588 I TestRunner: finished: conversionsMakeReadableFiles(uk.jj.pdfpro.ProFeaturesTest)
+12-19 06:08:50.222  5527  5682 I TestRunner: started: conversionsMakeReadableFiles(uk.jj.pdfpro.ProFeaturesTest)
+12-19 06:08:50.289  2056  3822 I MagicTether: [HostValidator] InvalidHost. MobileData: true, Tethering: true, whitelist: false, ble: false
+12-19 06:08:50.295  1913  2343 I WifiService: getWifiApConfiguration uid=10118
+12-19 06:08:50.300  2208  3609 I GmsSyncPolicyEngine: Periodic sync 3 disabled
+12-19 06:08:50.301  2208  4588 I MdiSyncModule: module initialization completed
+12-19 06:08:50.309  2056  2056 I MagicTether: [AutoDisconnectIntentOperation] Canceling task.
+12-19 06:08:50.360  2208  5025 I NearbyDiscovery: FastPair: HeadsetPieceImage, grant permission files:0 [CONTEXT service_id=49 ]
+12-19 06:08:50.360  2208  5025 I ExposureNotification: ExposureNotificationInitIntentOperation.onInitRuntimeState [CONTEXT service_id=236 ]
+12-19 06:08:50.381  2208  5025 I NearbySharing: Runtime state initialization complete. Sharing is disabled. [CONTEXT service_id=194 ]
+12-19 06:08:50.408  2056  2056 I ExposureNotification: ExposureNotificationInternalService.onCreate, com.google.android.gms.nearby.exposurenotification.service.ExposureNotificationInternalChimeraService@a5e7582 [CONTEXT service_id=236 ]
+12-19 06:08:50.410  2056  2056 I ExposureNotification: ExposureServiceInternalService.onStartCommand, Intent { act=com.google.android.gms.nearby.exposurenotification.service.ACTION_CLIENT_CHANGE cmp=com.google.android.gms/.nearby.exposurenotification.service.ExposureNotificationInternalService } [CONTEXT service_id=236 ]
+12-19 06:08:50.447  1664  5920 E ResolverController: No valid NAT64 prefix (100, <unspecified>/0)
+12-19 06:08:50.466  2208  2537 I Icing   : updateResources: need to parse acek{com.google.android.gms}
+12-19 06:08:50.468  2056  5486 I MagicTether: [AutoDisconnectIntentOperation] Canceling task.
+12-19 06:08:50.471  2208  5246 I DeletedNullContactsCleanup: Scheduling the service.
+12-19 06:08:50.479  2056  2056 I ExposureNotification: Utils#isSupported enabled=true, isDeviceSupported=true, isBluetoothSupported=false, BluetoothAdapter.isMultipleAdvertisementSupported=false [CONTEXT service_id=236 ]
+12-19 06:08:50.480  2056  2056 I ExposureNotification: Exposure notifications disabled. [CONTEXT service_id=236 ]
+12-19 06:08:50.480  2056  2056 I ExposureNotification: ExposureServiceInternalService.stopTracing [CONTEXT service_id=236 ]
+12-19 06:08:50.483  2056  3732 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+12-19 06:08:50.483  2056  3732 W Conscrypt: 	at com.google.android.gms.org.conscrypt.Platform.setSocketWriteTimeout(:com.google.android.gms@202414023@20.24.14 (040800-319035315):2)
+12-19 06:08:50.483  2056  3732 W Conscrypt: 	at com.google.android.gms.org.conscrypt.ConscryptFileDescriptorSocket.setSoWriteTimeout(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
+12-19 06:08:50.505  2056  2056 I ExposureNotification: AlarmManagerImpl.opportunisticSchedule called, delay=1800000ms [CONTEXT service_id=236 ]
+12-19 06:08:50.506  2208  5246 I BackupAndSyncValidation: Scheduling the service.
+12-19 06:08:50.540  5527  5682 I ProTest : pptx 474084 epub 2979 html 4732
+12-19 06:08:50.540  5527  5682 I TestRunner: finished: conversionsMakeReadableFiles(uk.jj.pdfpro.ProFeaturesTest)

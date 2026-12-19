@@ -1,516 +1,401 @@
-12-19 06:00:06.462  5216  5588 I TestRunner: started: sequences(uk.jj.pdfpro.EditSequenceTest)
-12-19 06:00:06.466  5216  5588 I EditSeq : == gcedit
-12-19 06:00:06.474  2213  4601 I TelephonySpam: TelephonySpamInit - onModuleUpdated TelephonySpam module initialized
-12-19 06:00:06.474  2213  4601 I TelephonySpam: SpamListSync - scheduleSyncTasks
-12-19 06:00:06.474  2213  4601 I TelephonySpam: SpamListSync - schedulePeriodicTask
-12-19 06:00:06.477  1910  1938 I libprocessgroup: Successfully killed process cgroup uid 10059 pid 3663 in 43ms
-12-19 06:00:06.478  1664  1664 I Zygote  : Process 3663 exited due to signal 9 (Killed)
-12-19 06:00:06.483  2213  4601 I TelephonySpam: SpamListSync - scheduleOneTimeTask
-12-19 06:00:06.557  2059  3484 W GLSUser : [AppCertManager] IOException while requesting key:
-12-19 06:00:06.557  2059  3484 W GLSUser : java.io.IOException: Invalid device key response.
-12-19 06:00:06.557  2059  3484 W GLSUser : 	at hwy.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):49)
-12-19 06:00:06.557  2059  3484 W GLSUser : 	at hww.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):45)
-12-19 06:00:06.557  2059  3484 W GLSUser : 	at hwr.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
-12-19 06:00:06.557  2059  3484 W GLSUser : 	at hwu.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):10)
-12-19 06:00:06.557  2059  3484 W GLSUser : 	at gbi.call(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
-12-19 06:00:06.557  2059  3484 W GLSUser : 	at java.util.concurrent.FutureTask.run(FutureTask.java:266)
-12-19 06:00:06.557  2059  3484 W GLSUser : 	at soy.b(:com.google.android.gms@202414023@20.24.14 (040800-319035315):12)
-12-19 06:00:06.557  2059  3484 W GLSUser : 	at soy.run(:com.google.android.gms@202414023@20.24.14 (040800-319035315):7)
-12-19 06:00:06.557  2059  3484 W GLSUser : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
-12-19 06:00:06.557  2059  3484 W GLSUser : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
-12-19 06:00:06.557  2059  3484 W GLSUser : 	at sux.run(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
-12-19 06:00:06.557  2059  3484 W GLSUser : 	at java.lang.Thread.run(Thread.java:919)
-12-19 06:00:06.557  2059  2720 W .gms.persisten: Long monitor contention with owner highpool[3] (3484) at void sun.misc.Unsafe.park(boolean, long)(Unsafe.java:-2) waiters=0 in java.lang.String hww.a(java.lang.String) for 524ms
-12-19 06:00:06.557  2059  2720 W GLSUser : [DeviceKeyStore] Cannot load key: Device key file not found.
-12-19 06:00:06.558  2059  2720 W GLSUser : [DeviceKeyStore] Cannot load key: Device key file not found.
-12-19 06:00:06.559  5216  5588 I EditSeq :   start contents=[ref6:stream,ref7:stream,ref8:stream,ref9:stream,ref10:stream,ref11:stream,ref12:stream,ref13:stream,ref14:stream,ref15:stream,ref16:stream,ref17:stream,ref18:stream,ref19:stream,ref20:stream]
-12-19 06:00:06.611  1910  2010 I InputReader: Reconfiguring input devices.  changes=0x00000010
-12-19 06:00:06.629  1910  2010 I InputReader: Reconfiguring input devices.  changes=0x00000010
-12-19 06:00:06.646  2556  3167 D ProtoStore: deleting smartspace_current
-12-19 06:00:06.646  2556  3167 D ProtoStore: no cached data
-12-19 06:00:06.646  2556  3167 D ProtoStore: no cached data
-12-19 06:00:06.727  2059  3396 W GCoreFlp: No location to return for getLastLocation()
-12-19 06:00:06.771  2059  4374 I Fitness : OnPackageChangedOperation got intent: Intent { act=android.intent.action.PACKAGE_CHANGED dat=package:com.google.android.youtube flg=0x5000010 cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) } [CONTEXT service_id=17 ]
-12-19 06:00:06.774  2392  2392 D CarrierSvcBindHelper: No carrier app for: 0
-12-19 06:00:06.793  5216  5588 I EditSeq :   edit ok=true note=The new text is longer than the space the paragraph had and runs into the text below. Shorten it, or undo.
-12-19 06:00:06.798  5216  5588 I EditSeq :   after e contents=[ref59:stream,ref57:stream,ref60:stream] render=ok
-12-19 06:00:06.803  5216  5588 I uk.jj.pdfpro: Explicit concurrent copying GC freed 22388(1283KB) AllocSpace objects, 1(68KB) LOS objects, 49% free, 1725KB/3450KB, paused 402us total 5.084ms
-12-19 06:00:06.838  2059  5109 I Fitness : FitCleanupIntentOperation received Intent android.intent.action.PACKAGE_CHANGED [CONTEXT service_id=17 ]
-12-19 06:00:06.839  2059  4994 I Fitness : OnPackageChangedOperation got intent: Intent { act=android.intent.action.PACKAGE_CHANGED dat=package:com.android.vending flg=0x5000010 cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) } [CONTEXT service_id=17 ]
-12-19 06:00:06.849  2392  2392 D CarrierSvcBindHelper: No carrier app for: 0
-12-19 06:00:06.878  5567  5567 I GAv4    : Google Analytics 17.4.49 is starting up. To enable debug logging on a device run:
-12-19 06:00:06.878  5567  5567 I GAv4    :   adb shell setprop log.tag.GAv4 DEBUG
-12-19 06:00:06.878  5567  5567 I GAv4    :   adb logcat -s GAv4
-12-19 06:00:06.896  2213  4615 I MdiSyncModule: initializing module...
-12-19 06:00:06.947  2213  5094 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
-12-19 06:00:06.959  2213  5094 W Conscrypt: 	at com.google.android.gms.org.conscrypt.Platform.setSocketWriteTimeout(:com.google.android.gms@202414023@20.24.14 (040800-319035315):2)
-12-19 06:00:06.959  2213  5094 W Conscrypt: 	at com.google.android.gms.org.conscrypt.ConscryptFileDescriptorSocket.setSoWriteTimeout(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
-12-19 06:00:06.973  5216  5588 I uk.jj.pdfpro: Explicit concurrent copying GC freed 7920(248KB) AllocSpace objects, 0(0B) LOS objects, 50% free, 1508KB/3044KB, paused 1.096ms total 6.236ms
-12-19 06:00:06.993  2213  5094 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
-12-19 06:00:06.993  2213  5094 W Conscrypt: 	at com.google.android.gms.org.conscrypt.Platform.setSocketWriteTimeout(:com.google.android.gms@202414023@20.24.14 (040800-319035315):2)
-12-19 06:00:06.993  2213  5094 W Conscrypt: 	at com.google.android.gms.org.conscrypt.ConscryptFileDescriptorSocket.setSoWriteTimeout(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
-12-19 06:00:07.007  5567  5628 W GAv4    : AnalyticsReceiver is not registered or is disabled. Register the receiver for reliable dispatching on non-Google Play devices. See http://goo.gl/8Rd3yj for instructions.
-12-19 06:00:07.044  1910  1921 I system_server: Background young concurrent copying GC freed 34287(2567KB) AllocSpace objects, 43(3084KB) LOS objects, 4% free, 16MB/17MB, paused 862us total 335.410ms
-12-19 06:00:07.044  2213  2229 I gle.android.gm: Background concurrent copying GC freed 85068(4961KB) AllocSpace objects, 33(1616KB) LOS objects, 33% free, 11MB/17MB, paused 16.113ms total 548.012ms
-12-19 06:00:07.048  2213  2231 W System  : A resource failed to call close.
-12-19 06:00:07.057  4201  4201 I BgTaskExecutorImpl: Starting NONEXCLUSIVE background task SMARTSPACE_UPDATE.
-12-19 06:00:07.059  5567  5567 E BluetoothAdapter: Bluetooth binder is null
-12-19 06:00:07.061  2059  4374 I Fitness : FitCleanupIntentOperation received Intent android.intent.action.PACKAGE_CHANGED [CONTEXT service_id=17 ]
-12-19 06:00:07.066  2059  5109 I Fitness : OnPackageChangedOperation got intent: Intent { act=android.intent.action.PACKAGE_CHANGED dat=package:com.google.android.gm flg=0x45000010 cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) } [CONTEXT service_id=17 ]
-12-19 06:00:07.068  4201  4348 W VelvetNetworkClient: Cannot connect to server without account
-12-19 06:00:07.089  2392  2392 D CarrierSvcBindHelper: No carrier app for: 0
-12-19 06:00:07.112  5567  5628 W GAv4    : CampaignTrackingReceiver is not registered, not exported or is disabled. Installation campaign tracking is not possible. See http://goo.gl/8Rd3yj for instructions.
-12-19 06:00:07.124  4201  4201 I BgTaskExecutorImpl: Starting EXCLUSIVE background task OPA_NOTIFICATION_DELAYED_TRIGGER_SYNC.
-12-19 06:00:07.132  5216  5588 I uk.jj.pdfpro: Explicit concurrent copying GC freed 5(32KB) AllocSpace objects, 0(0B) LOS objects, 50% free, 1508KB/3044KB, paused 405us total 4.993ms
-12-19 06:00:07.151  5567  5567 I GH.CONFIG: groups:
-12-19 06:00:07.155  2213  5094 I GmsSyncPolicyEngine: Periodic sync 3 disabled
-12-19 06:00:07.155  2213  4615 I MdiSyncModule: module initialization completed
-12-19 06:00:07.156  2213  2367 I Icing   : updateResources: need to parse acek{com.google.android.googlequicksearchbox}
-12-19 06:00:07.161  5567  5628 W GAv4    : AnalyticsService not registered in the app manifest. Hits might not be delivered reliably. See http://goo.gl/8Rd3yj for instructions.
-12-19 06:00:07.161  5567  5567 I GH.CONFIG: everyone
-12-19 06:00:07.192  2392  2392 D CarrierSvcBindHelper: No carrier app for: 0
-12-19 06:00:07.219  2059  5109 I Fitness : FitCleanupIntentOperation received Intent android.intent.action.PACKAGE_CHANGED [CONTEXT service_id=17 ]
-12-19 06:00:07.224  4201  4201 I BgTaskExecutorImpl: Starting NONEXCLUSIVE background task SMARTSPACE_UPDATE.
-12-19 06:00:07.242  4201  4348 I EngineIdGenerator: Refusing EXCLUSIVE task SMARTSPACE_UPDATE, it is already pending. Try again in 3205 seconds.
-12-19 06:00:07.244  4201  4291 W VelvetNetworkClient: Cannot connect to server without account
-12-19 06:00:07.246  2392  2392 D CarrierSvcBindHelper: No carrier app for: 0
-12-19 06:00:07.252  2059  4994 I Fitness : OnPackageChangedOperation got intent: Intent { act=android.intent.action.PACKAGE_CHANGED dat=package:com.google.android.apps.maps flg=0x5000010 cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) } [CONTEXT service_id=17 ]
-12-19 06:00:07.258  5567  5567 I GH.FzeroReceiver: Handling intent android.intent.action.BOOT_COMPLETED
-12-19 06:00:07.271  1910  2786 I system_server: IncrementDisableThreadFlip blocked for 5.366ms
-12-19 06:00:07.271  1910  3097 I system_server: IncrementDisableThreadFlip blocked for 5.977ms
-12-19 06:00:07.286  5216  5588 I uk.jj.pdfpro: Explicit concurrent copying GC freed 5(32KB) AllocSpace objects, 0(0B) LOS objects, 50% free, 1508KB/3044KB, paused 426us total 3.643ms
-12-19 06:00:07.290  2059  5109 I Fitness : FitCleanupIntentOperation received Intent android.intent.action.PACKAGE_CHANGED [CONTEXT service_id=17 ]
-12-19 06:00:07.290  2059  4374 I Fitness : OnPackageChangedOperation got intent: Intent { act=android.intent.action.PACKAGE_CHANGED dat=package:com.google.android.gms flg=0x45000010 cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) } [CONTEXT service_id=17 ]
-12-19 06:00:07.307  2392  2392 D CarrierSvcBindHelper: No carrier app for: 0
-12-19 06:00:07.311  2059  4374 I Fitness : FitCleanupIntentOperation received Intent android.intent.action.PACKAGE_CHANGED [CONTEXT service_id=17 ]
-12-19 06:00:07.319  2059  5108 I Fitness : OnPackageChangedOperation got intent: Intent { act=android.intent.action.PACKAGE_CHANGED dat=package:com.google.android.videos flg=0x5000010 cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) } [CONTEXT service_id=17 ]
-12-19 06:00:07.320  2213  3958 W gle.android.gm: Long monitor contention with owner lowpool[0] (2367) at android.content.res.Resources android.app.ResourcesManager.getOrCreateResources(android.os.IBinder, android.content.res.ResourcesKey, java.lang.ClassLoader)(ResourcesManager.java:762) waiters=0 in android.content.res.Resources android.app.ResourcesManager.getOrCreateResources(android.os.IBinder, android.content.res.ResourcesKey, java.lang.ClassLoader) for 110ms
-12-19 06:00:07.350  1664  1664 D Zygote  : Forked child process 5633
-12-19 06:00:07.355  2059  5594 I Fitness : FitCleanupIntentOperation received Intent android.intent.action.PACKAGE_CHANGED [CONTEXT service_id=17 ]
-12-19 06:00:07.369  5633  5633 W head:projectio: Unexpected CPU variant for X86 using defaults: x86_64
-12-19 06:00:07.413  5633  5633 D ApplicationLoaders: Returning zygote-cached class loader: /system/framework/android.hidl.base-V1.0-java.jar
-12-19 06:00:07.413  5633  5633 D ApplicationLoaders: Returning zygote-cached class loader: /system/framework/android.hidl.manager-V1.0-java.jar
-12-19 06:00:07.413  5633  5633 D ApplicationLoaders: Returning zygote-cached class loader: /system/framework/android.hidl.base-V1.0-java.jar
-12-19 06:00:07.414  5633  5633 I head:projectio: The ClassLoaderContext is a special shared library.
-12-19 06:00:07.433  1910  1935 E system_server: No package ID 7f found for ID 0x7f080442.
-12-19 06:00:07.433  1910  1935 E system_server: No package ID 7f found for ID 0x7f13084f.
-12-19 06:00:07.435  5633  5633 I MultiDex: VM with version 2.1.0 has multidex support
-12-19 06:00:07.435  5633  5633 I MultiDex: install
-12-19 06:00:07.435  5633  5633 I MultiDex: VM has multidex support, MultiDex support library is disabled.
-12-19 06:00:07.437  5216  5588 I EditSeq :   gc
-12-19 06:00:07.438  5216  5588 I EditSeq :   after g contents=[ref59:stream,ref57:stream,ref60:stream] render=ok
-12-19 06:00:07.440  5633  5633 W Primes  : Primes not initialized, returning default (no-op) Primes instance which will ignore all calls. Please call Primes.initialize(...) before using any Primes API.
-12-19 06:00:07.440  5633  5633 I CAR.GH  : onCreate
-12-19 06:00:07.452  1910  1935 E system_server: No package ID 7f found for ID 0x7f080444.
-12-19 06:00:07.452  1910  1935 E system_server: No package ID 7f found for ID 0x7f1308d8.
-12-19 06:00:07.452  1910  1935 E system_server: No package ID 7f found for ID 0x7f080440.
-12-19 06:00:07.452  1910  1935 E system_server: No package ID 7f found for ID 0x7f130333.
-12-19 06:00:07.457  5216  5588 I EditSeq :   save: ok
-12-19 06:00:07.457  5216  5588 I EditSeq : == gceditfields
-12-19 06:00:07.458  5216  5588 I EditSeq :   start contents=[ref6:stream,ref7:stream,ref8:stream,ref9:stream,ref10:stream,ref11:stream,ref12:stream,ref13:stream,ref14:stream,ref15:stream,ref16:stream,ref17:stream,ref18:stream,ref19:stream,ref20:stream]
-12-19 06:00:07.491  2213  4615 I Ads     : Parental control value is stale. Refreshing.
-12-19 06:00:07.491  2213  4615 W Ads     : Play store is not installed or the service for parental controls is not available.
-12-19 06:00:07.491  2213  4615 I Ads     : Initialized AdMob in container 20.24.14 (040800-319035315)
-12-19 06:00:07.552  5304  5323 I droid.deskcloc: Waiting for a blocking GC ProfileSaver
-12-19 06:00:07.552  5216  5588 I EditSeq :   edit ok=true note=The new text is longer than the space the paragraph had and runs into the text below. Shorten it, or undo.
-12-19 06:00:07.557  5216  5588 I EditSeq :   after e contents=[ref59:stream,ref57:stream,ref60:stream] render=ok
-12-19 06:00:07.558  5304  5323 I droid.deskcloc: WaitForGcToComplete blocked ProfileSaver on ClassLinker for 6.702ms
-12-19 06:00:07.563  5216  5588 I uk.jj.pdfpro: Explicit concurrent copying GC freed 14987(572KB) AllocSpace objects, 1(68KB) LOS objects, 49% free, 1736KB/3472KB, paused 412us total 6.018ms
-12-19 06:00:07.586  1910  1921 I system_server: Background concurrent copying GC freed 60011(3964KB) AllocSpace objects, 29(2932KB) LOS objects, 33% free, 12MB/18MB, paused 410us total 508.273ms
-12-19 06:00:07.619  2213  4615 I MobileDataHub: Scheduling periodic tasks
-12-19 06:00:07.620  5633  5633 I CAR.GH  : Process: PROJECTION
-12-19 06:00:07.642  2213  5125 E constellation: [rpc_manager] GetConsent failed with status: ckdq{code=INVALID_ARGUMENT, description=device_id.device_android_id is required., cause=null}
-12-19 06:00:07.642  2213  5125 E constellation: Exception:
-12-19 06:00:07.642  2213  5125 E constellation: ckdr: INVALID_ARGUMENT: device_id.device_android_id is required.
-12-19 06:00:07.642  2213  5125 E constellation: 	at ckdq.c(:com.google.android.gms@202414023@20.24.14 (040800-319035315):3)
-12-19 06:00:07.642  2213  5125 E constellation: 	at sjo.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):48)
-12-19 06:00:07.642  2213  5125 E constellation: 	at szt.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):479)
-12-19 06:00:07.642  2213  5125 E constellation: 	at szt.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):553)
-12-19 06:00:07.642  2213  5125 E constellation: 	at syy.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):141)
-12-19 06:00:07.642  2213  5125 E constellation: 	at com.google.android.gms.constellation.EventManager.onHandleIntent(:com.google.android.gms@202414023@20.24.14 (040800-319035315):240)
-12-19 06:00:07.642  2213  5125 E constellation: 	at com.google.android.chimera.IntentOperation.onHandleIntent(:com.google.android.gms@202414023@20.24.14 (040800-319035315):2)
-12-19 06:00:07.642  2213  5125 E constellation: 	at qlx.onHandleIntent(:com.google.android.gms@202414023@20.24.14 (040800-319035315):4)
-12-19 06:00:07.642  2213  5125 E constellation: 	at cuo.run(:com.google.android.gms@202414023@20.24.14 (040800-319035315):5)
-12-19 06:00:07.642  2213  5125 E constellation: 	at cun.run(:com.google.android.gms@202414023@20.24.14 (040800-319035315):10)
-12-19 06:00:07.642  2213  5125 E constellation: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
-12-19 06:00:07.642  2213  5125 E constellation: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
-12-19 06:00:07.642  2213  5125 E constellation: 	at java.lang.Thread.run(Thread.java:919)
-12-19 06:00:07.643  2213  5094 E constellation: [periodic_consent_checker] Couldn't sync with the server due to
-12-19 06:00:07.643  2213  5094 E constellation: tej: getConsent
-12-19 06:00:07.643  2213  5094 E constellation: 	at szt.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):531)
-12-19 06:00:07.643  2213  5094 E constellation: 	at szt.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):553)
-12-19 06:00:07.643  2213  5094 E constellation: 	at syy.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):141)
-12-19 06:00:07.643  2213  5094 E constellation: 	at com.google.android.gms.constellation.EventManager.onHandleIntent(:com.google.android.gms@202414023@20.24.14 (040800-319035315):240)
-12-19 06:00:07.643  2213  5094 E constellation: 	at com.google.android.chimera.IntentOperation.onHandleIntent(:com.google.android.gms@202414023@20.24.14 (040800-319035315):2)
-12-19 06:00:07.643  2213  5094 E constellation: 	at qlx.onHandleIntent(:com.google.android.gms@202414023@20.24.14 (040800-319035315):4)
-12-19 06:00:07.643  2213  5094 E constellation: 	at cuo.run(:com.google.android.gms@202414023@20.24.14 (040800-319035315):5)
-12-19 06:00:07.643  2213  5094 E constellation: 	at cun.run(:com.google.android.gms@202414023@20.24.14 (040800-319035315):10)
-12-19 06:00:07.643  2213  5094 E constellation: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
-12-19 06:00:07.643  2213  5094 E constellation: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
-12-19 06:00:07.643  2213  5094 E constellation: 	at java.lang.Thread.run(Thread.java:919)
-12-19 06:00:07.662  3740  3740 I BugleRcs: RcsAvailability: updating
-12-19 06:00:07.662  3740  3924 I BugleRcs: RcsAvailability: No minimum Cs.apk version is set, not checking Cs.apk version
-12-19 06:00:07.683  3740  3906 I BugleRcs: MCCMNC is NOT RCS enabled
-12-19 06:00:07.683  3740  3906 I BugleRcs: Prod Fi device disabled - Not a Fi device
-12-19 06:00:07.684  3740  3924 I BugleRcs: RcsAvailability: config server url unavailable - Carrier is not RCS enabled
-12-19 06:00:07.689  4201  4333 W PhenotypeController: Calling registerSyncInternal api failed.
-12-19 06:00:07.701  5421  5504 E PhenotypeFlagCommitter: Retrieving snapshot for com.google.android.gm failed
-12-19 06:00:07.701  5421  5504 E PhenotypeFlagCommitter: java.util.concurrent.TimeoutException: Timed out waiting for Task
-12-19 06:00:07.701  5421  5504 E PhenotypeFlagCommitter: 	at lda.a(SourceFile:5)
-12-19 06:00:07.701  5421  5504 E PhenotypeFlagCommitter: 	at kze.a(SourceFile:1)
-12-19 06:00:07.701  5421  5504 E PhenotypeFlagCommitter: 	at kze.a(SourceFile:5)
-12-19 06:00:07.701  5421  5504 E PhenotypeFlagCommitter: 	at dvp.run(Unknown Source:6)
-12-19 06:00:07.701  5421  5504 E PhenotypeFlagCommitter: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
-12-19 06:00:07.701  5421  5504 E PhenotypeFlagCommitter: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
-12-19 06:00:07.701  5421  5504 E PhenotypeFlagCommitter: 	at java.lang.Thread.run(Thread.java:919)
-12-19 06:00:07.717  2213  4615 W MobileDataHub: [Service] appsupload-periodic periodic task disabled
-12-19 06:00:07.723  1910  1935 W system_server: Long monitor contention with owner Binder:1910_17 (3099) at boolean com.android.server.usage.AppStandbyController.isCarrierApp(java.lang.String)(AppStandbyController.java:1334) waiters=0 in void com.android.server.usage.AppStandbyController.clearCarrierPrivilegedApps() for 156ms
-12-19 06:00:07.730  5216  5588 I uk.jj.pdfpro: Explicit concurrent copying GC freed 8195(256KB) AllocSpace objects, 0(0B) LOS objects, 50% free, 1512KB/3048KB, paused 426us total 3.708ms
-12-19 06:00:07.734  1910  1910 W system_server: Long monitor contention with owner Binder:1910_17 (3099) at boolean com.android.server.job.JobSchedulerService.cancelJob(int, int, int)(JobSchedulerService.java:1177) waiters=0 in void com.android.server.job.JobSchedulerService$JobHandler.handleMessage(android.os.Message) for 342ms
-12-19 06:00:07.752  5633  5633 I GH.CallAdapterFactory: creating call adapter instance
-12-19 06:00:07.753  5633  5633 I GH.CallAdapterFactory: useCompat().
-12-19 06:00:07.758  2835  2847 I ocess.gservice: Background concurrent copying GC freed 22230(839KB) AllocSpace objects, 0(0B) LOS objects, 49% free, 1949KB/3898KB, paused 139.566ms total 375.839ms
-12-19 06:00:07.781  2213  2367 I Icing   : updateResources: need to parse acek{com.google.android.gm}
-12-19 06:00:07.793  1910  2010 I InputReader: Reconfiguring input devices.  changes=0x00000010
-12-19 06:00:07.815  5633  5633 I GH.CallAdapterFactory: useCompat=false, Device running M or later, assuming a healthy telecom stack.
-12-19 06:00:07.816  1910  2010 I InputReader: Reconfiguring input devices.  changes=0x00000010
-12-19 06:00:07.841  1910  2010 I InputReader: Reconfiguring input devices.  changes=0x00000010
-12-19 06:00:07.901  5216  5588 I uk.jj.pdfpro: Explicit concurrent copying GC freed 5(32KB) AllocSpace objects, 0(0B) LOS objects, 50% free, 1512KB/3048KB, paused 1.084ms total 10.213ms
-12-19 06:00:07.915  2392  2403 I m.android.phon: Background concurrent copying GC freed 17821(1628KB) AllocSpace objects, 0(0B) LOS objects, 49% free, 2206KB/4412KB, paused 9.192ms total 111.833ms
-12-19 06:00:07.956  5567  5567 I GH.SharedService: Shared Service created
-12-19 06:00:07.958  2392  2392 D CarrierSvcBindHelper: No carrier app for: 0
-12-19 06:00:07.991  5633  5633 E BluetoothAdapter: Bluetooth binder is null
-12-19 06:00:08.005  5633  5633 E BluetoothAdapter: Bluetooth binder is null
-12-19 06:00:08.037  1910  1935 W system_server: Long monitor contention with owner NetworkPolicy.uid (2019) at boolean com.android.server.usage.AppStandbyController.isCarrierApp(java.lang.String)(AppStandbyController.java:1334) waiters=0 in void com.android.server.usage.AppStandbyController.clearCarrierPrivilegedApps() for 137ms
-12-19 06:00:08.040  2059  5594 I Fitness : OnPackageChangedOperation got intent: Intent { act=android.intent.action.PACKAGE_CHANGED dat=package:com.google.android.gm flg=0x45000010 cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) } [CONTEXT service_id=17 ]
-12-19 06:00:08.055  5216  5588 I uk.jj.pdfpro: Explicit concurrent copying GC freed 5(32KB) AllocSpace objects, 0(0B) LOS objects, 50% free, 1512KB/3048KB, paused 409us total 3.351ms
-12-19 06:00:08.061  1664  1664 D Zygote  : Forked child process 5676
-12-19 06:00:08.063  1910  5310 I system_server: IncrementDisableThreadFlip blocked for 6.648ms
-12-19 06:00:08.072  5676  5676 W android.gms:ca: Unexpected CPU variant for X86 using defaults: x86_64
-12-19 06:00:08.096  2213  4050 I Icing   : MaintenanceDriver: Registering all GCM Tasks.
-12-19 06:00:08.113  2392  2392 D CarrierSvcBindHelper: No carrier app for: 0
-12-19 06:00:08.118  5676  5676 I android.gms:ca: The ClassLoaderContext is a special shared library.
-12-19 06:00:08.123  5676  5676 I chatty  : uid=10117 com.google.android.gms:car identical 2 lines
-12-19 06:00:08.124  5676  5676 I android.gms:ca: The ClassLoaderContext is a special shared library.
-12-19 06:00:08.155  2059  5108 I Fitness : FitCleanupIntentOperation received Intent android.intent.action.PACKAGE_CHANGED [CONTEXT service_id=17 ]
-12-19 06:00:08.171  2059  4374 I Fitness : OnPackageChangedOperation got intent: Intent { act=android.intent.action.PACKAGE_CHANGED dat=package:com.google.android.gms flg=0x45000010 cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) } [CONTEXT service_id=17 ]
-12-19 06:00:08.172  2392  2392 D CarrierSvcBindHelper: No carrier app for: 0
-12-19 06:00:08.200  2059  5109 I Fitness : FitCleanupIntentOperation received Intent android.intent.action.PACKAGE_CHANGED [CONTEXT service_id=17 ]
-12-19 06:00:08.200  2059  5594 I Fitness : OnPackageChangedOperation got intent: Intent { act=android.intent.action.PACKAGE_CHANGED dat=package:com.google.android.projection.gearhead flg=0x45000010 cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) } [CONTEXT service_id=17 ]
-12-19 06:00:08.206  5216  5588 I EditSeq :   gc
-12-19 06:00:08.208  5216  5588 I EditSeq :   after g contents=[ref59:stream,ref57:stream,ref60:stream] render=ok
-12-19 06:00:08.229  5216  5588 I EditSeq :   fields found=6 added=6
-12-19 06:00:08.230  1910  1935 E system_server: No package ID 7f found for ID 0x7f02009c.
-12-19 06:00:08.230  1910  1935 E system_server: No package ID 7f found for ID 0x7f12023d.
-12-19 06:00:08.230  5216  5588 I EditSeq :   after f contents=[ref59:stream,ref57:stream,ref60:stream] render=ok
-12-19 06:00:08.234  5216  5588 I uk.jj.pdfpro: Explicit concurrent copying GC freed 12117(434KB) AllocSpace objects, 0(0B) LOS objects, 49% free, 1733KB/3467KB, paused 371us total 3.857ms
-12-19 06:00:08.240  2213  2229 I gle.android.gm: Background young concurrent copying GC freed 57321(3372KB) AllocSpace objects, 42(2152KB) LOS objects, 29% free, 12MB/17MB, paused 415us total 118.970ms
-12-19 06:00:08.241  1910  1921 I system_server: Background young concurrent copying GC freed 49385(3334KB) AllocSpace objects, 33(3076KB) LOS objects, 30% free, 12MB/18MB, paused 1.365ms total 196.286ms
-12-19 06:00:08.256  5633  5633 I GH.LifetimeManager: connectToCarService
-12-19 06:00:08.262  5633  5633 I GH.CONFIG: groups:
-12-19 06:00:08.266  5633  5633 I GH.CONFIG: everyone
-12-19 06:00:08.300  1910  1935 E system_server: No package ID 7f found for ID 0x7f0803a7.
-12-19 06:00:08.300  1910  1935 E system_server: No package ID 7f found for ID 0x7f180002.
-12-19 06:00:08.300  1910  1935 E system_server: No package ID 7f found for ID 0x7f080445.
-12-19 06:00:08.300  1910  1935 E system_server: No package ID 7f found for ID 0x7f180009.
-12-19 06:00:08.319  2059  4374 I Fitness : FitCleanupIntentOperation received Intent android.intent.action.PACKAGE_CHANGED [CONTEXT service_id=17 ]
-12-19 06:00:08.321  5676  5676 W DynamiteModule: Local module descriptor class for providerinstaller not found.
-12-19 06:00:08.327  2213  2367 I Icing   : updateResources: need to parse acek{com.google.android.gms}
-12-19 06:00:08.329  5676  5676 W ProviderHelper: Unknown dynamite feature providerinstaller
-12-19 06:00:08.336  5676  5676 I DynamiteModule: Considering local module providerinstaller:0 and remote module providerinstaller:0
-12-19 06:00:08.336  5676  5676 W ProviderInstaller: Failed to load providerinstaller module: No acceptable module found. Local version is 0 and remote version is 0.
-12-19 06:00:08.358  5676  5676 V NativeCrypto: Registering com/google/android/gms/org/conscrypt/NativeCrypto's 286 native methods...
-12-19 06:00:08.380  2059  4373 W aorl    : Phenotype platform registration failed for com.google.android.gms.settings.platform.boot [CONTEXT service_id=204 ]
-12-19 06:00:08.380  2059  4373 W aorl    : java.util.concurrent.TimeoutException: Timed out waiting for Task
-12-19 06:00:08.380  2059  4373 W aorl    : 	at avmp.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):22)
-12-19 06:00:08.380  2059  4373 W aorl    : 	at aorl.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):10)
-12-19 06:00:08.380  2059  4373 W aorl    : 	at aorl.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):3)
-12-19 06:00:08.380  2059  4373 W aorl    : 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.d(:com.google.android.gms@202414023@20.24.14 (040800-319035315):4)
-12-19 06:00:08.380  2059  4373 W aorl    : 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.c(:com.google.android.gms@202414023@20.24.14 (040800-319035315):1)
-12-19 06:00:08.380  2059  4373 W aorl    : 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.onHandleIntent(:com.google.android.gms@202414023@20.24.14 (040800-319035315):16)
-12-19 06:00:08.380  2059  4373 W aorl    : 	at com.google.android.chimera.IntentOperation.onHandleIntent(:com.google.android.gms@202414023@20.24.14 (040800-319035315):2)
-12-19 06:00:08.380  2059  4373 W aorl    : 	at qlx.onHandleIntent(:com.google.android.gms@202414023@20.24.14 (040800-319035315):4)
-12-19 06:00:08.380  2059  4373 W aorl    : 	at cuo.run(:com.google.android.gms@202414023@20.24.14 (040800-319035315):5)
-12-19 06:00:08.380  2059  4373 W aorl    : 	at cun.run(:com.google.android.gms@202414023@20.24.14 (040800-319035315):10)
-12-19 06:00:08.380  2059  4373 W aorl    : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
-12-19 06:00:08.380  2059  4373 W aorl    : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
-12-19 06:00:08.380  2059  4373 W aorl    : 	at java.lang.Thread.run(Thread.java:919)
-12-19 06:00:08.383  2059  3240 I aopq    : Scheduling Phenotype for a PhenotypeSyncImmediately(6, com.google.android.apps.maps) one off with window [1, 2] in seconds [CONTEXT service_id=51 ]
-12-19 06:00:08.390  5676  5676 D NetworkSecurityConfig: Using Network Security Config from resource network_security_config debugBuild: false
-12-19 06:00:08.390  5676  5676 I ProviderInstaller: Installed default security provider GmsCore_OpenSSL
-12-19 06:00:08.393  1664  1664 D Zygote  : Forked child process 5709
-12-19 06:00:08.399  5216  5588 I uk.jj.pdfpro: Explicit concurrent copying GC freed 7835(246KB) AllocSpace objects, 0(0B) LOS objects, 50% free, 1519KB/3055KB, paused 504us total 6.035ms
-12-19 06:00:08.407  5676  5676 I Safeboot: Checking safeboot...
-12-19 06:00:08.407  5676  5676 I Safeboot: Not entering safeboot; wrong process.
-12-19 06:00:08.418  5709  5709 W oid.setupwizar: Unexpected CPU variant for X86 using defaults: x86_64
-12-19 06:00:08.425  1665  1665 I Zygote  : Process 4821 exited due to signal 9 (Killed)
-12-19 06:00:08.453  1910  1938 I libprocessgroup: Successfully killed process cgroup uid 10114 pid 4821 in 82ms
-12-19 06:00:08.464  5709  5709 I oid.setupwizar: The ClassLoaderContext is a special shared library.
-12-19 06:00:08.465  5709  5709 I oid.setupwizar: The ClassLoaderContext is a special shared library.
-12-19 06:00:08.493  5709  5709 I SetupWizard: [biq] Start loading FRP status
-12-19 06:00:08.522  1664  1664 D Zygote  : Forked child process 5739
-12-19 06:00:08.546  5739  5739 W e.process.gapp: Unexpected CPU variant for X86 using defaults: x86_64
-12-19 06:00:08.548  5676  5676 I bezb    : Primes not initialized, returning default (no-op) Primes instance which will ignore all calls. Please call Primes.initialize(...) before using any Primes API.
-12-19 06:00:08.561  5216  5588 I uk.jj.pdfpro: Explicit concurrent copying GC freed 5(32KB) AllocSpace objects, 0(0B) LOS objects, 50% free, 1519KB/3055KB, paused 433us total 3.802ms
-12-19 06:00:08.570  1664  1664 I Zygote  : Process 2485 exited due to signal 9 (Killed)
-12-19 06:00:08.576  1910  1938 I libprocessgroup: Successfully killed process cgroup uid 1000 pid 2485 in 51ms
-12-19 06:00:08.595  5739  5739 D ApplicationLoaders: Returning zygote-cached class loader: /system/framework/android.hidl.base-V1.0-java.jar
-12-19 06:00:08.595  5739  5739 D ApplicationLoaders: Returning zygote-cached class loader: /system/framework/android.hidl.manager-V1.0-java.jar
-12-19 06:00:08.595  5739  5739 D ApplicationLoaders: Returning zygote-cached class loader: /system/framework/android.hidl.base-V1.0-java.jar
-12-19 06:00:08.596  5739  5739 I e.process.gapp: The ClassLoaderContext is a special shared library.
-12-19 06:00:08.608  5739  5739 I e.process.gapp: The ClassLoaderContext is a special shared library.
-12-19 06:00:08.620  5709  5709 I SetupWizard: [biq] frpStatus=supported=false challengeRequired=false duration=118ms
-12-19 06:00:08.715  5739  5739 I GoogleHttpClient: GMS http client unavailable, use old client
-12-19 06:00:08.716  5216  5588 I uk.jj.pdfpro: Explicit concurrent copying GC freed 5(32KB) AllocSpace objects, 0(0B) LOS objects, 50% free, 1519KB/3055KB, paused 433us total 3.699ms
-12-19 06:00:08.736  1910  1935 E system_server: No package ID 7f found for ID 0x7f020117.
-12-19 06:00:08.736  1910  1935 E system_server: No package ID 7f found for ID 0x7f13034f.
-12-19 06:00:08.736  1910  1935 E system_server: No package ID 7f found for ID 0x7f13034c.
-12-19 06:00:08.752  1910  1935 E system_server: No package ID 7f found for ID 0x7f020119.
-12-19 06:00:08.752  1910  1935 E system_server: No package ID 7f found for ID 0x7f130350.
-12-19 06:00:08.754  1910  1935 E system_server: No package ID 7f found for ID 0x7f13034d.
-12-19 06:00:08.755  1910  1935 E system_server: No package ID 7f found for ID 0x7f02011b.
-12-19 06:00:08.755  1910  1935 E system_server: No package ID 7f found for ID 0x7f130351.
-12-19 06:00:08.755  1910  1935 E system_server: No package ID 7f found for ID 0x7f13034e.
-12-19 06:00:08.765  3740  3927 W InstanceID: Instance ID SDK is deprecated, com.google.android.apps.messaging should update to use Firebase Instance ID
-12-19 06:00:08.788  5676  5676 I CAR.TEL.CarCall: creating CarCallMapper [CONTEXT service_id=13 ]
-12-19 06:00:08.789  5676  5676 I CAR.TEL.Service: Binding to InCallService [CONTEXT service_id=13 ]
-12-19 06:00:08.789  5676  5676 E CAR.TEL.Service: Failed to bind to InCallService [CONTEXT service_id=13 ]
-12-19 06:00:08.817  2213  2367 I Icing   : doRemovePackageData com.android.nfc
-12-19 06:00:08.840  5676  5691 I DynamiteModule: Considering local module com.google.android.gms.googlecertificates:4 and remote module com.google.android.gms.googlecertificates:4
-12-19 06:00:08.840  5676  5691 I DynamiteModule: Selected local version of com.google.android.gms.googlecertificates
-12-19 06:00:08.854  1665  1665 D Zygote  : Forked child process 5775
-12-19 06:00:08.861  5775  5775 W .android.video: Unexpected CPU variant for X86 using defaults: x86_64
-12-19 06:00:08.867  5216  5588 I EditSeq :   gc
-12-19 06:00:08.867  1664  1664 I Zygote  : Process 4855 exited due to signal 9 (Killed)
-12-19 06:00:08.868  5216  5588 I EditSeq :   after g contents=[ref59:stream,ref57:stream,ref60:stream] render=ok
-12-19 06:00:08.870  5216  5588 I EditSeq :   save: ok
-12-19 06:00:08.870  5216  5588 I EditSeq : == gcfields
-12-19 06:00:08.872  5216  5588 I EditSeq :   start contents=[ref6:stream,ref7:stream,ref8:stream,ref9:stream,ref10:stream,ref11:stream,ref12:stream,ref13:stream,ref14:stream,ref15:stream,ref16:stream,ref17:stream,ref18:stream,ref19:stream,ref20:stream]
-12-19 06:00:08.896  5216  5588 I EditSeq :   fields found=6 added=6
-12-19 06:00:08.898  5216  5588 I EditSeq :   after f contents=[ref6:stream,ref7:stream,ref8:stream,ref9:stream,ref10:stream,ref11:stream,ref12:stream,ref13:stream,ref14:stream,ref15:stream,ref16:stream,ref17:stream,ref18:stream,ref19:stream,ref20:stream] render=ok
-12-19 06:00:08.902  1910  1938 I libprocessgroup: Successfully killed process cgroup uid 10081 pid 4855 in 81ms
-12-19 06:00:08.903  5216  5588 I uk.jj.pdfpro: Explicit concurrent copying GC freed 12378(443KB) AllocSpace objects, 1(68KB) LOS objects, 49% free, 1748KB/3496KB, paused 475us total 5.028ms
-12-19 06:00:08.951  5567  5567 I GH.CarClientManager: connected
-12-19 06:00:08.966  5633  5633 I GH.CarClientManager: connected
-12-19 06:00:08.967  5633  5633 I GH.LifetimeManager: stop(): false
-12-19 06:00:08.969  5775  5775 D ApplicationLoaders: Returning zygote-cached class loader: /system/framework/android.hidl.base-V1.0-java.jar
-12-19 06:00:08.969  5775  5775 D ApplicationLoaders: Returning zygote-cached class loader: /system/framework/android.hidl.manager-V1.0-java.jar
-12-19 06:00:08.969  5775  5775 D ApplicationLoaders: Returning zygote-cached class loader: /system/framework/android.hidl.base-V1.0-java.jar
-12-19 06:00:08.971  5775  5775 I .android.video: The ClassLoaderContext is a special shared library.
-12-19 06:00:08.971  5633  5633 D GH.CarClientManager: unregistered listener foo@d4e6fff
-12-19 06:00:08.975  5567  5567 D GH.CarClientManager: unregistered listener foo@d39feb8
-12-19 06:00:08.975  5567  5567 D GH.CarClientManager: calling onConnected on dml@8e964c9
-12-19 06:00:08.977  5567  5567 D GH.CarClientManager: unregistered listener dml@8e964c9
-12-19 06:00:08.977  5567  5567 D GH.FeedbackNotifManager: Starting FeedbackNotificationManager.
-12-19 06:00:08.980  5775  5775 I .android.video: The ClassLoaderContext is a special shared library.
-12-19 06:00:09.028  5567  5567 I GH.HatsManager: HaTS feature flag is not enabled. Not starting HatsManager.
-12-19 06:00:09.029  5567  5567 D GH.RatingPromptManager: Starting RatingPromptManager.
-12-19 06:00:09.029  5567  5567 D GH.AutoLaunchPromptMgr: Starting AutoLaunchPromptManager.
-12-19 06:00:09.029  5567  5567 D GH.CarClientManager: notifying listener that the client was already connected
-12-19 06:00:09.029  5567  5567 D GH.CarClientManager: registered listener bof@f3634fb
-12-19 06:00:09.060  5216  5588 I uk.jj.pdfpro: Explicit concurrent copying GC freed 8359(260KB) AllocSpace objects, 0(0B) LOS objects, 50% free, 1519KB/3055KB, paused 378us total 4.377ms
-12-19 06:00:09.075  2213  4615 I Backup  : [TargetEnabler] Setting target components to enabled = false
-12-19 06:00:09.111  2213  4615 I Backup  : [TargetEnabler] Enabling D2dMigrateHelperService on non-Pixel on P+
-12-19 06:00:09.113  2213  4615 I Backup  : [SourceEnabler] Setting source components to enabled = true
-12-19 06:00:09.114  2213  4615 V Backup  : [MigrateUtil] Using O+ select transport api
-12-19 06:00:09.125  2213  4615 W Backup  : [ComponentEnablerUtil] Unable to set component 'com.google.android.gms.backup.component.D2dMigrateFlowActivity' to enabled=false
-12-19 06:00:09.129  2059  4371 W ProximityAuth: [GetMyPublicKey] Failed to fetch public key.
-12-19 06:00:09.142  2059  4371 E bsfg    : RuntimeException while executing runnable bsfs{jda@3632602} with executor MoreExecutors.directExecutor()
-12-19 06:00:09.142  2059  4371 E bsfg    : java.lang.NullPointerException: Attempt to get length of null array
-12-19 06:00:09.142  2059  4371 E bsfg    : 	at android.util.Base64.encode(Base64.java:495)
-12-19 06:00:09.142  2059  4371 E bsfg    : 	at android.util.Base64.encodeToString(Base64.java:457)
-12-19 06:00:09.142  2059  4371 E bsfg    : 	at com.google.android.gms.auth.proximity.RemoteDevice.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):1)
-12-19 06:00:09.142  2059  4371 E bsfg    : 	at jda.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
-12-19 06:00:09.142  2059  4371 E bsfg    : 	at bsfs.run(:com.google.android.gms@202414023@20.24.14 (040800-319035315):6)
-12-19 06:00:09.142  2059  4371 E bsfg    : 	at bsfd.execute(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
-12-19 06:00:09.142  2059  4371 E bsfg    : 	at bsfg.b(:com.google.android.gms@202414023@20.24.14 (040800-319035315):1)
-12-19 06:00:09.142  2059  4371 E bsfg    : 	at bsfg.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):4)
-12-19 06:00:09.142  2059  4371 E bsfg    : 	at spd.done(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
-12-19 06:00:09.142  2059  4371 E bsfg    : 	at java.util.concurrent.FutureTask.finishCompletion(FutureTask.java:383)
-12-19 06:00:09.142  2059  4371 E bsfg    : 	at java.util.concurrent.FutureTask.set(FutureTask.java:234)
-12-19 06:00:09.142  2059  4371 E bsfg    : 	at java.util.concurrent.FutureTask.run(FutureTask.java:274)
-12-19 06:00:09.142  2059  4371 E bsfg    : 	at soy.b(:com.google.android.gms@202414023@20.24.14 (040800-319035315):12)
-12-19 06:00:09.142  2059  4371 E bsfg    : 	at soy.run(:com.google.android.gms@202414023@20.24.14 (040800-319035315):7)
-12-19 06:00:09.142  2059  4371 E bsfg    : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
-12-19 06:00:09.142  2059  4371 E bsfg    : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
-12-19 06:00:09.142  2059  4371 E bsfg    : 	at sux.run(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
-12-19 06:00:09.142  2059  4371 E bsfg    : 	at java.lang.Thread.run(Thread.java:919)
-12-19 06:00:09.199  2213  4615 V Backup  : [GmsBackupScheduler] Disabled, not scheduling.
-12-19 06:00:09.206  1910  1935 E memtrack: Couldn't load memtrack module
-12-19 06:00:09.206  1910  1935 W android.os.Debug: failed to get memory consumption info: -1
-12-19 06:00:09.222  2059  2059 E BluetoothAdapter: Bluetooth binder is null
-12-19 06:00:09.250  2213  4615 V Backup  : [GmsBackupSchedulerLog] Logging to Clearcut eventCode: 30, event: # mob@967eeb27
-12-19 06:00:09.253  5216  5588 I uk.jj.pdfpro: Explicit concurrent copying GC freed 5(32KB) AllocSpace objects, 0(0B) LOS objects, 50% free, 1519KB/3055KB, paused 508us total 29.412ms
-12-19 06:00:09.288  1664  1664 I Zygote  : Process 4874 exited due to signal 9 (Killed)
-12-19 06:00:09.293  1910  1938 I libprocessgroup: Successfully killed process cgroup uid 10105 pid 4874 in 214ms
-12-19 06:00:09.308  2213  2367 I Icing   : updateResources: need to parse acek{com.google.android.gms}
-12-19 06:00:09.311  2059  2059 E BluetoothAdapter: Bluetooth binder is null
-12-19 06:00:09.318  2059  2059 E BluetoothAdapter: Bluetooth binder is null
-12-19 06:00:09.330  1760  1760 I keystore: del USRPKEY_unstable.c7202ece89390c490b1b94d5b71225e1.A-3434829533930579884 10117
-12-19 06:00:09.330  1760  1760 I keystore: del USRSKEY_unstable.c7202ece89390c490b1b94d5b71225e1.A-3434829533930579884 10117
-12-19 06:00:09.330  1760  1760 I keystore: del USRCERT_unstable.c7202ece89390c490b1b94d5b71225e1.A-3434829533930579884 10117
-12-19 06:00:09.330  1760  1760 I keystore: del CACERT_unstable.c7202ece89390c490b1b94d5b71225e1.A-3434829533930579884 10117
-12-19 06:00:09.337  2213  4615 V Backup  : [MmsBackupScheduler] Scheduled task to run in 1440 minutes, while idle: true, require charging: true, require wifi: true
-12-19 06:00:09.340  2213  4615 V SmartDevice: [service,SmartDeviceIntentHandlers] OnUpgradeOrBootOperation got intent: Intent { act=com.google.android.chimera.IntentOperation.NEW_MODULE (has extras) } with flag 12
-12-19 06:00:09.341  2059  3301 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
-12-19 06:00:09.341  2059  3301 W Conscrypt: 	at com.google.android.gms.org.conscrypt.Platform.setSocketWriteTimeout(:com.google.android.gms@202414023@20.24.14 (040800-319035315):2)
-12-19 06:00:09.341  2059  3301 W Conscrypt: 	at com.google.android.gms.org.conscrypt.ConscryptFileDescriptorSocket.setSoWriteTimeout(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
-12-19 06:00:09.347  1760  5808 D DropBoxManager: About to call service->add()
-12-19 06:00:09.349  2213  4615 I ChimeraCfgMgr: Received com.google.android.chimera.IntentOperation.NEW_MODULE(2/0): 2,true
-12-19 06:00:09.350  1760  5808 D DropBoxManager: service->add returned No error
-12-19 06:00:09.357  2059  2059 E BluetoothAdapter: Bluetooth binder is null
-12-19 06:00:09.386  1760  1760 I keystore: del USRPKEY_unstable.c7202ece89390c490b1b94d5b71225e1.A-3434829533930579884 10117
-12-19 06:00:09.389  1760  1760 I keystore: del USRCERT_unstable.c7202ece89390c490b1b94d5b71225e1.A-3434829533930579884 10117
-12-19 06:00:09.390  1760  1760 I keystore: del CACERT_unstable.c7202ece89390c490b1b94d5b71225e1.A-3434829533930579884 10117
-12-19 06:00:09.390  1760  1760 I keystore: del USRPKEY_unstable.c7202ece89390c490b1b94d5b71225e1.B-3434829533930579884 10117
-12-19 06:00:09.391  1760  1760 I keystore: del USRSKEY_unstable.c7202ece89390c490b1b94d5b71225e1.B-3434829533930579884 10117
-12-19 06:00:09.391  1760  1760 I keystore: del USRCERT_unstable.c7202ece89390c490b1b94d5b71225e1.B-3434829533930579884 10117
-12-19 06:00:09.391  1760  1760 I keystore: del CACERT_unstable.c7202ece89390c490b1b94d5b71225e1.B-3434829533930579884 10117
-12-19 06:00:09.412  5216  5588 I uk.jj.pdfpro: Explicit concurrent copying GC freed 5(32KB) AllocSpace objects, 0(0B) LOS objects, 50% free, 1519KB/3055KB, paused 371us total 4.254ms
-12-19 06:00:09.413  4308  5194 D HostConnection: HostConnection::get() New Host Connection established 0x7ca69624aee0, tid 5194
-12-19 06:00:09.414  4308  5194 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0
-12-19 06:00:09.417  4308  5194 D EGL_emulation: eglCreateContext: 0x7ca69624b020: maj 3 min 0 rcv 3
-12-19 06:00:09.419  4308  5194 D EGL_emulation: eglMakeCurrent: 0x7ca69624b020: ver 3 0 (tinfo 0x7ca69623bac0)
-12-19 06:00:09.432  2059  3301 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
-12-19 06:00:09.432  2059  3301 W Conscrypt: 	at com.google.android.gms.org.conscrypt.Platform.setSocketWriteTimeout(:com.google.android.gms@202414023@20.24.14 (040800-319035315):2)
-12-19 06:00:09.432  2059  3301 W Conscrypt: 	at com.google.android.gms.org.conscrypt.ConscryptFileDescriptorSocket.setSoWriteTimeout(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
-12-19 06:00:09.487  1910  1935 E system_server: No package ID 7f found for ID 0x7f02009c.
-12-19 06:00:09.487  1910  1935 E system_server: No package ID 7f found for ID 0x7f12023d.
-12-19 06:00:09.488  2213  2229 I gle.android.gm: Background young concurrent copying GC freed 45991(2937KB) AllocSpace objects, 45(2244KB) LOS objects, 30% free, 12MB/17MB, paused 960us total 114.621ms
-12-19 06:00:09.499  2059  3301 W aoqc    : Server returned 502 [CONTEXT service_id=51 ]
-12-19 06:00:09.515  2059  3301 W aoqb    : Sync failed [CONTEXT service_id=51 ]
-12-19 06:00:09.515  2059  3301 W aoqb    : aonf: 29504: Null server response, http status code 502: 6
-12-19 06:00:09.515  2059  3301 W aoqb    : 	at aoqb.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):313)
-12-19 06:00:09.515  2059  3301 W aoqb    : 	at aoqb.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):766)
-12-19 06:00:09.515  2059  3301 W aoqb    : 	at aopd.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):8)
-12-19 06:00:09.515  2059  3301 W aoqb    : 	at aopc.b(:com.google.android.gms@202414023@20.24.14 (040800-319035315):8)
-12-19 06:00:09.515  2059  3301 W aoqb    : 	at aoob.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):91)
-12-19 06:00:09.515  2059  3301 W aoqb    : 	at aoob.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):86)
-12-19 06:00:09.515  2059  3301 W aoqb    : 	at aabt.run(:com.google.android.gms@202414023@20.24.14 (040800-319035315):9)
-12-19 06:00:09.515  2059  3301 W aoqb    : 	at bnin.run(:com.google.android.gms@202414023@20.24.14 (040800-319035315):2)
-12-19 06:00:09.515  2059  3301 W aoqb    : 	at soy.b(:com.google.android.gms@202414023@20.24.14 (040800-319035315):12)
-12-19 06:00:09.515  2059  3301 W aoqb    : 	at soy.run(:com.google.android.gms@202414023@20.24.14 (040800-319035315):7)
-12-19 06:00:09.515  2059  3301 W aoqb    : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
-12-19 06:00:09.515  2059  3301 W aoqb    : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
-12-19 06:00:09.515  2059  3301 W aoqb    : 	at sux.run(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
-12-19 06:00:09.515  2059  3301 W aoqb    : 	at java.lang.Thread.run(Thread.java:919)
-12-19 06:00:09.540  5775  5775 E PlayCommon: [2] MetalogHelper.<init>: Failed to restore PlayMetalog
-12-19 06:00:09.540  5775  5775 E PlayCommon: [2] MetalogHelper.<init>: Failed to restore LogsUploadAttempt
-12-19 06:00:09.563  5216  5588 I EditSeq :   gc
-12-19 06:00:09.565  5216  5588 I EditSeq :   after g contents=[ref6:stream,ref7:stream,ref8:stream,ref9:stream,ref10:stream,ref11:stream,ref12:stream,ref13:stream,ref14:stream,ref15:stream,ref16:stream,ref17:stream,ref18:stream,ref19:stream,ref20:stream] render=ok
-12-19 06:00:09.573  1910  2010 I InputReader: Reconfiguring input devices.  changes=0x00000010
-12-19 06:00:09.574  5216  5588 I EditSeq :   save: ok
-12-19 06:00:09.574  5216  5588 I EditSeq : == gcdraft
-12-19 06:00:09.576  5216  5588 I EditSeq :   start contents=[ref6:stream,ref7:stream,ref8:stream,ref9:stream,ref10:stream,ref11:stream,ref12:stream,ref13:stream,ref14:stream,ref15:stream,ref16:stream,ref17:stream,ref18:stream,ref19:stream,ref20:stream]
-12-19 06:00:09.642  1910  2010 I InputReader: Reconfiguring input devices.  changes=0x00000010
-12-19 06:00:09.660  5216  5588 I EditSeq :   edit ok=true note=The new text is longer than the space the paragraph had and runs into the text below. Shorten it, or undo.
-12-19 06:00:09.664  5216  5588 I EditSeq :   after e contents=[ref59:stream,ref57:stream,ref60:stream] render=ok
-12-19 06:00:09.680  5216  5588 I EditSeq :   draft: ok
-12-19 06:00:09.683  5216  5588 I EditSeq :   after r contents=[ref59:stream,ref57:stream,ref60:stream] render=ok
-12-19 06:00:09.690  5216  5588 I uk.jj.pdfpro: Explicit concurrent copying GC freed 15189(574KB) AllocSpace objects, 1(68KB) LOS objects, 49% free, 1761KB/3522KB, paused 507us total 6.942ms
-12-19 06:00:09.709  1910  1935 W system_server: Long monitor contention with owner ActivityManager (1936) at void com.android.server.am.BroadcastQueue.processNextBroadcast(boolean)(BroadcastQueue.java:948) waiters=2 in int com.android.server.am.ActivityManagerService.broadcastIntent(android.app.IApplicationThread, android.content.Intent, java.lang.String, android.content.IIntentReceiver, int, java.lang.String, android.os.Bundle, java.lang.String[], int, android.os.Bundle, boolean, boolean, int) for 130ms
-12-19 06:00:09.749  2392  2392 D CarrierSvcBindHelper: No carrier app for: 0
-12-19 06:00:09.807  2059  2070 I .gms.persisten: Background young concurrent copying GC freed 71271(4347KB) AllocSpace objects, 5(168KB) LOS objects, 31% free, 9750KB/13MB, paused 685us total 208.788ms
-12-19 06:00:09.838  2392  2392 D CarrierSvcBindHelper: No carrier app for: 0
-12-19 06:00:09.842  2213  2213 D Backup  : [D2dTransport] Moved from state 0 to 0
-12-19 06:00:09.850  5216  5588 I uk.jj.pdfpro: Explicit concurrent copying GC freed 8676(269KB) AllocSpace objects, 0(0B) LOS objects, 50% free, 1524KB/3060KB, paused 540us total 4.612ms
-12-19 06:00:09.870  1910  2706 W Binder  : Outgoing transactions from this process must be FLAG_ONEWAY
-12-19 06:00:09.870  1910  2706 W Binder  : java.lang.Throwable
-12-19 06:00:09.870  1910  2706 W Binder  : 	at android.os.BinderProxy.transact(BinderProxy.java:480)
-12-19 06:00:09.870  1910  2706 W Binder  : 	at com.android.internal.backup.IBackupTransport$Stub$Proxy.name(IBackupTransport.java:869)
-12-19 06:00:09.870  1910  2706 W Binder  : 	at com.android.server.backup.TransportManager.registerTransport(TransportManager.java:653)
-12-19 06:00:09.870  1910  2706 W Binder  : 	at com.android.server.backup.TransportManager.registerTransportsForIntent(TransportManager.java:588)
-12-19 06:00:09.870  1910  2706 W Binder  : 	at com.android.server.backup.TransportManager.registerTransportsFromPackage(TransportManager.java:571)
-12-19 06:00:09.870  1910  2706 W Binder  : 	at com.android.server.backup.TransportManager.onPackageChanged(TransportManager.java:141)
-12-19 06:00:09.870  1910  2706 W Binder  : 	at com.android.server.backup.UserBackupManagerService$2.lambda$onReceive$0$UserBackupManagerService$2(UserBackupManagerService.java:1201)
-12-19 06:00:09.870  1910  2706 W Binder  : 	at com.android.server.backup.-$$Lambda$UserBackupManagerService$2$VpHOYQHCWBG618oharjEXEDr57U.run(Unknown Source:6)
-12-19 06:00:09.870  1910  2706 W Binder  : 	at android.os.Handler.handleCallback(Handler.java:883)
-12-19 06:00:09.870  1910  2706 W Binder  : 	at android.os.Handler.dispatchMessage(Handler.java:100)
-12-19 06:00:09.870  1910  2706 W Binder  : 	at android.os.Looper.loop(Looper.java:214)
-12-19 06:00:09.870  1910  2706 W Binder  : 	at android.os.HandlerThread.run(HandlerThread.java:67)
-12-19 06:00:09.873  1910  1925 I system_server: IncrementDisableThreadFlip blocked for 10.692ms
-12-19 06:00:09.890  5775  5775 V MediaRouter: Selecting route: RouteInfo{ name=Phone, description=null, status=null, category=RouteCategory{ name=System types=ROUTE_TYPE_LIVE_AUDIO ROUTE_TYPE_LIVE_VIDEO  groupable=false }, supportedTypes=ROUTE_TYPE_LIVE_AUDIO ROUTE_TYPE_LIVE_VIDEO , presentationDisplay=null }
-12-19 06:00:09.899  5775  5775 W MediaSessionCompat: Couldn't find a unique registered media button receiver in the given context.
-12-19 06:00:09.947  5775  5775 W PrimesInit: Primes instant initialization
-12-19 06:00:09.971  5775  5831 W Primes  : background initialization
-12-19 06:00:09.982  1663  5832 E ResolverController: No valid NAT64 prefix (100, <unspecified>/0)
-12-19 06:00:09.994  2835  3901 I GservicesProvider: main update completed
-12-19 06:00:10.005  5216  5588 I uk.jj.pdfpro: Explicit concurrent copying GC freed 5(32KB) AllocSpace objects, 0(0B) LOS objects, 50% free, 1524KB/3060KB, paused 559us total 3.791ms
-12-19 06:00:10.005  5775  5775 W PlayMovies: VideosInitializer.initializeApp:31 Installer Package: null
-12-19 06:00:10.005  5775  5775 W PlayMovies:
-12-19 06:00:10.005  5775  5831 I PrimesTesting: GserviceFlagsSupplier.get()
-12-19 06:00:10.030  2059  3301 E aoob    : Phenotype API error. Event # ccoz@c607cf9, EventCode: 17 [CONTEXT service_id=51 ]
-12-19 06:00:10.030  2059  3301 E aoob    : aonf: 29504: Null server response, http status code 502: 6
-12-19 06:00:10.030  2059  3301 E aoob    : 	at aoqb.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):313)
-12-19 06:00:10.030  2059  3301 E aoob    : 	at aoqb.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):766)
-12-19 06:00:10.030  2059  3301 E aoob    : 	at aopd.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):8)
-12-19 06:00:10.030  2059  3301 E aoob    : 	at aopc.b(:com.google.android.gms@202414023@20.24.14 (040800-319035315):8)
-12-19 06:00:10.030  2059  3301 E aoob    : 	at aoob.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):91)
-12-19 06:00:10.030  2059  3301 E aoob    : 	at aoob.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):86)
-12-19 06:00:10.030  2059  3301 E aoob    : 	at aabt.run(:com.google.android.gms@202414023@20.24.14 (040800-319035315):9)
-12-19 06:00:10.030  2059  3301 E aoob    : 	at bnin.run(:com.google.android.gms@202414023@20.24.14 (040800-319035315):2)
-12-19 06:00:10.030  2059  3301 E aoob    : 	at soy.b(:com.google.android.gms@202414023@20.24.14 (040800-319035315):12)
-12-19 06:00:10.030  2059  3301 E aoob    : 	at soy.run(:com.google.android.gms@202414023@20.24.14 (040800-319035315):7)
-12-19 06:00:10.030  2059  3301 E aoob    : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
-12-19 06:00:10.030  2059  3301 E aoob    : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
-12-19 06:00:10.030  2059  3301 E aoob    : 	at sux.run(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
-12-19 06:00:10.030  2059  3301 E aoob    : 	at java.lang.Thread.run(Thread.java:919)
-12-19 06:00:10.030  2059  3301 E AsyncOperation: serviceID=51, operation=RegisterSyncOperationCall
-12-19 06:00:10.030  2059  3301 E AsyncOperation: OperationException[Status{statusCode=Null server response, http status code 502: 6, resolution=null}]
-12-19 06:00:10.030  2059  3301 E AsyncOperation: 	at aoob.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):93)
-12-19 06:00:10.030  2059  3301 E AsyncOperation: 	at aoob.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):86)
-12-19 06:00:10.030  2059  3301 E AsyncOperation: 	at aabt.run(:com.google.android.gms@202414023@20.24.14 (040800-319035315):9)
-12-19 06:00:10.030  2059  3301 E AsyncOperation: 	at bnin.run(:com.google.android.gms@202414023@20.24.14 (040800-319035315):2)
-12-19 06:00:10.030  2059  3301 E AsyncOperation: 	at soy.b(:com.google.android.gms@202414023@20.24.14 (040800-319035315):12)
-12-19 06:00:10.030  2059  3301 E AsyncOperation: 	at soy.run(:com.google.android.gms@202414023@20.24.14 (040800-319035315):7)
-12-19 06:00:10.030  2059  3301 E AsyncOperation: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
-12-19 06:00:10.030  2059  3301 E AsyncOperation: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
-12-19 06:00:10.030  2059  3301 E AsyncOperation: 	at sux.run(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
-12-19 06:00:10.030  2059  3301 E AsyncOperation: 	at java.lang.Thread.run(Thread.java:919)
-12-19 06:00:10.048  4382  4382 I CarrierServices: [2] cum.e: Carrier Services GServices flags:
-12-19 06:00:10.048  4382  4382 I CarrierServices:    carrier_services_security_flags_ec_api_white_listed_packages: com.google.android.apps.messaging,com.google.android.dialer,com.android.contacts,com.android.incallui,com.huawei.incallui.appfeature.rcsfeature
-12-19 06:00:10.048  4382  4382 I CarrierServices:    carrier_services_security_flags_ec_api_white_listed_signatures: B28C3EDB665DF32686224DF800F603E9959BBE4E,0980A12BE993528C19107BC21AD811478C63CEFC,B38FA7B5ECFAEC44620A020752B07E063B3120A8,203997BC46B8792DC9747ABD230569071F9A0439,760EBB9F4200B3DFB1B817B40FF0563A3C150D39,1CDD04F1E4A732BB0352FDFAEE26D2315526DF85,025D5212BF3B5F5CDA6117A518721D70A94D84E0
-12-19 06:00:10.048  4382  4382 I CarrierServices:    carrier_services_security_flags_test_service_white_listed_packages: com.google.android.ims.mobly.snippets
-12-19 06:00:10.048  4382  4382 I CarrierServices:    carrier_services_security_flags_test_service_white_listed_signatures: AE41481F52E0F58DF2806D5A38EB3DBCA5AE02B0,E165542B31953CC282AA4EF2F4D5F07F7663A2A2
-12-19 06:00:10.048  4382  4382 I CarrierServices:    carrier_services_security_flags_white_listed_packages: com.google.android.apps.messaging,com.google.android.dialer,com.android.contacts,com.android.incallui,com.huawei.incallui.appfeature.rcsfeature
-12-19 06:00:10.048  4382  4382 I CarrierServices:    carrier_services_security_flags_white_listed_signatures: B28C3EDB665DF32686224DF800F603E9959BBE4E,0980A12BE993528C19107BC21AD811478C63CEFC,B38FA7B5ECFAEC44620A020752B07E063B3120A8,203997BC46B8792DC9747ABD230569071F9A0439,760EBB9F4200B3DFB1B817B40FF0563A3C150D39,1CDD04F1E4A732BB0352FDFAEE26D2315526DF85,025D5212BF3B5F5CDA6117A518721D70A94D84E0
-12-19 06:00:10.048  4382  4382 I CarrierServices:    carrier_services_sip_flags_should_use_tycho_version_for_sip_header: true
-12-19 06:00:10.048  4382  4382 I CarrierServices:    carrier_services_video_share_disabled_user_agent_substrings: SM-G930,SM-G935,SM-A320
-12-19 06:00:10.048  4382  4382 I CarrierServices: ====================
-12-19 06:00:10.054  3740  5845 I Bugle   : ApnsOta: OTA version -1
-12-19 06:00:10.059  2213  4050 E WakeLock: DG:service ** IS FORCE-RELEASED ON TIMEOUT **
-12-19 06:00:10.070  1910  1921 I system_server: Background concurrent copying GC freed 109379(6376KB) AllocSpace objects, 32(2276KB) LOS objects, 32% free, 12MB/18MB, paused 2.104ms total 425.285ms
-12-19 06:00:10.084  5775  5775 V MediaRouter: Selecting route: RouteInfo{ name=Phone, description=null, status=null, category=RouteCategory{ name=System types=ROUTE_TYPE_LIVE_AUDIO ROUTE_TYPE_LIVE_VIDEO  groupable=false }, supportedTypes=ROUTE_TYPE_LIVE_AUDIO ROUTE_TYPE_LIVE_VIDEO , presentationDisplay=null }
-12-19 06:00:10.084  2059  2059 E BluetoothAdapter: Bluetooth binder is null
-12-19 06:00:10.101  2059  5594 I Fitness : FitCleanupIntentOperation received Intent android.intent.action.PACKAGE_CHANGED [CONTEXT service_id=17 ]
-12-19 06:00:10.102  2059  5108 I Fitness : OnPackageChangedOperation got intent: Intent { act=android.intent.action.PACKAGE_CHANGED dat=package:com.google.android.setupwizard flg=0x45000010 cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) } [CONTEXT service_id=17 ]
-12-19 06:00:10.111  1910  4470 I WifiService: acquireWifiLock uid=10128 lockMode=3
-12-19 06:00:10.117  2059  5108 I Fitness : OnPackageChangedOperation got intent: Intent { act=android.intent.action.PACKAGE_CHANGED dat=package:com.google.android.gms flg=0x45000010 cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) } [CONTEXT service_id=17 ]
-12-19 06:00:10.133  2059  5109 I Fitness : FitCleanupIntentOperation received Intent android.intent.action.PACKAGE_CHANGED [CONTEXT service_id=17 ]
-12-19 06:00:10.144  1910  1925 I WifiService: releaseWifiLock uid=10128
-12-19 06:00:10.148  1910  2021 E SupplicantStaIfaceHal: ISupplicantStaIface.setPowerSave failed: {.code = FAILURE_UNKNOWN, .debugMessage = }
-12-19 06:00:10.150  2059  3240 I aopq    : Scheduling Phenotype for a PhenotypeSyncImmediately(6, com.google.android.gms.lockbox) one off with window [1, 2] in seconds [CONTEXT service_id=51 ]
-12-19 06:00:10.162  5216  5588 I uk.jj.pdfpro: Explicit concurrent copying GC freed 5(32KB) AllocSpace objects, 0(0B) LOS objects, 50% free, 1524KB/3060KB, paused 408us total 6.664ms
-12-19 06:00:10.169  1910  2899 I WifiService: acquireWifiLock uid=10128 lockMode=3
-12-19 06:00:10.171  1910  2767 I WifiService: releaseWifiLock uid=10128
-12-19 06:00:10.172  1910  2021 E SupplicantStaIfaceHal: ISupplicantStaIface.setPowerSave failed: {.code = FAILURE_UNKNOWN, .debugMessage = }
-12-19 06:00:10.177  2059  4300 I aopq    : Scheduling a periodic sync task every 14400 seconds, with flex of 1800 seconds [CONTEXT service_id=51 ]
-12-19 06:00:10.251  4308  5194 W SystemServiceRegistry: No service published for: persistent_data_block
-12-19 06:00:10.264  5522  5541 I id.partnersetu: Waiting for a blocking GC ProfileSaver
-12-19 06:00:10.273  2213  3397 I Checkin : [CheckinRequestProcessor] CheckinNowTaskTag : Checkin Succeeded: https://android.googleapis.com/checkin (fragment #1).
-12-19 06:00:10.280  5522  5541 I id.partnersetu: WaitForGcToComplete blocked ProfileSaver on ClassLinker for 16.011ms
-12-19 06:00:10.293  4382  5074 D CarrierServices: log_saver already enabled
-12-19 06:00:10.298  2059  4300 I aopq    : Scheduling adaptive one off task with window [14400, 604800] in seconds [CONTEXT service_id=51 ]
-12-19 06:00:10.306  5775  5775 D skia    : --- Failed to create image decoder with message 'unimplemented'
-12-19 06:00:10.312  5216  5588 I EditSeq :   gc
-12-19 06:00:10.314  5216  5588 I EditSeq :   after g contents=[ref59:stream,ref57:stream,ref60:stream] render=ok
-12-19 06:00:10.322  5775  5858 W PlayMovies: UnpinContentCleanerImpl.cleanUp:13 Start clean up task with reason 1
-12-19 06:00:10.322  5775  5858 W PlayMovies:
-12-19 06:00:10.322  5775  5858 W PlayMovies: UnpinContentCleanerImpl.startCleanUp:18 Start cleanup unpinned content
-12-19 06:00:10.322  5775  5858 W PlayMovies:
-12-19 06:00:10.323  5775  5858 W PlayMovies: UnpinContentCleanerImpl.startCleanUp:26 Done cleanup unpinned content: removed 0 files
-12-19 06:00:10.323  5775  5858 W PlayMovies:
-12-19 06:00:10.338  5216  5588 I EditSeq :   fields found=6 added=6
-12-19 06:00:10.339  5216  5588 I EditSeq :   after f contents=[ref59:stream,ref57:stream,ref60:stream] render=ok
-12-19 06:00:10.343  5216  5588 I EditSeq :   save: ok
-12-19 06:00:10.351  5216  5588 I TestRunner: finished: sequences(uk.jj.pdfpro.EditSequenceTest)
+12-19 06:08:46.587  5527  5682 I TestRunner: started: sequences(uk.jj.pdfpro.EditSequenceTest)
+12-19 06:08:46.593  5527  5682 I EditSeq : == gcedit
+12-19 06:08:46.684  5593  5643 W android.youtub: Long monitor contention with owner yt-background1-1 (5614) at boolean android.os.BinderProxy.transactNative(int, android.os.Parcel, android.os.Parcel, int)(BinderProxy.java:-2) waiters=0 in java.lang.Object bfyf.get() for 1.016s
+12-19 06:08:46.695  5527  5682 I EditSeq :   start contents=[ref6:stream,ref7:stream,ref8:stream,ref9:stream,ref10:stream,ref11:stream,ref12:stream,ref13:stream,ref14:stream,ref15:stream,ref16:stream,ref17:stream,ref18:stream,ref19:stream,ref20:stream]
+12-19 06:08:46.711  5593  5615 W android.youtub: Skipping duplicate class check due to unsupported classloader
+12-19 06:08:46.737  5527  5682 I uk.jj.pdfpro: Waiting for a blocking GC ClassLinker
+12-19 06:08:46.784  5527  5682 I EditSeq :   edit ok=true note=The new text is longer than the space the paragraph had and runs into the text below. Shorten it, or undo.
+12-19 06:08:46.787  5527  5682 I EditSeq :   after e contents=[ref59:stream,ref57:stream,ref60:stream] render=ok
+12-19 06:08:46.796  5527  5682 I uk.jj.pdfpro: Explicit concurrent copying GC freed 13646(428KB) AllocSpace objects, 0(0B) LOS objects, 50% free, 1516KB/3052KB, paused 492us total 8.578ms
+12-19 06:08:46.801  5593  5618 V NativeCrypto: Registering com/google/android/gms/org/conscrypt/NativeCrypto's 286 native methods...
+12-19 06:08:46.806  2208  4011 W gle.android.gm: Long monitor contention with owner lowpool[1] (2537) at int acek.b(boolean)(:com.google.android.gms@202414023@20.24.14 (040800-319035315):18) waiters=0 in long acwx.p(java.lang.String) for 234ms
+12-19 06:08:46.819  5593  5615 D DynamitePackage: Instantiated singleton DynamitePackage.
+12-19 06:08:46.819  5593  5615 D DynamitePackage: Instantiating com.google.android.gms.ads.adshield.ChimeraAdShieldCreatorImpl
+12-19 06:08:46.889  1913  2985 W system_server: Long monitor contention with owner android.bg (1942) at void com.android.server.net.NetworkPolicyManagerService$AppIdleStateChangeListener.onAppIdleStateChanged(java.lang.String, int, boolean, int, int)(NetworkPolicyManagerService.java:4380) waiters=0 in boolean com.android.server.net.NetworkPolicyManagerService$NetworkPolicyManagerInternalImpl.isUidNetworkingBlocked(int, java.lang.String) for 342ms
+12-19 06:08:46.899  1913  2003 I InputReader: Reconfiguring input devices.  changes=0x00000010
+12-19 06:08:46.908  5593  5593 V MediaRouter: Selecting route: RouteInfo{ name=Phone, description=null, status=null, category=RouteCategory{ name=System types=ROUTE_TYPE_LIVE_AUDIO ROUTE_TYPE_LIVE_VIDEO  groupable=false }, supportedTypes=ROUTE_TYPE_LIVE_AUDIO ROUTE_TYPE_LIVE_VIDEO , presentationDisplay=null }
+12-19 06:08:46.960  5527  5682 I uk.jj.pdfpro: Explicit concurrent copying GC freed 274(39KB) AllocSpace objects, 0(0B) LOS objects, 50% free, 1508KB/3044KB, paused 557us total 4.939ms
+12-19 06:08:46.982  5593  5618 D NetworkSecurityConfig: Using Network Security Config from resource network_security_config debugBuild: false
+12-19 06:08:46.997  5593  5618 I ProviderInstaller: Installed default security provider GmsCore_OpenSSL
+12-19 06:08:47.019  1913  2017 D WifiNetworkFactory: got request NetworkRequest [ TRACK_DEFAULT id=25, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10144] ] with score 60 and serial -1
+12-19 06:08:47.019  1913  2017 D UntrustedWifiNetworkFactory: got request NetworkRequest [ TRACK_DEFAULT id=25, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10144] ] with score 60 and serial -1
+12-19 06:08:47.022  3362  3362 I Dialer  : VvmTaskReceiver - task received
+12-19 06:08:47.022  2386  2386 D CarrierSvcBindHelper: No carrier app for: 0
+12-19 06:08:47.022  2386  2386 D PhoneSwitcherNetworkRequstListener: got request NetworkRequest [ TRACK_DEFAULT id=25, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10144] ] with score 60 and serial -1
+12-19 06:08:47.024  3362  3362 I Dialer  : VvmTaskReceiver - TaskExecutor already running
+12-19 06:08:47.025  3362  3362 I Dialer  : Task.createTask - create task:com.android.voicemail.impl.ActivationTask
+12-19 06:08:47.028  3362  3362 I Dialer  : TaskQueue.add - duplicated task added
+12-19 06:08:47.028  3362  3362 I Dialer  : VvmTaskExecutor - com.android.voicemail.impl.ActivationTask@22b8358 added
+12-19 06:08:47.068  1665  1665 D Zygote  : Forked child process 5750
+12-19 06:08:47.073  2208  5246 I Fido    : [FidoInitIntentOperation] Initializing Fido module, InitRuntimeState=12
+12-19 06:08:47.076  2056  5022 I Fitness : OnPackageChangedOperation got intent: Intent { act=android.intent.action.PACKAGE_CHANGED dat=package:com.google.android.gms flg=0x45000010 cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) } [CONTEXT service_id=17 ]
+12-19 06:08:47.103  2056  5022 I Fitness : FitCleanupIntentOperation received Intent android.intent.action.PACKAGE_CHANGED [CONTEXT service_id=17 ]
+12-19 06:08:47.115  5527  5682 I uk.jj.pdfpro: Explicit concurrent copying GC freed 5(32KB) AllocSpace objects, 0(0B) LOS objects, 50% free, 1508KB/3044KB, paused 491us total 3.717ms
+12-19 06:08:47.122  5750  5750 W ndroid.calenda: Unexpected CPU variant for X86 using defaults: x86_64
+12-19 06:08:47.181  2208  5451 E MDD     : MDDManager Failed to init shared file metadata.
+12-19 06:08:47.188  5750  5750 I ndroid.calenda: The ClassLoaderContext is a special shared library.
+12-19 06:08:47.191  5750  5750 I ndroid.calenda: The ClassLoaderContext is a special shared library.
+12-19 06:08:47.273  5527  5682 I uk.jj.pdfpro: Explicit concurrent copying GC freed 5(32KB) AllocSpace objects, 0(0B) LOS objects, 50% free, 1508KB/3044KB, paused 511us total 3.928ms
+12-19 06:08:47.438  5527  5682 I EditSeq :   gc
+12-19 06:08:47.439  5527  5682 I EditSeq :   after g contents=[ref59:stream,ref57:stream,ref60:stream] render=ok
+12-19 06:08:47.444  5527  5682 I EditSeq :   save: ok
+12-19 06:08:47.444  5527  5682 I EditSeq : == gceditfields
+12-19 06:08:47.445  5527  5682 I EditSeq :   start contents=[ref6:stream,ref7:stream,ref8:stream,ref9:stream,ref10:stream,ref11:stream,ref12:stream,ref13:stream,ref14:stream,ref15:stream,ref16:stream,ref17:stream,ref18:stream,ref19:stream,ref20:stream]
+12-19 06:08:47.468  1913  1942 E system_server: No package ID 7f found for ID 0x7f020117.
+12-19 06:08:47.469  1913  1942 E system_server: No package ID 7f found for ID 0x7f13034f.
+12-19 06:08:47.469  1913  1942 E system_server: No package ID 7f found for ID 0x7f13034c.
+12-19 06:08:47.469  1913  1942 E system_server: No package ID 7f found for ID 0x7f020119.
+12-19 06:08:47.469  1913  1942 E system_server: No package ID 7f found for ID 0x7f130350.
+12-19 06:08:47.469  1913  1942 E system_server: No package ID 7f found for ID 0x7f13034d.
+12-19 06:08:47.469  1913  1942 E system_server: No package ID 7f found for ID 0x7f02011b.
+12-19 06:08:47.469  1913  1942 E system_server: No package ID 7f found for ID 0x7f130351.
+12-19 06:08:47.469  1913  1942 E system_server: No package ID 7f found for ID 0x7f13034e.
+12-19 06:08:47.493  5527  5682 I EditSeq :   edit ok=true note=The new text is longer than the space the paragraph had and runs into the text below. Shorten it, or undo.
+12-19 06:08:47.495  5527  5682 I EditSeq :   after e contents=[ref59:stream,ref57:stream,ref60:stream] render=ok
+12-19 06:08:47.500  5527  5682 I uk.jj.pdfpro: Explicit concurrent copying GC freed 14987(572KB) AllocSpace objects, 1(68KB) LOS objects, 49% free, 1736KB/3473KB, paused 473us total 4.734ms
+12-19 06:08:47.635  2208  5026 W MDM     : [204] agll.b: Unable to set as device admin.
+12-19 06:08:47.635  2208  5026 W MDM     : java.lang.reflect.InvocationTargetException
+12-19 06:08:47.635  2208  5026 W MDM     : 	at java.lang.reflect.Method.invoke(Native Method)
+12-19 06:08:47.635  2208  5026 W MDM     : 	at agkz.c(:com.google.android.gms@202414023@20.24.14 (040800-319035315):7)
+12-19 06:08:47.635  2208  5026 W MDM     : 	at agkz.b(:com.google.android.gms@202414023@20.24.14 (040800-319035315):3)
+12-19 06:08:47.635  2208  5026 W MDM     : 	at com.google.android.gms.security.snet.SecurityModuleInitIntentOperation.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):5)
+12-19 06:08:47.635  2208  5026 W MDM     : 	at com.google.android.gms.security.snet.SecurityModuleInitIntentOperation.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):13)
+12-19 06:08:47.635  2208  5026 W MDM     : 	at qme.onHandleIntent(:com.google.android.gms@202414023@20.24.14 (040800-319035315):7)
+12-19 06:08:47.635  2208  5026 W MDM     : 	at com.google.android.chimera.IntentOperation.onHandleIntent(:com.google.android.gms@202414023@20.24.14 (040800-319035315):2)
+12-19 06:08:47.635  2208  5026 W MDM     : 	at qlx.onHandleIntent(:com.google.android.gms@202414023@20.24.14 (040800-319035315):4)
+12-19 06:08:47.635  2208  5026 W MDM     : 	at cuo.run(:com.google.android.gms@202414023@20.24.14 (040800-319035315):5)
+12-19 06:08:47.635  2208  5026 W MDM     : 	at cun.run(:com.google.android.gms@202414023@20.24.14 (040800-319035315):10)
+12-19 06:08:47.635  2208  5026 W MDM     : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
+12-19 06:08:47.635  2208  5026 W MDM     : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
+12-19 06:08:47.635  2208  5026 W MDM     : 	at java.lang.Thread.run(Thread.java:919)
+12-19 06:08:47.635  2208  5026 W MDM     : Caused by: java.lang.SecurityException: Neither user 10118 nor current process has android.permission.MANAGE_DEVICE_ADMINS.
+12-19 06:08:47.635  2208  5026 W MDM     : 	at android.os.Parcel.createException(Parcel.java:2071)
+12-19 06:08:47.635  2208  5026 W MDM     : 	at android.os.Parcel.readException(Parcel.java:2039)
+12-19 06:08:47.635  2208  5026 W MDM     : 	at android.os.Parcel.readException(Parcel.java:1987)
+12-19 06:08:47.635  2208  5026 W MDM     : 	at android.app.admin.IDevicePolicyManager$Stub$Proxy.setActiveAdmin(IDevicePolicyManager.java:8021)
+12-19 06:08:47.635  2208  5026 W MDM     : 	at android.app.admin.DevicePolicyManager.setActiveAdmin(DevicePolicyManager.java:5666)
+12-19 06:08:47.635  2208  5026 W MDM     : 	at android.app.admin.DevicePolicyManager.setActiveAdmin(DevicePolicyManager.java:5678)
+12-19 06:08:47.635  2208  5026 W MDM     : 	... 13 more
+12-19 06:08:47.635  2208  5026 W MDM     : Caused by: android.os.RemoteException: Remote stack trace:
+12-19 06:08:47.635  2208  5026 W MDM     : 	at android.app.ContextImpl.enforce(ContextImpl.java:1896)
+12-19 06:08:47.635  2208  5026 W MDM     : 	at android.app.ContextImpl.enforceCallingOrSelfPermission(ContextImpl.java:1924)
+12-19 06:08:47.635  2208  5026 W MDM     : 	at com.android.server.devicepolicy.DevicePolicyManagerService.setActiveAdmin(DevicePolicyManagerService.java:3788)
+12-19 06:08:47.635  2208  5026 W MDM     : 	at com.android.server.devicepolicy.DevicePolicyManagerService.setActiveAdmin(DevicePolicyManagerService.java:3783)
+12-19 06:08:47.635  2208  5026 W MDM     : 	at android.app.admin.IDevicePolicyManager$Stub.onTransact(IDevicePolicyManager.java:3060)
+12-19 06:08:47.635  2208  5026 W MDM     :
+12-19 06:08:47.678  5527  5682 I uk.jj.pdfpro: Explicit concurrent copying GC freed 8195(256KB) AllocSpace objects, 0(0B) LOS objects, 50% free, 1512KB/3048KB, paused 708us total 20.962ms
+12-19 06:08:47.679  1665  1665 I Zygote  : Process 4848 exited due to signal 9 (Killed)
+12-19 06:08:47.717  1913  1945 I libprocessgroup: Successfully killed process cgroup uid 10104 pid 4848 in 167ms
+12-19 06:08:47.738  2208  5025 I NewModuleOp: Enable component: com.google.android.gms.languageprofile.GcmReceiverService [CONTEXT service_id=167 ]
+12-19 06:08:47.739  2208  5025 I NewModuleOp: Enable component: com.google.android.gms.languageprofile.GcmTaskService [CONTEXT service_id=167 ]
+12-19 06:08:47.740  2208  5025 I NewModuleOp: Schedule LanguageProfileGcmTaskChimeraService tasks. [CONTEXT service_id=167 ]
+12-19 06:08:47.805  5750  5750 W Primes  : Primes not initialized, returning default (no-op) Primes instance which will ignore all calls. Please call Primes.initialize(...) before using any Primes API.
+12-19 06:08:47.833  5527  5682 I uk.jj.pdfpro: Explicit concurrent copying GC freed 5(32KB) AllocSpace objects, 0(0B) LOS objects, 50% free, 1512KB/3048KB, paused 475us total 3.751ms
+12-19 06:08:47.862  2208  5025 I LPGcmTaskChimeraService: Unscheduling sync tasks. [CONTEXT service_id=167 ]
+12-19 06:08:47.909  2208  2219 I gle.android.gm: Background young concurrent copying GC freed 41120(2957KB) AllocSpace objects, 51(2620KB) LOS objects, 30% free, 11MB/17MB, paused 548us total 168.904ms
+12-19 06:08:47.946  1762  1762 I keystore: del USRPKEY_unstable.c7202ece89390c490b1b94d5b71225e1.A6896773203066062267 10118
+12-19 06:08:47.946  1762  1762 I keystore: del USRSKEY_unstable.c7202ece89390c490b1b94d5b71225e1.A6896773203066062267 10118
+12-19 06:08:47.946  1762  1762 I keystore: del USRCERT_unstable.c7202ece89390c490b1b94d5b71225e1.A6896773203066062267 10118
+12-19 06:08:47.946  1762  1762 I keystore: del CACERT_unstable.c7202ece89390c490b1b94d5b71225e1.A6896773203066062267 10118
+12-19 06:08:47.948  2208  5026 V Backup  : [MigrateUtil] Clearing migrate temp dir: /data/user/0/com.google.android.gms/files/migrate_dir
+12-19 06:08:47.948  2208  5026 D Backup  : [MigrateCleaner] D2D transport was not selected, not selecting cloud transport.
+12-19 06:08:47.968  1762  5801 D DropBoxManager: About to call service->add()
+12-19 06:08:47.971  1762  5801 D DropBoxManager: service->add returned No error
+12-19 06:08:47.989  5527  5682 I uk.jj.pdfpro: Explicit concurrent copying GC freed 5(32KB) AllocSpace objects, 0(0B) LOS objects, 50% free, 1512KB/3048KB, paused 574us total 5.191ms
+12-19 06:08:47.999  2208  5026 I TelephonySpam: TelephonySpamInit - onModuleUpdated TelephonySpam module initialized
+12-19 06:08:47.999  2208  5026 I TelephonySpam: SpamListSync - scheduleSyncTasks
+12-19 06:08:47.999  2208  5026 I TelephonySpam: SpamListSync - schedulePeriodicTask
+12-19 06:08:48.004  2208  2537 I Icing   : updateResources: need to parse acek{com.google.android.gms}
+12-19 06:08:48.008  1762  1762 I keystore: del USRPKEY_unstable.c7202ece89390c490b1b94d5b71225e1.A6896773203066062267 10118
+12-19 06:08:48.008  1762  1762 I keystore: del USRCERT_unstable.c7202ece89390c490b1b94d5b71225e1.A6896773203066062267 10118
+12-19 06:08:48.008  1762  1762 I keystore: del CACERT_unstable.c7202ece89390c490b1b94d5b71225e1.A6896773203066062267 10118
+12-19 06:08:48.008  1762  1762 I keystore: del USRPKEY_unstable.c7202ece89390c490b1b94d5b71225e1.B6896773203066062267 10118
+12-19 06:08:48.008  1762  1762 I keystore: del USRSKEY_unstable.c7202ece89390c490b1b94d5b71225e1.B6896773203066062267 10118
+12-19 06:08:48.008  1762  1762 I keystore: del USRCERT_unstable.c7202ece89390c490b1b94d5b71225e1.B6896773203066062267 10118
+12-19 06:08:48.008  1762  1762 I keystore: del CACERT_unstable.c7202ece89390c490b1b94d5b71225e1.B6896773203066062267 10118
+12-19 06:08:48.049  4201  4614 W SystemServiceRegistry: No service published for: persistent_data_block
+12-19 06:08:48.054  2208  5026 I TelephonySpam: SpamListSync - scheduleOneTimeTask
+12-19 06:08:48.066  1664  5816 E ResolverController: No valid NAT64 prefix (100, <unspecified>/0)
+12-19 06:08:48.109  4201  4614 D EGL_emulation: eglCreateContext: 0x7c265c249e60: maj 3 min 0 rcv 3
+12-19 06:08:48.110  4201  4614 D EGL_emulation: eglMakeCurrent: 0x7c265c249e60: ver 3 0 (tinfo 0x7c265c30e060)
+12-19 06:08:48.139  5527  5682 I EditSeq :   gc
+12-19 06:08:48.142  5527  5682 I EditSeq :   after g contents=[ref59:stream,ref57:stream,ref60:stream] render=ok
+12-19 06:08:48.158  1913  2003 I InputReader: Reconfiguring input devices.  changes=0x00000010
+12-19 06:08:48.175  5527  5682 I EditSeq :   fields found=6 added=6
+12-19 06:08:48.176  5527  5682 I EditSeq :   after f contents=[ref59:stream,ref57:stream,ref60:stream] render=ok
+12-19 06:08:48.183  5527  5682 I uk.jj.pdfpro: Explicit concurrent copying GC freed 12117(434KB) AllocSpace objects, 0(0B) LOS objects, 49% free, 1734KB/3468KB, paused 593us total 6.383ms
+12-19 06:08:48.238  2386  2386 D CarrierSvcBindHelper: No carrier app for: 0
+12-19 06:08:48.264  1913  1924 I system_server: Background young concurrent copying GC freed 87986(4525KB) AllocSpace objects, 16(1760KB) LOS objects, 29% free, 12MB/17MB, paused 468us total 146.199ms
+12-19 06:08:48.331  2056  5022 I Fitness : OnPackageChangedOperation got intent: Intent { act=android.intent.action.PACKAGE_CHANGED dat=package:com.google.android.gms flg=0x45000010 cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) } [CONTEXT service_id=17 ]
+12-19 06:08:48.351  5527  5682 I uk.jj.pdfpro: Explicit concurrent copying GC freed 7835(246KB) AllocSpace objects, 0(0B) LOS objects, 50% free, 1519KB/3055KB, paused 601us total 4.141ms
+12-19 06:08:48.360  2056  5022 I Fitness : FitCleanupIntentOperation received Intent android.intent.action.PACKAGE_CHANGED [CONTEXT service_id=17 ]
+12-19 06:08:48.369  2208  2537 I Icing   : Indexing done com.google.android.gms-apps
+12-19 06:08:48.420  2056  3210 W GCoreFlp: No location to return for getLastLocation()
+12-19 06:08:48.460  2208  5026 I MdiSyncModule: initializing module...
+12-19 06:08:48.506  5527  5682 I uk.jj.pdfpro: Explicit concurrent copying GC freed 5(32KB) AllocSpace objects, 0(0B) LOS objects, 50% free, 1519KB/3055KB, paused 472us total 4.519ms
+12-19 06:08:48.529  2208  3609 I GmsSyncPolicyEngine: Periodic sync 3 disabled
+12-19 06:08:48.530  2208  5026 I MdiSyncModule: module initialization completed
+12-19 06:08:48.575  2056  4561 W GLSUser : [DeviceKeyStore] Cannot load key: Device key file not found.
+12-19 06:08:48.622  2208  2537 I Icing   : updateResources: need to parse acek{com.google.android.gms}
+12-19 06:08:48.655  2208  5026 I Ads     : Parental control value is stale. Refreshing.
+12-19 06:08:48.655  2208  5026 W Ads     : Play store is not installed or the service for parental controls is not available.
+12-19 06:08:48.656  2208  5026 I Ads     : Initialized AdMob in container 20.24.14 (040800-319035315)
+12-19 06:08:48.660  5527  5682 I uk.jj.pdfpro: Explicit concurrent copying GC freed 5(32KB) AllocSpace objects, 0(0B) LOS objects, 50% free, 1519KB/3055KB, paused 583us total 3.808ms
+12-19 06:08:48.689  2208  5026 I MobileDataHub: Scheduling periodic tasks
+12-19 06:08:48.709  1665  1665 D Zygote  : Forked child process 5823
+12-19 06:08:48.725  5823  5823 W d.configupdate: Unexpected CPU variant for X86 using defaults: x86_64
+12-19 06:08:48.740  1762  1762 I keystore: del USRPKEY_unstable.c7202ece89390c490b1b94d5b71225e1.A1551396702486749259 10118
+12-19 06:08:48.742  1762  1762 I keystore: del USRSKEY_unstable.c7202ece89390c490b1b94d5b71225e1.A1551396702486749259 10118
+12-19 06:08:48.742  1762  1762 I keystore: del USRCERT_unstable.c7202ece89390c490b1b94d5b71225e1.A1551396702486749259 10118
+12-19 06:08:48.743  1762  1762 I keystore: del CACERT_unstable.c7202ece89390c490b1b94d5b71225e1.A1551396702486749259 10118
+12-19 06:08:48.757  1762  5840 D DropBoxManager: About to call service->add()
+12-19 06:08:48.763  1762  5840 D DropBoxManager: service->add returned No error
+12-19 06:08:48.765  2208  5026 W MobileDataHub: [Service] appsupload-periodic periodic task disabled
+12-19 06:08:48.772  2056  3143 I aopq    : Scheduling Phenotype for a PhenotypeSyncImmediately(6, com.google.android.partnersetup) one off with window [1, 2] in seconds [CONTEXT service_id=51 ]
+12-19 06:08:48.786  5823  5823 D ApplicationLoaders: Returning zygote-cached class loader: /system/framework/android.hidl.base-V1.0-java.jar
+12-19 06:08:48.786  5823  5823 D ApplicationLoaders: Returning zygote-cached class loader: /system/framework/android.hidl.manager-V1.0-java.jar
+12-19 06:08:48.786  5823  5823 D ApplicationLoaders: Returning zygote-cached class loader: /system/framework/android.hidl.base-V1.0-java.jar
+12-19 06:08:48.786  1762  1762 I keystore: del USRPKEY_unstable.c7202ece89390c490b1b94d5b71225e1.A1551396702486749259 10118
+12-19 06:08:48.787  1762  1762 I keystore: del USRCERT_unstable.c7202ece89390c490b1b94d5b71225e1.A1551396702486749259 10118
+12-19 06:08:48.788  1762  1762 I keystore: del CACERT_unstable.c7202ece89390c490b1b94d5b71225e1.A1551396702486749259 10118
+12-19 06:08:48.788  5823  5823 I d.configupdate: The ClassLoaderContext is a special shared library.
+12-19 06:08:48.788  1762  1762 I keystore: del USRPKEY_unstable.c7202ece89390c490b1b94d5b71225e1.B1551396702486749259 10118
+12-19 06:08:48.788  1762  1762 I keystore: del USRSKEY_unstable.c7202ece89390c490b1b94d5b71225e1.B1551396702486749259 10118
+12-19 06:08:48.788  1762  1762 I keystore: del USRCERT_unstable.c7202ece89390c490b1b94d5b71225e1.B1551396702486749259 10118
+12-19 06:08:48.788  1762  1762 I keystore: del CACERT_unstable.c7202ece89390c490b1b94d5b71225e1.B1551396702486749259 10118
+12-19 06:08:48.807  5201  5201 E GooglePartnerSetup: Phenotype client.register: true
+12-19 06:08:48.812  5527  5682 I EditSeq :   gc
+12-19 06:08:48.813  5527  5682 I EditSeq :   after g contents=[ref59:stream,ref57:stream,ref60:stream] render=ok
+12-19 06:08:48.817  5527  5682 I EditSeq :   save: ok
+12-19 06:08:48.817  5527  5682 I EditSeq : == gcfields
+12-19 06:08:48.819  5527  5682 I EditSeq :   start contents=[ref6:stream,ref7:stream,ref8:stream,ref9:stream,ref10:stream,ref11:stream,ref12:stream,ref13:stream,ref14:stream,ref15:stream,ref16:stream,ref17:stream,ref18:stream,ref19:stream,ref20:stream]
+12-19 06:08:48.828  5527  5682 I EditSeq :   fields found=6 added=6
+12-19 06:08:48.830  5527  5682 I EditSeq :   after f contents=[ref6:stream,ref7:stream,ref8:stream,ref9:stream,ref10:stream,ref11:stream,ref12:stream,ref13:stream,ref14:stream,ref15:stream,ref16:stream,ref17:stream,ref18:stream,ref19:stream,ref20:stream] render=ok
+12-19 06:08:48.835  5527  5682 I uk.jj.pdfpro: Explicit concurrent copying GC freed 12378(443KB) AllocSpace objects, 1(68KB) LOS objects, 49% free, 1748KB/3496KB, paused 491us total 5.158ms
+12-19 06:08:48.855  5593  5678 I FA      : App measurement disabled by setAnalyticsCollectionEnabled(false)
+12-19 06:08:48.873  2208  5245 W PhenotypeRegOp: Phenotype bulk registration failed [CONTEXT service_id=231 ]
+12-19 06:08:48.873  2208  5245 W PhenotypeRegOp: java.util.concurrent.TimeoutException: Timed out waiting for Task
+12-19 06:08:48.873  2208  5245 W PhenotypeRegOp: 	at avmp.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):22)
+12-19 06:08:48.873  2208  5245 W PhenotypeRegOp: 	at com.google.android.gms.common.config.PhenotypeRegistrationOperation.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):18)
+12-19 06:08:48.873  2208  5245 W PhenotypeRegOp: 	at com.google.android.gms.common.config.PhenotypeRegistrationOperation.onHandleIntent(:com.google.android.gms@202414023@20.24.14 (040800-319035315):17)
+12-19 06:08:48.873  2208  5245 W PhenotypeRegOp: 	at com.google.android.chimera.IntentOperation.onHandleIntent(:com.google.android.gms@202414023@20.24.14 (040800-319035315):2)
+12-19 06:08:48.873  2208  5245 W PhenotypeRegOp: 	at qlx.onHandleIntent(:com.google.android.gms@202414023@20.24.14 (040800-319035315):4)
+12-19 06:08:48.873  2208  5245 W PhenotypeRegOp: 	at cuo.run(:com.google.android.gms@202414023@20.24.14 (040800-319035315):5)
+12-19 06:08:48.873  2208  5245 W PhenotypeRegOp: 	at cun.run(:com.google.android.gms@202414023@20.24.14 (040800-319035315):10)
+12-19 06:08:48.873  2208  5245 W PhenotypeRegOp: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
+12-19 06:08:48.873  2208  5245 W PhenotypeRegOp: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
+12-19 06:08:48.873  2208  5245 W PhenotypeRegOp: 	at java.lang.Thread.run(Thread.java:919)
+12-19 06:08:48.877  2208  5025 I SystemUpdate: [Installation,ReceiverIntentOperation] Received intent: Intent { act=com.google.android.gms.update.BASE_MODULE_INIT cat=[targeted_intent_op_prefix:.update.control.ReceiverIntentOperation] cmp=com.google.android.gms/.chimera.GmsIntentOperationService }.
+12-19 06:08:48.895  2208  4000 W SystemServiceRegistry: No service published for: persistent_data_block
+12-19 06:08:48.896  2208  5389 I Auth    : [FRP,FrpUpdateIntentOperation] Frp is not supported for this device / user
+12-19 06:08:48.903  2208  5245 I Auth    : [WorkAccount] update authenticator enabled for boot or update
+12-19 06:08:48.908  1665  1665 I Zygote  : Process 4893 exited due to signal 9 (Killed)
+12-19 06:08:48.910  5593  5678 I FA      : App measurement initialized, version: 26017
+12-19 06:08:48.911  5593  5678 I FA      : To enable debug logging run: adb shell setprop log.tag.FA VERBOSE
+12-19 06:08:48.911  5593  5678 I FA      : To enable faster debug mode event logging run:
+12-19 06:08:48.911  5593  5678 I FA      :   adb shell setprop debug.firebase.analytics.app com.google.android.youtube
+12-19 06:08:48.938  2056  5855 W WakefulBroadcastReceiv.: No active wake lock id #4
+12-19 06:08:48.948  1913  1945 I libprocessgroup: Successfully killed process cgroup uid 10143 pid 4893 in 76ms
+12-19 06:08:48.954  2208  2537 I Icing   : doRemovePackageData com.google.android.apps.enterprise.dmagent
+12-19 06:08:48.960  2056  2335 I Auth    : [WorkAccountServiceImpl] init work authenticator
+12-19 06:08:48.975  2208  5246 I SystemUpdate: [Execution,InstallationEventIntentOperation] Handling event of type 1.
+12-19 06:08:48.984  2208  5389 I SystemUpdate: [Execution,InstallationIntentOperation] Received intent: Intent { act=com.google.android.gms.update.INSTALL_UPDATE cat=[targeted_intent_op_prefix:.update.execution.InstallationIntentOperation] cmp=com.google.android.gms/.chimera.GmsIntentOperationService }.
+12-19 06:08:48.985  2208  5389 I SystemUpdate: [Execution,ExecutionManager] Action finished-execution executed for 0.00 seconds.
+12-19 06:08:48.991  2208  2537 I Icing   : updateResources: need to parse acek{com.google.android.gms}
+12-19 06:08:48.995  5527  5682 I uk.jj.pdfpro: Explicit concurrent copying GC freed 8359(260KB) AllocSpace objects, 0(0B) LOS objects, 50% free, 1519KB/3055KB, paused 514us total 3.970ms
+12-19 06:08:49.060  2208  5451 I Icing   : MaintenanceDriver: Registering all GCM Tasks.
+12-19 06:08:49.068  2208  5245 I Ads     : Initialized AdMob in container 20.24.14 (040800-319035315)
+12-19 06:08:49.084  2208  5245 I Auth    : [SupervisedAccountIntentOperation] onHandleIntent(): android.intent.action.BOOT_COMPLETED
+12-19 06:08:49.084  2208  5245 I Auth    : [SupervisedAccountIntentOperation] This operation is disabled
+12-19 06:08:49.101  4201  4614 D EGL_emulation: eglCreateContext: 0x7c265c24bee0: maj 3 min 0 rcv 3
+12-19 06:08:49.104  4201  4614 D EGL_emulation: eglMakeCurrent: 0x7c265c24bee0: ver 3 0 (tinfo 0x7c265c30e060)
+12-19 06:08:49.112  2208  4588 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Updating password complexity components state.
+12-19 06:08:49.112  2208  4588 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.admin.DeviceAdminReceiver
+12-19 06:08:49.112  2208  4588 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.ui.SetNewPasswordActivity
+12-19 06:08:49.120  2208  5869 I Authzen : [AuthZenEventHandler] Handling event: android.intent.action.BOOT_COMPLETED
+12-19 06:08:49.121  2208  4588 I AutofillModuleInitInten: AutofillModuleInitIntentOperation onInitRuntimeState(2) [CONTEXT service_id=177 ]
+12-19 06:08:49.125  2056  2056 E BluetoothAdapter: Bluetooth binder is null
+12-19 06:08:49.140  2208  5869 I Authzen : [TransactionCache] Clearing transaction cache
+12-19 06:08:49.140  2208  4588 V Backup  : [SettingsModuleInit] onInitRuntimeState
+12-19 06:08:49.144  2208  5315 V Backup  : [MigrateUtil] Clearing migrate temp dir: /data/user/0/com.google.android.gms/files/migrate_dir
+12-19 06:08:49.146  2208  2219 I gle.android.gm: ThreadFlipBegin blocked for 5.324ms
+12-19 06:08:49.147  2208  5315 D Backup  : [MigrateCleaner] D2D transport was not selected, not selecting cloud transport.
+12-19 06:08:49.148  2208  4588 I gle.android.gm: IncrementDisableThreadFlip blocked for 7.704ms
+12-19 06:08:49.149  2208  4588 V Backup  : [NoBackupNotification] Disabled, not scheduling
+12-19 06:08:49.150  2208  3609 I gle.android.gm: IncrementDisableThreadFlip blocked for 5.397ms
+12-19 06:08:49.150  5527  5682 I uk.jj.pdfpro: Explicit concurrent copying GC freed 5(32KB) AllocSpace objects, 0(0B) LOS objects, 50% free, 1519KB/3055KB, paused 450us total 4.408ms
+12-19 06:08:49.150  2208  5232 I gle.android.gm: IncrementDisableThreadFlip blocked for 8.889ms
+12-19 06:08:49.153  2208  5315 V Backup  : [BackupAccountChangedIO] Received intent, action = android.intent.action.BOOT_COMPLETED
+12-19 06:08:49.155  2208  5869 I gle.android.gm: IncrementDisableThreadFlip blocked for 14.219ms
+12-19 06:08:49.158  2208  2537 I gle.android.gm: IncrementDisableThreadFlip blocked for 12.097ms
+12-19 06:08:49.159  2208  5451 I gle.android.gm: IncrementDisableThreadFlip blocked for 12.707ms
+12-19 06:08:49.165  2208  4588 I Backup  : [TargetEnabler] Setting target components to enabled = false
+12-19 06:08:49.166  2208  4588 I Backup  : [TargetEnabler] Enabling D2dMigrateHelperService on non-Pixel on P+
+12-19 06:08:49.167  2208  4588 I Backup  : [SourceEnabler] Setting source components to enabled = true
+12-19 06:08:49.178  2208  4588 V Backup  : [MigrateUtil] Using O+ select transport api
+12-19 06:08:49.183  2056  5022 W EasyUnlock: [EasyUnlockSupportReporterIntentOperation] Invalid account list.
+12-19 06:08:49.190  2208  4588 W Backup  : [ComponentEnablerUtil] Unable to set component 'com.google.android.gms.backup.component.D2dMigrateFlowActivity' to enabled=false
+12-19 06:08:49.194  2208  4588 V Backup  : [GmsBackupScheduler] Disabled, not scheduling.
+12-19 06:08:49.196  2208  4588 V Backup  : [GmsBackupSchedulerLog] Logging to Clearcut eventCode: 30, event: # mob@967eeb27
+12-19 06:08:49.206  2208  5315 I Backup  : [GmsBackupAccountManager] Backup account not found in gmscore.
+12-19 06:08:49.274  2056  5022 V Backup  : [BackupAccountNotifier] Handling new intent. Show notification: true
+12-19 06:08:49.282  2208  5315 I Backup  : [GmsBackupAccountManager] Backup account not found in gmscore.
+12-19 06:08:49.295  2056  5022 V Backup  : [BackupAccountNotifier] Handling new intent. Show notification: true
+12-19 06:08:49.296  2208  5315 V Backup  : [BackupAccountChangedIO] currentDestinationString: null
+12-19 06:08:49.304  5527  5682 I uk.jj.pdfpro: Explicit concurrent copying GC freed 5(32KB) AllocSpace objects, 0(0B) LOS objects, 50% free, 1519KB/3055KB, paused 456us total 3.538ms
+12-19 06:08:49.332  2208  5389 I ChromeSync: [Sync,SyncIntentOperation] Handling the intent: Intent { act=android.intent.action.BOOT_COMPLETED flg=0x89000010 cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }.
+12-19 06:08:49.339  2208  2208 I Checkin : [CheckinChimeraService] onStartCommand
+12-19 06:08:49.342  2208  4588 V Backup  : [MmsBackupScheduler] Scheduled task to run in 1440 minutes, while idle: true, require charging: true, require wifi: true
+12-19 06:08:49.350  2208  4588 I constellation: [intent_handler] Received onBootCompleted intent
+12-19 06:08:49.350  2208  4588 I constellation: [reboot_checker] Reboot checker check status.
+12-19 06:08:49.352  2208  2208 I Checkin : [CheckinChimeraService] runCheckinOnNewThread
+12-19 06:08:49.352  2208  2208 I Checkin : [CheckinChimeraService] Check queued to run. Is task waiting: false
+12-19 06:08:49.343  2208  2219 I gle.android.gm: Background young concurrent copying GC freed 20133(1500KB) AllocSpace objects, 55(2828KB) LOS objects, 18% free, 13MB/17MB, paused 422us total 183.631ms
+12-19 06:08:49.363  2208  2208 I Checkin : [CheckinChimeraService] Run checkin on new thread return:1
+12-19 06:08:49.363  2208  5451 I Checkin : [CheckinChimeraService] Starting Checkin Task: CheckinNowTaskTag Reason : 1 Force : false UserId: 0
+12-19 06:08:49.378  2208  4588 I constellation: [reboot_checker] Reboot Sync didn't run.
+12-19 06:08:49.379  2208  4588 I constellation: [intent_handler] on init with intent Intent { act=android.intent.action.BOOT_COMPLETED flg=0x89000010 cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }
+12-19 06:08:49.391  2208  5315 E JavaBinder: !!! FAILED BINDER TRANSACTION !!!  (parcel size = 1056768)
+12-19 06:08:49.391  4201  4614 W SystemServiceRegistry: No service published for: persistent_data_block
+12-19 06:08:49.455  5527  5682 I EditSeq :   gc
+12-19 06:08:49.457  5527  5682 I EditSeq :   after g contents=[ref6:stream,ref7:stream,ref8:stream,ref9:stream,ref10:stream,ref11:stream,ref12:stream,ref13:stream,ref14:stream,ref15:stream,ref16:stream,ref17:stream,ref18:stream,ref19:stream,ref20:stream] render=ok
+12-19 06:08:49.461  5527  5682 I EditSeq :   save: ok
+12-19 06:08:49.461  5527  5682 I EditSeq : == gcdraft
+12-19 06:08:49.462  5527  5682 I EditSeq :   start contents=[ref6:stream,ref7:stream,ref8:stream,ref9:stream,ref10:stream,ref11:stream,ref12:stream,ref13:stream,ref14:stream,ref15:stream,ref16:stream,ref17:stream,ref18:stream,ref19:stream,ref20:stream]
+12-19 06:08:49.518  5527  5682 I EditSeq :   edit ok=true note=The new text is longer than the space the paragraph had and runs into the text below. Shorten it, or undo.
+12-19 06:08:49.537  5527  5682 I EditSeq :   after e contents=[ref59:stream,ref57:stream,ref60:stream] render=ok
+12-19 06:08:49.548  2208  4588 I Fido    : [FidoInitIntentOperation] Initializing Fido module, InitRuntimeState=2
+12-19 06:08:49.556  5527  5682 I EditSeq :   draft: ok
+12-19 06:08:49.558  5527  5682 I EditSeq :   after r contents=[ref59:stream,ref57:stream,ref60:stream] render=ok
+12-19 06:08:49.563  5527  5682 I uk.jj.pdfpro: Explicit concurrent copying GC freed 15189(574KB) AllocSpace objects, 1(68KB) LOS objects, 49% free, 1761KB/3522KB, paused 466us total 4.630ms
+12-19 06:08:49.587  2799  3225 I GservicesProvider: main update completed
+12-19 06:08:49.600  2056  2056 E BluetoothAdapter: Bluetooth binder is null
+12-19 06:08:49.603  2208  5025 I GCM-GMS : Scheduling task to register GMS
+12-19 06:08:49.633  3887  3887 I CarrierServices: [2] cum.e: Carrier Services GServices flags:
+12-19 06:08:49.633  3887  3887 I CarrierServices:    carrier_services_security_flags_ec_api_white_listed_packages: com.google.android.apps.messaging,com.google.android.dialer,com.android.contacts,com.android.incallui,com.huawei.incallui.appfeature.rcsfeature
+12-19 06:08:49.633  3887  3887 I CarrierServices:    carrier_services_security_flags_ec_api_white_listed_signatures: B28C3EDB665DF32686224DF800F603E9959BBE4E,0980A12BE993528C19107BC21AD811478C63CEFC,B38FA7B5ECFAEC44620A020752B07E063B3120A8,203997BC46B8792DC9747ABD230569071F9A0439,760EBB9F4200B3DFB1B817B40FF0563A3C150D39,1CDD04F1E4A732BB0352FDFAEE26D2315526DF85,025D5212BF3B5F5CDA6117A518721D70A94D84E0
+12-19 06:08:49.633  3887  3887 I CarrierServices:    carrier_services_security_flags_test_service_white_listed_packages: com.google.android.ims.mobly.snippets
+12-19 06:08:49.633  3887  3887 I CarrierServices:    carrier_services_security_flags_test_service_white_listed_signatures: AE41481F52E0F58DF2806D5A38EB3DBCA5AE02B0,E165542B31953CC282AA4EF2F4D5F07F7663A2A2
+12-19 06:08:49.633  3887  3887 I CarrierServices:    carrier_services_security_flags_white_listed_packages: com.google.android.apps.messaging,com.google.android.dialer,com.android.contacts,com.android.incallui,com.huawei.incallui.appfeature.rcsfeature
+12-19 06:08:49.633  3887  3887 I CarrierServices:    carrier_services_security_flags_white_listed_signatures: B28C3EDB665DF32686224DF800F603E9959BBE4E,0980A12BE993528C19107BC21AD811478C63CEFC,B38FA7B5ECFAEC44620A020752B07E063B3120A8,203997BC46B8792DC9747ABD230569071F9A0439,760EBB9F4200B3DFB1B817B40FF0563A3C150D39,1CDD04F1E4A732BB0352FDFAEE26D2315526DF85,025D5212BF3B5F5CDA6117A518721D70A94D84E0
+12-19 06:08:49.633  3887  3887 I CarrierServices:    carrier_services_sip_flags_should_use_tycho_version_for_sip_header: true
+12-19 06:08:49.633  3887  3887 I CarrierServices:    carrier_services_video_share_disabled_user_agent_substrings: SM-G930,SM-G935,SM-A320
+12-19 06:08:49.633  3887  3887 I CarrierServices: ====================
+12-19 06:08:49.636  3558  5893 I Bugle   : ApnsOta: OTA version -1
+12-19 06:08:49.661  2208  3428 I Checkin : [CheckinRequestProcessor] CheckinNowTaskTag : Checkin Succeeded: https://android.googleapis.com/checkin (fragment #1).
+12-19 06:08:49.671  2056  5095 I Herrevad: [251] absm.a: updateListenState
+12-19 06:08:49.705  1913  2003 I InputReader: Reconfiguring input devices.  changes=0x00000010
+12-19 06:08:49.717  1913  2981 I system_server: IncrementDisableThreadFlip blocked for 5.037ms
+12-19 06:08:49.718  1913  1943 I system_server: IncrementDisableThreadFlip blocked for 5.207ms
+12-19 06:08:49.718  1913  2194 I system_server: IncrementDisableThreadFlip blocked for 5.243ms
+12-19 06:08:49.718  1913  1928 I system_server: IncrementDisableThreadFlip blocked for 5.274ms
+12-19 06:08:49.722  5527  5682 I uk.jj.pdfpro: Explicit concurrent copying GC freed 8676(269KB) AllocSpace objects, 0(0B) LOS objects, 50% free, 1524KB/3060KB, paused 447us total 6.123ms
+12-19 06:08:49.829  2386  2386 D CarrierSvcBindHelper: No carrier app for: 0
+12-19 06:08:49.831  2208  2537 I Icing   : updateResources: need to parse acek{com.google.android.gms}
+12-19 06:08:49.844  2208  5025 I Backup  : [TargetEnabler] Setting target components to enabled = false
+12-19 06:08:49.850  2208  5025 I Backup  : [TargetEnabler] Enabling D2dMigrateHelperService on non-Pixel on P+
+12-19 06:08:49.852  1913  1924 I system_server: Background young concurrent copying GC freed 76547(3923KB) AllocSpace objects, 15(1024KB) LOS objects, 22% free, 13MB/17MB, paused 592us total 142.880ms
+12-19 06:08:49.861  2208  5025 I Backup  : [SourceEnabler] Setting source components to enabled = true
+12-19 06:08:49.870  2208  2208 D Backup  : [D2dTransport] Moved from state 0 to 0
+12-19 06:08:49.874  2208  5025 V Backup  : [MigrateUtil] Using O+ select transport api
+12-19 06:08:49.875  2208  5025 W Backup  : [ComponentEnablerUtil] Unable to set component 'com.google.android.gms.backup.component.D2dMigrateFlowActivity' to enabled=false
+12-19 06:08:49.875  1913  2706 W Binder  : Outgoing transactions from this process must be FLAG_ONEWAY
+12-19 06:08:49.875  1913  2706 W Binder  : java.lang.Throwable
+12-19 06:08:49.875  1913  2706 W Binder  : 	at android.os.BinderProxy.transact(BinderProxy.java:480)
+12-19 06:08:49.875  1913  2706 W Binder  : 	at com.android.internal.backup.IBackupTransport$Stub$Proxy.name(IBackupTransport.java:869)
+12-19 06:08:49.875  1913  2706 W Binder  : 	at com.android.server.backup.TransportManager.registerTransport(TransportManager.java:653)
+12-19 06:08:49.875  1913  2706 W Binder  : 	at com.android.server.backup.TransportManager.registerTransportsForIntent(TransportManager.java:588)
+12-19 06:08:49.875  1913  2706 W Binder  : 	at com.android.server.backup.TransportManager.registerTransportsFromPackage(TransportManager.java:571)
+12-19 06:08:49.875  1913  2706 W Binder  : 	at com.android.server.backup.TransportManager.onPackageChanged(TransportManager.java:141)
+12-19 06:08:49.875  1913  2706 W Binder  : 	at com.android.server.backup.UserBackupManagerService$2.lambda$onReceive$0$UserBackupManagerService$2(UserBackupManagerService.java:1201)
+12-19 06:08:49.875  1913  2706 W Binder  : 	at com.android.server.backup.-$$Lambda$UserBackupManagerService$2$VpHOYQHCWBG618oharjEXEDr57U.run(Unknown Source:6)
+12-19 06:08:49.875  1913  2706 W Binder  : 	at android.os.Handler.handleCallback(Handler.java:883)
+12-19 06:08:49.875  1913  2706 W Binder  : 	at android.os.Handler.dispatchMessage(Handler.java:100)
+12-19 06:08:49.875  1913  2706 W Binder  : 	at android.os.Looper.loop(Looper.java:214)
+12-19 06:08:49.875  1913  2706 W Binder  : 	at android.os.HandlerThread.run(HandlerThread.java:67)
+12-19 06:08:49.877  5527  5682 I uk.jj.pdfpro: Explicit concurrent copying GC freed 5(32KB) AllocSpace objects, 0(0B) LOS objects, 50% free, 1524KB/3060KB, paused 462us total 4.011ms
+12-19 06:08:49.880  2208  5025 V Backup  : [GmsBackupScheduler] Disabled, not scheduling.
+12-19 06:08:49.882  2208  5025 V Backup  : [GmsBackupSchedulerLog] Logging to Clearcut eventCode: 30, event: # mob@967eeb27
+12-19 06:08:49.883  2208  4588 I MobileDataHub: Scheduling periodic tasks
+12-19 06:08:49.887  2208  4588 W MobileDataHub: [Service] appsupload-periodic periodic task disabled
+12-19 06:08:49.932  2056  3732 W ProximityAuth: [GetMyPublicKey] Failed to fetch public key.
+12-19 06:08:49.932  2056  3732 E bsfg    : RuntimeException while executing runnable bsfs{jda@3cbb24a} with executor MoreExecutors.directExecutor()
+12-19 06:08:49.932  2056  3732 E bsfg    : java.lang.NullPointerException: Attempt to get length of null array
+12-19 06:08:49.932  2056  3732 E bsfg    : 	at android.util.Base64.encode(Base64.java:495)
+12-19 06:08:49.932  2056  3732 E bsfg    : 	at android.util.Base64.encodeToString(Base64.java:457)
+12-19 06:08:49.932  2056  3732 E bsfg    : 	at com.google.android.gms.auth.proximity.RemoteDevice.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):1)
+12-19 06:08:49.932  2056  3732 E bsfg    : 	at jda.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
+12-19 06:08:49.932  2056  3732 E bsfg    : 	at bsfs.run(:com.google.android.gms@202414023@20.24.14 (040800-319035315):6)
+12-19 06:08:49.932  2056  3732 E bsfg    : 	at bsfd.execute(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
+12-19 06:08:49.932  2056  3732 E bsfg    : 	at bsfg.b(:com.google.android.gms@202414023@20.24.14 (040800-319035315):1)
+12-19 06:08:49.932  2056  3732 E bsfg    : 	at bsfg.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):4)
+12-19 06:08:49.932  2056  3732 E bsfg    : 	at spd.done(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
+12-19 06:08:49.932  2056  3732 E bsfg    : 	at java.util.concurrent.FutureTask.finishCompletion(FutureTask.java:383)
+12-19 06:08:49.932  2056  3732 E bsfg    : 	at java.util.concurrent.FutureTask.set(FutureTask.java:234)
+12-19 06:08:49.932  2056  3732 E bsfg    : 	at java.util.concurrent.FutureTask.run(FutureTask.java:274)
+12-19 06:08:49.932  2056  3732 E bsfg    : 	at soy.b(:com.google.android.gms@202414023@20.24.14 (040800-319035315):12)
+12-19 06:08:49.932  2056  3732 E bsfg    : 	at soy.run(:com.google.android.gms@202414023@20.24.14 (040800-319035315):7)
+12-19 06:08:49.932  2056  3732 E bsfg    : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
+12-19 06:08:49.932  2056  3732 E bsfg    : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
+12-19 06:08:49.932  2056  3732 E bsfg    : 	at sux.run(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
+12-19 06:08:49.932  2056  3732 E bsfg    : 	at java.lang.Thread.run(Thread.java:919)
+12-19 06:08:49.936  2208  5025 V Backup  : [MmsBackupScheduler] Scheduled task to run in 1440 minutes, while idle: true, require charging: true, require wifi: true
+12-19 06:08:49.938  1913  1942 E memtrack: Couldn't load memtrack module
+12-19 06:08:49.938  1913  1942 W android.os.Debug: failed to get memory consumption info: -1
+12-19 06:08:49.948  2208  5026 V SmartDevice: [service,SmartDeviceIntentHandlers] OnUpgradeOrBootOperation got intent: Intent { act=com.google.android.chimera.IntentOperation.NEW_MODULE (has extras) } with flag 12
+12-19 06:08:49.958  1762  1762 I keystore: del USRPKEY_unstable.c7202ece89390c490b1b94d5b71225e1.A8610502393702832364 10118
+12-19 06:08:49.959  1762  1762 I keystore: del USRSKEY_unstable.c7202ece89390c490b1b94d5b71225e1.A8610502393702832364 10118
+12-19 06:08:49.959  1762  1762 I keystore: del USRCERT_unstable.c7202ece89390c490b1b94d5b71225e1.A8610502393702832364 10118
+12-19 06:08:49.959  1762  1762 I keystore: del CACERT_unstable.c7202ece89390c490b1b94d5b71225e1.A8610502393702832364 10118
+12-19 06:08:49.961  2208  5026 I ChimeraCfgMgr: Received com.google.android.chimera.IntentOperation.NEW_MODULE(2/0): 2,true
+12-19 06:08:49.974  2208  5451 I Checkin : [EventLogChimeraService] Opted in for usage reporting: false
+12-19 06:08:49.977  2208  4588 I NewModuleOp: Schedule LanguageProfileGcmTaskChimeraService tasks. [CONTEXT service_id=167 ]
+12-19 06:08:49.977  2208  4588 I LPGcmTaskChimeraService: Unscheduling sync tasks. [CONTEXT service_id=167 ]
+12-19 06:08:49.995  2056  5486 I Fitness : OnPackageChangedOperation got intent: Intent { act=android.intent.action.PACKAGE_CHANGED dat=package:com.google.android.gms flg=0x45000010 cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) } [CONTEXT service_id=17 ]
+12-19 06:08:50.000  1762  5903 D DropBoxManager: About to call service->add()
+12-19 06:08:50.002  1762  5903 D DropBoxManager: service->add returned No error
+12-19 06:08:50.018  3887  5296 D CarrierServices: log_saver already enabled
+12-19 06:08:50.020  5750  5805 E PhenotypeFlagCommitter: Retrieving snapshot for com.google.android.calendar failed
+12-19 06:08:50.020  5750  5805 E PhenotypeFlagCommitter: java.util.concurrent.TimeoutException: Timed out waiting for Task
+12-19 06:08:50.020  5750  5805 E PhenotypeFlagCommitter: 	at com.google.android.gms.tasks.Tasks.await(Tasks.java:127)
+12-19 06:08:50.020  5750  5805 E PhenotypeFlagCommitter: 	at com.google.android.gms.phenotype.PhenotypeFlagCommitter.getConfigurations(PhenotypeFlagCommitter.java:146)
+12-19 06:08:50.020  5750  5805 E PhenotypeFlagCommitter: 	at com.google.android.gms.phenotype.PhenotypeFlagCommitter.commitForUserInternal(PhenotypeFlagCommitter.java:159)
+12-19 06:08:50.020  5750  5805 E PhenotypeFlagCommitter: 	at com.google.android.apps.calendar.config.phenotypesupport.broadcast.PhenotypeBroadcastReceiver$$Lambda$0.call(Unknown Source:138)
+12-19 06:08:50.020  5750  5805 E PhenotypeFlagCommitter: 	at com.google.common.util.concurrent.TrustedListenableFutureTask$TrustedFutureInterruptibleTask.runInterruptibly(TrustedListenableFutureTask.java:125)
+12-19 06:08:50.020  5750  5805 E PhenotypeFlagCommitter: 	at com.google.common.util.concurrent.InterruptibleTask.run(InterruptibleTask.java:69)
+12-19 06:08:50.020  5750  5805 E PhenotypeFlagCommitter: 	at com.google.common.util.concurrent.TrustedListenableFutureTask.run(TrustedListenableFutureTask.java:78)
+12-19 06:08:50.020  5750  5805 E PhenotypeFlagCommitter: 	at com.google.android.apps.calendar.util.concurrent.ExecutorFactory$1$$Lambda$0.run(Unknown Source:179)
+12-19 06:08:50.020  5750  5805 E PhenotypeFlagCommitter: 	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:462)
+12-19 06:08:50.020  5750  5805 E PhenotypeFlagCommitter: 	at java.util.concurrent.FutureTask.run(FutureTask.java:266)
+12-19 06:08:50.020  5750  5805 E PhenotypeFlagCommitter: 	at java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:301)
+12-19 06:08:50.020  5750  5805 E PhenotypeFlagCommitter: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
+12-19 06:08:50.020  5750  5805 E PhenotypeFlagCommitter: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
+12-19 06:08:50.020  5750  5805 E PhenotypeFlagCommitter: 	at com.google.android.apps.calendar.util.concurrent.ExecutorFactory$$Lambda$1.run(Unknown Source:161)
+12-19 06:08:50.020  5750  5805 E PhenotypeFlagCommitter: 	at java.lang.Thread.run(Thread.java:919)
+12-19 06:08:50.033  5527  5682 I uk.jj.pdfpro: Explicit concurrent copying GC freed 5(32KB) AllocSpace objects, 0(0B) LOS objects, 50% free, 1524KB/3060KB, paused 621us total 4.443ms
+12-19 06:08:50.038  2208  5451 I Checkin : [EventLogChimeraService] Opted in for usage reporting: false
+12-19 06:08:50.038  2208  5451 I Checkin : [EventLogChimeraService] Accumulating logs since 1797660520046
+12-19 06:08:50.049  1762  1762 I keystore: del USRPKEY_unstable.c7202ece89390c490b1b94d5b71225e1.A8610502393702832364 10118
+12-19 06:08:50.049  1762  1762 I keystore: del USRCERT_unstable.c7202ece89390c490b1b94d5b71225e1.A8610502393702832364 10118
+12-19 06:08:50.049  1762  1762 I keystore: del CACERT_unstable.c7202ece89390c490b1b94d5b71225e1.A8610502393702832364 10118
+12-19 06:08:50.049  1762  1762 I keystore: del USRPKEY_unstable.c7202ece89390c490b1b94d5b71225e1.B8610502393702832364 10118
+12-19 06:08:50.049  1762  1762 I keystore: del USRSKEY_unstable.c7202ece89390c490b1b94d5b71225e1.B8610502393702832364 10118
+12-19 06:08:50.049  1762  1762 I keystore: del USRCERT_unstable.c7202ece89390c490b1b94d5b71225e1.B8610502393702832364 10118
+12-19 06:08:50.049  1762  1762 I keystore: del CACERT_unstable.c7202ece89390c490b1b94d5b71225e1.B8610502393702832364 10118
+12-19 06:08:50.066  2056  5486 I Fitness : FitCleanupIntentOperation received Intent android.intent.action.PACKAGE_CHANGED [CONTEXT service_id=17 ]
+12-19 06:08:50.079  2208  4588 W MagicTether: [MagicTetherInitializer] Invalid account list.
+12-19 06:08:50.083  2208  2219 I gle.android.gm: Background concurrent copying GC freed 68651(3701KB) AllocSpace objects, 44(2256KB) LOS objects, 33% free, 11MB/17MB, paused 2.992ms total 261.244ms
+12-19 06:08:50.087  2208  2221 W System  : A resource failed to call close.
+12-19 06:08:50.092  5593  5610 I android.youtub: Waiting for a blocking GC ProfileSaver
+12-19 06:08:50.136  3887  5296 I CarrierServices: [104] cut.a: KEY_CONFIG_IMS_PACKAGE_OVERRIDE_STRING: com.google.android.ims
+12-19 06:08:50.137  2056  5095 I Fitness : OnPackageChangedOperation got intent: Intent { act=android.intent.action.PACKAGE_CHANGED dat=package:com.android.nfc flg=0x5000010 cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) } [CONTEXT service_id=17 ]
+12-19 06:08:50.141  2056  3210 W GCoreFlp: No location to return for getLastLocation()
+12-19 06:08:50.144  2056  5486 I Fitness : FitCleanupIntentOperation received Intent android.intent.action.PACKAGE_CHANGED [CONTEXT service_id=17 ]
+12-19 06:08:50.183  5527  5682 I EditSeq :   gc
+12-19 06:08:50.185  5527  5682 I EditSeq :   after g contents=[ref59:stream,ref57:stream,ref60:stream] render=ok
+12-19 06:08:50.189  2208  4588 I MdiSyncModule: initializing module...
+12-19 06:08:50.195  5527  5682 I EditSeq :   fields found=6 added=6
+12-19 06:08:50.207  5527  5682 I EditSeq :   after f contents=[ref59:stream,ref57:stream,ref60:stream] render=ok
+12-19 06:08:50.210  5527  5682 I EditSeq :   save: ok
+12-19 06:08:50.212  5593  5610 I android.youtub: WaitForGcToComplete blocked ProfileSaver on ClassLinker for 120.041ms
+12-19 06:08:50.217  5527  5682 I TestRunner: finished: sequences(uk.jj.pdfpro.EditSequenceTest)

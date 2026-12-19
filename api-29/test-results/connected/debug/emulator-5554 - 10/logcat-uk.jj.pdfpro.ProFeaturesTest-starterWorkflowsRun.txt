@@ -1,8 +1,9 @@
-12-19 06:00:11.474  5216  5588 I TestRunner: started: starterWorkflowsRun(uk.jj.pdfpro.ProFeaturesTest)
-12-19 06:00:11.484  5861  5861 W android.youtub: Verification of afcp dqc.ff() took 165.858ms
-12-19 06:00:11.494  5216  5227 I uk.jj.pdfpro: Background young concurrent copying GC freed 173643(4948KB) AllocSpace objects, 3(444KB) LOS objects, 0% free, 16MB/16MB, paused 648us total 397.083ms
-12-19 06:00:11.510  5861  5892 W android.youtub: Long monitor contention with owner initCrit2-2 (5893) at void bhtn.<clinit>()(PG:-1) waiters=1 in java.lang.Object aoyl.get() for 306ms
-12-19 06:00:11.518  5216  5588 I ProTest : workflow Ready to email: 2104 bytes, 3 pages
-12-19 06:00:11.528  5775  5843 W .android.video: Verification of java.lang.String com.android.org.conscrypt.OpenSSLSocketImpl.toString() took 340.523ms
-12-19 06:00:11.534  5216  5588 I ProTest : workflow Draft for review: 14135 bytes, 3 pages
-12-19 06:00:11.545  5216  5588 I TestRunner: finished: starterWorkflowsRun(uk.jj.pdfpro.ProFeaturesTest)
+12-19 06:08:51.867  5527  5682 I TestRunner: started: starterWorkflowsRun(uk.jj.pdfpro.ProFeaturesTest)
+12-19 06:08:51.878  5940  5969 D libEGL  : Emulator has host GPU support, qemu.gles is set to 1.
+12-19 06:08:51.891  2056  5910 I GCoreUlr: WorldUpdater received intent Intent { act=com.google.android.location.reporting.ACTION_UPDATE_WORLD cmp=com.google.android.gms/com.google.android.location.reporting.service.DispatchingService (has extras) } with receiverAction init
+12-19 06:08:51.891  5940  5969 W libc    : Unable to set property "qemu.gles" to "1": connection failed; errno=13 (Permission denied)
+12-19 06:08:51.959  5940  5969 D libEGL  : loaded /vendor/lib64/egl/libEGL_emulation.so
+12-19 06:08:51.961  5527  5682 I ProTest : workflow Ready to email: 2104 bytes, 3 pages
+12-19 06:08:51.972  5527  5682 I ProTest : workflow Draft for review: 14135 bytes, 3 pages
+12-19 06:08:51.983  5527  5556 I uk.jj.pdfpro: Background concurrent copying GC freed 80887(4501KB) AllocSpace objects, 11(1856KB) LOS objects, 37% free, 10MB/16MB, paused 4.562ms total 313.810ms
+12-19 06:08:51.986  5527  5682 I TestRunner: finished: starterWorkflowsRun(uk.jj.pdfpro.ProFeaturesTest)
