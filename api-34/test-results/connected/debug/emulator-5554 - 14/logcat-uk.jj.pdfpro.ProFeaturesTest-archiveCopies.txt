@@ -1,165 +1,278 @@
-12-19 05:52:54.062  5039  5065 I TestRunner: started: archiveCopies(uk.jj.pdfpro.ProFeaturesTest)
-12-19 05:52:54.067  3574  5107 I ConfigUpdater: doneInstall
-12-19 05:52:54.078  3515  3719 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
-12-19 05:52:54.082  2118  2167 V DownloadManager: Deleting /data/data/com.android.providers.downloads/cache/08202014-metadata.txt via provider delete
-12-19 05:52:54.086  1664  1763 W ModernMediaScanner: Failed to visit /data/data/com.android.providers.downloads/cache/08202014-metadata.txt: java.nio.file.NoSuchFileException: /data/data/com.android.providers.downloads/cache/08202014-metadata.txt
-12-19 05:52:54.119  3515  3760 W .gms.persistent: Long monitor contention with owner netscheduler-queue-handler (3913) at void bytb.o(int)(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4) waiters=0 in void bytb.u(byps, int) for 266ms
-12-19 05:52:54.124  3515  3760 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 106 [CONTEXT service_id=218 ]
-12-19 05:52:54.125  1664  1763 I MediaProvider: Scanned internal due to REASON_DEMAND, found 0 items in 39ms, 0 inserts 0 updates 0 deletes
-12-19 05:52:54.144  1475  3415 I Icing   : updateResources: need to parse arkh{com.google.android.gms}
-12-19 05:52:54.159  2630  2846 W TimedProcessReaper: Scheduling killing of process to refresh configuration
-12-19 05:52:54.160  2630  2630 I PhenotypeBackgroundRecv: Skipping com.google.android.dialer.directboot#com.google.android.dialer which doesn't use ProcessStable flags.
-12-19 05:52:54.184  3515  3719 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
-12-19 05:52:54.209  3515  3771 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 132 uptime_millis: 132 exec_start_elapsed_seconds: 106 [CONTEXT service_id=218 ]
-12-19 05:52:54.214  2118  2167 V DownloadManager: Deleting /data/data/com.android.providers.downloads/cache/08202014-pins.txt via provider delete
-12-19 05:52:54.216  1664  1763 W ModernMediaScanner: Failed to visit /data/data/com.android.providers.downloads/cache/08202014-pins.txt: java.nio.file.NoSuchFileException: /data/data/com.android.providers.downloads/cache/08202014-pins.txt
-12-19 05:52:54.241  3515  3719 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
-12-19 05:52:54.242  1664  1763 I MediaProvider: Scanned internal due to REASON_DEMAND, found 0 items in 27ms, 0 inserts 0 updates 0 deletes
-12-19 05:52:54.258  3515  4398 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
-12-19 05:52:54.274  3515  4398 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
-12-19 05:52:54.300  3515  4398 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
-12-19 05:52:54.306  3574  5107 I ConfigUpdater: Update downloaded, starting installation
-12-19 05:52:54.325  1475  2837 I Pay     : Device does not support HCE. [CONTEXT service_id=198 ]
-12-19 05:52:54.326  3515  4897 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 106 [CONTEXT service_id=218 ]
-12-19 05:52:54.333  3574  5107 I ConfigUpdater: doneInstall
-12-19 05:52:54.335  2118  2167 V DownloadManager: Deleting /data/data/com.android.providers.downloads/cache/11042026-sms-denylist-metadata.txt via provider delete
-12-19 05:52:54.357  1664  1763 W ModernMediaScanner: Failed to visit /data/data/com.android.providers.downloads/cache/11042026-sms-denylist-metadata.txt: java.nio.file.NoSuchFileException: /data/data/com.android.providers.downloads/cache/11042026-sms-denylist-metadata.txt
-12-19 05:52:54.360  1664  1763 I MediaProvider: Scanned internal due to REASON_DEMAND, found 0 items in 4ms, 0 inserts 0 updates 0 deletes
-12-19 05:52:54.383  3515  4541 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
-12-19 05:52:54.384  3515  4541 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
-12-19 05:52:54.385  2118  2167 V DownloadManager: Deleting /data/data/com.android.providers.downloads/cache/11042026-sms-denylist.txt via provider delete
-12-19 05:52:54.393  1664  1763 W ModernMediaScanner: Failed to visit /data/data/com.android.providers.downloads/cache/11042026-sms-denylist.txt: java.nio.file.NoSuchFileException: /data/data/com.android.providers.downloads/cache/11042026-sms-denylist.txt
-12-19 05:52:54.397  3515  4541 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
-12-19 05:52:54.408  2630  2867 W TimedProcessReaper: Scheduling killing of process to refresh configuration
-12-19 05:52:54.409  2630  2630 I PhenotypeBackgroundRecv: Skipping com.google.android.dialershared.directboot#com.google.android.dialer which doesn't use ProcessStable flags.
-12-19 05:52:54.410  5039  5065 D PdfBox-Android: Type 4 GSUB lookup table is not supported and will be ignored
-12-19 05:52:54.410  5039  5065 D PdfBox-Android: Type 4 GSUB lookup table is not supported and will be ignored
-12-19 05:52:54.410  5039  5065 D PdfBox-Android: Type 6 GSUB lookup table is not supported and will be ignored
-12-19 05:52:54.410  5039  5065 D PdfBox-Android: Type 4 GSUB lookup table is not supported and will be ignored
-12-19 05:52:54.410  5039  5065 D PdfBox-Android: Type 4 GSUB lookup table is not supported and will be ignored
-12-19 05:52:54.418  3515  3531 I .gms.persistent: Background young concurrent copying GC freed 34992(1596KB) AllocSpace objects, 0(0B) LOS objects, 0% free, 30MB/30MB, paused 18.311ms,27us total 85.588ms
-12-19 05:52:54.431  3515  4398 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
-12-19 05:52:54.433  3515  4398 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
-12-19 05:52:54.440  1664  1763 I MediaProvider: Scanned internal due to REASON_DEMAND, found 0 items in 47ms, 0 inserts 0 updates 0 deletes
-12-19 05:52:54.462  3515  4897 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:5 result: 2 elapsed_millis: 115 uptime_millis: 115 exec_start_elapsed_seconds: 106 [CONTEXT service_id=218 ]
-12-19 05:52:54.464  3515  4398 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
-12-19 05:52:54.470  5039  5052 I uk.jj.pdfpro: Background young concurrent copying GC freed 65826(1864KB) AllocSpace objects, 11(412KB) LOS objects, 10% free, 6365KB/7090KB, paused 30us,5us total 113.792ms
-12-19 05:52:54.473  5039  5065 W PdfBox-Android: Using fallback font LiberationSans for base font Times-Bold
-12-19 05:52:54.506   519   528 I system_server: Background young concurrent copying GC freed 664599(21MB) AllocSpace objects, 19(2012KB) LOS objects, 42% free, 28MB/49MB, paused 4.055ms,65us total 230.004ms
-12-19 05:52:54.539  5039  5065 W PdfBox-Android: Using fallback font Roboto-Regular for base font Times-Italic
-12-19 05:52:54.574  5039  5065 W PdfBox-Android: Using fallback font LiberationSans for base font Times-BoldItalic
-12-19 05:52:54.586  3515  3739 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
-12-19 05:52:54.590  1475  1475 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.ocr.service.internal.START dat=chimera-action:/... cmp=com.google.android.gms/.chimera.GmsInternalApiService }
-12-19 05:52:54.593  1475  3415 I GmsModuleFndr: Beginning GMS chimera module scan
-12-19 05:52:54.602  3515  3739 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
-12-19 05:52:54.603  1475  3415 I ModuleSetMgr: Computing pending module set with APKs: [[AdsFdrDynamite.integ:231004600100000], [Cronetdynamite:231818190800], [Dynamiteloader:231818190000], [Dynamitemodulesa:231818190000], [Dynamitemodulesc:231818190000], [Googlecertificates:231818190000], [Mapsdynamite:231818190000], [Measurementdynamite:231818190000]]
-12-19 05:52:54.603  3515  3739 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
-12-19 05:52:54.614  5039  5052 I uk.jj.pdfpro: Background concurrent copying GC freed 45598(1301KB) AllocSpace objects, 1(404KB) LOS objects, 49% free, 5795KB/11MB, paused 24us,6us total 119.278ms
-12-19 05:52:54.615  1475  3415 I ModuleSetMgr: Download of container feature antifingerprinting is disabled.
-12-19 05:52:54.615  1475  3415 I ModuleSetMgr: Download of container feature appsearch_dynamite_impl is disabled.
-12-19 05:52:54.615  1475  3415 I ModuleSetMgr: Download of container feature brella_dynamite is disabled.
-12-19 05:52:54.639  1475  3415 I ModuleSetMgr: Download of container feature cameraconnectivity_impl is disabled.
-12-19 05:52:54.639  1475  3415 I ModuleSetMgr: Download of container feature dck_management is disabled.
-12-19 05:52:54.639  1475  3415 I ModuleSetMgr: Download of container feature easyunlock is disabled.
-12-19 05:52:54.640  1475  3415 I ModuleSetMgr: Download of container feature enterprise is disabled.
-12-19 05:52:54.642  1475  3415 I ModuleSetMgr: Download of container feature enterprise_zt_mp_complete is disabled.
-12-19 05:52:54.649  1475  3415 I ModuleSetMgr: Download of container feature fast_pair is disabled.
-12-19 05:52:54.649  1475  3415 I ModuleSetMgr: Download of container feature game_platform is disabled.
-12-19 05:52:54.649  1475  3415 I ModuleSetMgr: Download of container feature games is disabled.
-12-19 05:52:54.652  1475  3415 I ModuleSetMgr: Download of container feature growth_upgradeparty is disabled.
-12-19 05:52:54.652  1475  3415 I ModuleSetMgr: Download of container feature tflite_dynamite is disabled.
-12-19 05:52:54.653  1475  3415 I ModuleSetMgr: Download of container feature homegraph is disabled.
-12-19 05:52:54.653  1475  3415 I ModuleSetMgr: Download of container feature magictether is disabled.
-12-19 05:52:54.653  1475  3415 I ModuleSetMgr: Download of container feature maps_core is disabled.
-12-19 05:52:54.653  1475  3415 I ModuleSetMgr: Download of container feature mlkit.docscan.crop is disabled.
-12-19 05:52:54.655  5039  5065 W PdfBox-Android: Using fallback font LiberationSans for base font Helvetica-Bold
-12-19 05:52:54.653  1475  3415 I ModuleSetMgr: Download of container feature mlkit.docscan.enhance is disabled.
-12-19 05:52:54.659  1475  3415 I ModuleSetMgr: Download of container feature multipackage_debug is disabled.
-12-19 05:52:54.659  1475  3415 I ModuleSetMgr: Download of container feature payse is disabled.
-12-19 05:52:54.665  3515  3719 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
-12-19 05:52:54.665  1475  3415 I ModuleSetMgr: Download of container feature permissions_debug is disabled.
-12-19 05:52:54.665  1475  3415 I ModuleSetMgr: Download of container feature play_cloud_search is disabled.
-12-19 05:52:54.666  1475  3415 I ModuleSetMgr: Download of container feature semanticlocation_debug is disabled.
-12-19 05:52:54.667  1475  3415 I ModuleSetMgr: Download of container feature tflite_delegate_edgetpu is disabled.
-12-19 05:52:54.669  1475  3415 I ModuleSetMgr: Download of container feature tflite_delegate_test is disabled.
-12-19 05:52:54.671  1475  3415 I ModuleSetMgr: Download of container feature tflite_gpu_dynamite is disabled.
-12-19 05:52:54.671  1475  3415 I ModuleSetMgr: Download of container feature userstatus_impl is disabled.
-12-19 05:52:54.672  1475  3415 I ModuleSetMgr: Download of container feature usonia_iam is disabled.
-12-19 05:52:54.678  1475  3415 I ModuleSetMgr: Download of container feature vision.face is disabled.
-12-19 05:52:54.678  1475  3415 I ModuleSetMgr: Download of container feature vision.ica is disabled.
-12-19 05:52:54.678  1475  3415 I ModuleSetMgr: Download of container feature vision.ocr is disabled.
-12-19 05:52:54.680  1475  3415 I ModuleSetMgr: Pending container module APKs: []
-12-19 05:52:54.680  1475  3415 I ModuleSetMgr: Pending non-container module APKs: []
-12-19 05:52:54.688  5039  5065 W PdfBox-Android: Using fallback font Roboto-Regular for base font Helvetica-Oblique
-12-19 05:52:54.694  3515  3719 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
-12-19 05:52:54.699  3515  3719 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
-12-19 05:52:54.720  5039  5065 W PdfBox-Android: Using fallback font LiberationSans for base font Helvetica-BoldOblique
-12-19 05:52:54.742  3515  4398 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
-12-19 05:52:54.804  3515  3531 I .gms.persistent: Background concurrent copying GC freed 275363(10MB) AllocSpace objects, 4(2148KB) LOS objects, 48% free, 25MB/49MB, paused 39us,19us total 384.813ms
-12-19 05:52:54.871  5039  5065 W PdfBox-Android: Using fallback font Roboto-Regular for base font Symbol
-12-19 05:52:54.889  5039  5065 W PdfBox-Android: Using fallback font Roboto-Regular for base font ZapfDingbats
-12-19 05:52:54.892  5039  5065 I ProTest : pdfa standard fonts: These fonts aren't built into the PDF, so it can't be made into PDF/A: Helvetica. Print it to PDF again with fonts embedded, then try once more.
-12-19 05:52:55.059  1475  1484 I gle.android.gms: Background young concurrent copying GC freed 77069(3785KB) AllocSpace objects, 30(1256KB) LOS objects, 8% free, 20MB/22MB, paused 131us,29us total 121.342ms
-12-19 05:52:55.063  3515  3530 I .gms.persistent: Compiler allocated 5011KB to compile void bwhy.C(java.util.Set, long, dmuh, dmui, java.util.List, java.util.LinkedHashMap, dzew, bwhx, boolean)
-12-19 05:52:55.064  5039  5065 D PdfBox-Android: Type 4 GSUB lookup table is not supported and will be ignored
-12-19 05:52:55.064  5039  5065 D PdfBox-Android: Type 4 GSUB lookup table is not supported and will be ignored
-12-19 05:52:55.064  5039  5065 D PdfBox-Android: Type 6 GSUB lookup table is not supported and will be ignored
-12-19 05:52:55.065  5039  5065 D PdfBox-Android: Type 4 GSUB lookup table is not supported and will be ignored
-12-19 05:52:55.065  5039  5065 D PdfBox-Android: Type 4 GSUB lookup table is not supported and will be ignored
-12-19 05:52:55.066  1475  3415 I ChimeraCfgMgr: Updating module config: container:2318189190800 -> container:2318189190800
-12-19 05:52:55.068  1475  1483 I gle.android.gms: Compiler allocated 5704KB to compile hlm hko.f(int, java.util.List, java.util.List, hse, java.lang.String, java.util.List, java.util.List, java.util.List, java.lang.String, java.util.List, java.util.List, hiz)
-12-19 05:52:55.068  1475  3415 E DowngradeHelper: isModuleDowngradeRequired false
-12-19 05:52:55.071  1475  4675 I Icing   : Indexing com.google.android.gms-apps from com.google.android.gms
-12-19 05:52:55.085  1475  4675 I Icing   : Indexing done com.google.android.gms-apps
-12-19 05:52:55.098  1475  3415 I GmsDebugLogger: [46] container:2318189190800
-12-19 05:52:55.100  3515  3515 I ChimeraModuleLdr: Module config changed, forcing restart due to module com.google.android.gms.rcs
-12-19 05:52:55.101  3515  3515 I Process : Sending signal. PID: 3515 SIG: 9
-12-19 05:52:55.102  1475  3415 I ChimeraModuleLdr: Module config changed, forcing restart due to module com.google.android.gms.rcs
-12-19 05:52:55.102  1475  3415 I Process : Sending signal. PID: 1475 SIG: 9
-12-19 05:52:55.130   519   551 I libprocessgroup: Successfully killed process cgroup uid 10131 pid 1475 in 0ms
-12-19 05:52:55.134   519   820 E IPCThreadState: Binder transaction failure: 448987/29189/-3
-12-19 05:52:55.135   336   336 I Zygote  : Process 1475 exited due to signal 9 (Killed)
-12-19 05:52:55.144   336   336 I Zygote  : Process 3515 exited due to signal 9 (Killed)
-12-19 05:52:55.147  1018  1365 D BtGatt.GattService: Binder is dead - unregistering scanner (1)!
-12-19 05:52:55.148   519   762 D ConnectivityService: releasing NetworkRequest [ REQUEST id=110, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10131 RequestorUid: 10131 RequestorPkg: com.google.android.gms UnderlyingNetworks: Null] ] (release request)
-12-19 05:52:55.148   519   538 I ServiceWatcher: [network] disconnected from 10131/com.google.android.gms/com.google.android.location.network.NetworkLocationService@2
-12-19 05:52:55.148   519   538 I ServiceWatcher: [fused] disconnected from 10131/com.google.android.gms/com.google.android.location.fused.FusedLocationService@1
-12-19 05:52:55.148   519   538 I ServiceWatcher: [GeofenceProxy] disconnected from 10131/com.google.android.gms/com.google.android.location.internal.GoogleLocationManagerService@1
-12-19 05:52:55.148   519   538 I ServiceWatcher: [HardwareActivityRecognitionProxy] disconnected from 10131/com.google.android.gms/com.google.android.location.internal.server.HardwareArProviderService@1
-12-19 05:52:55.149   519   538 I ServiceWatcher: [GeocoderProxy] disconnected from 10131/com.google.android.gms/.location.geocode.GeocodeService@2
-12-19 05:52:55.149  1018  1396 D BtGatt.GattService: Binder is dead - unregistering scanner (2)!
-12-19 05:52:55.150   519   538 I ServiceWatcher: [RealLocationTimeZoneProviderProxy] disconnected from 10131/com.google.android.gms/.geotimezone.GeoTimeZoneService@1
-12-19 05:52:55.152   519   539 E IPCThreadState: Binder transaction failure: 448993/29189/-3
-12-19 05:52:55.154   519   759 W WificondScannerImpl: stopBatchedScan() is not supported
-12-19 05:52:55.154  1018  1365 D BtGatt.GattService: stopScan() - queue size =2
-12-19 05:52:55.155  1018  1396 D BtGatt.GattService: stopScan() - queue size =2
-12-19 05:52:55.155  1018  1365 D ActivityAttributionService: notifyActivityAttributionInfo UID=1002 packageName=com.google.android.bluetooth deviceAddress=no_active_device_address
-12-19 05:52:55.155  1018  1365 I bt_btif : packages/modules/Bluetooth/system/btif/src/bluetooth.cc:829 get_profile_interface: get_profile_interface: id = activity_attribution
-12-19 05:52:55.155  1018  1295 D BtGatt.ScanManager: handling stopping scan  [ScanClient scanModeApp -1 scanModeUsed -1 [appScanStats com.google.uid.shared:10131]]
-12-19 05:52:55.155  1018  1295 D BtGatt.ScanManager: stop gattClientScanNative
-12-19 05:52:55.155  1018  1295 I bt_stack: [INFO:le_scanning_manager.cc(168)] Scan in shim layer stopped
-12-19 05:52:55.155  1018  1230 I bluetooth: packages/modules/Bluetooth/system/gd/hci/le_scanning_manager.cc:588 stop_scan: Scanning already stopped, return!
-12-19 05:52:55.155  1018  1295 W bt_shim_scanner: packages/modules/Bluetooth/system/main/shim/le_scanning_manager.cc:190 Scan: Invalid state: start:0, current scan state: 0
-12-19 05:52:55.155  1018  1295 W BtGatt.ScanManager: There is no scan radio to stop
-12-19 05:52:55.155  1018  1295 D BtGatt.ScanManager: app died, unregister scanner - 1
-12-19 05:52:55.155  1018  1396 D ActivityAttributionService: notifyActivityAttributionInfo UID=1002 packageName=com.google.android.bluetooth deviceAddress=no_active_device_address
-12-19 05:52:55.156  1018  1396 I bt_btif : packages/modules/Bluetooth/system/btif/src/bluetooth.cc:829 get_profile_interface: get_profile_interface: id = activity_attribution
-12-19 05:52:55.156  1018  1295 D BtGatt.GattService: unregisterScanner() - scannerId=1
-12-19 05:52:55.156  1018  1295 I bt_stack: [INFO:le_scanning_manager.cc(162)] Unregister in shim layer, scanner_id:1
-12-19 05:52:55.156  1018  1295 D BtGatt.ScanManager: handling stopping scan  [ScanClient scanModeApp -1 scanModeUsed -1 [appScanStats com.google.uid.shared:10131]]
-12-19 05:52:55.156  1018  1295 D BtGatt.ScanManager: stop gattClientScanNative
-12-19 05:52:55.156  1018  1295 I bt_stack: [INFO:le_scanning_manager.cc(168)] Scan in shim layer stopped
-12-19 05:52:55.156  1018  1230 I bluetooth: packages/modules/Bluetooth/system/gd/hci/le_scanning_manager.cc:588 stop_scan: Scanning already stopped, return!
-12-19 05:52:55.156  1018  1295 W bt_shim_scanner: packages/modules/Bluetooth/system/main/shim/le_scanning_manager.cc:190 Scan: Invalid state: start:0, current scan state: 0
-12-19 05:52:55.156  1018  1295 W BtGatt.ScanManager: There is no scan radio to stop
-12-19 05:52:55.156  1018  1295 D BtGatt.ScanManager: app died, unregister scanner - 2
-12-19 05:52:55.156  1018  1295 D BtGatt.GattService: unregisterScanner() - scannerId=2
-12-19 05:52:55.157  1018  1295 I bt_stack: [INFO:le_scanning_manager.cc(162)] Unregister in shim layer, scanner_id:2
-12-19 05:52:55.157   519   551 I libprocessgroup: Successfully killed process cgroup uid 10131 pid 3515 in 0ms
-12-19 05:52:55.170   336   336 D Zygote  : Forked child process 5158
-12-19 05:52:55.173  5158  5158 I .gms.persistent: Using CollectorTypeCC GC.
-12-19 05:52:55.174  5158  5158 W .gms.persistent: Unexpected CPU variant for x86: x86_64.
-12-19 05:52:55.174  5158  5158 W .gms.persistent: Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, tremont, kabylake, default
-12-19 05:52:55.174  5158  5158 E .gms.persistent: Not starting debugger since process cannot load the jdwp agent.
-12-19 05:52:55.189  5039  5065 I ProTest : pdfa made: fonts-pdfa.pdf 235548, scan-pdfa.pdf 9082
-12-19 05:52:55.189  5039  5065 I TestRunner: finished: archiveCopies(uk.jj.pdfpro.ProFeaturesTest)
+12-19 06:00:32.899  4927  4955 I TestRunner: started: archiveCopies(uk.jj.pdfpro.ProFeaturesTest)
+12-19 06:00:32.905  5064  5084 D CompatibilityChangeReporter: Compat change id reported: 160794467; UID 10118; state: ENABLED
+12-19 06:00:32.912  5064  5064 D CompatibilityChangeReporter: Compat change id reported: 194532703; UID 10118; state: ENABLED
+12-19 06:00:32.912  5064  5064 D CompatibilityChangeReporter: Compat change id reported: 253665015; UID 10118; state: ENABLED
+12-19 06:00:32.942  1599  1624 D CompatibilityChangeReporter: Compat change id reported: 150939131; UID 10177; state: ENABLED
+12-19 06:00:32.947  1726  2440 W TimedProcessReaper: Scheduling killing of process to refresh configuration
+12-19 06:00:32.954  1403  4981 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-19 06:00:32.955  1403  4981 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-19 06:00:32.955  1403  4981 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-19 06:00:32.956  1403  4981 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-19 06:00:32.956  1403  4981 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
+12-19 06:00:32.957  1403  4981 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-19 06:00:32.957  1403  4981 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-19 06:00:32.957  1403  4981 I NamespaceManager: Package 1 name not found! Using module version.
+12-19 06:00:32.977  1726  1726 I BgTaskExecutorImpl: Starting EXCLUSIVE background task FETCH_CONFIGS_FROM_PHENOTYPE.
+12-19 06:00:32.987  1599  1748 I MediaProvider: Changed PhotoPickerGetContentActivity component state to STATE_ENABLED ( 1 )
+12-19 06:00:32.996  4927  4936 I uk.jj.pdfpro: Background concurrent copying GC freed 48223(1961KB) AllocSpace objects, 16(1368KB) LOS objects, 49% free, 3306KB/6612KB, paused 11.265ms,243us total 236.336ms
+12-19 06:00:33.004  1403  3164 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
+12-19 06:00:33.042  1446  4881 I Dck     : doesDeviceHaveSupportedWirelessCapabilities: wccSysProp:0, wccMendel:1, deviceWccOverride:false [CONTEXT service_id=289 ]
+12-19 06:00:33.042  1446  4881 I Dck     : isDckModuleEligible: isAtLeastR:true, hasWccSupport:false, downloadAllowed:false [CONTEXT service_id=289 ]
+12-19 06:00:33.042  1446  4881 W Dck     : Dck module not eligible for asynchronous downloading [CONTEXT service_id=289 ]
+12-19 06:00:33.096  4927  5088 D ProfileInstaller: Installing profile for uk.jj.pdfpro
+12-19 06:00:33.109  1599  1748 I MediaProvider: Changed PhotoPickerUserSelectActivity component state to STATE_ENABLED ( 1 )
+12-19 06:00:33.146  2878  3420 I PhenotypeBackgroundRecv: Successfully updated snapshot for com.google.android.libraries.surveys#com.google.android.dialer
+12-19 06:00:33.149  2878  2878 I PhenotypeBackgroundRecv: Skipping com.google.android.dialer which doesn't use ProcessStable flags.
+12-19 06:00:33.172  1599  1748 I TranscodeHelper: Empty transcode compat stale
+12-19 06:00:33.177  1599  1748 I TranscodeHelper: Parsed 0 packages from resource
+12-19 06:00:33.178   524  1591 W WifiService: Permission violation - getConfiguredNetworks not allowed for uid=10118, packageName=com.google.android.settings.intelligence, reason=java.lang.SecurityException: UID 10118 has no location permission
+12-19 06:00:33.222  1403  4981 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-19 06:00:33.232  1403  4981 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-19 06:00:33.232  1403  4981 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-19 06:00:33.233  1403  4981 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-19 06:00:33.237  1403  4981 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
+12-19 06:00:33.239  1403  4981 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-19 06:00:33.249  1599  1748 I TranscodeHelper: Parsed 8 packages from device config
+12-19 06:00:33.249  1403  4981 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-19 06:00:33.252  1403  4981 I NamespaceManager: Package 1 name not found! Using module version.
+12-19 06:00:33.253  1403  3164 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
+12-19 06:00:33.305  1599  1748 I MediaApplication: PhotoPickerSettingsActivity is now disabled.
+12-19 06:00:33.322  1403  1403 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.nearby.exposurenotification.START dat=chimera-action:/... cmp=com.google.android.gms/.chimera.PersistentApiServiceNoInstantApps }
+12-19 06:00:33.323  1403  1403 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.nearby.exposurenotification.START dat=chimera-action:/... cmp=com.google.android.gms/.chimera.PersistentApiServiceNoInstantApps }
+12-19 06:00:33.462  1403  3239 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 110 [CONTEXT service_id=218 ]
+12-19 06:00:33.557  1403  4482 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 205 uptime_millis: 205 exec_start_elapsed_seconds: 110 [CONTEXT service_id=218 ]
+12-19 06:00:33.596  1403  1466 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
+12-19 06:00:33.649  1446  1454 I gle.android.gms: Background young concurrent copying GC freed 118683(6123KB) AllocSpace objects, 78(2712KB) LOS objects, 30% free, 17MB/25MB, paused 49.039ms,14us total 508.242ms
+12-19 06:00:33.713  1403  1466 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
+12-19 06:00:33.765  1403  1466 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
+12-19 06:00:33.805  4927  4955 D PdfBox-Android: Type 4 GSUB lookup table is not supported and will be ignored
+12-19 06:00:33.806  4927  4955 D PdfBox-Android: Type 4 GSUB lookup table is not supported and will be ignored
+12-19 06:00:33.806  4927  4955 D PdfBox-Android: Type 6 GSUB lookup table is not supported and will be ignored
+12-19 06:00:33.806  4927  4955 D PdfBox-Android: Type 4 GSUB lookup table is not supported and will be ignored
+12-19 06:00:33.807  4927  4955 D PdfBox-Android: Type 4 GSUB lookup table is not supported and will be ignored
+12-19 06:00:33.820  4927  4936 I uk.jj.pdfpro: Background young concurrent copying GC freed 56087(1454KB) AllocSpace objects, 2(40KB) LOS objects, 11% free, 5840KB/6612KB, paused 22us,4us total 134.674ms
+12-19 06:00:33.932  1403  4909 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
+12-19 06:00:33.943  4927  4955 W PdfBox-Android: Using fallback font LiberationSans for base font Times-Bold
+12-19 06:00:34.022  1506  1728 I SuperDelight: SuperDelightMergingStrategy.merge():55 SuperDelightMergingStrategy#merge(): selected[[main_en_us_2022101700_1]] synced[[main_en_840_2022102600_1]]
+12-19 06:00:34.022  1506  1728 I SP      : Sync for delight succeeded in 4490 ms: {added: [main_en_840_2022102600_1], metadata: false
+12-19 06:00:34.030  1506  1728 I SP      : GC for 'delight' (10) with ttl of 0 ms took 0 ms (0/0/0)
+12-19 06:00:34.030  1506  1568 I SuperDelight: SuperDelightManager$2.onSuccess():635 delight sync success, adding to data file manager
+12-19 06:00:34.031  1506  1568 I DataFileManager: DataFileManager.addDataWithoutNotify():166 adding data en-840 delight
+12-19 06:00:34.031  1506  1568 I DataFileManager: DataFileManager.addDataWithoutNotify():162 data en-US already exists
+12-19 06:00:34.057   524  2104 D WifiNl80211Manager: Scan result ready event
+12-19 06:00:34.057   524  2104 D WifiNative: Scan result ready event
+12-19 06:00:34.076  1403  1476 W BpBinder: Large outgoing transaction of 323636 bytes, interface descriptor , code 4
+12-19 06:00:34.085  1726  2299 W TimedProcessReaper: Scheduling killing of process to refresh configuration
+12-19 06:00:34.089  1403  4981 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-19 06:00:34.093  1403  4981 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-19 06:00:34.093  1403  4981 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-19 06:00:34.093  1403  4981 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-19 06:00:34.093  1403  4981 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
+12-19 06:00:34.094  1403  4981 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-19 06:00:34.095  1403  4981 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-19 06:00:34.095  1403  4981 I NamespaceManager: Package 1 name not found! Using module version.
+12-19 06:00:34.101  1726  2179 W A       : Can't format flag AndroidGsaVelourJars__velour_birthdaydoodle_jar__name to integer.
+12-19 06:00:34.101  1726  2179 W A       : Can't format flag AndroidGsaVelourJars__velour_call_jar__name to integer.
+12-19 06:00:34.101  1726  2179 W A       : Can't format flag AndroidGsaVelourJars__velour_canvas_jar__name to integer.
+12-19 06:00:34.101  1726  2179 W A       : Can't format flag AndroidGsaVelourJars__velour_chkpkg_jar__name to integer.
+12-19 06:00:34.101  1726  2179 W A       : Can't format flag AndroidGsaVelourJars__velour_crashtest_jar__name to integer.
+12-19 06:00:34.101  1726  2179 W A       : Can't format flag AndroidGsaVelourJars__velour_dining_jar__name to integer.
+12-19 06:00:34.101  1726  2179 W A       : Can't format flag AndroidGsaVelourJars__velour_doodle_notifications_jar__name to integer.
+12-19 06:00:34.101  1726  2179 W A       : Can't format flag AndroidGsaVelourJars__velour_imageviewer_jar__name to integer.
+12-19 06:00:34.101  1726  2179 W A       : Can't format flag AndroidGsaVelourJars__velour_ipa_jar__name to integer.
+12-19 06:00:34.101  1726  2179 W A       : Can't format flag AndroidGsaVelourJars__velour_jslocation_jar__name to integer.
+12-19 06:00:34.101  1726  2179 W A       : Can't format flag AndroidGsaVelourJars__velour_localintent_jar__name to integer.
+12-19 06:00:34.101  1726  2179 W A       : Can't format flag AndroidGsaVelourJars__velour_messaging_jar__name to integer.
+12-19 06:00:34.101  1726  2179 W A       : Can't format flag AndroidGsaVelourJars__velour_nativesrp_activity_jar__name to integer.
+12-19 06:00:34.101  1726  2179 W A       : Can't format flag AndroidGsaVelourJars__velour_nativesrp_presenter_jar__name to integer.
+12-19 06:00:34.101  1726  2179 W A       : Can't format flag AndroidGsaVelourJars__velour_nowcontent_jar__name to integer.
+12-19 06:00:34.102  1726  2179 W A       : Can't format flag AndroidGsaVelourJars__velour_recents_activity_jar__name to integer.
+12-19 06:00:34.102  1726  2179 W A       : Can't format flag AndroidGsaVelourJars__velour_save_jar__name to integer.
+12-19 06:00:34.102  1726  2179 W A       : Can't format flag AndroidGsaVelourJars__velour_searchresults_activity_jar__name to integer.
+12-19 06:00:34.102  1726  2179 W A       : Can't format flag AndroidGsaVelourJars__velour_test_jar__name to integer.
+12-19 06:00:34.102  1726  2179 W A       : Can't format flag AndroidGsaVelourJars__velour_weather_jar__name to integer.
+12-19 06:00:34.102  1726  2179 W A       : Can't format flag bindle_flags__bloblobber_blob to integer.
+12-19 06:00:34.102  1726  2179 W A       : Can't format flag bindle_flags__velour_jar to integer.
+12-19 06:00:34.104  2878  3122 W TimedProcessReaper: Scheduling killing of process to refresh configuration
+12-19 06:00:34.115  1726  2177 I A       : Refusing EXCLUSIVE task 24, it is already pending. Try again in 319 seconds.
+12-19 06:00:34.115  4927  4955 W PdfBox-Android: Using fallback font Roboto-Regular for base font Times-Italic
+12-19 06:00:34.117  1726  2147 I FedAssExpListener: Fed-ass not supported for signed out users.
+12-19 06:00:34.118  1726  2147 I FedAssExpListener: Successfully processed experiments changed.
+12-19 06:00:34.119  1726  2178 I A       : NGA enabled in interactor.
+12-19 06:00:34.119  1726  2177 I OpaEligibilityChecker: send OpaEligibilityChange broadcast to CommonBroadcastReceiver
+12-19 06:00:34.126  1726  2177 W CorpusConfigHelper: Invalid input from icing corpus JSON flag.
+12-19 06:00:34.126  1726  2177 W CorpusConfigHelper: android.util.MalformedJsonException: Use JsonReader.setLenient(true) to accept malformed JSON at line 123 column 2
+12-19 06:00:34.126  1726  2177 W CorpusConfigHelper: 	at android.util.JsonReader.syntaxError(JsonReader.java:1162)
+12-19 06:00:34.126  1726  2177 W CorpusConfigHelper: 	at android.util.JsonReader.checkLenient(JsonReader.java:840)
+12-19 06:00:34.126  1726  2177 W CorpusConfigHelper: 	at android.util.JsonReader.nextInArray(JsonReader.java:615)
+12-19 06:00:34.126  1726  2177 W CorpusConfigHelper: 	at android.util.JsonReader.peek(JsonReader.java:345)
+12-19 06:00:34.126  1726  2177 W CorpusConfigHelper: 	at android.util.JsonReader.hasNext(JsonReader.java:321)
+12-19 06:00:34.126  1726  2177 W CorpusConfigHelper: 	at com.google.android.apps.gsa.searchbox.c.b.b.k.c(PG:7)
+12-19 06:00:34.126  1726  2177 W CorpusConfigHelper: 	at com.google.android.apps.gsa.searchbox.c.b.b.j.a(Unknown Source:2)
+12-19 06:00:34.126  1726  2177 W CorpusConfigHelper: 	at com.google.android.apps.gsa.search.core.i.r.run(PG:5)
+12-19 06:00:34.126  1726  2177 W CorpusConfigHelper: 	at com.google.android.libraries.gsa.k.a.h.run(PG:2)
+12-19 06:00:34.126  1726  2177 W CorpusConfigHelper: 	at com.google.android.apps.gsa.shared.util.c.a.cf.b(PG:1)
+12-19 06:00:34.126  1726  2177 W CorpusConfigHelper: 	at com.google.android.apps.gsa.shared.util.c.a.ci.run(PG:1)
+12-19 06:00:34.126  1726  2177 W CorpusConfigHelper: 	at com.google.android.libraries.i.ae.run(PG:1)
+12-19 06:00:34.126  1726  2177 W CorpusConfigHelper: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-19 06:00:34.126  1726  2177 W CorpusConfigHelper: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-19 06:00:34.126  1726  2177 W CorpusConfigHelper: 	at com.google.android.libraries.i.k.run(PG:2)
+12-19 06:00:34.126  1726  2177 W CorpusConfigHelper: 	at com.google.android.libraries.i.p.run(PG:4)
+12-19 06:00:34.126  1726  2177 W CorpusConfigHelper: 	at java.lang.Thread.run(Thread.java:1012)
+12-19 06:00:34.144  1446  3171 I Icing   : IndexChimeraService.getServiceInterface callingPackage=com.google.android.googlequicksearchbox componentName=agsa_icing_connection serviceId=33
+12-19 06:00:34.146  1446  3697 I Icing   : IndexChimeraService.getServiceInterface callingPackage=com.google.android.googlequicksearchbox componentName=agsa_icing_connection serviceId=32
+12-19 06:00:34.149  1446  4705 W Icing   : No valid account for uploading user actions
+12-19 06:00:34.152  1726  1726 I A       : Refusing EXCLUSIVE task 21, it is already pending. Try again in 359 seconds.
+12-19 06:00:34.155  1726  1726 I A       : Refusing EXCLUSIVE task 21, it is already pending. Try again in 359 seconds.
+12-19 06:00:34.155  1403  3239 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.gcm.gmsproc.GcmInGmsTaskService started execution. cause:5 exec_start_elapsed_seconds: 111 [CONTEXT service_id=218 ]
+12-19 06:00:34.156  1446  3732 I GCM-GMS : Registering GMS for direct boot.
+12-19 06:00:34.167  1726  1792 I earchbox:search: Background concurrent copying GC freed 261545(9677KB) AllocSpace objects, 19(2224KB) LOS objects, 49% free, 17MB/35MB, paused 36us,15us total 116.953ms
+12-19 06:00:34.171  4927  4955 W PdfBox-Android: Using fallback font LiberationSans for base font Times-BoldItalic
+12-19 06:00:34.173  1446  4893 I Auth    : [SupervisedAccountIntentOperation] onHandleIntent(): android.intent.action.PACKAGE_ADDED
+12-19 06:00:34.173  1446  4893 I Auth    : [SupervisedAccountIntentOperation] This operation is disabled
+12-19 06:00:34.174  1446  4893 I BlockstoreStorage: Clearing Blockstore Data for package uk.jj.pdfpro.test [CONTEXT service_id=258 ]
+12-19 06:00:34.175  1446  4893 I BlockstoreStorage: Keyless data not found or its IsLastInstallationData = false. [CONTEXT service_id=258 ]
+12-19 06:00:34.175  1446  4893 I Dck     : doesDeviceHaveSupportedWirelessCapabilities: wccSysProp:0, wccMendel:1, deviceWccOverride:false [CONTEXT service_id=289 ]
+12-19 06:00:34.175  1446  4893 I Dck     : isDckModuleEligible: isAtLeastR:true, hasWccSupport:false, downloadAllowed:false [CONTEXT service_id=289 ]
+12-19 06:00:34.176  1446  4893 W Dck     : Dck module not eligible for asynchronous downloading [CONTEXT service_id=289 ]
+12-19 06:00:34.179  1446  1446 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS pkg=com.google.android.gms }
+12-19 06:00:34.179  1446  1446 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS pkg=com.google.android.gms }
+12-19 06:00:34.183  1446  4705 I Icing   : Usage reports ok 0, Failed Usage reports 0, indexed 0, rejected 0
+12-19 06:00:34.189  1446  1446 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS pkg=com.google.android.gms }
+12-19 06:00:34.190  1446  4705 W Icing   : No valid account for uploading user actions
+12-19 06:00:34.192  1446  4705 I Icing   : Usage reports ok 0, Failed Usage reports 0, indexed 0, rejected 0
+12-19 06:00:34.210  1403  5070 I Fitness : OnPackageChangedOperation got intent: Intent { act=android.intent.action.PACKAGE_CHANGED dat=package: flg=0x5000010 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) } [CONTEXT service_id=17 ]
+12-19 06:00:34.243  1403  5070 W GCM     : Unexpected forwarded intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package: flg=0x4000010 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) }
+12-19 06:00:34.244  1403  4980 W GCM     : Unexpected forwarded intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package: flg=0x4000010 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) }
+12-19 06:00:34.245  1403  3242 I FontLog : Package uk.jj.pdfpro.test has no metadata [CONTEXT service_id=132 ]
+12-19 06:00:34.250  1403  3242 I Fitness : FitCleanupIntentOperation received Intent android.intent.action.PACKAGE_CHANGED [CONTEXT service_id=17 ]
+12-19 06:00:34.252  1403  5071 I Fitness : OnPackageChangedOperation got intent: Intent { act=android.intent.action.PACKAGE_CHANGED dat=package: flg=0x5000010 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) } [CONTEXT service_id=17 ]
+12-19 06:00:34.254  1403  5070 I Fitness : OnPackageChangedOperation got intent: Intent { act=android.intent.action.PACKAGE_CHANGED dat=package: flg=0x5000010 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) } [CONTEXT service_id=17 ]
+12-19 06:00:34.267  1403  3242 I Fitness : FitCleanupIntentOperation received Intent android.intent.action.PACKAGE_CHANGED [CONTEXT service_id=17 ]
+12-19 06:00:34.268  1403  3242 I Fitness : FitCleanupIntentOperation received Intent android.intent.action.PACKAGE_CHANGED [CONTEXT service_id=17 ]
+12-19 06:00:34.274  1403  5121 I Fitness : OnPackageChangedOperation got intent: Intent { act=android.intent.action.PACKAGE_CHANGED dat=package: flg=0x5000010 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) } [CONTEXT service_id=17 ]
+12-19 06:00:34.297  1403  3242 I Fitness : FitCleanupIntentOperation received Intent android.intent.action.PACKAGE_CHANGED [CONTEXT service_id=17 ]
+12-19 06:00:34.309  4927  4955 W PdfBox-Android: Using fallback font LiberationSans for base font Helvetica-Bold
+12-19 06:00:34.314  4927  4936 I uk.jj.pdfpro: Background concurrent copying GC freed 56317(1595KB) AllocSpace objects, 1(404KB) LOS objects, 49% free, 5933KB/11MB, paused 10.545ms,6us total 447.284ms
+12-19 06:00:34.344  4927  4955 W PdfBox-Android: Using fallback font Roboto-Regular for base font Helvetica-Oblique
+12-19 06:00:34.355  1403  3242 I Fitness : OnPackageChangedOperation got intent: Intent { act=android.intent.action.PACKAGE_CHANGED dat=package: flg=0x45000010 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) } [CONTEXT service_id=17 ]
+12-19 06:00:34.359  1403  3242 I Fitness : FitCleanupIntentOperation received Intent android.intent.action.PACKAGE_CHANGED [CONTEXT service_id=17 ]
+12-19 06:00:34.375  4927  4955 W PdfBox-Android: Using fallback font LiberationSans for base font Helvetica-BoldOblique
+12-19 06:00:34.462  1446  2611 I Icing   : Indexing com.google.android.gms-internal.3p:MobileApplication from com.google.android.gms
+12-19 06:00:34.471  1403  1413 I .gms.persistent: Background young concurrent copying GC freed 387162(16MB) AllocSpace objects, 12(496KB) LOS objects, 45% free, 20MB/36MB, paused 18.954ms,23us total 147.353ms
+12-19 06:00:34.506  1724  2463 W YouTubeMusic: Could not register for notifications with InnerTube:
+12-19 06:00:34.506  1724  2463 W YouTubeMusic: abqx: zvm: Precondition check failed.
+12-19 06:00:34.506  1724  2463 W YouTubeMusic: 	at abqn.apply(Unknown Source:4)
+12-19 06:00:34.506  1724  2463 W YouTubeMusic: 	at yyi.r(PG:5)
+12-19 06:00:34.506  1724  2463 W YouTubeMusic: 	at yyi.b(PG:2)
+12-19 06:00:34.506  1724  2463 W YouTubeMusic: 	at abqp.d(PG:4)
+12-19 06:00:34.506  1724  2463 W YouTubeMusic: 	at agsb.c(PG:63)
+12-19 06:00:34.506  1724  2463 W YouTubeMusic: 	at agsb.j(PG:38)
+12-19 06:00:34.506  1724  2463 W YouTubeMusic: 	at agsb.d(PG:3)
+12-19 06:00:34.506  1724  2463 W YouTubeMusic: 	at agrz.run(Unknown Source:2)
+12-19 06:00:34.506  1724  2463 W YouTubeMusic: 	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:487)
+12-19 06:00:34.506  1724  2463 W YouTubeMusic: 	at java.util.concurrent.FutureTask.run(FutureTask.java:264)
+12-19 06:00:34.506  1724  2463 W YouTubeMusic: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-19 06:00:34.506  1724  2463 W YouTubeMusic: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-19 06:00:34.506  1724  2463 W YouTubeMusic: 	at smg.run(PG:2)
+12-19 06:00:34.506  1724  2463 W YouTubeMusic: 	at java.lang.Thread.run(Thread.java:1012)
+12-19 06:00:34.506  1724  2463 W YouTubeMusic: 	at snu.run(PG:5)
+12-19 06:00:34.506  1724  2463 W YouTubeMusic: Caused by: zvm: Precondition check failed.
+12-19 06:00:34.506  1724  2463 W YouTubeMusic: 	at abpb.e(PG:5)
+12-19 06:00:34.506  1724  2463 W YouTubeMusic: 	at zhp.f(PG:1)
+12-19 06:00:34.506  1724  2463 W YouTubeMusic: 	at zhp.e(PG:1)
+12-19 06:00:34.506  1724  2463 W YouTubeMusic: 	at zgl.run(PG:19)
+12-19 06:00:34.506  1724  2463 W YouTubeMusic: 	at aosb.run(PG:3)
+12-19 06:00:34.506  1724  2463 W YouTubeMusic: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-19 06:00:34.506  1724  2463 W YouTubeMusic: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-19 06:00:34.506  1724  2463 W YouTubeMusic: 	at yxr.run(PG:11)
+12-19 06:00:34.506  1724  2463 W YouTubeMusic: 	at java.lang.Thread.run(Thread.java:1012)
+12-19 06:00:34.506  1724  2463 W YouTubeMusic: Caused by: efc
+12-19 06:00:34.506  1724  2463 W YouTubeMusic: 	at zgl.run(PG:13)
+12-19 06:00:34.506  1724  2463 W YouTubeMusic: 	... 5 more
+12-19 06:00:34.525  1446  2611 I Icing   : Indexing done com.google.android.gms-internal.3p:MobileApplication
+12-19 06:00:34.547  4927  4955 W PdfBox-Android: Using fallback font Roboto-Regular for base font Symbol
+12-19 06:00:34.551  1726  2394 I BgTaskExecutorImpl: Starting EXCLUSIVE background task FETCH_CONFIGS_FROM_PHENOTYPE.
+12-19 06:00:34.570  4927  4955 W PdfBox-Android: Using fallback font Roboto-Regular for base font ZapfDingbats
+12-19 06:00:34.573  4927  4955 I ProTest : pdfa standard fonts: These fonts aren't built into the PDF, so it can't be made into PDF/A: Helvetica. Print it to PDF again with fonts embedded, then try once more.
+12-19 06:00:34.576  1726  2394 W TimedProcessReaper: Scheduling killing of process to refresh configuration
+12-19 06:00:34.583  1726  2119 W TimedProcessReaper: Scheduling killing of process to refresh configuration
+12-19 06:00:34.589  1403  4981 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-19 06:00:34.590  1403  4981 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-19 06:00:34.591  1403  4981 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-19 06:00:34.591  1403  4981 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-19 06:00:34.591  1403  4981 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
+12-19 06:00:34.592  1403  4981 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-19 06:00:34.593  1403  4981 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-19 06:00:34.593  1403  4981 I NamespaceManager: Package 1 name not found! Using module version.
+12-19 06:00:34.608  2878  3420 I PhenotypeBackgroundRecv: Successfully updated snapshot for com.google.android.gms.clearcut_client#com.google.android.dialer
+12-19 06:00:34.611  2878  2878 I PhenotypeBackgroundRecv: Skipping com.google.android.gms.icing.mdd#com.google.android.dialer which doesn't use ProcessStable flags.
+12-19 06:00:34.616  1648  1648 I GsaVoiceInteractionSrv: O received Intent { act=android.intent.action.PACKAGE_ADDED dat=package: flg=0x4000010 (has extras) }
+12-19 06:00:34.625  1648  1648 I GsaVoiceInteractionSrv: O received Intent { act=android.intent.action.PACKAGE_ADDED dat=package: flg=0x4000010 (has extras) }
+12-19 06:00:34.667  1446  3692 I Icing   : Indexing com.google.android.gms-apps from com.google.android.gms
+12-19 06:00:34.731  1446  3732 I GCM-GMS : Got GMS direct boot token.
+12-19 06:00:34.737  1403  1935 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.gcm.gmsproc.GcmInGmsTaskService finished executing. cause:5 result: 1 elapsed_millis: 702 uptime_millis: 702 exec_start_elapsed_seconds: 111 [CONTEXT service_id=218 ]
+12-19 06:00:34.756  1446  2611 I Icing   : Indexing done com.google.android.gms-apps
+12-19 06:00:34.796  4927  4955 D PdfBox-Android: Type 4 GSUB lookup table is not supported and will be ignored
+12-19 06:00:34.796  4927  4955 D PdfBox-Android: Type 4 GSUB lookup table is not supported and will be ignored
+12-19 06:00:34.796  4927  4955 D PdfBox-Android: Type 6 GSUB lookup table is not supported and will be ignored
+12-19 06:00:34.796  4927  4955 D PdfBox-Android: Type 4 GSUB lookup table is not supported and will be ignored
+12-19 06:00:34.796  4927  4955 D PdfBox-Android: Type 4 GSUB lookup table is not supported and will be ignored
+12-19 06:00:34.828  1403  1403 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.tapandpay.service.BIND dat=chimera-action:/... cmp=com.google.android.gms/.chimera.PersistentApiService }
+12-19 06:00:34.913  4927  4936 I uk.jj.pdfpro: Background young concurrent copying GC freed 116587(4274KB) AllocSpace objects, 0(0B) LOS objects, 15% free, 10086KB/11MB, paused 86us,6us total 159.687ms
+12-19 06:00:34.945  1726  2394 W TimedProcessReaper: Scheduling killing of process to refresh configuration
+12-19 06:00:34.946  1726  1726 I A       : Refusing EXCLUSIVE task 21, it is already pending. Try again in 358 seconds.
+12-19 06:00:34.948  1726  1726 I A       : Refusing EXCLUSIVE task 21, it is already pending. Try again in 358 seconds.
+12-19 06:00:34.998  1403  4981 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-19 06:00:34.999  1403  4981 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-19 06:00:34.999  1403  4981 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-19 06:00:35.000  1403  4981 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-19 06:00:35.000  1403  4981 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
+12-19 06:00:35.001  1403  4981 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-19 06:00:35.001  1403  4981 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-19 06:00:35.002  1403  4981 I NamespaceManager: Package 1 name not found! Using module version.
+12-19 06:00:35.035  4927  4955 D PdfBox-Android: Type 4 GSUB lookup table is not supported and will be ignored
+12-19 06:00:35.035  4927  4955 D PdfBox-Android: Type 4 GSUB lookup table is not supported and will be ignored
+12-19 06:00:35.035  4927  4955 D PdfBox-Android: Type 6 GSUB lookup table is not supported and will be ignored
+12-19 06:00:35.035  4927  4955 D PdfBox-Android: Type 4 GSUB lookup table is not supported and will be ignored
+12-19 06:00:35.035  4927  4955 D PdfBox-Android: Type 4 GSUB lookup table is not supported and will be ignored
+12-19 06:00:35.039  4927  4955 E TestRunner: failed: archiveCopies(uk.jj.pdfpro.ProFeaturesTest)
+12-19 06:00:35.041  4927  4955 E TestRunner: ----- begin exception -----
+12-19 06:00:35.041  4927  4955 E TestRunner: java.lang.IllegalArgumentException: These fonts aren't built into the PDF, so it can't be made into PDF/A: Helvetica. Print it to PDF again with fonts embedded, then try once more.
+12-19 06:00:35.041  4927  4955 E TestRunner: 	at uk.jj.pdfpro.pdf.Archive.toPdfA(Archive.kt:48)
+12-19 06:00:35.041  4927  4955 E TestRunner: 	at uk.jj.pdfpro.ProFeaturesTest.archiveCopies(ProFeaturesTest.kt:123)
+12-19 06:00:35.041  4927  4955 E TestRunner: 	at java.lang.reflect.Method.invoke(Native Method)
+12-19 06:00:35.041  4927  4955 E TestRunner: 	at org.junit.runners.model.FrameworkMethod$1.runReflectiveCall(FrameworkMethod.java:59)
+12-19 06:00:35.041  4927  4955 E TestRunner: 	at org.junit.internal.runners.model.ReflectiveCallable.run(ReflectiveCallable.java:12)
+12-19 06:00:35.041  4927  4955 E TestRunner: 	at org.junit.runners.model.FrameworkMethod.invokeExplosively(FrameworkMethod.java:56)
+12-19 06:00:35.041  4927  4955 E TestRunner: 	at org.junit.internal.runners.statements.InvokeMethod.evaluate(InvokeMethod.java:17)
+12-19 06:00:35.041  4927  4955 E TestRunner: 	at org.junit.runners.ParentRunner$3.evaluate(ParentRunner.java:306)
+12-19 06:00:35.041  4927  4955 E TestRunner: 	at org.junit.runners.BlockJUnit4ClassRunner$1.evaluate(BlockJUnit4ClassRunner.java:100)
+12-19 06:00:35.041  4927  4955 E TestRunner: 	at org.junit.runners.ParentRunner.runLeaf(ParentRunner.java:366)
+12-19 06:00:35.041  4927  4955 E TestRunner: 	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:103)
+12-19 06:00:35.041  4927  4955 E TestRunner: 	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:63)
+12-19 06:00:35.041  4927  4955 E TestRunner: 	at org.junit.runners.ParentRunner$4.run(ParentRunner.java:331)
+12-19 06:00:35.041  4927  4955 E TestRunner: 	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:79)
+12-19 06:00:35.041  4927  4955 E TestRunner: 	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:329)
+12-19 06:00:35.041  4927  4955 E TestRunner: 	at org.junit.runners.ParentRunner.access$100(ParentRunner.java:66)
+12-19 06:00:35.041  4927  4955 E TestRunner: 	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:293)
+12-19 06:00:35.041  4927  4955 E TestRunner: 	at org.junit.runners.ParentRunner$3.evaluate(ParentRunner.java:306)
+12-19 06:00:35.041  4927  4955 E TestRunner: 	at org.junit.runners.ParentRunner.run(ParentRunner.java:413)
+12-19 06:00:35.041  4927  4955 E TestRunner: 	at androidx.test.ext.junit.runners.AndroidJUnit4.run(AndroidJUnit4.java:162)
+12-19 06:00:35.041  4927  4955 E TestRunner: 	at org.junit.runners.Suite.runChild(Suite.java:128)
+12-19 06:00:35.041  4927  4955 E TestRunner: 	at org.junit.runners.Suite.runChild(Suite.java:27)
+12-19 06:00:35.041  4927  4955 E TestRunner: 	at org.junit.runners.ParentRunner$4.run(ParentRunner.java:331)
+12-19 06:00:35.041  4927  4955 E TestRunner: 	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:79)
+12-19 06:00:35.041  4927  4955 E TestRunner: 	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:329)
+12-19 06:00:35.041  4927  4955 E TestRunner: 	at org.junit.runners.ParentRunner.access$100(ParentRunner.java:66)
+12-19 06:00:35.041  4927  4955 E TestRunner: 	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:293)
+12-19 06:00:35.041  4927  4955 E TestRunner: 	at org.junit.runners.ParentRunner$3.evaluate(ParentRunner.java:306)
+12-19 06:00:35.041  4927  4955 E TestRunner: 	at org.junit.runners.ParentRunner.run(ParentRunner.java:413)
+12-19 06:00:35.041  4927  4955 E TestRunner: 	at org.junit.runner.JUnitCore.run(JUnitCore.java:137)
+12-19 06:00:35.041  4927  4955 E TestRunner: 	at org.junit.runner.JUnitCore.run(JUnitCore.java:115)
+12-19 06:00:35.041  4927  4955 E TestRunner: 	at androidx.test.internal.runner.TestExecutor.execute(TestExecutor.java:68)
+12-19 06:00:35.041  4927  4955 E TestRunner: 	at androidx.test.internal.runner.TestExecutor.execute(TestExecutor.java:59)
+12-19 06:00:35.041  4927  4955 E TestRunner: 	at androidx.test.runner.AndroidJUnitRunner.onStart(AndroidJUnitRunner.java:463)
+12-19 06:00:35.041  4927  4955 E TestRunner: 	at android.app.Instrumentation$InstrumentationThread.run(Instrumentation.java:2402)
+12-19 06:00:35.042  4927  4955 E TestRunner: ----- end exception -----
+12-19 06:00:35.043  4927  4955 I TestRunner: finished: archiveCopies(uk.jj.pdfpro.ProFeaturesTest)

@@ -1,25 +1,22 @@
-12-19 05:52:55.299  5039  5065 I TestRunner: started: findAndRedactRemovesTheText(uk.jj.pdfpro.ProFeaturesTest)
-12-19 05:52:55.313  5158  5183 I GmsReceiverSupport: Registered Receiver for 15+1 IntentFilters
-12-19 05:52:55.315  5158  5183 I Watchcat: Started
-12-19 05:52:55.315  5158  5183 I GMS_MM_Logger: Start time: 92834
-12-19 05:52:55.315  5158  5183 I GMS_MM_Logger: Started.
-12-19 05:52:55.321  5158  5191 I ProcessStableCheckInFix: Running fixer!
-12-19 05:52:55.324  5158  5191 I SnapshotHandler: Unable to retrieve flag snapshot for com.google.android.gms.test_process_stable, using defaults.
-12-19 05:52:55.326  5158  5158 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.gmscompliance.service.START dat=chimera-action:/... cmp=com.google.android.gms/.chimera.PersistentBoundBrokerService }
-12-19 05:52:55.326  5158  5158 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.gmscompliance.service.START dat=chimera-action:/... cmp=com.google.android.gms/.chimera.PersistentBoundBrokerService }
-12-19 05:52:55.330  5158  5158 D BoundBrokerSvc: onBind: Intent { act=android.intent.action.RESOLVE_INSTANT_APP_PACKAGE cmp=com.google.android.gms/.chimera.PersistentBoundBrokerService }
-12-19 05:52:55.330  5158  5158 D BoundBrokerSvc: Loading bound service for intent: Intent { act=android.intent.action.RESOLVE_INSTANT_APP_PACKAGE cmp=com.google.android.gms/.chimera.PersistentBoundBrokerService }
-12-19 05:52:55.333  5158  5158 D BoundBrokerSvc: onBind: Intent { act=android.net.action.RECOMMEND_NETWORKS cmp=com.google.android.gms/.chimera.PersistentBoundBrokerService }
-12-19 05:52:55.333  5158  5158 D BoundBrokerSvc: Loading bound service for intent: Intent { act=android.net.action.RECOMMEND_NETWORKS cmp=com.google.android.gms/.chimera.PersistentBoundBrokerService }
-12-19 05:52:55.333  5158  5158 I ChimeraSrvcProxy: com.google.android.gms.chimera.PersistentBoundBrokerService returning NullBinder for action android.net.action.RECOMMEND_NETWORKS
-12-19 05:52:55.335  5158  5158 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.usagereporting.service.START dat=chimera-action:/... cmp=com.google.android.gms/.chimera.PersistentDirectBootAwareApiService }
-12-19 05:52:55.335  5158  5158 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.usagereporting.service.START dat=chimera-action:/... cmp=com.google.android.gms/.chimera.PersistentDirectBootAwareApiService }
-12-19 05:52:55.337  5158  5158 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.usagereporting.service.START pkg=com.google.android.gms }
-12-19 05:52:55.337  5158  5158 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.usagereporting.service.START pkg=com.google.android.gms }
-12-19 05:52:55.346  5039  5065 I ProTest : redact found 6: [jon@example.com, 07700 900123, jon@example.com, 07700 900123, jon@example.com, 07700 900123]
-12-19 05:52:55.347  5158  5158 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.clearcut.service.START pkg=com.google.android.gms }
-12-19 05:52:55.347  5158  5158 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.clearcut.service.START pkg=com.google.android.gms }
-12-19 05:52:55.362  5158  5158 W ChimeraUtils: Module com.google.android.gms.nearby missing resource null(0)
-12-19 05:52:55.363  5158  5158 W ChimeraUtils: Module com.google.android.gms.nearby missing resource null(0)
-12-19 05:52:55.364  5039  5054 W System  : A resource failed to call close.
-12-19 05:52:55.367  5039  5065 I TestRunner: finished: findAndRedactRemovesTheText(uk.jj.pdfpro.ProFeaturesTest)
+12-19 06:00:35.176  4927  4955 I TestRunner: started: findAndRedactRemovesTheText(uk.jj.pdfpro.ProFeaturesTest)
+12-19 06:00:35.196  1446  3692 I Icing   : Indexing com.google.android.gms-apps from com.google.android.gms
+12-19 06:00:35.214  1446  3692 I Icing   : Indexing done com.google.android.gms-apps
+12-19 06:00:35.241  4927  4955 I ProTest : redact found 6: [jon@example.com, 07700 900123, jon@example.com, 07700 900123, jon@example.com, 07700 900123]
+12-19 06:00:35.256  1446  3692 I Icing   : Indexing com.google.android.gms-apps from com.google.android.gms
+12-19 06:00:35.260  1446  3692 I Icing   : Indexing done com.google.android.gms-apps
+12-19 06:00:35.261  1648  1965 W TimedProcessReaper: Scheduling killing of process to refresh configuration
+12-19 06:00:35.269  1726  2119 W TimedProcessReaper: Scheduling killing of process to refresh configuration
+12-19 06:00:35.276  1726  1726 I A       : Refusing EXCLUSIVE task 21, it is already pending. Try again in 358 seconds.
+12-19 06:00:35.292  1403  4981 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-19 06:00:35.292  1403  4981 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-19 06:00:35.293  1403  4981 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-19 06:00:35.293  1403  4981 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-19 06:00:35.293  1403  4981 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
+12-19 06:00:35.309  1403  4981 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-19 06:00:35.309  1403  4981 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-19 06:00:35.309  1403  4981 I NamespaceManager: Package 1 name not found! Using module version.
+12-19 06:00:35.310  1446  3692 I Icing   : Indexing com.google.android.gms-internal.3p:MobileApplication from com.google.android.gms
+12-19 06:00:35.310  1446  3692 I Icing   : Indexing done com.google.android.gms-internal.3p:MobileApplication
+12-19 06:00:35.310  1446  3692 I Icing   : Indexing com.google.android.gms-apps from com.google.android.gms
+12-19 06:00:35.311  1446  3692 I Icing   : Indexing done com.google.android.gms-apps
+12-19 06:00:35.319  4927  4955 I TestRunner: finished: findAndRedactRemovesTheText(uk.jj.pdfpro.ProFeaturesTest)

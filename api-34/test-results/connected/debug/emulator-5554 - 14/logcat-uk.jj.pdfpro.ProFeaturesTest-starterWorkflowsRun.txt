@@ -1,17 +1,9 @@
-12-19 05:52:55.247  5039  5065 I TestRunner: started: starterWorkflowsRun(uk.jj.pdfpro.ProFeaturesTest)
-12-19 05:52:55.256  5158  5158 D CompatibilityChangeReporter: Compat change id reported: 160794467; UID 10131; state: ENABLED
-12-19 05:52:55.260  5158  5158 W ProviderHelper: Unknown dynamite feature providerinstaller.dynamite
-12-19 05:52:55.261  5158  5158 I DynamiteModule: Considering local module com.google.android.gms.providerinstaller.dynamite:1 and remote module com.google.android.gms.providerinstaller.dynamite:0
-12-19 05:52:55.261  5158  5158 I DynamiteModule: Selected local version of com.google.android.gms.providerinstaller.dynamite
-12-19 05:52:55.264  5158  5158 V NativeCrypto: Registering com/google/android/gms/org/conscrypt/NativeCrypto's 295 native methods...
-12-19 05:52:55.271  5158  5158 I ProviderInstaller: Installed default security provider GmsCore_OpenSSL
-12-19 05:52:55.271  5039  5065 I ProTest : workflow Ready to email: 2104 bytes, 3 pages
-12-19 05:52:55.281  5158  5158 D CompatibilityChangeReporter: Compat change id reported: 183155436; UID 10131; state: ENABLED
-12-19 05:52:55.281  5158  5158 I GmsApplication: [gms_startup_benchmark] Static start time (ms): 107248, Startup latency (ms): 53, Is system user: true
-12-19 05:52:55.281  5158  5158 I cuir    : Primes not initialized, returning default (no-op) Primes instance which will ignore all calls. Please call Primes.initialize(...) before using any Primes API.
-12-19 05:52:55.286  5158  5158 I SnapshotHandler: Unable to retrieve flag snapshot for com.google.android.gms.phenotype, using defaults.
-12-19 05:52:55.288  5158  5158 I DynamiteModule: Considering local module com.google.android.gms.googlecertificates:7 and remote module com.google.android.gms.googlecertificates:7
-12-19 05:52:55.288  5158  5158 I DynamiteModule: Selected local version of com.google.android.gms.googlecertificates
-12-19 05:52:55.288  5158  5183 I GmsApplication: Registering the BackgroundBroadcastReceiverSupport receiver.
-12-19 05:52:55.289  5039  5065 I ProTest : workflow Draft for review: 14135 bytes, 3 pages
-12-19 05:52:55.297  5039  5065 I TestRunner: finished: starterWorkflowsRun(uk.jj.pdfpro.ProFeaturesTest)
+12-19 06:00:35.113  4927  4955 I TestRunner: started: starterWorkflowsRun(uk.jj.pdfpro.ProFeaturesTest)
+12-19 06:00:35.116   338  5128 I resolv  : res_nsend: used send_dg 272 terrno: 0
+12-19 06:00:35.116   338  5128 I resolv  : doQuery: rcode=0, ancount=8, return value=272
+12-19 06:00:35.132  4927  4955 I ProTest : workflow Ready to email: 2104 bytes, 3 pages
+12-19 06:00:35.150   338  5129 I resolv  : res_nsend: used send_dg 176 terrno: 0
+12-19 06:00:35.150   338  5129 I resolv  : doQuery: rcode=0, ancount=8, return value=176
+12-19 06:00:35.152  1446  2611 D TrafficStats: tagSocket(149) with statsTag=0x30004901, statsUid=10131
+12-19 06:00:35.163  4927  4955 I ProTest : workflow Draft for review: 14135 bytes, 3 pages
+12-19 06:00:35.174  4927  4955 I TestRunner: finished: starterWorkflowsRun(uk.jj.pdfpro.ProFeaturesTest)
