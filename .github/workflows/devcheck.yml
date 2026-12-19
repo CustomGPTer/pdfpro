@@ -1,0 +1,49 @@
+# Builds a test copy of PDF Pro and runs it on Android 10 and Android 14 emulators.
+# Screenshots and any crash logs are saved to the devcheck-results branch.
+name: Device check
+on:
+  push:
+    branches: [devcheck]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        api: [29, 34]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v5
+        with: { distribution: temurin, java-version: 17 }
+      - name: Android SDK
+        run: yes | "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" "platforms;android-36" "build-tools;35.0.0" "build-tools;36.0.0" > /dev/null || true
+      - name: Build
+        run: |
+          echo "sdk.dir=$ANDROID_HOME" > local.properties
+          ./gradlew --no-daemon :app:assembleDebug
+          true
+      - name: Enable KVM
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules && sudo udevadm trigger --name-match=kvm
+      - name: Run on emulator
+        uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: ${{ matrix.api }}
+          arch: x86_64
+          target: google_apis
+          profile: pixel_6
+          disable-animations: false
+          script: mkdir -p out-${{ matrix.api }}; ./gradlew --no-daemon :app:connectedDebugAndroidTest -Pandroid.testInstrumentationRunnerArguments.class=uk.jj.pdfplus.EditSequenceTest || true; adb logcat -d -s EditSeq:I TestRunner:* > out-${{ matrix.api }}/editseq.txt; cp -r app/build/outputs/androidTest-results out-${{ matrix.api }}/test-results || true
+      - name: Save results
+        run: |
+          git config user.name "Jonathan Jackson"; git config user.email "jacksonja21@gmail.com"
+          for i in 1 2 3 4 5; do
+            rm -rf /tmp/r && git clone --depth 1 --branch devcheck-results "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" /tmp/r 2>/dev/null || { mkdir -p /tmp/r && cd /tmp/r && git init -q -b devcheck-results && git remote add origin "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}"; cd -; }
+            rm -rf /tmp/r/plus-${{ matrix.api }} && cp -r out-${{ matrix.api }} /tmp/r/plus-${{ matrix.api }}
+            cd /tmp/r && git config user.name "Jonathan Jackson" && git config user.email "jacksonja21@gmail.com" && git add -A && git commit -qm "Device check ${{ matrix.api }} ${{ github.sha }}" && git push origin devcheck-results && break
+            cd -; sleep 10
+          done
