@@ -22,13 +22,11 @@ INFO: Configuring AndroidTestApkInstallerPlugin: apks_to_install {
   apk_paths: "/home/runner/work/pdfpro/pdfpro/app/build/outputs/apk/debug/app-debug.apk"
   install_options {
   }
-  uninstall_after_test: true
 }
 apks_to_install {
   apk_paths: "/home/runner/work/pdfpro/pdfpro/app/build/outputs/apk/androidTest/debug/app-debug-androidTest.apk"
   install_options {
   }
-  uninstall_after_test: true
 }
 instrumentation_target_package_id: "uk.jj.pdfpro"
 
@@ -39,8 +37,6 @@ INFO: Start logcat streaming.
 INFO: Running Android Instrumentation driver.
 INFO: Copying files from device to host: /sdcard/Android/media/uk.jj.pdfpro/additional_test_output to /home/runner/work/pdfpro/pdfpro/app/build/outputs/connected_android_test_additional_output/debugAndroidTest/connected/emulator-5554 - 14
 INFO: Stop logcat streaming.
-INFO: Uninstalling uk.jj.pdfpro for device emulator-5554.
-INFO: Uninstalling uk.jj.pdfpro.test for device emulator-5554.
 INFO: Execute uk.jj.pdfpro.EditSequenceTest.sequences: PASSED
 INFO: Execute uk.jj.pdfpro.ProFeaturesTest.conversionsMakeReadableFiles: PASSED
 INFO: Execute uk.jj.pdfpro.ProFeaturesTest.versionHistoryKeepsAndRestores: PASSED

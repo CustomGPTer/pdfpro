@@ -1,13 +1,21 @@
-12-19 05:44:06.068  5215  5238 I TestRunner: started: hiddenDataCleanKeepsFieldNames(uk.jj.pdfpro.ProFeaturesTest)
-12-19 05:44:06.082  2949  2949 W binder:2949_3: type=1400 audit(0.0:191): avc:  denied  { read } for  name="u:object_r:system_adbd_prop:s0" dev="tmpfs" ino=292 scontext=u:r:gmscore_app:s0:c512,c768 tcontext=u:object_r:system_adbd_prop:s0 tclass=file permissive=0 app=com.google.android.gms
-12-19 05:44:06.087  2949  2975 W libc    : Access denied finding property "persist.adb.tls_server.enable"
-12-19 05:44:06.086  2949  2949 W binder:2949_3: type=1400 audit(0.0:192): avc:  denied  { read } for  name="u:object_r:adbd_prop:s0" dev="tmpfs" ino=60 scontext=u:r:gmscore_app:s0:c512,c768 tcontext=u:object_r:adbd_prop:s0 tclass=file permissive=0 app=com.google.android.gms
-12-19 05:44:06.096  2949  2975 W libc    : Access denied finding property "service.adb.tls.port"
-12-19 05:44:06.110  2011  5339 D DownloadManager: [11] Finished with status SUCCESS
-12-19 05:44:06.113   338  5399 I resolv  : GetAddrInfoHandler::run: {100 786532 100 983140 10131 0}
-12-19 05:44:06.114  2949  2975 D TrafficStats: tagSocket(119) with statsTag=0x1809, statsUid=-1
-12-19 05:44:06.115  2949  2975 D TrafficStats: tagSocket(119) with statsTag=0x1809, statsUid=-1
-12-19 05:44:06.116  2949  2975 D TrafficStats: tagSocket(119) with statsTag=0x1809, statsUid=-1
-12-19 05:44:06.123  5215  5238 I ProTest : clean removed []
-12-19 05:44:06.125  5215  5238 I ProTest : fields after clean: [Name, Name: ____________________   Date, Name, Name: ____________________   Date, Name, Name: ____________________   Date]
-12-19 05:44:06.125  5215  5238 I TestRunner: finished: hiddenDataCleanKeepsFieldNames(uk.jj.pdfpro.ProFeaturesTest)
+12-19 05:52:55.191  5039  5065 I TestRunner: started: hiddenDataCleanKeepsFieldNames(uk.jj.pdfpro.ProFeaturesTest)
+12-19 05:52:55.198  5158  5158 D CompatibilityChangeReporter: Compat change id reported: 171979766; UID 10131; state: ENABLED
+12-19 05:52:55.198  5158  5158 D CompatibilityChangeReporter: Compat change id reported: 242716250; UID 10131; state: DISABLED
+12-19 05:52:55.203  5158  5158 D nativeloader: Configuring clns-6 for other apk /system/framework/org.apache.http.legacy.jar. target_sdk_version=33, uses_libraries=ALL, library_path=/product/priv-app/PrebuiltGmsCore/lib/x86_64:/product/priv-app/PrebuiltGmsCore/PrebuiltGmsCore.apk!/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/com.google.android.gms
+12-19 05:52:55.206  5158  5158 D nativeloader: Configuring clns-7 for other apk /system/framework/com.android.media.remotedisplay.jar. target_sdk_version=33, uses_libraries=ALL, library_path=/product/priv-app/PrebuiltGmsCore/lib/x86_64:/product/priv-app/PrebuiltGmsCore/PrebuiltGmsCore.apk!/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/com.google.android.gms
+12-19 05:52:55.207  5158  5158 D nativeloader: Configuring clns-8 for other apk /system/framework/com.android.location.provider.jar. target_sdk_version=33, uses_libraries=ALL, library_path=/product/priv-app/PrebuiltGmsCore/lib/x86_64:/product/priv-app/PrebuiltGmsCore/PrebuiltGmsCore.apk!/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/com.google.android.gms
+12-19 05:52:55.208  5158  5158 D ApplicationLoaders: Returning zygote-cached class loader: /system_ext/framework/androidx.window.extensions.jar
+12-19 05:52:55.208  5158  5158 D ApplicationLoaders: Returning zygote-cached class loader: /system_ext/framework/androidx.window.sidecar.jar
+12-19 05:52:55.219  5158  5158 D nativeloader: InitLlndkLibrariesProduct: libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libRS.so:libandroid_net.so:libbinder_ndk.so:libc.so:libcgrouprc.so:libclang_rt.asan-x86_64-android.so:libcom.android.tethering.connectivity_native.so:libdl.so:libft2.so:liblog.so:libm.so:libmediandk.so:libnativewindow.so:libneuralnetworks.so:libselinux.so:libsync.so:libvndksupport.so:libvulkan.so
+12-19 05:52:55.220  5158  5158 D nativeloader: Configuring product-clns-9 for unbundled product apk /product/priv-app/PrebuiltGmsCore/PrebuiltGmsCore.apk. target_sdk_version=33, uses_libraries=, library_path=/product/priv-app/PrebuiltGmsCore/lib/x86_64:/product/priv-app/PrebuiltGmsCore/PrebuiltGmsCore.apk!/lib/x86_64:/product/lib64:/system/product/lib64, permitted_path=/data:/mnt/expand:/data/user/0/com.google.android.gms:/product/lib64:/system/product/lib64
+12-19 05:52:55.220  5158  5158 D nativeloader: InitVndkspLibrariesProduct: android.hardware.common-V2-ndk.so:android.hardware.common.fmq-V1-ndk.so:android.hardware.graphics.allocator-V2-ndk.so:android.hardware.graphics.common-V4-ndk.so:android.hardware.graphics.common@1.0.so:android.hardware.graphics.common@1.1.so:android.hardware.graphics.common@1.2.so:android.hardware.graphics.composer3-V1-ndk.so:android.hardware.graphics.mapper@2.0.so:android.hardware.graphics.mapper@2.1.so:android.hardware.graphics.mapper@3.0.so:android.hardware.graphics.mapper@4.0.so:android.hardware.renderscript@1.0.so:android.hidl.memory.token@1.0.so:android.hidl.memory@1.0-impl.so:android.hidl.memory@1.0.so:android.hidl.safe_union@1.0.so:libRSCpuRef.so:libRSDriver.so:libRS_internal.so:libbase.so:libbcinfo.so:libblas.so:libc++.so:libcompiler_rt.so:libcutils.so:libdmabufheap.so:libgralloctypes.so:libhardware.so:libhidlbase.so:libhidlmemory.so:libion.so:libjsoncpp.so:liblzma.so:libprocessgroup.so:libunwindstack.so:libutils.so:libutilscallstack.so:libz.so
+12-19 05:52:55.226  5158  5158 V GraphicsEnvironment: Currently set values for:
+12-19 05:52:55.226  5158  5158 V GraphicsEnvironment:   angle_gl_driver_selection_pkgs=[]
+12-19 05:52:55.226  5158  5158 V GraphicsEnvironment:   angle_gl_driver_selection_values=[]
+12-19 05:52:55.227  5158  5158 V GraphicsEnvironment: ANGLE GameManagerService for com.google.android.gms: false
+12-19 05:52:55.227  5158  5158 V GraphicsEnvironment: com.google.android.gms is not listed in per-application setting
+12-19 05:52:55.227  5158  5158 V GraphicsEnvironment: Neither updatable production driver nor prerelease driver is supported.
+12-19 05:52:55.243  5158  5158 I Safeboot: Checking safeboot...
+12-19 05:52:55.243  5039  5065 I ProTest : clean removed []
+12-19 05:52:55.246  5039  5065 I ProTest : fields after clean: [Name, Date, Name, Date, Name, Date]
+12-19 05:52:55.246  5039  5065 I TestRunner: finished: hiddenDataCleanKeepsFieldNames(uk.jj.pdfpro.ProFeaturesTest)

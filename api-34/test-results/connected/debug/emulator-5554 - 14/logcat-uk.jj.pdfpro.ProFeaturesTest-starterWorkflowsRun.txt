@@ -1,50 +1,17 @@
-12-19 05:44:06.126  5215  5238 I TestRunner: started: starterWorkflowsRun(uk.jj.pdfpro.ProFeaturesTest)
-12-19 05:44:06.129  2011  5390 D DownloadManager: [12] Finished with status SUCCESS
-12-19 05:44:06.134  1430  4982 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
-12-19 05:44:06.135  1430  4982 I NamespaceManager: Package com.google.oslo name not found! Using module version.
-12-19 05:44:06.135  1430  4982 I NamespaceManager: Package com.android.media name not found! Using module version.
-12-19 05:44:06.135  1430  4982 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
-12-19 05:44:06.136  1430  4982 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
-12-19 05:44:06.136  1430  4982 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
-12-19 05:44:06.136  1430  4982 I NamespaceManager: Package com.android.media name not found! Using module version.
-12-19 05:44:06.137  1430  4982 I NamespaceManager: Package 1 name not found! Using module version.
-12-19 05:44:06.137  1430  4982 W PhenotypeConfigurationU: Update for unknown DeviceConfig package com.google.android.gms [CONTEXT service_id=204 ]
-12-19 05:44:06.137  1430  4982 W PhenotypeConfigurationU: bwix: No package exists for config package: com.google.android.gms
-12-19 05:44:06.137  1430  4982 W PhenotypeConfigurationU: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.b(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
-12-19 05:44:06.137  1430  4982 W PhenotypeConfigurationU: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.a(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
-12-19 05:44:06.137  1430  4982 W PhenotypeConfigurationU: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):21)
-12-19 05:44:06.137  1430  4982 W PhenotypeConfigurationU: 	at com.google.android.chimera.IntentOperation.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
-12-19 05:44:06.137  1430  4982 W PhenotypeConfigurationU: 	at zhv.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
-12-19 05:44:06.137  1430  4982 W PhenotypeConfigurationU: 	at hjm.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):3)
-12-19 05:44:06.137  1430  4982 W PhenotypeConfigurationU: 	at hjl.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):11)
-12-19 05:44:06.137  1430  4982 W PhenotypeConfigurationU: 	at dfhf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
-12-19 05:44:06.137  1430  4982 W PhenotypeConfigurationU: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
-12-19 05:44:06.137  1430  4982 W PhenotypeConfigurationU: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
-12-19 05:44:06.137  1430  4982 W PhenotypeConfigurationU: 	at java.lang.Thread.run(Thread.java:1012)
-12-19 05:44:06.139  5215  5238 I ProTest : workflow Ready to email: 2104 bytes, 3 pages
-12-19 05:44:06.140  1430  5321 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
-12-19 05:44:06.140  1430  5321 I NamespaceManager: Package com.google.oslo name not found! Using module version.
-12-19 05:44:06.140  1430  5321 I NamespaceManager: Package com.android.media name not found! Using module version.
-12-19 05:44:06.140  1430  5321 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
-12-19 05:44:06.141  1430  5321 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
-12-19 05:44:06.141  1430  5321 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
-12-19 05:44:06.141  1430  5321 I NamespaceManager: Package com.android.media name not found! Using module version.
-12-19 05:44:06.141  1430  5321 I NamespaceManager: Package 1 name not found! Using module version.
-12-19 05:44:06.141  1430  5321 W PhenotypeConfigurationU: Update for unknown DeviceConfig package com.google.android.gms.esim#com.google.android.gms [CONTEXT service_id=204 ]
-12-19 05:44:06.141  1430  5321 W PhenotypeConfigurationU: bwix: No package exists for config package: com.google.android.gms.esim#com.google.android.gms
-12-19 05:44:06.141  1430  5321 W PhenotypeConfigurationU: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.b(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
-12-19 05:44:06.141  1430  5321 W PhenotypeConfigurationU: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.a(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
-12-19 05:44:06.141  1430  5321 W PhenotypeConfigurationU: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):21)
-12-19 05:44:06.141  1430  5321 W PhenotypeConfigurationU: 	at com.google.android.chimera.IntentOperation.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
-12-19 05:44:06.141  1430  5321 W PhenotypeConfigurationU: 	at zhv.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
-12-19 05:44:06.141  1430  5321 W PhenotypeConfigurationU: 	at hjm.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):3)
-12-19 05:44:06.141  1430  5321 W PhenotypeConfigurationU: 	at hjl.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):11)
-12-19 05:44:06.141  1430  5321 W PhenotypeConfigurationU: 	at dfhf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
-12-19 05:44:06.141  1430  5321 W PhenotypeConfigurationU: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
-12-19 05:44:06.141  1430  5321 W PhenotypeConfigurationU: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
-12-19 05:44:06.141  1430  5321 W PhenotypeConfigurationU: 	at java.lang.Thread.run(Thread.java:1012)
-12-19 05:44:06.154  1430  5002 I PTCommittedOperation: Receive new configuration for com.google.android.gms
-12-19 05:44:06.154  1430  5002 I PTCommittedOperation: Running Fixer Framework for com.google.android.gms
-12-19 05:44:06.160  5215  5238 I ProTest : workflow Draft for review: 14135 bytes, 3 pages
-12-19 05:44:06.164  1430  4945 W GmsUrlRequestImpl: Content-Type header is overwritten.
-12-19 05:44:06.165  5215  5238 I TestRunner: finished: starterWorkflowsRun(uk.jj.pdfpro.ProFeaturesTest)
+12-19 05:52:55.247  5039  5065 I TestRunner: started: starterWorkflowsRun(uk.jj.pdfpro.ProFeaturesTest)
+12-19 05:52:55.256  5158  5158 D CompatibilityChangeReporter: Compat change id reported: 160794467; UID 10131; state: ENABLED
+12-19 05:52:55.260  5158  5158 W ProviderHelper: Unknown dynamite feature providerinstaller.dynamite
+12-19 05:52:55.261  5158  5158 I DynamiteModule: Considering local module com.google.android.gms.providerinstaller.dynamite:1 and remote module com.google.android.gms.providerinstaller.dynamite:0
+12-19 05:52:55.261  5158  5158 I DynamiteModule: Selected local version of com.google.android.gms.providerinstaller.dynamite
+12-19 05:52:55.264  5158  5158 V NativeCrypto: Registering com/google/android/gms/org/conscrypt/NativeCrypto's 295 native methods...
+12-19 05:52:55.271  5158  5158 I ProviderInstaller: Installed default security provider GmsCore_OpenSSL
+12-19 05:52:55.271  5039  5065 I ProTest : workflow Ready to email: 2104 bytes, 3 pages
+12-19 05:52:55.281  5158  5158 D CompatibilityChangeReporter: Compat change id reported: 183155436; UID 10131; state: ENABLED
+12-19 05:52:55.281  5158  5158 I GmsApplication: [gms_startup_benchmark] Static start time (ms): 107248, Startup latency (ms): 53, Is system user: true
+12-19 05:52:55.281  5158  5158 I cuir    : Primes not initialized, returning default (no-op) Primes instance which will ignore all calls. Please call Primes.initialize(...) before using any Primes API.
+12-19 05:52:55.286  5158  5158 I SnapshotHandler: Unable to retrieve flag snapshot for com.google.android.gms.phenotype, using defaults.
+12-19 05:52:55.288  5158  5158 I DynamiteModule: Considering local module com.google.android.gms.googlecertificates:7 and remote module com.google.android.gms.googlecertificates:7
+12-19 05:52:55.288  5158  5158 I DynamiteModule: Selected local version of com.google.android.gms.googlecertificates
+12-19 05:52:55.288  5158  5183 I GmsApplication: Registering the BackgroundBroadcastReceiverSupport receiver.
+12-19 05:52:55.289  5039  5065 I ProTest : workflow Draft for review: 14135 bytes, 3 pages
+12-19 05:52:55.297  5039  5065 I TestRunner: finished: starterWorkflowsRun(uk.jj.pdfpro.ProFeaturesTest)

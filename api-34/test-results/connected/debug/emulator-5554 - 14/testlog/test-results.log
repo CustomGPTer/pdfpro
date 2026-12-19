@@ -114,7 +114,7 @@ INSTRUMENTATION_STATUS: test=vaultSealsOpensAndSurvivesAStopPartWay
 INSTRUMENTATION_STATUS_CODE: 0
 INSTRUMENTATION_RESULT: stream=
 
-Time: 10.549
+Time: 8.776
 
 OK (8 tests)
 

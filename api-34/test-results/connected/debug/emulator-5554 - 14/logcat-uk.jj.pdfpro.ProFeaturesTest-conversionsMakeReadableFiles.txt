@@ -1,57 +1,87 @@
-12-19 05:44:04.178  5215  5238 I TestRunner: started: conversionsMakeReadableFiles(uk.jj.pdfpro.ProFeaturesTest)
-12-19 05:44:04.183  1430  5003 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
-12-19 05:44:04.183  1430  5003 I NamespaceManager: Package com.google.oslo name not found! Using module version.
-12-19 05:44:04.184  1430  5003 I NamespaceManager: Package com.android.media name not found! Using module version.
-12-19 05:44:04.184  1430  5003 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
-12-19 05:44:04.184  1430  5003 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
-12-19 05:44:04.185  1430  5003 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
-12-19 05:44:04.185  1430  5003 I NamespaceManager: Package com.android.media name not found! Using module version.
-12-19 05:44:04.186  1430  5003 I NamespaceManager: Package 1 name not found! Using module version.
-12-19 05:44:04.188  1482  5018 I Icing   : Indexing done com.google.android.gms-apps
-12-19 05:44:04.197   834   916 I tflite  : Initialized TensorFlow Lite runtime.
-12-19 05:44:04.203   338  5381 I resolv  : GetAddrInfoHandler::run: {100 786532 100 983140 10131 0}
-12-19 05:44:04.222   338  5383 I resolv  : res_nmkquery: (QUERY, IN, A)
-12-19 05:44:04.225   338  5382 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
-12-19 05:44:04.230   338  5384 I resolv  : GetAddrInfoHandler::run: {100 983140 100 983140 10086 0}
-12-19 05:44:04.240   338  5383 I resolv  : res_nsend: used send_dg 79 terrno: 0
-12-19 05:44:04.240   338  5383 I resolv  : doQuery: rcode=0, ancount=2, return value=79
-12-19 05:44:04.243   338  5382 I resolv  : res_nsend: used send_dg 91 terrno: 0
-12-19 05:44:04.243   338  5382 I resolv  : doQuery: rcode=0, ancount=2, return value=91
-12-19 05:44:04.244   338  5386 I resolv  : res_nmkquery: (QUERY, IN, A)
-12-19 05:44:04.244   338  5386 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x7f9a7a499090
-12-19 05:44:04.244   338  5386 I resolv  : doQuery: rcode=0, ancount=8, return value=161
-12-19 05:44:04.246   338  5385 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
-12-19 05:44:04.246   338  5385 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x7f9baa49cd90
-12-19 05:44:04.246   338  5385 I resolv  : doQuery: rcode=0, ancount=8, return value=257
-12-19 05:44:04.254  1430  4641 D TrafficStats: tagSocket(-1) with statsTag=0x30000407, statsUid=-1
-12-19 05:44:04.255  1430  4641 I TrafficStats: tagSocketFd(-1, 805307399, -1) failed with errno-9
-12-19 05:44:04.255  1430  4641 D TrafficStats: tagSocket(311) with statsTag=0x30000407, statsUid=-1
-12-19 05:44:04.311  2011  5339 D DownloadManager: [11] Starting
-12-19 05:44:04.315  1430  5003 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
-12-19 05:44:04.322  1430  5003 I NamespaceManager: Package com.google.oslo name not found! Using module version.
-12-19 05:44:04.322  1430  5003 I NamespaceManager: Package com.android.media name not found! Using module version.
-12-19 05:44:04.323  1430  5003 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
-12-19 05:44:04.323  1430  5003 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
-12-19 05:44:04.324  1430  5003 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
-12-19 05:44:04.324  1430  5003 I NamespaceManager: Package com.android.media name not found! Using module version.
-12-19 05:44:04.324  1430  5003 I NamespaceManager: Package 1 name not found! Using module version.
-12-19 05:44:04.334  1430  5333 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
-12-19 05:44:04.336  1430  5333 I NamespaceManager: Package com.google.oslo name not found! Using module version.
-12-19 05:44:04.337  1430  5333 I NamespaceManager: Package com.android.media name not found! Using module version.
-12-19 05:44:04.337  1430  5333 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
-12-19 05:44:04.338  1430  5333 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
-12-19 05:44:04.346  1430  5333 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
-12-19 05:44:04.346  1430  5333 I NamespaceManager: Package com.android.media name not found! Using module version.
-12-19 05:44:04.347  1430  5333 I NamespaceManager: Package 1 name not found! Using module version.
-12-19 05:44:04.382  1430  5333 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
-12-19 05:44:04.383  1430  5333 I NamespaceManager: Package com.google.oslo name not found! Using module version.
-12-19 05:44:04.383  1430  5333 I NamespaceManager: Package com.android.media name not found! Using module version.
-12-19 05:44:04.384  1430  5333 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
-12-19 05:44:04.384  1430  5333 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
-12-19 05:44:04.384  1430  5333 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
-12-19 05:44:04.385  1430  5333 I NamespaceManager: Package com.android.media name not found! Using module version.
-12-19 05:44:04.385  1430  5333 I NamespaceManager: Package 1 name not found! Using module version.
-12-19 05:44:04.389  2011  5334 D TrafficStats: tagSocket(76) with statsTag=0xffffff01, statsUid=10129
-12-19 05:44:04.393  1482  5018 I Icing   : Indexing done com.google.android.gms-internal.3p:MobileApplication
-12-19 05:44:04.396  5215  5238 I ProTest : pptx 474095 epub 2979 html 4732
-12-19 05:44:04.396  5215  5238 I TestRunner: finished: conversionsMakeReadableFiles(uk.jj.pdfpro.ProFeaturesTest)
+12-19 05:52:53.513  5039  5065 I TestRunner: started: conversionsMakeReadableFiles(uk.jj.pdfpro.ProFeaturesTest)
+12-19 05:52:53.514  1043  4243 D SettingsSliceProvider: Built slice (content://com.android.settings.slices/action/gesture_double_tap_power) in: 1
+12-19 05:52:53.521  1043  2365 D SlicesIndexer: Slices already indexed - returning.
+12-19 05:52:53.529  1043  2365 D SettingsSliceProvider: Built slice (content://com.android.settings.slices/action/screen_magnification_gestures_preference_screen) in: 8
+12-19 05:52:53.533  4306  4468 I RcsClientLib: Disconnecting RcsEngineLifecycleService
+12-19 05:52:53.534  4527  4678 I BugleRcsEngine: [74] brqh.handleMessage: RcsEngineImpl[DUAL_REG]:[85b57b91-c80a]>Handler: handleMessage processing message:[STOP_RCS_STACK] with [non-null]:RcsEngineImpl reference
+12-19 05:52:53.534  4527  4678 I BugleRcsEngine: [74] brqh.handleMessage: RcsEngineImpl[DUAL_REG]:[85b57b91-c80a]>Handler: RCS engine STOP RCS stack
+12-19 05:52:53.534  4527  4678 W BugleRcsEngine: [74] RcsEngineImpl.e: RcsEngineImpl[DUAL_REG]:[85b57b91-c80a]: imsModule is null, shutdown not required
+12-19 05:52:53.534  4527  4678 I BugleRcsEngine: [74] RcsEngineImpl.stopRcsStackInternal: RcsEngineImpl[DUAL_REG]:[85b57b91-c80a]: skipping imsModule.stop
+12-19 05:52:53.534  4527  4678 I BugleRcsEngine: [74] brqh.handleMessage: RcsEngineImpl[DUAL_REG]:[85b57b91-c80a]>Handler: handleMessage processing message:[NOTIFY_UPTIME_IGNORE_STATE_CHANGED] with [non-null]:RcsEngineImpl reference
+12-19 05:52:53.535  4527  4558 I BugleRcsEngine: [49] ProvisioningEventReceiver.d: Received Provisioning Event: [Bugle information (100)]
+12-19 05:52:53.536  4527  4678 I BugleRcsEngine: [74] brnl.h: RCS Configuration storage in Bugle is disabled by p/h flag, using ProvisioningEngineStateCacheUtil.getProvisioningConfigurationForGivenSimIfExist()
+12-19 05:52:53.536  4527  4558 I BugleRcsEngine: [49] ProvisioningEventReceiver.d: JibeService is running, passing event to provisioning engine.
+12-19 05:52:53.547  4306  4447 I Bugle   : BroadcastReceiverAsyncWorkTracker: Acknowledging broadcast of bdxy@265dacf
+12-19 05:52:53.548  1475  1484 I gle.android.gms: Background young concurrent copying GC freed 116639(5746KB) AllocSpace objects, 40(1848KB) LOS objects, 25% free, 16MB/22MB, paused 14.872ms,1.562ms total 202.353ms
+12-19 05:52:53.553  3574  5107 I ConfigUpdater: Update started
+12-19 05:52:53.570  4527  4558 I BugleRcsEngine: [49] brga.s: ProvisioningEngineManager: onCsLibPhenotypeUpdated, provisioningTaskInBugleEnabled = true, currentProvisioningStrategy = brka
+12-19 05:52:53.570  4527  4558 I BugleRcsEngine: [49] brga.s: ProvisioningEngineManager: onCsLibPhenotypeUpdated, provisioningTaskInBugleEnabled = true, currentProvisioningStrategy = brka
+12-19 05:52:53.600  1475  3415 I Icing   : updateResources: need to parse arkh{com.google.android.gms}
+12-19 05:52:53.600  3515  3515 D CompatibilityChangeReporter: Compat change id reported: 119147584; UID 10131; state: ENABLED
+12-19 05:52:53.604   519  1853 D ConnectivityService: requestNetwork for uid/pid:1000/519 asUid: 10129 activeRequest: null callbackRequest: 138 [NetworkRequest [ REQUEST id=139, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10129 RequestorUid: 1000 RequestorPkg: android UnderlyingNetworks: Null] ]] callback flags: 0 order: 2147483647
+12-19 05:52:53.606   519   762 D ConnectivityService: NetReassign [139 : null → 100] [c 0] [a 1] [i 0]
+12-19 05:52:53.606   519   755 D WifiNetworkFactory: got request NetworkRequest [ REQUEST id=139, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10129 RequestorUid: 1000 RequestorPkg: android UnderlyingNetworks: Null] ]
+12-19 05:52:53.606   519   755 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=139, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10129 RequestorUid: 1000 RequestorPkg: android UnderlyingNetworks: Null] ]
+12-19 05:52:53.606   519   755 D OemPaidWifiNetworkFactory: got request NetworkRequest [ REQUEST id=139, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10129 RequestorUid: 1000 RequestorPkg: android UnderlyingNetworks: Null] ]
+12-19 05:52:53.608   519   755 D MultiInternetWifiNetworkFactory: got request NetworkRequest [ REQUEST id=139, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10129 RequestorUid: 1000 RequestorPkg: android UnderlyingNetworks: Null] ]
+12-19 05:52:53.619  3574  5107 I ConfigUpdater: Update started
+12-19 05:52:53.619  2118  5129 D DownloadManager: [1] Starting
+12-19 05:52:53.636  4527  4589 W BugleRcsEngine: [65] bpxc.w: Unable to send diagnostic log
+12-19 05:52:53.637  4527  5128 I BugleRcsEngine: [85] ProvisioningEventReceiver.d: Received Provisioning Event: [Bugle information (100)]
+12-19 05:52:53.637  4527  5128 I BugleRcsEngine: [85] ProvisioningEventReceiver.d: JibeService is running, passing event to provisioning engine.
+12-19 05:52:53.652   335  5130 I resolv  : GetAddrInfoHandler::run: {100 983140 100 983140 10087 0}
+12-19 05:52:53.655   335  5131 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-19 05:52:53.655   335  5131 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x7109de838990
+12-19 05:52:53.655   335  5131 I resolv  : doQuery: rcode=0, ancount=8, return value=257
+12-19 05:52:53.658   335  5132 I resolv  : res_nmkquery: (QUERY, IN, A)
+12-19 05:52:53.663  1672  1672 I AiAiEcho: AppFetcherImpl onPackageChanged com.google.android.apps.wellbeing.
+12-19 05:52:53.664  1672  3129 I AiAiEcho: AppIndexer Package:[com.google.android.apps.wellbeing] UserProfile:[0] Enabled:[true].
+12-19 05:52:53.664  1043  1079 W ElapsedTimeUtils: getElapsedTime: sSuwFinishedTimeStamp is null
+12-19 05:52:53.664  1672  3129 I AiAiEcho: AppFetcherImplV2 updateApps package:[com.google.android.apps.wellbeing], userId:[0], reason:[package is updated.].
+12-19 05:52:53.666   335  5132 I resolv  : res_nsend: used send_dg 161 terrno: 0
+12-19 05:52:53.666   335  5132 I resolv  : doQuery: rcode=0, ancount=8, return value=161
+12-19 05:52:53.666  2118  5129 D TrafficStats: tagSocket(77) with statsTag=0xffffff01, statsUid=10129
+12-19 05:52:53.666  2118  5133 D DownloadManager: [2] Starting
+12-19 05:52:53.669  1043  4144 D SliceBuilder: Creating slice for: com.android.settings.network.AirplaneModePreferenceController
+12-19 05:52:53.671  2118  5133 D TrafficStats: tagSocket(78) with statsTag=0xffffff01, statsUid=10129
+12-19 05:52:53.674  1043  4144 D SliceBuilder: Creating slice for: com.android.settings.network.AirplaneModePreferenceController
+12-19 05:52:53.677  1043  4243 D SettingsSliceProvider: content://android.settings.slices/action/airplane_mode loaded from cache
+12-19 05:52:53.685  1043  4144 D SliceBuilder: Creating slice for: com.android.settings.fuelgauge.batterysaver.BatterySaverButtonPreferenceController
+12-19 05:52:53.689  1043  1079 W ElapsedTimeUtils: getElapsedTime: sSuwFinishedTimeStamp is null
+12-19 05:52:53.711  1043  2365 D SettingsSliceProvider: content://android.settings.slices/action/battery_saver loaded from cache
+12-19 05:52:53.736  2118  5133 D DownloadManager: [2] Finished with status SUCCESS
+12-19 05:52:53.740  2118  5129 D DownloadManager: [1] Finished with status SUCCESS
+12-19 05:52:53.752  3515  5041 I Fitness : OnPackageChangedOperation got intent: Intent { act=android.intent.action.PACKAGE_CHANGED dat=package: flg=0x45000010 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) } [CONTEXT service_id=17 ]
+12-19 05:52:53.760  3515  4585 I Fitness : FitCleanupIntentOperation received Intent android.intent.action.PACKAGE_CHANGED [CONTEXT service_id=17 ]
+12-19 05:52:53.780  2118  5139 D DownloadManager: [3] Starting
+12-19 05:52:53.788  2118  5139 D TrafficStats: tagSocket(79) with statsTag=0xffffff01, statsUid=10129
+12-19 05:52:53.790  3515  4569 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-19 05:52:53.790  3515  4569 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-19 05:52:53.829  3515  4569 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-19 05:52:53.829  3515  4569 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-19 05:52:53.830  3515  4569 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
+12-19 05:52:53.832  3515  4569 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-19 05:52:53.833  3515  4569 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-19 05:52:53.834  3515  4569 I NamespaceManager: Package 1 name not found! Using module version.
+12-19 05:52:53.837  3515  4569 W PhenotypeConfigurationU: Update for unknown DeviceConfig package com.google.android.gms [CONTEXT service_id=204 ]
+12-19 05:52:53.837  3515  4569 W PhenotypeConfigurationU: bwix: No package exists for config package: com.google.android.gms
+12-19 05:52:53.837  3515  4569 W PhenotypeConfigurationU: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.b(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+12-19 05:52:53.837  3515  4569 W PhenotypeConfigurationU: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.a(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
+12-19 05:52:53.837  3515  4569 W PhenotypeConfigurationU: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):21)
+12-19 05:52:53.837  3515  4569 W PhenotypeConfigurationU: 	at com.google.android.chimera.IntentOperation.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-19 05:52:53.837  3515  4569 W PhenotypeConfigurationU: 	at zhv.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
+12-19 05:52:53.837  3515  4569 W PhenotypeConfigurationU: 	at hjm.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):3)
+12-19 05:52:53.837  3515  4569 W PhenotypeConfigurationU: 	at hjl.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):11)
+12-19 05:52:53.837  3515  4569 W PhenotypeConfigurationU: 	at dfhf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-19 05:52:53.837  3515  4569 W PhenotypeConfigurationU: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-19 05:52:53.837  3515  4569 W PhenotypeConfigurationU: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-19 05:52:53.837  3515  4569 W PhenotypeConfigurationU: 	at java.lang.Thread.run(Thread.java:1012)
+12-19 05:52:53.841  2118  5141 D DownloadManager: [4] Starting
+12-19 05:52:53.846  2118  5141 D TrafficStats: tagSocket(82) with statsTag=0xffffff01, statsUid=10129
+12-19 05:52:53.863  1475  3415 I Icing   : updateResources: need to parse arkh{com.google.android.gms}
+12-19 05:52:53.863  5039  5052 I uk.jj.pdfpro: Background young concurrent copying GC freed 12696(571KB) AllocSpace objects, 14(1288KB) LOS objects, 18% free, 4109KB/5057KB, paused 22us,5us total 172.258ms
+12-19 05:52:53.874  2118  5139 D DownloadManager: [3] Finished with status SUCCESS
+12-19 05:52:53.895  3574  5107 I ConfigUpdater: Update downloaded, starting installation
+12-19 05:52:53.925  2118  5141 D DownloadManager: [4] Finished with status SUCCESS
+12-19 05:52:53.950  5039  5065 I ProTest : pptx 474095 epub 2978 html 4732
+12-19 05:52:53.950  5039  5065 I TestRunner: finished: conversionsMakeReadableFiles(uk.jj.pdfpro.ProFeaturesTest)
