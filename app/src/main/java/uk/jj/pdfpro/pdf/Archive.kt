@@ -31,12 +31,14 @@ object Archive {
             val missing = sortedSetOf<String>()
             val seen = HashSet<Any>()
             val standIns = HashMap<String, com.tom_roush.pdfbox.pdmodel.font.PDFont>()
-            fun scan(res: PDResources?, depth: Int) {
+            // [rendered] false is for the form's default fonts, which only matter if a viewer redraws a field:
+            // they get stand-ins where possible but don't stop the copy.
+            fun scan(res: PDResources?, depth: Int, rendered: Boolean = true) {
                 if (res == null || depth > 6 || !seen.add(res.cosObject)) return
                 for (name in res.fontNames) runCatching { res.getFont(name) }.getOrNull()?.let { f ->
                     val standIn = if (!f.isEmbedded) standIn(doc, f, standIns) else null
                     if (standIn != null) res.put(name, standIn)
-                    else if (!f.isEmbedded && f.cosObject.getNameAsString(COSName.SUBTYPE) != "Type3") missing.add(f.name ?: name.name)
+                    else if (rendered && !f.isEmbedded && f.cosObject.getNameAsString(COSName.SUBTYPE) != "Type3") missing.add(f.name ?: name.name)
                     // PDF/A wants an explicit CIDToGIDMap on TrueType CID fonts. Leaving it out means
                     // Identity, so writing Identity changes nothing in how the text looks.
                     (f as? com.tom_roush.pdfbox.pdmodel.font.PDType0Font)?.descendantFont?.cosObject?.let { cid ->
@@ -58,7 +60,7 @@ object Archive {
                 }
             }
             doc.documentCatalog.acroForm?.let { form ->
-                scan(form.defaultResources, 1)
+                scan(form.defaultResources, 1, rendered = false)
                 // PDF/A doesn't allow viewers to be asked to redraw fields.
                 form.cosObject.removeItem(COSName.getPDFName("NeedAppearances"))
             }

@@ -50,6 +50,6 @@ Get the APK from [torusapps.com/pdfpro](https://torusapps.com/pdfpro/) or the [R
 
 ## Licence
 
-PDF Pro is free software under the GNU Affero General Public License v3 (see `LICENSE`). It is built on MuPDF by Artifex Software (AGPL v3), PdfBox-Android (Apache 2.0), Bouncy Castle (MIT), Google ML Kit and the Android Jetpack libraries (Apache 2.0). The sRGB colour profile is from Compact ICC Profiles (CC0).
+PDF Pro is free software under the GNU Affero General Public License v3 (see `LICENSE`). It is built on MuPDF by Artifex Software (AGPL v3), PdfBox-Android (Apache 2.0), Bouncy Castle (MIT), Google ML Kit and the Android Jetpack libraries (Apache 2.0). The sRGB colour profile is from Compact ICC Profiles (CC0). The Liberation fonts 2.1, used as stand-ins for the standard PDF fonts in PDF/A copies, are under the SIL Open Font License 1.1 (see `app/src/main/assets/fonts/LICENSE-Liberation.txt`).
 
 Published by Jonathan Jackson · [Torus Apps](https://torusapps.com/)

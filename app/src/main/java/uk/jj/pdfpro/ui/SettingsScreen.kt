@@ -252,7 +252,7 @@ fun SettingsTab(onAuthenticate: (String, () -> Unit) -> Unit, onUpdate: (Updates
         }
         Text(
             "PDF Pro is free software released under the GNU Affero General Public License, version 3. Its source code is published at github.com/${Updates.REPO}.\n\n" +
-                "It is built on MuPDF by Artifex Software (AGPL v3), Bouncy Castle (MIT licence), Google ML Kit and the Android Jetpack libraries (Apache 2.0).\n\n" +
+                "It is built on MuPDF by Artifex Software (AGPL v3), PdfBox-Android (Apache 2.0), Bouncy Castle (MIT licence), Google ML Kit and the Android Jetpack libraries (Apache 2.0). PDF/A copies use the Liberation fonts (SIL Open Font License 1.1) and the Compact ICC sRGB profile (CC0).\n\n" +
                 "PDF Pro has no adverts and no tracking. Your files stay on your phone unless you choose to share them.",
             Modifier.padding(horizontal = 24.dp, vertical = 16.dp), style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant,
         )
