@@ -37,7 +37,7 @@ jobs:
           target: google_apis
           profile: pixel_6
           disable-animations: false
-          script: bash .github/devcheck/run.sh out-${{ matrix.api }}
+          script: bash .github/devcheck/run.sh out-${{ matrix.api }}; ./gradlew --no-daemon :app:connectedDebugAndroidTest -Pandroid.testInstrumentationRunnerArguments.class=uk.jj.pdfpro.EditSequenceTest || true; adb logcat -d -s EditSeq:I > out-${{ matrix.api }}/editseq.txt; cp -r app/build/outputs/androidTest-results out-${{ matrix.api }}/test-results || true
       - name: Save results
         run: |
           git config user.name "Jonathan Jackson"; git config user.email "jacksonja21@gmail.com"
