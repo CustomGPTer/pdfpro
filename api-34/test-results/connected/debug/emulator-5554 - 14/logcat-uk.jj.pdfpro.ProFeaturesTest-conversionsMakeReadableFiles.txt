@@ -1,5 +1,5 @@
-12-19 06:18:29.234  5003  5029 I TestRunner: started: conversionsMakeReadableFiles(uk.jj.pdfpro.ProFeaturesTest)
-12-19 06:18:29.294  3511  4505 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 126 [CONTEXT service_id=218 ]
-12-19 06:18:29.329  3511  4505 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 37 uptime_millis: 37 exec_start_elapsed_seconds: 126 [CONTEXT service_id=218 ]
-12-19 06:18:29.546  5003  5029 I ProTest : pptx 474095 epub 2980 html 4732
-12-19 06:18:29.546  5003  5029 I TestRunner: finished: conversionsMakeReadableFiles(uk.jj.pdfpro.ProFeaturesTest)
+12-19 06:33:47.292  7609  7645 I TestRunner: started: conversionsMakeReadableFiles(uk.jj.pdfpro.ProFeaturesTest)
+12-19 06:33:47.306  5301  7570 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 443 [CONTEXT service_id=218 ]
+12-19 06:33:47.311  5301  7570 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 11 uptime_millis: 11 exec_start_elapsed_seconds: 443 [CONTEXT service_id=218 ]
+12-19 06:33:47.514  7609  7645 I ProTest : pptx 474095 epub 2979 html 4732
+12-19 06:33:47.514  7609  7645 I TestRunner: finished: conversionsMakeReadableFiles(uk.jj.pdfpro.ProFeaturesTest)

@@ -1,4 +1,3 @@
-12-19 06:18:29.548  5003  5029 I TestRunner: started: versionHistoryKeepsAndRestores(uk.jj.pdfpro.ProFeaturesTest)
-12-19 06:18:29.572  1478  1478 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.auth.cryptauth.cryptauthservice.START dat=chimera-action:/... cmp=com.google.android.gms/.chimera.GmsBoundBrokerService }
-12-19 06:18:29.588  5003  5029 I ProTest : versions: 1
-12-19 06:18:29.625  5003  5029 I TestRunner: finished: versionHistoryKeepsAndRestores(uk.jj.pdfpro.ProFeaturesTest)
+12-19 06:33:47.515  7609  7645 I TestRunner: started: versionHistoryKeepsAndRestores(uk.jj.pdfpro.ProFeaturesTest)
+12-19 06:33:47.549  7609  7645 I ProTest : versions: 1
+12-19 06:33:47.572  7609  7645 I TestRunner: finished: versionHistoryKeepsAndRestores(uk.jj.pdfpro.ProFeaturesTest)

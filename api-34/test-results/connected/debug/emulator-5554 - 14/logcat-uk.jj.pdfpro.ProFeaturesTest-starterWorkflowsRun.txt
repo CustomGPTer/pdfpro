@@ -1,5 +1,4 @@
-12-19 06:18:31.342  5003  5029 I TestRunner: started: starterWorkflowsRun(uk.jj.pdfpro.ProFeaturesTest)
-12-19 06:18:31.360  5003  5029 I ProTest : workflow Ready to email: 2104 bytes, 3 pages
-12-19 06:18:31.384  5003  5029 I ProTest : workflow Draft for review: 14135 bytes, 3 pages
-12-19 06:18:31.389  1478  1478 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.mdd.service.START dat=chimera-action:/... cmp=com.google.android.gms/.chimera.GmsBoundBrokerService }
-12-19 06:18:31.395  5003  5029 I TestRunner: finished: starterWorkflowsRun(uk.jj.pdfpro.ProFeaturesTest)
+12-19 06:33:49.324  7609  7645 I TestRunner: started: starterWorkflowsRun(uk.jj.pdfpro.ProFeaturesTest)
+12-19 06:33:49.335  7609  7645 I ProTest : workflow Ready to email: 2104 bytes, 3 pages
+12-19 06:33:49.357  7609  7645 I ProTest : workflow Draft for review: 14135 bytes, 3 pages
+12-19 06:33:49.365  7609  7645 I TestRunner: finished: starterWorkflowsRun(uk.jj.pdfpro.ProFeaturesTest)

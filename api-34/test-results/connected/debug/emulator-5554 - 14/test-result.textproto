@@ -1,5 +1,5 @@
 # proto-message: google.testing.platform.proto.api.core.TestSuiteResult
-# 2026-12-19T06:18:35.267764253Z:
+# 2026-12-19T06:33:52.860973716Z:
 test_suite_meta_data {
   scheduled_test_case_count: 8
   device {
@@ -14,12 +14,12 @@ test_result {
     test_package: "uk.jj.pdfpro"
     test_method: "sequences"
     start_time {
-      seconds: 1797661105
-      nanos: 85000000
+      seconds: 1797662023
+      nanos: 544000000
     }
     end_time {
-      seconds: 1797661109
-      nanos: 422000000
+      seconds: 1797662027
+      nanos: 508000000
     }
     device {
       id: "emulator-5554"
@@ -70,12 +70,12 @@ test_result {
     test_package: "uk.jj.pdfpro"
     test_method: "conversionsMakeReadableFiles"
     start_time {
-      seconds: 1797661109
-      nanos: 443000000
+      seconds: 1797662027
+      nanos: 530000000
     }
     end_time {
-      seconds: 1797661109
-      nanos: 745000000
+      seconds: 1797662027
+      nanos: 732000000
     }
     device {
       id: "emulator-5554"
@@ -126,12 +126,12 @@ test_result {
     test_package: "uk.jj.pdfpro"
     test_method: "versionHistoryKeepsAndRestores"
     start_time {
-      seconds: 1797661109
-      nanos: 748000000
+      seconds: 1797662027
+      nanos: 735000000
     }
     end_time {
-      seconds: 1797661109
-      nanos: 824000000
+      seconds: 1797662027
+      nanos: 786000000
     }
     device {
       id: "emulator-5554"
@@ -182,12 +182,12 @@ test_result {
     test_package: "uk.jj.pdfpro"
     test_method: "archiveCopies"
     start_time {
-      seconds: 1797661109
-      nanos: 827000000
+      seconds: 1797662027
+      nanos: 789000000
     }
     end_time {
-      seconds: 1797661111
-      nanos: 459000000
+      seconds: 1797662029
+      nanos: 496000000
     }
     device {
       id: "emulator-5554"
@@ -238,12 +238,12 @@ test_result {
     test_package: "uk.jj.pdfpro"
     test_method: "hiddenDataCleanKeepsFieldNames"
     start_time {
-      seconds: 1797661111
-      nanos: 463000000
+      seconds: 1797662029
+      nanos: 500000000
     }
     end_time {
-      seconds: 1797661111
-      nanos: 539000000
+      seconds: 1797662029
+      nanos: 551000000
     }
     device {
       id: "emulator-5554"
@@ -294,12 +294,12 @@ test_result {
     test_package: "uk.jj.pdfpro"
     test_method: "starterWorkflowsRun"
     start_time {
-      seconds: 1797661111
-      nanos: 541000000
+      seconds: 1797662029
+      nanos: 554000000
     }
     end_time {
-      seconds: 1797661111
-      nanos: 592000000
+      seconds: 1797662029
+      nanos: 579000000
     }
     device {
       id: "emulator-5554"
@@ -350,12 +350,12 @@ test_result {
     test_package: "uk.jj.pdfpro"
     test_method: "findAndRedactRemovesTheText"
     start_time {
-      seconds: 1797661111
-      nanos: 595000000
+      seconds: 1797662029
+      nanos: 582000000
     }
     end_time {
-      seconds: 1797661111
-      nanos: 646000000
+      seconds: 1797662029
+      nanos: 633000000
     }
     device {
       id: "emulator-5554"
@@ -406,12 +406,12 @@ test_result {
     test_package: "uk.jj.pdfpro"
     test_method: "vaultSealsOpensAndSurvivesAStopPartWay"
     start_time {
-      seconds: 1797661111
-      nanos: 651000000
+      seconds: 1797662029
+      nanos: 636000000
     }
     end_time {
-      seconds: 1797661114
-      nanos: 464000000
+      seconds: 1797662032
+      nanos: 521000000
     }
     device {
       id: "emulator-5554"

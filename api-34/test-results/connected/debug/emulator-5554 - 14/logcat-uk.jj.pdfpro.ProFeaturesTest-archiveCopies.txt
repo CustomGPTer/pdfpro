@@ -1,105 +1,75 @@
-12-19 06:18:29.627  5003  5029 I TestRunner: started: archiveCopies(uk.jj.pdfpro.ProFeaturesTest)
-12-19 06:18:29.765  3511  4505 I LockboxIntentOp: Completed task: true [CONTEXT service_id=26 ]
-12-19 06:18:29.908  5003  5029 D PdfBox-Android: Type 4 GSUB lookup table is not supported and will be ignored
-12-19 06:18:29.908  5003  5029 D PdfBox-Android: Type 4 GSUB lookup table is not supported and will be ignored
-12-19 06:18:29.908  5003  5029 D PdfBox-Android: Type 6 GSUB lookup table is not supported and will be ignored
-12-19 06:18:29.908  5003  5029 D PdfBox-Android: Type 4 GSUB lookup table is not supported and will be ignored
-12-19 06:18:29.909  5003  5029 D PdfBox-Android: Type 4 GSUB lookup table is not supported and will be ignored
-12-19 06:18:29.974  5003  5029 W PdfBox-Android: Using fallback font LiberationSans for base font Times-Bold
-12-19 06:18:30.022  5003  5029 W PdfBox-Android: Using fallback font Roboto-Regular for base font Times-Italic
-12-19 06:18:30.059  5003  5029 W PdfBox-Android: Using fallback font LiberationSans for base font Times-BoldItalic
-12-19 06:18:30.130  5003  5029 W PdfBox-Android: Using fallback font LiberationSans for base font Helvetica-Bold
-12-19 06:18:30.165  5003  5029 W PdfBox-Android: Using fallback font Roboto-Regular for base font Helvetica-Oblique
-12-19 06:18:30.201  5003  5029 W PdfBox-Android: Using fallback font LiberationSans for base font Helvetica-BoldOblique
-12-19 06:18:30.304  3511  3511 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.auth.proximity.devicesyncservice.START dat=chimera-action:/... cmp=com.google.android.gms/.chimera.PersistentBoundBrokerService }
-12-19 06:18:30.365  5003  5029 W PdfBox-Android: Using fallback font Roboto-Regular for base font Symbol
-12-19 06:18:30.388  5003  5029 W PdfBox-Android: Using fallback font Roboto-Regular for base font ZapfDingbats
-12-19 06:18:30.429  5003  5029 D PdfBox-Android: Type 4 GSUB lookup table is not supported and will be ignored
-12-19 06:18:30.429  5003  5029 D PdfBox-Android: Type 4 GSUB lookup table is not supported and will be ignored
-12-19 06:18:30.429  5003  5029 D PdfBox-Android: Type 6 GSUB lookup table is not supported and will be ignored
-12-19 06:18:30.429  5003  5029 D PdfBox-Android: Type 4 GSUB lookup table is not supported and will be ignored
-12-19 06:18:30.430  5003  5029 D PdfBox-Android: Type 4 GSUB lookup table is not supported and will be ignored
-12-19 06:18:30.572  3511  3529 W System  : A resource failed to call end.
-12-19 06:18:30.574  3511  3529 W System  : A resource failed to call close.
-12-19 06:18:30.616  3511  3912 I HeterodyneSyncScheduler: Scheduling Phenotype for a PhenotypeSyncImmediately(6, org.chromium.net.cronet) one off with window [1, 2] in seconds [CONTEXT service_id=51 ]
-12-19 06:18:30.672  5003  5047 D ProfileInstaller: Installing profile for uk.jj.pdfpro
-12-19 06:18:30.718  3511  3912 W BpBinder: Large outgoing transaction of 323632 bytes, interface descriptor , code 4
-12-19 06:18:30.728  1746  2447 W A       : Can't format flag AndroidGsaVelourJars__velour_birthdaydoodle_jar__name to integer.
-12-19 06:18:30.732  1746  2447 W A       : Can't format flag AndroidGsaVelourJars__velour_call_jar__name to integer.
-12-19 06:18:30.732  1746  2447 W A       : Can't format flag AndroidGsaVelourJars__velour_canvas_jar__name to integer.
-12-19 06:18:30.732  1746  2447 W A       : Can't format flag AndroidGsaVelourJars__velour_chkpkg_jar__name to integer.
-12-19 06:18:30.732  1746  2447 W A       : Can't format flag AndroidGsaVelourJars__velour_crashtest_jar__name to integer.
-12-19 06:18:30.733  1746  2447 W A       : Can't format flag AndroidGsaVelourJars__velour_dining_jar__name to integer.
-12-19 06:18:30.733  1746  2447 W A       : Can't format flag AndroidGsaVelourJars__velour_doodle_notifications_jar__name to integer.
-12-19 06:18:30.733  1746  2447 W A       : Can't format flag AndroidGsaVelourJars__velour_imageviewer_jar__name to integer.
-12-19 06:18:30.733  1746  2447 W A       : Can't format flag AndroidGsaVelourJars__velour_ipa_jar__name to integer.
-12-19 06:18:30.734  1746  2447 W A       : Can't format flag AndroidGsaVelourJars__velour_jslocation_jar__name to integer.
-12-19 06:18:30.734  1746  2447 W A       : Can't format flag AndroidGsaVelourJars__velour_localintent_jar__name to integer.
-12-19 06:18:30.734  1746  2447 W A       : Can't format flag AndroidGsaVelourJars__velour_messaging_jar__name to integer.
-12-19 06:18:30.734  1746  2447 W A       : Can't format flag AndroidGsaVelourJars__velour_nativesrp_activity_jar__name to integer.
-12-19 06:18:30.734  1746  2447 W A       : Can't format flag AndroidGsaVelourJars__velour_nativesrp_presenter_jar__name to integer.
-12-19 06:18:30.734  1746  2553 W TimedProcessReaper: Scheduling killing of process to refresh configuration
-12-19 06:18:30.734  1746  2447 W A       : Can't format flag AndroidGsaVelourJars__velour_nowcontent_jar__name to integer.
-12-19 06:18:30.735  1746  2447 W A       : Can't format flag AndroidGsaVelourJars__velour_recents_activity_jar__name to integer.
-12-19 06:18:30.735  1746  2447 W A       : Can't format flag AndroidGsaVelourJars__velour_save_jar__name to integer.
-12-19 06:18:30.735  1746  2447 W A       : Can't format flag AndroidGsaVelourJars__velour_searchresults_activity_jar__name to integer.
-12-19 06:18:30.735  1746  2447 W A       : Can't format flag AndroidGsaVelourJars__velour_test_jar__name to integer.
-12-19 06:18:30.735  1746  2447 W A       : Can't format flag AndroidGsaVelourJars__velour_weather_jar__name to integer.
-12-19 06:18:30.736  1746  2447 W A       : Can't format flag bindle_flags__bloblobber_blob to integer.
-12-19 06:18:30.736  1746  2447 W A       : Can't format flag bindle_flags__velour_jar to integer.
-12-19 06:18:30.748  1746  2446 I A       : Refusing EXCLUSIVE task 24, it is already pending. Try again in 318 seconds.
-12-19 06:18:30.750  1746  2444 I FedAssExpListener: Fed-ass not supported for signed out users.
-12-19 06:18:30.750  1746  2444 I FedAssExpListener: Successfully processed experiments changed.
-12-19 06:18:30.750  1746  2427 I A       : NGA enabled in interactor.
-12-19 06:18:30.754  1746  2446 I OpaEligibilityChecker: send OpaEligibilityChange broadcast to CommonBroadcastReceiver
-12-19 06:18:30.757  5003  5029 D PdfBox-Android: Type 4 GSUB lookup table is not supported and will be ignored
-12-19 06:18:30.759  5003  5029 D PdfBox-Android: Type 4 GSUB lookup table is not supported and will be ignored
-12-19 06:18:30.759  5003  5029 D PdfBox-Android: Type 6 GSUB lookup table is not supported and will be ignored
-12-19 06:18:30.760  5003  5029 D PdfBox-Android: Type 4 GSUB lookup table is not supported and will be ignored
-12-19 06:18:30.760  5003  5029 D PdfBox-Android: Type 4 GSUB lookup table is not supported and will be ignored
-12-19 06:18:30.761  1746  2446 W CorpusConfigHelper: Invalid input from icing corpus JSON flag.
-12-19 06:18:30.761  1746  2446 W CorpusConfigHelper: android.util.MalformedJsonException: Use JsonReader.setLenient(true) to accept malformed JSON at line 123 column 2
-12-19 06:18:30.761  1746  2446 W CorpusConfigHelper: 	at android.util.JsonReader.syntaxError(JsonReader.java:1162)
-12-19 06:18:30.761  1746  2446 W CorpusConfigHelper: 	at android.util.JsonReader.checkLenient(JsonReader.java:840)
-12-19 06:18:30.761  1746  2446 W CorpusConfigHelper: 	at android.util.JsonReader.nextInArray(JsonReader.java:615)
-12-19 06:18:30.761  1746  2446 W CorpusConfigHelper: 	at android.util.JsonReader.peek(JsonReader.java:345)
-12-19 06:18:30.761  1746  2446 W CorpusConfigHelper: 	at android.util.JsonReader.hasNext(JsonReader.java:321)
-12-19 06:18:30.761  1746  2446 W CorpusConfigHelper: 	at com.google.android.apps.gsa.searchbox.c.b.b.k.c(PG:7)
-12-19 06:18:30.761  1746  2446 W CorpusConfigHelper: 	at com.google.android.apps.gsa.searchbox.c.b.b.j.a(Unknown Source:2)
-12-19 06:18:30.761  1746  2446 W CorpusConfigHelper: 	at com.google.android.apps.gsa.search.core.i.r.run(PG:5)
-12-19 06:18:30.761  1746  2446 W CorpusConfigHelper: 	at com.google.android.libraries.gsa.k.a.h.run(PG:2)
-12-19 06:18:30.761  1746  2446 W CorpusConfigHelper: 	at com.google.android.apps.gsa.shared.util.c.a.cf.b(PG:1)
-12-19 06:18:30.761  1746  2446 W CorpusConfigHelper: 	at com.google.android.apps.gsa.shared.util.c.a.ci.run(PG:1)
-12-19 06:18:30.761  1746  2446 W CorpusConfigHelper: 	at com.google.android.libraries.i.ae.run(PG:1)
-12-19 06:18:30.761  1746  2446 W CorpusConfigHelper: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
-12-19 06:18:30.761  1746  2446 W CorpusConfigHelper: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
-12-19 06:18:30.761  1746  2446 W CorpusConfigHelper: 	at com.google.android.libraries.i.k.run(PG:2)
-12-19 06:18:30.761  1746  2446 W CorpusConfigHelper: 	at com.google.android.libraries.i.p.run(PG:4)
-12-19 06:18:30.761  1746  2446 W CorpusConfigHelper: 	at java.lang.Thread.run(Thread.java:1012)
-12-19 06:18:30.780  1478  3549 I Icing   : IndexChimeraService.getServiceInterface callingPackage=com.google.android.googlequicksearchbox componentName=agsa_icing_connection serviceId=33
-12-19 06:18:30.794  1478  2985 I Icing   : IndexChimeraService.getServiceInterface callingPackage=com.google.android.googlequicksearchbox componentName=agsa_icing_connection serviceId=32
-12-19 06:18:30.841  4230  4351 W TimedProcessReaper: Scheduling killing of process to refresh configuration
-12-19 06:18:30.853  2592  5048 W TimedProcessReaper: Scheduling killing of process to refresh configuration
-12-19 06:18:30.855  2592  2592 I PhenotypeBackgroundRecv: Skipping com.google.android.dialer which doesn't use ProcessStable flags.
-12-19 06:18:30.880  1478  3564 W Icing   : No valid account for uploading user actions
-12-19 06:18:30.901  1478  3564 I Icing   : Usage reports ok 0, Failed Usage reports 0, indexed 0, rejected 0
-12-19 06:18:30.904  1478  3549 I Icing   : IndexChimeraService.getServiceInterface callingPackage=com.google.android.gms componentName=null serviceId=30
-12-19 06:18:30.905  1478  3564 W Icing   : No valid account for uploading user actions
-12-19 06:18:30.909  1478  3564 I Icing   : Usage reports ok 0, Failed Usage reports 0, indexed 0, rejected 0
-12-19 06:18:30.911  1478  3564 W Icing   : No valid account for uploading user actions
-12-19 06:18:30.914  1478  3564 I Icing   : Usage reports ok 0, Failed Usage reports 0, indexed 0, rejected 0
-12-19 06:18:31.093  5003  5029 D PdfBox-Android: Type 4 GSUB lookup table is not supported and will be ignored
-12-19 06:18:31.093  5003  5029 D PdfBox-Android: Type 4 GSUB lookup table is not supported and will be ignored
-12-19 06:18:31.093  5003  5029 D PdfBox-Android: Type 6 GSUB lookup table is not supported and will be ignored
-12-19 06:18:31.094  5003  5029 D PdfBox-Android: Type 4 GSUB lookup table is not supported and will be ignored
-12-19 06:18:31.094  5003  5029 D PdfBox-Android: Type 4 GSUB lookup table is not supported and will be ignored
-12-19 06:18:31.128  5003  5029 D PdfBox-Android: Type 4 GSUB lookup table is not supported and will be ignored
-12-19 06:18:31.128  5003  5029 D PdfBox-Android: Type 4 GSUB lookup table is not supported and will be ignored
-12-19 06:18:31.128  5003  5029 D PdfBox-Android: Type 6 GSUB lookup table is not supported and will be ignored
-12-19 06:18:31.128  5003  5029 D PdfBox-Android: Type 4 GSUB lookup table is not supported and will be ignored
-12-19 06:18:31.129  5003  5029 D PdfBox-Android: Type 4 GSUB lookup table is not supported and will be ignored
-12-19 06:18:31.165  5003  5029 D PdfBox-Android: trying to generate appearance streams for fields as NeedAppearances is true()
-12-19 06:18:31.177  5003  5029 W PdfBox-Android: Using fallback font Roboto-Regular for ZapfDingbats
-12-19 06:18:31.261   840   840 D StatusBarIconController: ignoring old pipeline callbacks, because the new mobile icons are enabled
-12-19 06:18:31.271  5003  5029 I ProTest : pdfa made: standard-pdfa.pdf 226389, fonts-pdfa.pdf 235571, marked-pdfa.pdf 449657, scan-pdfa.pdf 9082
-12-19 06:18:31.271  5003  5029 I TestRunner: finished: archiveCopies(uk.jj.pdfpro.ProFeaturesTest)
+12-19 06:33:47.573  7609  7645 I TestRunner: started: archiveCopies(uk.jj.pdfpro.ProFeaturesTest)
+12-19 06:33:47.682  1052  1052 D CarrierSvcBindHelper: onPackageModified: com.google.android.contacts
+12-19 06:33:47.682   844   868 I PermissionControllerServiceImpl: Updating user sensitive for uid 10155
+12-19 06:33:47.683   522   627 I InputReader: Reconfiguring input devices, changes=KEYBOARD_LAYOUTS
+12-19 06:33:47.684  1027  1027 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-19 06:33:47.685  1027  1027 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-19 06:33:47.685  1052  1052 D CarrierSvcBindHelper: No carrier app for: 0
+12-19 06:33:47.689   842   842 D ControlsListingControllerImpl: ServiceConfig reloaded, count: 0
+12-19 06:33:47.691   842   894 D StylusManager: Stylus InputDevice changed: 13 virtio_input_multi_touch_10
+12-19 06:33:47.691   842   894 D StylusManager: Stylus InputDevice changed: 12 virtio_input_multi_touch_9
+12-19 06:33:47.692   842   894 D StylusManager: Stylus InputDevice changed: 11 virtio_input_multi_touch_8
+12-19 06:33:47.704  1052  1373 D ImsResolver: maybeAddedImsService, packageName: com.google.android.contacts
+12-19 06:33:47.718   842   894 D StylusManager: Stylus InputDevice changed: 10 virtio_input_multi_touch_7
+12-19 06:33:47.719   842   894 D StylusManager: Stylus InputDevice changed: 5 virtio_input_multi_touch_2
+12-19 06:33:47.720   522   549 E system_server: No package ID 7f found for resource ID 0x7f080107.
+12-19 06:33:47.720   842   894 D StylusManager: Stylus InputDevice changed: 9 virtio_input_multi_touch_6
+12-19 06:33:47.721   522   549 E system_server: No package ID 7f found for resource ID 0x7f150560.
+12-19 06:33:47.722   842   894 D StylusManager: Stylus InputDevice changed: 4 virtio_input_multi_touch_1
+12-19 06:33:47.726   842   894 D StylusManager: Stylus InputDevice changed: 6 virtio_input_multi_touch_3
+12-19 06:33:47.730   842   894 D StylusManager: Stylus InputDevice changed: 8 virtio_input_multi_touch_5
+12-19 06:33:47.732   842   894 D StylusManager: Stylus InputDevice changed: 14 virtio_input_multi_touch_11
+12-19 06:33:47.733  1631  1631 I AiAiEcho: AppFetcherImpl onPackageChanged com.google.android.contacts.
+12-19 06:33:47.733  1631  7625 I AiAiEcho: AppIndexer Package:[com.google.android.contacts] UserProfile:[0] Enabled:[true].
+12-19 06:33:47.733  1631  7625 I AiAiEcho: AppFetcherImplV2 updateApps package:[com.google.android.contacts], userId:[0], reason:[package is updated.].
+12-19 06:33:47.734   842   894 D StylusManager: Stylus InputDevice changed: 7 virtio_input_multi_touch_4
+12-19 06:33:47.778  6297  6322 D EGL_emulation: app_time_stats: avg=1277.39ms min=13.45ms max=4572.22ms count=4
+12-19 06:33:47.937  7609  7645 D PdfBox-Android: Type 4 GSUB lookup table is not supported and will be ignored
+12-19 06:33:47.937  7609  7645 D PdfBox-Android: Type 4 GSUB lookup table is not supported and will be ignored
+12-19 06:33:47.937  7609  7645 D PdfBox-Android: Type 6 GSUB lookup table is not supported and will be ignored
+12-19 06:33:47.937  7609  7645 D PdfBox-Android: Type 4 GSUB lookup table is not supported and will be ignored
+12-19 06:33:47.937  7609  7645 D PdfBox-Android: Type 4 GSUB lookup table is not supported and will be ignored
+12-19 06:33:47.999  7609  7645 W PdfBox-Android: Using fallback font LiberationSans for base font Times-Bold
+12-19 06:33:48.045  7609  7645 W PdfBox-Android: Using fallback font Roboto-Regular for base font Times-Italic
+12-19 06:33:48.084  7609  7645 W PdfBox-Android: Using fallback font LiberationSans for base font Times-BoldItalic
+12-19 06:33:48.159  7609  7645 W PdfBox-Android: Using fallback font LiberationSans for base font Helvetica-Bold
+12-19 06:33:48.173  4337  4414 I Bugle   : BroadcastReceiverAsyncWorkTracker: Acknowledging broadcast of bdxy@fa2cbed
+12-19 06:33:48.182  5301  7523 I Fitness : OnPackageChangedOperation got intent: Intent { act=android.intent.action.PACKAGE_CHANGED dat=package: flg=0x45000010 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) } [CONTEXT service_id=17 ]
+12-19 06:33:48.185  5301  7562 I Fitness : FitCleanupIntentOperation received Intent android.intent.action.PACKAGE_CHANGED [CONTEXT service_id=17 ]
+12-19 06:33:48.201  5301  5340 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
+12-19 06:33:48.202  5301  5340 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
+12-19 06:33:48.214  5372  7592 I Icing   : Indexing com.google.android.gms-apps from com.google.android.gms
+12-19 06:33:48.216  7609  7645 W PdfBox-Android: Using fallback font Roboto-Regular for base font Helvetica-Oblique
+12-19 06:33:48.217  5372  7592 I Icing   : Indexing done com.google.android.gms-apps
+12-19 06:33:48.255  7609  7645 W PdfBox-Android: Using fallback font LiberationSans for base font Helvetica-BoldOblique
+12-19 06:33:48.284  7609  7706 D ProfileInstaller: Installing profile for uk.jj.pdfpro
+12-19 06:33:48.360   336   336 I netd    : setProcSysNet(4, 2, wlan0, retrans_time_ms, 750) <0.14ms>
+12-19 06:33:48.360   336   336 I netd    : setProcSysNet(4, 2, wlan0, ucast_solicit, 10) <0.04ms>
+12-19 06:33:48.361   336   336 I netd    : setProcSysNet(6, 2, wlan0, retrans_time_ms, 750) <0.05ms>
+12-19 06:33:48.361   336   336 I netd    : setProcSysNet(6, 2, wlan0, ucast_solicit, 10) <0.03ms>
+12-19 06:33:48.443  7609  7645 W PdfBox-Android: Using fallback font Roboto-Regular for base font Symbol
+12-19 06:33:48.467  7609  7645 W PdfBox-Android: Using fallback font Roboto-Regular for base font ZapfDingbats
+12-19 06:33:48.505  7609  7645 D PdfBox-Android: Type 4 GSUB lookup table is not supported and will be ignored
+12-19 06:33:48.506  7609  7645 D PdfBox-Android: Type 4 GSUB lookup table is not supported and will be ignored
+12-19 06:33:48.506  7609  7645 D PdfBox-Android: Type 6 GSUB lookup table is not supported and will be ignored
+12-19 06:33:48.506  7609  7645 D PdfBox-Android: Type 4 GSUB lookup table is not supported and will be ignored
+12-19 06:33:48.506  7609  7645 D PdfBox-Android: Type 4 GSUB lookup table is not supported and will be ignored
+12-19 06:33:48.799  7609  7645 D PdfBox-Android: Type 4 GSUB lookup table is not supported and will be ignored
+12-19 06:33:48.799  7609  7645 D PdfBox-Android: Type 4 GSUB lookup table is not supported and will be ignored
+12-19 06:33:48.799  7609  7645 D PdfBox-Android: Type 6 GSUB lookup table is not supported and will be ignored
+12-19 06:33:48.799  7609  7645 D PdfBox-Android: Type 4 GSUB lookup table is not supported and will be ignored
+12-19 06:33:48.799  7609  7645 D PdfBox-Android: Type 4 GSUB lookup table is not supported and will be ignored
+12-19 06:33:48.981  7609  7645 D PdfBox-Android: trying to generate appearance streams for fields as NeedAppearances is true()
+12-19 06:33:49.023  7609  7645 D PdfBox-Android: Type 4 GSUB lookup table is not supported and will be ignored
+12-19 06:33:49.023  7609  7645 D PdfBox-Android: Type 4 GSUB lookup table is not supported and will be ignored
+12-19 06:33:49.023  7609  7645 D PdfBox-Android: Type 6 GSUB lookup table is not supported and will be ignored
+12-19 06:33:49.023  7609  7645 D PdfBox-Android: Type 4 GSUB lookup table is not supported and will be ignored
+12-19 06:33:49.023  7609  7645 D PdfBox-Android: Type 4 GSUB lookup table is not supported and will be ignored
+12-19 06:33:49.056  7609  7645 W PdfBox-Android: Using fallback font Roboto-Regular for ZapfDingbats
+12-19 06:33:49.181  7609  7645 D PdfBox-Android: Type 4 GSUB lookup table is not supported and will be ignored
+12-19 06:33:49.182  7609  7645 D PdfBox-Android: Type 4 GSUB lookup table is not supported and will be ignored
+12-19 06:33:49.182  7609  7645 D PdfBox-Android: Type 6 GSUB lookup table is not supported and will be ignored
+12-19 06:33:49.182  7609  7645 D PdfBox-Android: Type 4 GSUB lookup table is not supported and will be ignored
+12-19 06:33:49.182  7609  7645 D PdfBox-Android: Type 4 GSUB lookup table is not supported and will be ignored
+12-19 06:33:49.274  7609  7645 I ProTest : pdfa made: standard-pdfa.pdf 226389, fonts-pdfa.pdf 235571, marked-pdfa.pdf 449539, scan-pdfa.pdf 9082
+12-19 06:33:49.275  7609  7645 I TestRunner: finished: archiveCopies(uk.jj.pdfpro.ProFeaturesTest)

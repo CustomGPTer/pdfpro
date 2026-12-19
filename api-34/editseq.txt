@@ -1,64 +1,64 @@
 --------- beginning of main
-12-19 06:18:24.887  5003  5029 I TestRunner: run started: 8 tests
-12-19 06:18:24.889  5003  5029 I TestRunner: started: sequences(uk.jj.pdfpro.EditSequenceTest)
-12-19 06:18:24.894  5003  5029 I EditSeq : == gcedit
-12-19 06:18:24.927  5003  5029 I EditSeq :   start contents=[ref6:stream,ref7:stream,ref8:stream,ref9:stream,ref10:stream,ref11:stream,ref12:stream,ref13:stream,ref14:stream,ref15:stream,ref16:stream,ref17:stream,ref18:stream,ref19:stream,ref20:stream]
-12-19 06:18:25.458  5003  5029 I EditSeq :   edit ok=true note=The new text is longer than the space the paragraph had and runs into the text below. Shorten it, or undo.
-12-19 06:18:25.472  5003  5029 I EditSeq :   after e contents=[ref59:stream,ref57:stream,ref60:stream] render=ok
-12-19 06:18:26.200  5003  5029 I EditSeq :   gc
-12-19 06:18:26.201  5003  5029 I EditSeq :   after g contents=[ref59:stream,ref57:stream,ref60:stream] render=ok
-12-19 06:18:26.207  5003  5029 I EditSeq :   save: ok
-12-19 06:18:26.207  5003  5029 I EditSeq : == gceditfields
-12-19 06:18:26.211  5003  5029 I EditSeq :   start contents=[ref6:stream,ref7:stream,ref8:stream,ref9:stream,ref10:stream,ref11:stream,ref12:stream,ref13:stream,ref14:stream,ref15:stream,ref16:stream,ref17:stream,ref18:stream,ref19:stream,ref20:stream]
-12-19 06:18:26.385  5003  5029 I EditSeq :   edit ok=true note=The new text is longer than the space the paragraph had and runs into the text below. Shorten it, or undo.
-12-19 06:18:26.394  5003  5029 I EditSeq :   after e contents=[ref59:stream,ref57:stream,ref60:stream] render=ok
-12-19 06:18:27.075  5003  5029 I EditSeq :   gc
-12-19 06:18:27.078  5003  5029 I EditSeq :   after g contents=[ref59:stream,ref57:stream,ref60:stream] render=ok
-12-19 06:18:27.107  5003  5029 I EditSeq :   fields found=6 added=6
-12-19 06:18:27.109  5003  5029 I EditSeq :   after f contents=[ref59:stream,ref57:stream,ref60:stream] render=ok
-12-19 06:18:27.741  5003  5029 I EditSeq :   gc
-12-19 06:18:27.743  5003  5029 I EditSeq :   after g contents=[ref59:stream,ref57:stream,ref60:stream] render=ok
-12-19 06:18:27.751  5003  5029 I EditSeq :   save: ok
-12-19 06:18:27.753  5003  5029 I EditSeq : == gcfields
-12-19 06:18:27.758  5003  5029 I EditSeq :   start contents=[ref6:stream,ref7:stream,ref8:stream,ref9:stream,ref10:stream,ref11:stream,ref12:stream,ref13:stream,ref14:stream,ref15:stream,ref16:stream,ref17:stream,ref18:stream,ref19:stream,ref20:stream]
-12-19 06:18:27.790  5003  5029 I EditSeq :   fields found=6 added=6
-12-19 06:18:27.794  5003  5029 I EditSeq :   after f contents=[ref6:stream,ref7:stream,ref8:stream,ref9:stream,ref10:stream,ref11:stream,ref12:stream,ref13:stream,ref14:stream,ref15:stream,ref16:stream,ref17:stream,ref18:stream,ref19:stream,ref20:stream] render=ok
-12-19 06:18:28.437  5003  5029 I EditSeq :   gc
-12-19 06:18:28.440  5003  5029 I EditSeq :   after g contents=[ref6:stream,ref7:stream,ref8:stream,ref9:stream,ref10:stream,ref11:stream,ref12:stream,ref13:stream,ref14:stream,ref15:stream,ref16:stream,ref17:stream,ref18:stream,ref19:stream,ref20:stream] render=ok
-12-19 06:18:28.445  5003  5029 I EditSeq :   save: ok
-12-19 06:18:28.445  5003  5029 I EditSeq : == gcdraft
-12-19 06:18:28.448  5003  5029 I EditSeq :   start contents=[ref6:stream,ref7:stream,ref8:stream,ref9:stream,ref10:stream,ref11:stream,ref12:stream,ref13:stream,ref14:stream,ref15:stream,ref16:stream,ref17:stream,ref18:stream,ref19:stream,ref20:stream]
-12-19 06:18:28.543  5003  5029 I EditSeq :   edit ok=true note=The new text is longer than the space the paragraph had and runs into the text below. Shorten it, or undo.
-12-19 06:18:28.547  5003  5029 I EditSeq :   after e contents=[ref59:stream,ref57:stream,ref60:stream] render=ok
-12-19 06:18:28.552  5003  5029 I EditSeq :   draft: ok
-12-19 06:18:28.554  5003  5029 I EditSeq :   after r contents=[ref59:stream,ref57:stream,ref60:stream] render=ok
-12-19 06:18:29.189  5003  5029 I EditSeq :   gc
-12-19 06:18:29.192  5003  5029 I EditSeq :   after g contents=[ref59:stream,ref57:stream,ref60:stream] render=ok
-12-19 06:18:29.211  5003  5029 I EditSeq :   fields found=6 added=6
-12-19 06:18:29.212  5003  5029 I EditSeq :   after f contents=[ref59:stream,ref57:stream,ref60:stream] render=ok
-12-19 06:18:29.217  5003  5029 I EditSeq :   save: ok
-12-19 06:18:29.231  5003  5029 I TestRunner: finished: sequences(uk.jj.pdfpro.EditSequenceTest)
-12-19 06:18:29.234  5003  5029 I TestRunner: started: conversionsMakeReadableFiles(uk.jj.pdfpro.ProFeaturesTest)
-12-19 06:18:29.546  5003  5029 I ProTest : pptx 474095 epub 2980 html 4732
-12-19 06:18:29.546  5003  5029 I TestRunner: finished: conversionsMakeReadableFiles(uk.jj.pdfpro.ProFeaturesTest)
-12-19 06:18:29.548  5003  5029 I TestRunner: started: versionHistoryKeepsAndRestores(uk.jj.pdfpro.ProFeaturesTest)
-12-19 06:18:29.588  5003  5029 I ProTest : versions: 1
-12-19 06:18:29.625  5003  5029 I TestRunner: finished: versionHistoryKeepsAndRestores(uk.jj.pdfpro.ProFeaturesTest)
-12-19 06:18:29.627  5003  5029 I TestRunner: started: archiveCopies(uk.jj.pdfpro.ProFeaturesTest)
-12-19 06:18:31.271  5003  5029 I ProTest : pdfa made: standard-pdfa.pdf 226389, fonts-pdfa.pdf 235571, marked-pdfa.pdf 449657, scan-pdfa.pdf 9082
-12-19 06:18:31.271  5003  5029 I TestRunner: finished: archiveCopies(uk.jj.pdfpro.ProFeaturesTest)
-12-19 06:18:31.272  5003  5029 I TestRunner: started: hiddenDataCleanKeepsFieldNames(uk.jj.pdfpro.ProFeaturesTest)
-12-19 06:18:31.334  5003  5029 I ProTest : clean removed []
-12-19 06:18:31.339  5003  5029 I ProTest : fields after clean: [Name, Date, Name, Date, Name, Date]
-12-19 06:18:31.341  5003  5029 I TestRunner: finished: hiddenDataCleanKeepsFieldNames(uk.jj.pdfpro.ProFeaturesTest)
-12-19 06:18:31.342  5003  5029 I TestRunner: started: starterWorkflowsRun(uk.jj.pdfpro.ProFeaturesTest)
-12-19 06:18:31.360  5003  5029 I ProTest : workflow Ready to email: 2104 bytes, 3 pages
-12-19 06:18:31.384  5003  5029 I ProTest : workflow Draft for review: 14135 bytes, 3 pages
-12-19 06:18:31.395  5003  5029 I TestRunner: finished: starterWorkflowsRun(uk.jj.pdfpro.ProFeaturesTest)
-12-19 06:18:31.396  5003  5029 I TestRunner: started: findAndRedactRemovesTheText(uk.jj.pdfpro.ProFeaturesTest)
-12-19 06:18:31.432  5003  5029 I ProTest : redact found 6: [jon@example.com, 07700 900123, jon@example.com, 07700 900123, jon@example.com, 07700 900123]
-12-19 06:18:31.456  5003  5029 I TestRunner: finished: findAndRedactRemovesTheText(uk.jj.pdfpro.ProFeaturesTest)
-12-19 06:18:31.457  5003  5029 I TestRunner: started: vaultSealsOpensAndSurvivesAStopPartWay(uk.jj.pdfpro.ProFeaturesTest)
-12-19 06:18:34.266  5003  5029 I ProTest : vault ok
-12-19 06:18:34.266  5003  5029 I TestRunner: finished: vaultSealsOpensAndSurvivesAStopPartWay(uk.jj.pdfpro.ProFeaturesTest)
-12-19 06:18:34.268  5003  5029 I TestRunner: run finished: 8 tests, 0 failed, 0 ignored
+12-19 06:33:43.314  7609  7645 I TestRunner: run started: 8 tests
+12-19 06:33:43.316  7609  7645 I TestRunner: started: sequences(uk.jj.pdfpro.EditSequenceTest)
+12-19 06:33:43.321  7609  7645 I EditSeq : == gcedit
+12-19 06:33:43.341  7609  7645 I EditSeq :   start contents=[ref6:stream,ref7:stream,ref8:stream,ref9:stream,ref10:stream,ref11:stream,ref12:stream,ref13:stream,ref14:stream,ref15:stream,ref16:stream,ref17:stream,ref18:stream,ref19:stream,ref20:stream]
+12-19 06:33:43.530  7609  7645 I EditSeq :   edit ok=true note=The new text is longer than the space the paragraph had and runs into the text below. Shorten it, or undo.
+12-19 06:33:43.536  7609  7645 I EditSeq :   after e contents=[ref59:stream,ref57:stream,ref60:stream] render=ok
+12-19 06:33:44.201  7609  7645 I EditSeq :   gc
+12-19 06:33:44.202  7609  7645 I EditSeq :   after g contents=[ref59:stream,ref57:stream,ref60:stream] render=ok
+12-19 06:33:44.211  7609  7645 I EditSeq :   save: ok
+12-19 06:33:44.211  7609  7645 I EditSeq : == gceditfields
+12-19 06:33:44.214  7609  7645 I EditSeq :   start contents=[ref6:stream,ref7:stream,ref8:stream,ref9:stream,ref10:stream,ref11:stream,ref12:stream,ref13:stream,ref14:stream,ref15:stream,ref16:stream,ref17:stream,ref18:stream,ref19:stream,ref20:stream]
+12-19 06:33:44.432  7609  7645 I EditSeq :   edit ok=true note=The new text is longer than the space the paragraph had and runs into the text below. Shorten it, or undo.
+12-19 06:33:44.445  7609  7645 I EditSeq :   after e contents=[ref59:stream,ref57:stream,ref60:stream] render=ok
+12-19 06:33:45.159  7609  7645 I EditSeq :   gc
+12-19 06:33:45.161  7609  7645 I EditSeq :   after g contents=[ref59:stream,ref57:stream,ref60:stream] render=ok
+12-19 06:33:45.195  7609  7645 I EditSeq :   fields found=6 added=6
+12-19 06:33:45.196  7609  7645 I EditSeq :   after f contents=[ref59:stream,ref57:stream,ref60:stream] render=ok
+12-19 06:33:45.847  7609  7645 I EditSeq :   gc
+12-19 06:33:45.848  7609  7645 I EditSeq :   after g contents=[ref59:stream,ref57:stream,ref60:stream] render=ok
+12-19 06:33:45.852  7609  7645 I EditSeq :   save: ok
+12-19 06:33:45.853  7609  7645 I EditSeq : == gcfields
+12-19 06:33:45.855  7609  7645 I EditSeq :   start contents=[ref6:stream,ref7:stream,ref8:stream,ref9:stream,ref10:stream,ref11:stream,ref12:stream,ref13:stream,ref14:stream,ref15:stream,ref16:stream,ref17:stream,ref18:stream,ref19:stream,ref20:stream]
+12-19 06:33:45.875  7609  7645 I EditSeq :   fields found=6 added=6
+12-19 06:33:45.878  7609  7645 I EditSeq :   after f contents=[ref6:stream,ref7:stream,ref8:stream,ref9:stream,ref10:stream,ref11:stream,ref12:stream,ref13:stream,ref14:stream,ref15:stream,ref16:stream,ref17:stream,ref18:stream,ref19:stream,ref20:stream] render=ok
+12-19 06:33:46.509  7609  7645 I EditSeq :   gc
+12-19 06:33:46.512  7609  7645 I EditSeq :   after g contents=[ref6:stream,ref7:stream,ref8:stream,ref9:stream,ref10:stream,ref11:stream,ref12:stream,ref13:stream,ref14:stream,ref15:stream,ref16:stream,ref17:stream,ref18:stream,ref19:stream,ref20:stream] render=ok
+12-19 06:33:46.517  7609  7645 I EditSeq :   save: ok
+12-19 06:33:46.517  7609  7645 I EditSeq : == gcdraft
+12-19 06:33:46.519  7609  7645 I EditSeq :   start contents=[ref6:stream,ref7:stream,ref8:stream,ref9:stream,ref10:stream,ref11:stream,ref12:stream,ref13:stream,ref14:stream,ref15:stream,ref16:stream,ref17:stream,ref18:stream,ref19:stream,ref20:stream]
+12-19 06:33:46.611  7609  7645 I EditSeq :   edit ok=true note=The new text is longer than the space the paragraph had and runs into the text below. Shorten it, or undo.
+12-19 06:33:46.614  7609  7645 I EditSeq :   after e contents=[ref59:stream,ref57:stream,ref60:stream] render=ok
+12-19 06:33:46.618  7609  7645 I EditSeq :   draft: ok
+12-19 06:33:46.621  7609  7645 I EditSeq :   after r contents=[ref59:stream,ref57:stream,ref60:stream] render=ok
+12-19 06:33:47.254  7609  7645 I EditSeq :   gc
+12-19 06:33:47.257  7609  7645 I EditSeq :   after g contents=[ref59:stream,ref57:stream,ref60:stream] render=ok
+12-19 06:33:47.275  7609  7645 I EditSeq :   fields found=6 added=6
+12-19 06:33:47.277  7609  7645 I EditSeq :   after f contents=[ref59:stream,ref57:stream,ref60:stream] render=ok
+12-19 06:33:47.280  7609  7645 I EditSeq :   save: ok
+12-19 06:33:47.290  7609  7645 I TestRunner: finished: sequences(uk.jj.pdfpro.EditSequenceTest)
+12-19 06:33:47.292  7609  7645 I TestRunner: started: conversionsMakeReadableFiles(uk.jj.pdfpro.ProFeaturesTest)
+12-19 06:33:47.514  7609  7645 I ProTest : pptx 474095 epub 2979 html 4732
+12-19 06:33:47.514  7609  7645 I TestRunner: finished: conversionsMakeReadableFiles(uk.jj.pdfpro.ProFeaturesTest)
+12-19 06:33:47.515  7609  7645 I TestRunner: started: versionHistoryKeepsAndRestores(uk.jj.pdfpro.ProFeaturesTest)
+12-19 06:33:47.549  7609  7645 I ProTest : versions: 1
+12-19 06:33:47.572  7609  7645 I TestRunner: finished: versionHistoryKeepsAndRestores(uk.jj.pdfpro.ProFeaturesTest)
+12-19 06:33:47.573  7609  7645 I TestRunner: started: archiveCopies(uk.jj.pdfpro.ProFeaturesTest)
+12-19 06:33:49.274  7609  7645 I ProTest : pdfa made: standard-pdfa.pdf 226389, fonts-pdfa.pdf 235571, marked-pdfa.pdf 449539, scan-pdfa.pdf 9082
+12-19 06:33:49.275  7609  7645 I TestRunner: finished: archiveCopies(uk.jj.pdfpro.ProFeaturesTest)
+12-19 06:33:49.276  7609  7645 I TestRunner: started: hiddenDataCleanKeepsFieldNames(uk.jj.pdfpro.ProFeaturesTest)
+12-19 06:33:49.321  7609  7645 I ProTest : clean removed []
+12-19 06:33:49.323  7609  7645 I ProTest : fields after clean: [Name, Date, Name, Date, Name, Date]
+12-19 06:33:49.323  7609  7645 I TestRunner: finished: hiddenDataCleanKeepsFieldNames(uk.jj.pdfpro.ProFeaturesTest)
+12-19 06:33:49.324  7609  7645 I TestRunner: started: starterWorkflowsRun(uk.jj.pdfpro.ProFeaturesTest)
+12-19 06:33:49.335  7609  7645 I ProTest : workflow Ready to email: 2104 bytes, 3 pages
+12-19 06:33:49.357  7609  7645 I ProTest : workflow Draft for review: 14135 bytes, 3 pages
+12-19 06:33:49.365  7609  7645 I TestRunner: finished: starterWorkflowsRun(uk.jj.pdfpro.ProFeaturesTest)
+12-19 06:33:49.366  7609  7645 I TestRunner: started: findAndRedactRemovesTheText(uk.jj.pdfpro.ProFeaturesTest)
+12-19 06:33:49.396  7609  7645 I ProTest : redact found 6: [jon@example.com, 07700 900123, jon@example.com, 07700 900123, jon@example.com, 07700 900123]
+12-19 06:33:49.422  7609  7645 I TestRunner: finished: findAndRedactRemovesTheText(uk.jj.pdfpro.ProFeaturesTest)
+12-19 06:33:49.424  7609  7645 I TestRunner: started: vaultSealsOpensAndSurvivesAStopPartWay(uk.jj.pdfpro.ProFeaturesTest)
+12-19 06:33:52.305  7609  7645 I ProTest : vault ok
+12-19 06:33:52.306  7609  7645 I TestRunner: finished: vaultSealsOpensAndSurvivesAStopPartWay(uk.jj.pdfpro.ProFeaturesTest)
+12-19 06:33:52.308  7609  7645 I TestRunner: run finished: 8 tests, 0 failed, 0 ignored

@@ -1,8 +1,8 @@
 
 
-emulator-5554primaryß
-`
-EditSequenceTestuk.jj.pdfpro	sequences2±Ã˜ÙÀşÃ(:µÃ˜Ù€ëœÉB
+emulator-5554primaryà
+a
+EditSequenceTestuk.jj.pdfpro	sequences2ÇÊ˜Ù€³ƒ:ËÊ˜Ù€îòB
 emulator-5554primary"´
 
 logcatandroid
@@ -17,7 +17,7 @@ p/home/runner/work/pdfpro/pdfpro/app/build/outputs/androidTest-results/connected
 device-info.cpuinfoandroidr
 p/home/runner/work/pdfpro/pdfpro/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/cpuinfo„
 s
-ProFeaturesTestuk.jj.pdfproconversionsMakeReadableFiles2µÃ˜ÙÀÉÓ:µÃ˜ÙÀ˜ŸãB
+ProFeaturesTestuk.jj.pdfproconversionsMakeReadableFiles2ËÊ˜Ù€ÑÜü:ËÊ˜Ù€Ş…İB
 emulator-5554primary"Æ
 
 logcatandroid°
@@ -32,7 +32,7 @@ p/home/runner/work/pdfpro/pdfpro/app/build/outputs/androidTest-results/connected
 device-info.cpuinfoandroidr
 p/home/runner/work/pdfpro/pdfpro/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/cpuinfoˆ
 u
-ProFeaturesTestuk.jj.pdfproversionHistoryKeepsAndRestores2µÃ˜Ù€¦Öä:µÃ˜Ù€üôˆB
+ProFeaturesTestuk.jj.pdfproversionHistoryKeepsAndRestores2ËÊ˜ÙÀë¼Ş:ËÊ˜Ù€ÑåöB
 emulator-5554primary"È
 
 logcatandroid²
@@ -47,7 +47,7 @@ p/home/runner/work/pdfpro/pdfpro/app/build/outputs/androidTest-results/connected
 device-info.cpuinfoandroidr
 p/home/runner/work/pdfpro/pdfpro/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/cpuinfoæ
 d
-ProFeaturesTestuk.jj.pdfproarchiveCopies2µÃ˜ÙÀ‰¬Š:·Ã˜ÙÀ‘ïÚB
+ProFeaturesTestuk.jj.pdfproarchiveCopies2ËÊ˜ÙÀŞœø:ÍÊ˜Ù€¸ÁìB
 emulator-5554primary"·
 
 logcatandroid¡
@@ -62,7 +62,7 @@ p/home/runner/work/pdfpro/pdfpro/app/build/outputs/androidTest-results/connected
 device-info.cpuinfoandroidr
 p/home/runner/work/pdfpro/pdfpro/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/cpuinfoˆ
 u
-ProFeaturesTestuk.jj.pdfprohiddenDataCleanKeepsFieldNames2·Ã˜ÙÀ£ãÜ:·Ã˜ÙÀùB
+ProFeaturesTestuk.jj.pdfprohiddenDataCleanKeepsFieldNames2ÍÊ˜Ù€Êµî:ÍÊ˜ÙÀ¯Ş†B
 emulator-5554primary"È
 
 logcatandroid²
@@ -77,7 +77,7 @@ p/home/runner/work/pdfpro/pdfpro/app/build/outputs/androidTest-results/connected
 device-info.cpuinfoandroidr
 p/home/runner/work/pdfpro/pdfpro/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/cpuinfoò
 j
-ProFeaturesTestuk.jj.pdfprostarterWorkflowsRun2·Ã˜ÙÀ‚ü:·Ã˜Ù€è¤šB
+ProFeaturesTestuk.jj.pdfprostarterWorkflowsRun2ÍÊ˜Ù€½•ˆ:ÍÊ˜ÙÀ­‹”B
 emulator-5554primary"½
 
 logcatandroid§
@@ -92,7 +92,7 @@ p/home/runner/work/pdfpro/pdfpro/app/build/outputs/androidTest-results/connected
 device-info.cpuinfoandroidr
 p/home/runner/work/pdfpro/pdfpro/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/cpuinfo‚
 r
-ProFeaturesTestuk.jj.pdfprofindAndRedactRemovesTheText2·Ã˜ÙÀõÛ›:·Ã˜Ù€Û„´B
+ProFeaturesTestuk.jj.pdfprofindAndRedactRemovesTheText2ÍÊ˜Ù€»Â•:ÍÊ˜ÙÀ ë­B
 emulator-5554primary"Å
 
 logcatandroid¯
@@ -107,7 +107,7 @@ p/home/runner/work/pdfpro/pdfpro/app/build/outputs/androidTest-results/connected
 device-info.cpuinfoandroidr
 p/home/runner/work/pdfpro/pdfpro/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/cpuinfo˜
 }
-ProFeaturesTestuk.jj.pdfpro&vaultSealsOpensAndSurvivesAStopPartWay2·Ã˜ÙÀñµ¶:ºÃ˜Ù€¨ İB
+ProFeaturesTestuk.jj.pdfpro&vaultSealsOpensAndSurvivesAStopPartWay2ÍÊ˜Ù€®¢¯:ĞÊ˜ÙÀ¨·øB
 emulator-5554primary"Ğ
 
 logcatandroidº

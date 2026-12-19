@@ -1,5 +1,4 @@
-12-19 06:18:31.272  5003  5029 I TestRunner: started: hiddenDataCleanKeepsFieldNames(uk.jj.pdfpro.ProFeaturesTest)
-12-19 06:18:31.334  5003  5029 I ProTest : clean removed []
-12-19 06:18:31.337  5003  5012 W System  : A resource failed to call close.
-12-19 06:18:31.339  5003  5029 I ProTest : fields after clean: [Name, Date, Name, Date, Name, Date]
-12-19 06:18:31.341  5003  5029 I TestRunner: finished: hiddenDataCleanKeepsFieldNames(uk.jj.pdfpro.ProFeaturesTest)
+12-19 06:33:49.276  7609  7645 I TestRunner: started: hiddenDataCleanKeepsFieldNames(uk.jj.pdfpro.ProFeaturesTest)
+12-19 06:33:49.321  7609  7645 I ProTest : clean removed []
+12-19 06:33:49.323  7609  7645 I ProTest : fields after clean: [Name, Date, Name, Date, Name, Date]
+12-19 06:33:49.323  7609  7645 I TestRunner: finished: hiddenDataCleanKeepsFieldNames(uk.jj.pdfpro.ProFeaturesTest)
