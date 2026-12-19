@@ -331,7 +331,7 @@ fun HomeTab(needsAccess: Boolean, onGrant: () -> Unit, onFiles: () -> Unit, onTo
             if (recent.isEmpty()) item {
                 GlassCard(Modifier.fillMaxWidth().padding(16.dp)) {
                     Text(if (total == 0) "Your library is empty" else "Nothing opened yet", style = MaterialTheme.typography.titleMedium)
-                    Text(if (total == 0) "Open a PDF, scan some paper, or allow file access so PDF Pro can find the PDFs already on your phone." else "$total PDFs found. Open one and it will appear here.",
+                    Text(if (total == 0) "Open a PDF, scan some paper, or allow file access so PDF Pro can find the PDFs already on your phone." else "$total PDF${if (total == 1) "" else "s"} found. Open one and it will appear here.",
                         style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
                     Spacer(Modifier.height(12.dp))
                     Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {

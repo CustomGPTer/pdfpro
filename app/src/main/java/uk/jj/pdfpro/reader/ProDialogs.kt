@@ -144,7 +144,7 @@ fun FindBlanksDialog(s: Session, onDismiss: () -> Unit) {
             val list = blanks.orEmpty()
             TextButton(enabled = list.isNotEmpty(), onClick = {
                 onDismiss()
-                scope.launch { s.edit { d -> Autofill.addFields(d, list) }; s.view?.let { it.formHighlight = true; it.invalidate() }; ctx.toast("${list.size} fields added.") }
+                scope.launch { s.edit { d -> Autofill.addFields(d, list) }; s.view?.let { it.formHighlight = true; it.invalidate() }; ctx.toast("${list.size} field${if (list.size == 1) "" else "s"} added.") }
             }) { Text("Add fields") }
         },
         dismissButton = { TextButton(onClick = onDismiss) { Text("Cancel") } },
