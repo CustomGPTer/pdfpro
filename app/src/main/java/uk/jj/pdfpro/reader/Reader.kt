@@ -265,7 +265,7 @@ class Session(val path: String, private val scope: CoroutineScope) : PdfViewList
     fun edit(page: Int = -1, structure: Boolean = false, block: (PdfDoc) -> Unit) {
         val d = doc ?: return
         scope.launch {
-            val result = withContext(Mu) { runCatching { block(d) } }
+            val result = withContext(Mu) { runCatching { block(d) }.also { if (uk.jj.pdfpro.BuildConfig.DEBUG) debugState(d, "edit", it.exceptionOrNull()) } }
             if (result.isFailure) toast = "The document could not be edited. Your existing changes have been kept."
             afterChange(page, structure)
         }
@@ -273,7 +273,20 @@ class Session(val path: String, private val scope: CoroutineScope) : PdfViewList
 
     suspend fun <T> read(block: (PdfDoc) -> T): T? {
         val d = doc ?: return null
-        return withContext(Mu) { runCatching { block(d) }.getOrNull() }
+        return withContext(Mu) { runCatching { block(d) }.also { if (uk.jj.pdfpro.BuildConfig.DEBUG) debugState(d, "read", it.exceptionOrNull()) }.getOrNull() }
+    }
+
+    /** Debug builds only: logs each page's content parts and whether it still draws, to trace damage. */
+    private fun debugState(d: PdfDoc, what: String, error: Throwable?) {
+        val sb = StringBuilder("$what ${error?.let { "threw " + it.message } ?: "ok"} ")
+        for (i in 0 until minOf(d.pageCount, 2)) {
+            sb.append(" p${i + 1}=").append(runCatching {
+                val c = d.pdfPage(i)!!.`object`.get("Contents")
+                if (c.isArray) (0 until c.size()).joinToString(",", "[", "]") { k -> val it = c.get(k); "${it.asIndirect()}${if (it.isStream) "" else "!"}" } else "${c.asIndirect()}${if (c.isStream) "" else "!"}"
+            }.getOrElse { "err" })
+            sb.append(runCatching { d.thumbnail(i, 40).recycle(); " draws" }.getOrElse { " DRAW FAILED " + it.message })
+        }
+        android.util.Log.i("PdfProDbg", sb.toString() + " at " + Throwable().stackTrace.drop(2).take(4).joinToString(" < ") { it.methodName })
     }
 
     suspend fun afterChange(page: Int = -1, structure: Boolean = false) {
