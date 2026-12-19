@@ -1,5 +1,5 @@
 # proto-message: google.testing.platform.proto.api.core.TestSuiteResult
-# 2026-12-19T01:36:59.227074581Z:
+# 2026-12-19T02:00:41.438675219Z:
 test_suite_meta_data {
   scheduled_test_case_count: 1
   device {
@@ -14,12 +14,12 @@ test_result {
     test_package: "uk.jj.pdfpro"
     test_method: "sequences"
     start_time {
-      seconds: 1797644214
-      nanos: 134000000
+      seconds: 1797645635
+      nanos: 524000000
     }
     end_time {
-      seconds: 1797644217
-      nanos: 816000000
+      seconds: 1797645639
+      nanos: 595000000
     }
     device {
       id: "emulator-5554"

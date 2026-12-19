@@ -1,65 +1,61 @@
-12-19 01:36:53.223  7876  7898 I TestRunner: started: sequences(uk.jj.pdfpro.EditSequenceTest)
-12-19 01:36:53.229  7876  7898 I EditSeq : == gcedit
-12-19 01:36:53.331  7876  7898 I EditSeq :   start contents=[ref6:stream,ref7:stream,ref8:stream,ref9:stream,ref10:stream,ref11:stream,ref12:stream,ref13:stream,ref14:stream,ref15:stream,ref16:stream,ref17:stream,ref18:stream,ref19:stream,ref20:stream]
-12-19 01:36:53.457  7876  7898 I EditSeq :   edit ok=true note=The new text is longer than the space the paragraph had and runs into the text below. Shorten it, or undo.
-12-19 01:36:53.464  7876  7898 I EditSeq :   after e contents=[ref59:stream,ref57:stream,ref60:stream] render=ok
-12-19 01:36:53.471  7876  7898 I uk.jj.pdfpro: Explicit concurrent copying GC freed 43680(7200KB) AllocSpace objects, 3(108KB) LOS objects, 49% free, 1720KB/3441KB, paused 545us total 7.498ms
-12-19 01:36:53.636  7876  7898 I uk.jj.pdfpro: Explicit concurrent copying GC freed 7952(249KB) AllocSpace objects, 0(0B) LOS objects, 50% free, 1503KB/3039KB, paused 491us total 6.078ms
-12-19 01:36:53.792  7876  7898 I uk.jj.pdfpro: Explicit concurrent copying GC freed 5(32KB) AllocSpace objects, 0(0B) LOS objects, 50% free, 1503KB/3039KB, paused 1.037ms total 4.805ms
-12-19 01:36:53.948  7876  7898 I uk.jj.pdfpro: Explicit concurrent copying GC freed 5(32KB) AllocSpace objects, 0(0B) LOS objects, 50% free, 1503KB/3039KB, paused 505us total 4.699ms
-12-19 01:36:54.099  7876  7898 I EditSeq :   gc
-12-19 01:36:54.100  7876  7898 I EditSeq :   after g contents=[ref59:stream,ref57:stream,ref60:stream] render=ok
-12-19 01:36:54.106  7876  7898 I EditSeq :   save: ok
-12-19 01:36:54.106  7876  7898 I EditSeq : == gceditfields
-12-19 01:36:54.109  7876  7898 I EditSeq :   start contents=[ref6:stream,ref7:stream,ref8:stream,ref9:stream,ref10:stream,ref11:stream,ref12:stream,ref13:stream,ref14:stream,ref15:stream,ref16:stream,ref17:stream,ref18:stream,ref19:stream,ref20:stream]
-12-19 01:36:54.169  3319  3975 I Dialer  : OmtpVvmCarrierCfgHlpr - OmtpEvent:CONFIG_STATUS_SMS_TIME_OUT
-12-19 01:36:54.170  3319  3319 I Dialer  : RetryPolicy - Retry limit for com.android.voicemail.impl.ActivationTask@1456285 reached
-12-19 01:36:54.171  3319  3319 I Dialer  : RetryPolicy - committing deferred status: configuration_state=4
-12-19 01:36:54.188  5231  5644 I VoicemailNotifier: receivers for android.intent.action.PROVIDER_CHANGED :[]
-12-19 01:36:54.191  3319  3319 I Dialer  : VvmTaskExecutor - no more tasks, stopping service if no task are added in 5000 millis
-12-19 01:36:54.196  7876  7898 I EditSeq :   edit ok=true note=The new text is longer than the space the paragraph had and runs into the text below. Shorten it, or undo.
-12-19 01:36:54.200  7876  7898 I EditSeq :   after e contents=[ref59:stream,ref57:stream,ref60:stream] render=ok
-12-19 01:36:54.206  7876  7898 I uk.jj.pdfpro: Explicit concurrent copying GC freed 14987(572KB) AllocSpace objects, 1(68KB) LOS objects, 49% free, 1730KB/3461KB, paused 611us total 5.733ms
-12-19 01:36:54.369  7876  7898 I uk.jj.pdfpro: Explicit concurrent copying GC freed 8195(256KB) AllocSpace objects, 0(0B) LOS objects, 50% free, 1506KB/3042KB, paused 463us total 5.579ms
-12-19 01:36:54.524  7876  7898 I uk.jj.pdfpro: Explicit concurrent copying GC freed 5(32KB) AllocSpace objects, 0(0B) LOS objects, 50% free, 1506KB/3042KB, paused 370us total 3.926ms
-12-19 01:36:54.680  7876  7898 I uk.jj.pdfpro: Explicit concurrent copying GC freed 5(32KB) AllocSpace objects, 0(0B) LOS objects, 50% free, 1506KB/3042KB, paused 437us total 4.475ms
-12-19 01:36:54.831  7876  7898 I EditSeq :   gc
-12-19 01:36:54.833  7876  7898 I EditSeq :   after g contents=[ref59:stream,ref57:stream,ref60:stream] render=ok
-12-19 01:36:54.857  7876  7898 I EditSeq :   fields found=6 added=6
-12-19 01:36:54.858  7876  7898 I EditSeq :   after f contents=[ref59:stream,ref57:stream,ref60:stream] render=ok
-12-19 01:36:54.864  7876  7898 I uk.jj.pdfpro: Explicit concurrent copying GC freed 12129(434KB) AllocSpace objects, 0(0B) LOS objects, 49% free, 1728KB/3456KB, paused 420us total 5.748ms
-12-19 01:36:55.029  7876  7898 I uk.jj.pdfpro: Explicit concurrent copying GC freed 7835(246KB) AllocSpace objects, 0(0B) LOS objects, 50% free, 1514KB/3050KB, paused 503us total 4.957ms
-12-19 01:36:55.185  7876  7898 I uk.jj.pdfpro: Explicit concurrent copying GC freed 5(32KB) AllocSpace objects, 0(0B) LOS objects, 50% free, 1514KB/3050KB, paused 790us total 5.285ms
-12-19 01:36:55.284  1775  1775 E netmgr  : Failed to open QEMU pipe 'qemud:network': Invalid argument
-12-19 01:36:55.341  7876  7898 I uk.jj.pdfpro: Explicit concurrent copying GC freed 5(32KB) AllocSpace objects, 0(0B) LOS objects, 50% free, 1514KB/3050KB, paused 372us total 4.420ms
-12-19 01:36:55.434  1784  1784 E wifi_forwarder: RemoteConnection failed to initialize: RemoteConnection failed to open pipe
-12-19 01:36:55.492  7876  7898 I EditSeq :   gc
-12-19 01:36:55.493  7876  7898 I EditSeq :   after g contents=[ref59:stream,ref57:stream,ref60:stream] render=ok
-12-19 01:36:55.497  7876  7898 I EditSeq :   save: ok
-12-19 01:36:55.497  7876  7898 I EditSeq : == gcfields
-12-19 01:36:55.498  7876  7898 I EditSeq :   start contents=[ref6:stream,ref7:stream,ref8:stream,ref9:stream,ref10:stream,ref11:stream,ref12:stream,ref13:stream,ref14:stream,ref15:stream,ref16:stream,ref17:stream,ref18:stream,ref19:stream,ref20:stream]
-12-19 01:36:55.513  7876  7898 I EditSeq :   fields found=6 added=6
-12-19 01:36:55.515  7876  7898 I EditSeq :   after f contents=[ref6:stream,ref7:stream,ref8:stream,ref9:stream,ref10:stream,ref11:stream,ref12:stream,ref13:stream,ref14:stream,ref15:stream,ref16:stream,ref17:stream,ref18:stream,ref19:stream,ref20:stream] render=ok
-12-19 01:36:55.522  7876  7898 I uk.jj.pdfpro: Explicit concurrent copying GC freed 12390(459KB) AllocSpace objects, 1(68KB) LOS objects, 49% free, 1742KB/3485KB, paused 388us total 6.633ms
-12-19 01:36:55.680  7876  7898 I uk.jj.pdfpro: Explicit concurrent copying GC freed 8359(260KB) AllocSpace objects, 0(0B) LOS objects, 50% free, 1514KB/3050KB, paused 372us total 3.995ms
-12-19 01:36:55.836  7876  7898 I uk.jj.pdfpro: Explicit concurrent copying GC freed 5(32KB) AllocSpace objects, 0(0B) LOS objects, 50% free, 1514KB/3050KB, paused 537us total 5.053ms
-12-19 01:36:55.991  7876  7898 I uk.jj.pdfpro: Explicit concurrent copying GC freed 5(32KB) AllocSpace objects, 0(0B) LOS objects, 50% free, 1514KB/3050KB, paused 438us total 4.389ms
-12-19 01:36:56.142  7876  7898 I EditSeq :   gc
-12-19 01:36:56.145  7876  7898 I EditSeq :   after g contents=[ref6:stream,ref7:stream,ref8:stream,ref9:stream,ref10:stream,ref11:stream,ref12:stream,ref13:stream,ref14:stream,ref15:stream,ref16:stream,ref17:stream,ref18:stream,ref19:stream,ref20:stream] render=ok
-12-19 01:36:56.149  7876  7898 I EditSeq :   save: ok
-12-19 01:36:56.149  7876  7898 I EditSeq : == gcdraft
-12-19 01:36:56.152  7876  7898 I EditSeq :   start contents=[ref6:stream,ref7:stream,ref8:stream,ref9:stream,ref10:stream,ref11:stream,ref12:stream,ref13:stream,ref14:stream,ref15:stream,ref16:stream,ref17:stream,ref18:stream,ref19:stream,ref20:stream]
-12-19 01:36:56.230  7876  7898 I EditSeq :   edit ok=true note=The new text is longer than the space the paragraph had and runs into the text below. Shorten it, or undo.
-12-19 01:36:56.234  7876  7898 I EditSeq :   after e contents=[ref59:stream,ref57:stream,ref60:stream] render=ok
-12-19 01:36:56.239  7876  7898 I EditSeq :   draft: ok
-12-19 01:36:56.242  7876  7898 I EditSeq :   after r contents=[ref59:stream,ref57:stream,ref60:stream] render=ok
-12-19 01:36:56.247  7876  7898 I uk.jj.pdfpro: Explicit concurrent copying GC freed 15189(574KB) AllocSpace objects, 1(68KB) LOS objects, 49% free, 1755KB/3511KB, paused 467us total 4.864ms
-12-19 01:36:56.407  7876  7898 I uk.jj.pdfpro: Explicit concurrent copying GC freed 8676(269KB) AllocSpace objects, 0(0B) LOS objects, 50% free, 1518KB/3054KB, paused 486us total 4.770ms
-12-19 01:36:56.562  7876  7898 I uk.jj.pdfpro: Explicit concurrent copying GC freed 5(32KB) AllocSpace objects, 0(0B) LOS objects, 50% free, 1518KB/3054KB, paused 461us total 4.375ms
-12-19 01:36:56.718  7876  7898 I uk.jj.pdfpro: Explicit concurrent copying GC freed 5(32KB) AllocSpace objects, 0(0B) LOS objects, 50% free, 1518KB/3054KB, paused 441us total 4.454ms
-12-19 01:36:56.870  7876  7898 I EditSeq :   gc
-12-19 01:36:56.873  7876  7898 I EditSeq :   after g contents=[ref59:stream,ref57:stream,ref60:stream] render=ok
-12-19 01:36:56.888  7876  7898 I EditSeq :   fields found=6 added=6
-12-19 01:36:56.889  7876  7898 I EditSeq :   after f contents=[ref59:stream,ref57:stream,ref60:stream] render=ok
-12-19 01:36:56.893  7876  7898 I EditSeq :   save: ok
-12-19 01:36:56.896  7876  7898 I TestRunner: finished: sequences(uk.jj.pdfpro.EditSequenceTest)
+12-19 02:00:35.311  8017  8038 I TestRunner: started: sequences(uk.jj.pdfpro.EditSequenceTest)
+12-19 02:00:35.316  8017  8038 I EditSeq : == gcedit
+12-19 02:00:35.326  8017  8038 I uk.jj.pdfpro: Waiting for a blocking GC ClassLinker
+12-19 02:00:35.425  8017  8038 I EditSeq :   start contents=[ref6:stream,ref7:stream,ref8:stream,ref9:stream,ref10:stream,ref11:stream,ref12:stream,ref13:stream,ref14:stream,ref15:stream,ref16:stream,ref17:stream,ref18:stream,ref19:stream,ref20:stream]
+12-19 02:00:35.676  8017  8038 I EditSeq :   edit ok=true note=The new text is longer than the space the paragraph had and runs into the text below. Shorten it, or undo.
+12-19 02:00:35.690  8017  8038 I EditSeq :   after e contents=[ref59:stream,ref57:stream,ref60:stream] render=ok
+12-19 02:00:35.731  8017  8038 I uk.jj.pdfpro: Explicit concurrent copying GC freed 15328(629KB) AllocSpace objects, 1(68KB) LOS objects, 49% free, 1748KB/3496KB, paused 2.838ms total 41.294ms
+12-19 02:00:35.973  8017  8038 I uk.jj.pdfpro: Explicit concurrent copying GC freed 7908(248KB) AllocSpace objects, 0(0B) LOS objects, 50% free, 1531KB/3067KB, paused 499us total 4.934ms
+12-19 02:00:36.152  8017  8038 I uk.jj.pdfpro: Explicit concurrent copying GC freed 5(32KB) AllocSpace objects, 0(0B) LOS objects, 50% free, 1531KB/3067KB, paused 1.274ms total 11.906ms
+12-19 02:00:36.352  8017  8038 I uk.jj.pdfpro: Explicit concurrent copying GC freed 5(32KB) AllocSpace objects, 0(0B) LOS objects, 50% free, 1531KB/3067KB, paused 527us total 50.054ms
+12-19 02:00:36.503  8017  8038 I EditSeq :   gc
+12-19 02:00:36.505  8017  8038 I EditSeq :   after g contents=[ref59:stream,ref57:stream,ref60:stream] render=ok
+12-19 02:00:36.510  8017  8038 I EditSeq :   save: ok
+12-19 02:00:36.510  8017  8038 I EditSeq : == gceditfields
+12-19 02:00:36.511  8017  8038 I EditSeq :   start contents=[ref6:stream,ref7:stream,ref8:stream,ref9:stream,ref10:stream,ref11:stream,ref12:stream,ref13:stream,ref14:stream,ref15:stream,ref16:stream,ref17:stream,ref18:stream,ref19:stream,ref20:stream]
+12-19 02:00:36.573  8017  8038 I EditSeq :   edit ok=true note=The new text is longer than the space the paragraph had and runs into the text below. Shorten it, or undo.
+12-19 02:00:36.577  8017  8038 I EditSeq :   after e contents=[ref59:stream,ref57:stream,ref60:stream] render=ok
+12-19 02:00:36.582  8017  8038 I uk.jj.pdfpro: Explicit concurrent copying GC freed 14987(572KB) AllocSpace objects, 1(68KB) LOS objects, 49% free, 1759KB/3519KB, paused 404us total 4.559ms
+12-19 02:00:36.741  8017  8038 I uk.jj.pdfpro: Explicit concurrent copying GC freed 8195(256KB) AllocSpace objects, 0(0B) LOS objects, 50% free, 1535KB/3071KB, paused 408us total 3.776ms
+12-19 02:00:36.896  8017  8038 I uk.jj.pdfpro: Explicit concurrent copying GC freed 5(32KB) AllocSpace objects, 0(0B) LOS objects, 50% free, 1535KB/3071KB, paused 1.134ms total 4.421ms
+12-19 02:00:37.051  8017  8038 I uk.jj.pdfpro: Explicit concurrent copying GC freed 5(32KB) AllocSpace objects, 0(0B) LOS objects, 50% free, 1535KB/3071KB, paused 422us total 3.823ms
+12-19 02:00:37.201  8017  8038 I EditSeq :   gc
+12-19 02:00:37.204  8017  8038 I EditSeq :   after g contents=[ref59:stream,ref57:stream,ref60:stream] render=ok
+12-19 02:00:37.222  8017  8038 I EditSeq :   fields found=6 added=6
+12-19 02:00:37.224  8017  8038 I EditSeq :   after f contents=[ref59:stream,ref57:stream,ref60:stream] render=ok
+12-19 02:00:37.228  8017  8038 I uk.jj.pdfpro: Explicit concurrent copying GC freed 12127(434KB) AllocSpace objects, 0(0B) LOS objects, 49% free, 1756KB/3513KB, paused 589us total 4.621ms
+12-19 02:00:37.386  8017  8038 I uk.jj.pdfpro: Explicit concurrent copying GC freed 7835(246KB) AllocSpace objects, 0(0B) LOS objects, 49% free, 1542KB/3085KB, paused 402us total 3.721ms
+12-19 02:00:37.541  8017  8038 I uk.jj.pdfpro: Explicit concurrent copying GC freed 5(32KB) AllocSpace objects, 0(0B) LOS objects, 49% free, 1542KB/3085KB, paused 404us total 3.724ms
+12-19 02:00:37.722  8017  8038 I uk.jj.pdfpro: Explicit concurrent copying GC freed 5(32KB) AllocSpace objects, 0(0B) LOS objects, 49% free, 1542KB/3085KB, paused 507us total 17.017ms
+12-19 02:00:37.902  8017  8038 I EditSeq :   gc
+12-19 02:00:37.904  8017  8038 I EditSeq :   after g contents=[ref59:stream,ref57:stream,ref60:stream] render=ok
+12-19 02:00:37.929  8017  8038 I EditSeq :   save: ok
+12-19 02:00:37.929  8017  8038 I EditSeq : == gcfields
+12-19 02:00:37.933  8017  8038 I EditSeq :   start contents=[ref6:stream,ref7:stream,ref8:stream,ref9:stream,ref10:stream,ref11:stream,ref12:stream,ref13:stream,ref14:stream,ref15:stream,ref16:stream,ref17:stream,ref18:stream,ref19:stream,ref20:stream]
+12-19 02:00:37.953  8017  8038 I EditSeq :   fields found=6 added=6
+12-19 02:00:37.955  8017  8038 I EditSeq :   after f contents=[ref6:stream,ref7:stream,ref8:stream,ref9:stream,ref10:stream,ref11:stream,ref12:stream,ref13:stream,ref14:stream,ref15:stream,ref16:stream,ref17:stream,ref18:stream,ref19:stream,ref20:stream] render=ok
+12-19 02:00:37.967  8017  8038 I uk.jj.pdfpro: Explicit concurrent copying GC freed 12390(459KB) AllocSpace objects, 1(68KB) LOS objects, 49% free, 1771KB/3542KB, paused 831us total 11.735ms
+12-19 02:00:38.161  8017  8038 I uk.jj.pdfpro: Explicit concurrent copying GC freed 8359(260KB) AllocSpace objects, 0(0B) LOS objects, 49% free, 1542KB/3085KB, paused 508us total 36.279ms
+12-19 02:00:38.162  2237  7910 I Vision  : Requesting optional module download of ocr.
+12-19 02:00:38.165  2237  7910 I Vision  : Checking for download completion for 342378 -- ocr
+12-19 02:00:38.345  8017  8038 I uk.jj.pdfpro: Explicit concurrent copying GC freed 5(32KB) AllocSpace objects, 0(0B) LOS objects, 49% free, 1542KB/3085KB, paused 7.965ms total 32.615ms
+12-19 02:00:38.509  8017  8038 I uk.jj.pdfpro: Explicit concurrent copying GC freed 5(32KB) AllocSpace objects, 0(0B) LOS objects, 49% free, 1542KB/3085KB, paused 3.181ms total 10.365ms
+12-19 02:00:38.659  8017  8038 I EditSeq :   gc
+12-19 02:00:38.661  8017  8038 I EditSeq :   after g contents=[ref6:stream,ref7:stream,ref8:stream,ref9:stream,ref10:stream,ref11:stream,ref12:stream,ref13:stream,ref14:stream,ref15:stream,ref16:stream,ref17:stream,ref18:stream,ref19:stream,ref20:stream] render=ok
+12-19 02:00:38.664  8017  8038 I EditSeq :   save: ok
+12-19 02:00:38.664  8017  8038 I EditSeq : == gcdraft
+12-19 02:00:38.666  8017  8038 I EditSeq :   start contents=[ref6:stream,ref7:stream,ref8:stream,ref9:stream,ref10:stream,ref11:stream,ref12:stream,ref13:stream,ref14:stream,ref15:stream,ref16:stream,ref17:stream,ref18:stream,ref19:stream,ref20:stream]
+12-19 02:00:38.734  8017  8038 I EditSeq :   edit ok=true note=The new text is longer than the space the paragraph had and runs into the text below. Shorten it, or undo.
+12-19 02:00:38.738  8017  8038 I EditSeq :   after e contents=[ref59:stream,ref57:stream,ref60:stream] render=ok
+12-19 02:00:38.742  8017  8038 I EditSeq :   draft: ok
+12-19 02:00:38.744  8017  8038 I EditSeq :   after r contents=[ref59:stream,ref57:stream,ref60:stream] render=ok
+12-19 02:00:38.748  8017  8038 I uk.jj.pdfpro: Explicit concurrent copying GC freed 15189(574KB) AllocSpace objects, 1(68KB) LOS objects, 49% free, 1784KB/3568KB, paused 423us total 4.354ms
+12-19 02:00:38.906  8017  8038 I uk.jj.pdfpro: Explicit concurrent copying GC freed 8676(269KB) AllocSpace objects, 0(0B) LOS objects, 49% free, 1546KB/3093KB, paused 404us total 4.359ms
+12-19 02:00:39.061  8017  8038 I uk.jj.pdfpro: Explicit concurrent copying GC freed 5(32KB) AllocSpace objects, 0(0B) LOS objects, 49% free, 1546KB/3093KB, paused 786us total 4.750ms
+12-19 02:00:39.217  8017  8038 I uk.jj.pdfpro: Explicit concurrent copying GC freed 5(32KB) AllocSpace objects, 0(0B) LOS objects, 49% free, 1546KB/3093KB, paused 420us total 5.087ms
+12-19 02:00:39.367  8017  8038 I EditSeq :   gc
+12-19 02:00:39.369  8017  8038 I EditSeq :   after g contents=[ref59:stream,ref57:stream,ref60:stream] render=ok
+12-19 02:00:39.379  8017  8038 I EditSeq :   fields found=6 added=6
+12-19 02:00:39.379  8017  8038 I EditSeq :   after f contents=[ref59:stream,ref57:stream,ref60:stream] render=ok
+12-19 02:00:39.382  8017  8038 I EditSeq :   save: ok
+12-19 02:00:39.384  8017  8038 I TestRunner: finished: sequences(uk.jj.pdfpro.EditSequenceTest)

@@ -1,7 +1,7 @@
 EXECUTING: /usr/local/lib/android/sdk/build-tools/35.0.0/aapt dump badging /home/runner/work/pdfpro/pdfpro/app/build/outputs/apk/debug/app-debug.apk
 CURRENT_WORKING_DIRECTORY: /home/runner/work/pdfpro/pdfpro
-START_TIME: 2026-12-19 01:36:58.021
-START_TIME-NANOS: 2026-12-19 01:36:58.021980741
+START_TIME: 2026-12-19 02:00:39.766
+START_TIME-NANOS: 2026-12-19 02:00:39.766170473
 ENVIRONMENT:
 
 *****************************************
@@ -133,7 +133,7 @@ locales: '--_--' 'af' 'am' 'ar' 'as' 'az' 'be' 'bg' 'bn' 'bs' 'ca' 'cs' 'da' 'de
 densities: '120' '160' '240' '320' '480' '640' '65534'
 native-code: 'arm64-v8a' 'x86_64'
 ===================
-END_TIME: 2026-12-19 01:36:58.103
-END_TIME-NANOS: 2026-12-19 01:36:58.103593884
-DURATION: 81ms
+END_TIME: 2026-12-19 02:00:39.850
+END_TIME-NANOS: 2026-12-19 02:00:39.850877493
+DURATION: 84ms
 EXIT CODE: 0
