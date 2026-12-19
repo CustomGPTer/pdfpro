@@ -40,14 +40,7 @@ INFO: Stop logcat streaming.
 INFO: Execute uk.jj.pdfpro.EditSequenceTest.sequences: PASSED
 INFO: Execute uk.jj.pdfpro.ProFeaturesTest.conversionsMakeReadableFiles: PASSED
 INFO: Execute uk.jj.pdfpro.ProFeaturesTest.versionHistoryKeepsAndRestores: PASSED
-SEVERE: Execute uk.jj.pdfpro.ProFeaturesTest.archiveCopies: FAILED
-java.lang.IllegalArgumentException: java.lang.IllegalArgumentException: These fonts aren't built into the PDF, so it can't be made into PDF/A: ZapfDingbats. Print it to PDF again with fonts embedded, then try once more.
-at uk.jj.pdfpro.pdf.Archive.toPdfA(Archive.kt:65)
-at uk.jj.pdfpro.ProFeaturesTest.archiveCopies(ProFeaturesTest.kt:123)
-
-java.lang.IllegalArgumentException: These fonts aren't built into the PDF, so it can't be made into PDF/A: ZapfDingbats. Print it to PDF again with fonts embedded, then try once more.
-at uk.jj.pdfpro.pdf.Archive.toPdfA(Archive.kt:65)
-at uk.jj.pdfpro.ProFeaturesTest.archiveCopies(ProFeaturesTest.kt:123)
+INFO: Execute uk.jj.pdfpro.ProFeaturesTest.archiveCopies: PASSED
 INFO: Execute uk.jj.pdfpro.ProFeaturesTest.hiddenDataCleanKeepsFieldNames: PASSED
 INFO: Execute uk.jj.pdfpro.ProFeaturesTest.starterWorkflowsRun: PASSED
 INFO: Execute uk.jj.pdfpro.ProFeaturesTest.findAndRedactRemovesTheText: PASSED

@@ -1,21 +1,16 @@
 <?xml version='1.0' encoding='UTF-8' ?>
-<testsuite name="uk.jj.pdfpro.EditSequenceTest" tests="8" failures="1" errors="0" skipped="0" time="17.785" timestamp="2026-12-19T06:09:54" hostname="localhost">
+<testsuite name="uk.jj.pdfpro.EditSequenceTest" tests="8" failures="0" errors="0" skipped="0" time="10.003" timestamp="2026-12-19T06:18:35" hostname="localhost">
   <properties>
     <property name="device" value="emulator-5554 - 14" />
     <property name="flavor" value="" />
     <property name="project" value=":app" />
   </properties>
-  <testcase name="sequences" classname="uk.jj.pdfpro.EditSequenceTest" time="3.996" />
-  <testcase name="conversionsMakeReadableFiles" classname="uk.jj.pdfpro.ProFeaturesTest" time="0.686" />
-  <testcase name="versionHistoryKeepsAndRestores" classname="uk.jj.pdfpro.ProFeaturesTest" time="0.226" />
-  <testcase name="archiveCopies" classname="uk.jj.pdfpro.ProFeaturesTest" time="6.654">
-    <failure>java.lang.IllegalArgumentException: These fonts aren't built into the PDF, so it can't be made into PDF/A: ZapfDingbats. Print it to PDF again with fonts embedded, then try once more.
-at uk.jj.pdfpro.pdf.Archive.toPdfA(Archive.kt:65)
-at uk.jj.pdfpro.ProFeaturesTest.archiveCopies(ProFeaturesTest.kt:123)
-</failure>
-  </testcase>
-  <testcase name="hiddenDataCleanKeepsFieldNames" classname="uk.jj.pdfpro.ProFeaturesTest" time="0.2" />
-  <testcase name="starterWorkflowsRun" classname="uk.jj.pdfpro.ProFeaturesTest" time="0.056" />
-  <testcase name="findAndRedactRemovesTheText" classname="uk.jj.pdfpro.ProFeaturesTest" time="0.124" />
-  <testcase name="vaultSealsOpensAndSurvivesAStopPartWay" classname="uk.jj.pdfpro.ProFeaturesTest" time="5.354" />
+  <testcase name="sequences" classname="uk.jj.pdfpro.EditSequenceTest" time="4.205" />
+  <testcase name="conversionsMakeReadableFiles" classname="uk.jj.pdfpro.ProFeaturesTest" time="0.288" />
+  <testcase name="versionHistoryKeepsAndRestores" classname="uk.jj.pdfpro.ProFeaturesTest" time="0.082" />
+  <testcase name="archiveCopies" classname="uk.jj.pdfpro.ProFeaturesTest" time="1.637" />
+  <testcase name="hiddenDataCleanKeepsFieldNames" classname="uk.jj.pdfpro.ProFeaturesTest" time="0.075" />
+  <testcase name="starterWorkflowsRun" classname="uk.jj.pdfpro.ProFeaturesTest" time="0.051" />
+  <testcase name="findAndRedactRemovesTheText" classname="uk.jj.pdfpro.ProFeaturesTest" time="0.054" />
+  <testcase name="vaultSealsOpensAndSurvivesAStopPartWay" classname="uk.jj.pdfpro.ProFeaturesTest" time="2.816" />
 </testsuite>

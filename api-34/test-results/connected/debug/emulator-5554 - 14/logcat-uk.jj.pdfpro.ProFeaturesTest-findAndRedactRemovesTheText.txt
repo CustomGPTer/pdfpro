@@ -1,7 +1,3 @@
-12-19 06:09:48.308  4971  4989 I TestRunner: started: findAndRedactRemovesTheText(uk.jj.pdfpro.ProFeaturesTest)
-12-19 06:09:48.389  1504  3816 I GmsDebugLogger: [78]
-12-19 06:09:48.403  4971  4989 I ProTest : redact found 6: [jon@example.com, 07700 900123, jon@example.com, 07700 900123, jon@example.com, 07700 900123]
-12-19 06:09:48.417  1429  3464 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
-12-19 06:09:48.427  1429  3464 W Conscrypt: 	at com.google.android.gms.org.conscrypt.Platform.setSocketWriteTimeout(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
-12-19 06:09:48.438  1429  3464 W Conscrypt: 	at com.google.android.gms.org.conscrypt.ConscryptFileDescriptorSocket.setSoWriteTimeout(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
-12-19 06:09:48.440  4971  4989 I TestRunner: finished: findAndRedactRemovesTheText(uk.jj.pdfpro.ProFeaturesTest)
+12-19 06:18:31.396  5003  5029 I TestRunner: started: findAndRedactRemovesTheText(uk.jj.pdfpro.ProFeaturesTest)
+12-19 06:18:31.432  5003  5029 I ProTest : redact found 6: [jon@example.com, 07700 900123, jon@example.com, 07700 900123, jon@example.com, 07700 900123]
+12-19 06:18:31.456  5003  5029 I TestRunner: finished: findAndRedactRemovesTheText(uk.jj.pdfpro.ProFeaturesTest)
