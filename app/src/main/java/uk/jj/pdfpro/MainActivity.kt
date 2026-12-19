@@ -96,11 +96,14 @@ class MainActivity : FragmentActivity() {
         speaker = Speaker(this, App.instance.scope)
         locked = App.prefs.appLock
         if (savedInstanceState == null) handleIntent(intent)
-        val first = savedInstanceState == null
+        // The opening and welcome play when PDF Pro is started from its icon, not when a PDF, a shortcut
+        // or the widget opens it, so the document comes straight up.
+        val fromIcon = intent?.action == null || intent?.action == Intent.ACTION_MAIN
+        val first = savedInstanceState == null && fromIcon
         setContent {
             PdfProTheme {
                 var opening by androidx.compose.runtime.saveable.rememberSaveable { mutableStateOf(first) }
-                var welcome by androidx.compose.runtime.saveable.rememberSaveable { mutableStateOf(!App.prefs.bool("welcomed")) }
+                var welcome by androidx.compose.runtime.saveable.rememberSaveable { mutableStateOf(fromIcon && !App.prefs.bool("welcomed")) }
                 Root()
                 if (welcome && !opening) Welcome({ App.prefs.set("welcomed", true); welcome = false })
                 if (opening) OpeningScreen(onFinished = { opening = false })
@@ -119,6 +122,8 @@ class MainActivity : FragmentActivity() {
 
     override fun onResume() {
         super.onResume()
+        // With an app lock on, the recent-apps preview doesn't show what was on screen (Android 13 and later).
+        if (android.os.Build.VERSION.SDK_INT >= 33) setRecentsScreenshotEnabled(!App.prefs.appLock)
         val access = Storage.hasAllFiles()
         if (access != hasAccess || access) { hasAccess = access; Library.scan() }
         uk.jj.pdfpro.extras.Drive.sync(this)
@@ -161,8 +166,17 @@ class MainActivity : FragmentActivity() {
         privateUnlocked = false
         if (!Vault.isOpen) return
         val open = Reader.sessions.filter { it.isPrivate }
+        // Vault documents are always saved and closed before sealing, even with automatic saving off,
+        // so locking can't stall on a question while the app is in the background. If a save fails the
+        // document is closed without it: the vault must not stay open.
         fun next(i: Int) {
-            if (i < open.size) { Reader.closeTab(open[i]) { next(i + 1) }; return }
+            if (i < open.size) {
+                val s = open[i]
+                val close = { discard: Boolean -> Reader.closeTab(s, discard = discard) { next(i + 1) } }
+                if (s.doc == null || s !in Reader.sessions) close(true)
+                else s.save(failed = { close(true) }, then = { close(false) })
+                return
+            }
             App.instance.scope.launch { withContext(Dispatchers.IO) { runCatching { Vault.lock() } }; Library.scan() }
         }
         next(0)
@@ -222,7 +236,14 @@ class MainActivity : FragmentActivity() {
             val file = withContext(Dispatchers.IO) { resolve(uri) }
             if (file == null) toast("That file could not be opened.") else {
                 // Opened from Drive or another app with permission to change it: saves go back there too.
-                if (uri.scheme == "content" && intent.flags and Intent.FLAG_GRANT_WRITE_URI_PERMISSION != 0 && file.absolutePath.startsWith(File(App.outputDir(), "Opened").absolutePath)) uk.jj.pdfpro.extras.WriteBack.register(file.absolutePath, uri)
+                if (file.absolutePath.startsWith(File(App.outputDir(), "Opened").absolutePath)) {
+                    uk.jj.pdfpro.extras.WriteBack.forget(file.absolutePath)
+                    if (uri.scheme == "content" && intent.flags and Intent.FLAG_GRANT_WRITE_URI_PERMISSION != 0) {
+                        // Keep the permission after a restart where the other app allows it.
+                        runCatching { contentResolver.takePersistableUriPermission(uri, Intent.FLAG_GRANT_READ_URI_PERMISSION or Intent.FLAG_GRANT_WRITE_URI_PERMISSION) }
+                        uk.jj.pdfpro.extras.WriteBack.register(file.absolutePath, uri)
+                    }
+                }
                 Library.register(file); Reader.open(file.absolutePath)
             }
         }
@@ -259,6 +280,12 @@ class MainActivity : FragmentActivity() {
     @Composable
     private fun Root() {
         val current = Reader.current
+        // While the vault is open or a vault document is showing, the screen can't be captured and the
+        // recent-apps preview is blank.
+        val secret = privateUnlocked || Vault.isOpen || current?.isPrivate == true
+        LaunchedEffect(secret) {
+            if (secret) window.addFlags(WindowManager.LayoutParams.FLAG_SECURE) else window.clearFlags(WindowManager.LayoutParams.FLAG_SECURE)
+        }
         LaunchedEffect(current != null, App.prefs.keepAwake) {
             if (current != null && App.prefs.keepAwake) window.addFlags(WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON) else window.clearFlags(WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON)
         }

@@ -260,6 +260,7 @@ fun HomeTab(needsAccess: Boolean, onGrant: () -> Unit, onFiles: () -> Unit, onTo
             val file = withContext(Dispatchers.IO) { ctx.importUri(uri, File(App.outputDir(), "Opened"), "pdf") }
             if (file != null) {
                 val writable = runCatching { ctx.contentResolver.takePersistableUriPermission(uri, android.content.Intent.FLAG_GRANT_READ_URI_PERMISSION or android.content.Intent.FLAG_GRANT_WRITE_URI_PERMISSION) }.isSuccess
+                uk.jj.pdfpro.extras.WriteBack.forget(file.absolutePath)
                 if (writable) uk.jj.pdfpro.extras.WriteBack.register(file.absolutePath, uri)
                 Library.register(file); Reader.open(file.absolutePath)
             } else ctx.toast("Could not open this PDF.")
@@ -531,7 +532,7 @@ fun VersionsDialog(path: String, name: String, reopen: Boolean, onDismiss: () ->
         ConfirmDialog("Restore this version?", "The document goes back to how it was on ${fmt.format(java.util.Date(v.savedAt))}. The current version is kept in the history, so this can be undone.", "Restore", { confirm = null }) {
             Reader.prepareFileOperation(path) { scope.launch {
                 val ok = withContext(Dispatchers.IO) { runCatching { uk.jj.pdfpro.pdf.VersionHistory.restore(path, v) }.isSuccess }
-                if (ok) { Library.register(File(path)); tick++; ctx.toast("Version restored.") } else ctx.toast("The version could not be restored.")
+                if (ok) { Library.register(File(path)); uk.jj.pdfpro.extras.WriteBack.saved(path); tick++; ctx.toast("Version restored.") } else ctx.toast("The version could not be restored.")
                 if (reopen) { onDismiss(); Reader.open(path) }
             } }
         }

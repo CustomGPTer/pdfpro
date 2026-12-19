@@ -184,7 +184,7 @@ class Session(val path: String, private val scope: CoroutineScope) : PdfViewList
                 }
                 calibration.open(refs, d.revisionId)
                 calibrationVersion++
-                recoveryFile = EditRecovery.fileFor(path)
+                recoveryFile = if (isPrivate) null else EditRecovery.fileFor(path) // no plain drafts of vault documents
                 dialog = when {
                     recoveryFile?.isFile == true -> RDialog.Recover
                     repaired -> RDialog.Message("Recovered PDF", "PDF Pro rebuilt the damaged file index. Use Save a copy to keep a repaired document.")
@@ -337,7 +337,7 @@ class Session(val path: String, private val scope: CoroutineScope) : PdfViewList
                     calibration.saved(before, after, revision)
                     calibrationVersion++
                     discardRecovery()
-                    recoveryFile = EditRecovery.fileFor(path)
+                    recoveryFile = if (isPrivate) null else EditRecovery.fileFor(path) // no plain drafts of vault documents
                     withContext(Dispatchers.IO) { val f = File(path); App.db.refreshAfterSave(path, f.length(), f.lastModified(), d.pageCount) }
                     Library.changed(); Library.startIndexing()
                 }

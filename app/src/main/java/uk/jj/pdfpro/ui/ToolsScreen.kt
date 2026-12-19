@@ -181,7 +181,9 @@ fun ToolsTab(shortcut: String? = null, consumed: () -> Unit = {}, scanHub: Boole
                 } }
                 val raw = File(dir, "scan.pdf")
                 val pagesIn = if (scanMode == "ID card") listOf(withContext(kotlinx.coroutines.Dispatchers.Default) { composeIdCard(images, File(dir, "card.jpg")) }) else images
-                withContext(MuBg) { PdfTools.imagesToPdf(pagesIn.map { it.path }, raw.path, paper != "Image size", quality, paper, dpi, colour, progress) }
+                // An ID card page is already drawn at real size on A4, so it goes in as A4 whatever paper is chosen.
+                val idCard = scanMode == "ID card"
+                withContext(MuBg) { PdfTools.imagesToPdf(pagesIn.map { it.path }, raw.path, idCard || paper != "Image size", quality, if (idCard) "A4" else paper, dpi, colour, progress) }
                 val target = Library.uniqueFile(out, "Scan " + (if (scanMode == "Document") "" else "$scanMode ") + SimpleDateFormat("yyyy-MM-dd HHmm", Locale.UK).format(Date()) + ".pdf")
                 val message = if (scanScript == "Off") {
                     raw.copyTo(target)
@@ -670,6 +672,7 @@ private fun composeIdCard(sides: List<File>, out: File): File {
         val src = if (bmp.height > bmp.width) android.graphics.Bitmap.createBitmap(bmp, 0, 0, bmp.width, bmp.height, android.graphics.Matrix().apply { postRotate(90f) }, true) else bmp
         val left = (pageW - cardW) / 2f; val top = pageH * 0.12f + i * (cardH + pageH * 0.06f)
         c.drawBitmap(src, null, android.graphics.RectF(left, top, left + cardW, top + cardH), paint)
+        if (src !== bmp) src.recycle(); bmp.recycle()
     }
     java.io.FileOutputStream(out).use { page.compress(android.graphics.Bitmap.CompressFormat.JPEG, 92, it) }
     page.recycle()

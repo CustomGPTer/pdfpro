@@ -153,7 +153,9 @@ object Library {
                 val d = PdfDoc.open(f.path, trackRevision = false)
                 try {
                     val b = d.thumbnail(0, 220)
-                    FileOutputStream(File(App.thumbDir(), key(f.path, f.mtime) + ".jpg")).use { b.compress(Bitmap.CompressFormat.JPEG, 82, it) }
+                    // Vault documents' thumbnails are never written to disk.
+                    if (!uk.jj.pdfpro.pdf.VersionHistory.isPrivate(f.path))
+                        FileOutputStream(File(App.thumbDir(), key(f.path, f.mtime) + ".jpg")).use { b.compress(Bitmap.CompressFormat.JPEG, 82, it) }
                     b
                 } finally { d.close() }
             }.getOrNull()
@@ -185,7 +187,12 @@ object Library {
 
     fun delete(f: PdfFile): Boolean {
         val ok = File(f.path).delete() || !File(f.path).exists()
-        if (ok) { App.db.remove(f.path); changed() }
+        if (ok) {
+            App.db.remove(f.path)
+            uk.jj.pdfpro.pdf.VersionHistory.forget(f.path)
+            uk.jj.pdfpro.extras.WriteBack.forget(f.path)
+            changed()
+        }
         return ok
     }
 
@@ -228,6 +235,7 @@ object Library {
                 db.setTransactionSuccessful()
             } finally { db.endTransaction() }
             uk.jj.pdfpro.pdf.VersionHistory.moved(f.path, destination.path)
+            uk.jj.pdfpro.extras.WriteBack.forget(f.path)
             changed()
             true
         } catch (_: Exception) {

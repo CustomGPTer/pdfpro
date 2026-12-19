@@ -370,7 +370,7 @@ private fun PagesPanel(s: Session, onClose: () -> Unit) {
             TextButton(enabled = any, onClick = {
                 s.save {
                     scope.launch {
-                        val out = Library.uniqueFile(App.outputDir(), s.name.removeSuffix(".pdf") + " (pages).pdf")
+                        val out = Library.uniqueFile(if (s.isPrivate) App.privateDir() else App.outputDir(), s.name.removeSuffix(".pdf") + " (pages).pdf")
                         val ok = withContext(MuBg) { runCatching { PdfTools.extract(s.path, pages, out.absolutePath, s.authorisedPassword); true }.getOrDefault(false) }
                         if (ok) { Library.register(out); ctx.toast("Saved ${pages.size} page(s) to ${App.outputLocation(out)}") } else ctx.toast("Could not extract those pages.")
                     }

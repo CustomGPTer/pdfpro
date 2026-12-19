@@ -28,7 +28,8 @@ object VersionHistory {
 
     /** Called just before [target] is replaced by a newer save. Never throws: a failed copy must not block the save. */
     fun keep(target: File, label: String = "Before save") {
-        if (!enabled || !target.isFile || target.length() == 0L) return
+        // Vault documents get no plain copies outside the vault.
+        if (!enabled || !target.isFile || target.length() == 0L || isPrivate(target.path)) return
         runCatching {
             val dir = dirFor(target.path).apply { mkdirs() }
             val existing = list(target.path)
@@ -89,8 +90,18 @@ object VersionHistory {
 
     fun totalBytes(): Long = root().walkTopDown().filter { it.isFile && it.name.endsWith(".pdf") }.sumOf { it.length() }
 
+    /** True for documents inside the vault's working folder. */
+    fun isPrivate(path: String): Boolean = runCatching {
+        File(path).canonicalPath.startsWith(App.privateDir().canonicalPath + File.separator)
+    }.getOrDefault(false)
+
+    /** Deletes every earlier copy of the document at [path], for example when the document is deleted. */
+    fun forget(path: String) { dirFor(path).deleteRecursively() }
+
     /** Moves a document's history along when the file is renamed or moved. */
     fun moved(from: String, to: String) {
+        // A document moved into the vault takes no plain copies with it.
+        if (isPrivate(to)) { forget(from); return }
         val a = dirFor(from); if (!a.isDirectory) return
         val b = dirFor(to); if (b.exists()) b.deleteRecursively()
         a.renameTo(b)

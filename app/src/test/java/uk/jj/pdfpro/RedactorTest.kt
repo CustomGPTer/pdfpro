@@ -14,6 +14,8 @@ class RedactorTest {
         assertEquals(listOf("jon.smith@example.co.uk"), hits("email", "Contact jon.smith@example.co.uk today"))
         assertEquals(1, hits("phone", "Call 07700 900123 or").size)
         assertEquals(1, hits("phone", "Office: +44 161 496 0000.").size)
+        assertEquals(1, hits("phone", "Ring (0161) 496 0000 today").size)
+        assertEquals(1, hits("phone", "Ring (01632) 960123 today").size)
         assertEquals(listOf("M5 4WT"), hits("postcode", "Salford M5 4WT, UK"))
         assertEquals(1, hits("ni", "NI: JT 12 34 56 C").size)
         assertTrue(hits("card", "Card 4111 1111 1111 1111 exp").isNotEmpty())

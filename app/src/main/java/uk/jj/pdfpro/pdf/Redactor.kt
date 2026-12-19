@@ -9,7 +9,7 @@ object Redactor {
 
     val PATTERNS = listOf(
         Pattern("email", "Email addresses", Regex("""[A-Za-z0-9._%+'-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}""")),
-        Pattern("phone", "Phone numbers (UK)", Regex("""(?<![\d+])(?:\+44\s?\(?0?\)?\s?|\(?0)(?:\d[\s-]?){9,10}(?!\d)""")),
+        Pattern("phone", "Phone numbers (UK)", Regex("""(?<![\d+])(?:\+44\s?\(?0?\)?\s?|\(?0)(?:\d\)?[\s-]?){9,10}(?!\d)""")),
         Pattern("postcode", "Postcodes (UK)", Regex("""\b(?:GIR ?0AA|[A-PR-UWYZ][A-HK-Y]?\d[A-HJKPS-UW\d]? ?\d[ABD-HJLNP-UW-Z]{2})\b""", RegexOption.IGNORE_CASE)),
         Pattern("ni", "National Insurance numbers", Regex("""\b(?!BG|GB|NK|KN|TN|NT|ZZ)[A-CEGHJ-PR-TW-Z][A-CEGHJ-NPR-TW-Z] ?\d{2} ?\d{2} ?\d{2} ?[A-D]\b""", RegexOption.IGNORE_CASE)),
         Pattern("card", "Bank card numbers", Regex("""(?<!\d)(?:\d[ -]?){12,18}\d(?!\d)"""), ::luhn),

@@ -549,7 +549,8 @@ object PdfTools {
                         if (kept == 0) pg.delete("Annots")
                     } else for (k in 0 until annots.size()) {
                         val a = annots.get(k)
-                        if (a.get("T").isString) { a.delete("T"); removed.add("Names on comments") }
+                        // On a form field T is the field's name, not a person's, so fields keep it.
+                        if (a.get("Subtype").asName() != "Widget" && a.get("T").isString) { a.delete("T"); removed.add("Names on comments") }
                     }
                 }
             }

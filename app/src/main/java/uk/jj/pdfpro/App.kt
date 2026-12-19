@@ -35,7 +35,7 @@ class App : Application() {
         }
         File(cacheDir, "work").apply { deleteRecursively(); mkdirs() }
         // Anything left unencrypted in the vault's working folder (for example after a crash) is sealed again now.
-        if (uk.jj.pdfpro.security.Vault.exists) runCatching { uk.jj.pdfpro.security.Vault.seal() }
+        if (uk.jj.pdfpro.security.Vault.exists) scope.launch(kotlinx.coroutines.Dispatchers.IO) { runCatching { uk.jj.pdfpro.security.Vault.sealIfClosed() } }
     }
 
     companion object {

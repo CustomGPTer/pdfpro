@@ -312,7 +312,8 @@ fun ReaderScreen(s: Session, speaker: Speaker, onBack: () -> Unit) {
 
 private fun copyDialog(s: Session, flatten: Boolean, done: (Boolean, File) -> Unit) {
     val base = s.name.removeSuffix(".pdf")
-    val f = Library.uniqueFile(App.outputDir(), if (flatten) "$base (flattened).pdf" else "$base (copy).pdf")
+    // Copies of vault documents stay in the vault.
+    val f = Library.uniqueFile(if (s.isPrivate) App.privateDir() else App.outputDir(), if (flatten) "$base (flattened).pdf" else "$base (copy).pdf")
     s.saveCopy(f, flatten) { ok -> done(ok, f) }
 }
 

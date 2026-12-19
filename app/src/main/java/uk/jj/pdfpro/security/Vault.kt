@@ -68,20 +68,25 @@ object Vault {
     }
 
     /** Opens the vault with [kek] and decrypts every document into the private folder. */
+    @Synchronized
     fun unlock(kek: ByteArray, progress: (Int, Int) -> Unit = { _, _ -> }) {
         val key = KeyFactory.getInstance("RSA").generatePrivate(PKCS8EncodedKeySpec(gcmOpen(kek, ProLock.unb64(p.str("vaultPrivate")))))
         seal() // anything still unencrypted from before goes back in first
         val files = store().listFiles { f -> f.name.endsWith(".pdfv") }.orEmpty().sortedBy { it.name }
         val map = JSONObject()
         files.forEachIndexed { i, f ->
+            val id = f.name.removeSuffix(".pdfv")
+            var out: File? = null
             runCatching {
-                val id = f.name.removeSuffix(".pdfv")
                 val meta = f.inputStream().buffered().use { input -> decrypt(input, key, null) }
                 val name = uniqueName(meta.optString("name", "$id.pdf"))
-                val out = File(open(), name)
-                f.inputStream().buffered().use { input -> out.outputStream().use { o -> decrypt(input, key, o) } }
-                map.put(id, JSONObject().put("name", name).put("size", out.length()).put("mtime", out.lastModified()))
-            }
+                out = File(open(), name)
+                f.inputStream().buffered().use { input -> out!!.outputStream().use { o -> decrypt(input, key, o) } }
+                map.put(id, JSONObject().put("name", name).put("size", out!!.length()).put("mtime", out!!.lastModified()))
+                // Written after every document, so if the app stops part way through, the next seal
+                // knows which open copies belong to which sealed file and makes no duplicates.
+                writeMap(map)
+            }.onFailure { out?.delete() } // a file that can't be read stays sealed as it is
             progress(i + 1, files.size)
         }
         writeMap(map)
@@ -89,6 +94,7 @@ object Vault {
     }
 
     /** Seals the private folder back into the vault and forgets the key. */
+    @Synchronized
     fun lock() { seal(); privateKey = null }
 
     /**
@@ -123,7 +129,12 @@ object Vault {
         store().listFiles { f -> f.name.endsWith(".part") }?.forEach { it.delete() }
     }
 
+    /** Seals leftovers after the app restarted, unless the vault has since been opened. */
+    @Synchronized
+    fun sealIfClosed() { if (!isOpen) seal() }
+
     /** Wipes the vault entirely: every sealed document and the keys. */
+    @Synchronized
     fun destroy() {
         privateKey = null
         store().deleteRecursively(); open().listFiles()?.forEach { it.deleteRecursively() }; mapFile().delete()
