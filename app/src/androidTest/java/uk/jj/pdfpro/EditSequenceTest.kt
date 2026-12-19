@@ -56,6 +56,7 @@ class EditSequenceTest {
                 when (c) {
                     'e' -> edit(d); 'f' -> fields(d); 'u' -> { d.undo(); log("  undo") }
                     'r' -> { val j = File(App.instance.cacheDir, "$name.draft.pdf"); log("  draft: " + (runCatching { uk.jj.pdfpro.pdf.EditRecovery.record(d, j) }.exceptionOrNull()?.let { "FAILED " + it.message } ?: "ok")) }
+                    'g' -> { repeat(4) { System.gc(); System.runFinalization(); Thread.sleep(150) }; log("  gc") }
                     's' -> log("  save in place: " + (runCatching { d.save() }.exceptionOrNull()?.let { "FAILED " + it.message } ?: "ok"))
                     'x' -> { val j = File(App.instance.cacheDir, "$name.draft.pdf"); log("  recover: " + (runCatching { d.recoverEdits(j) }.exceptionOrNull()?.let { "FAILED " + it.message } ?: "ok")) }
                 }
@@ -68,14 +69,10 @@ class EditSequenceTest {
     }
 
     @Test fun sequences() {
-        run("edit", "e")
-        run("editfields", "ef")
-        run("draft", "erfr")
-        run("draftsave", "erfrs")
-        run("inplace", "efs")
-        run("saveedit", "esfs")
-        run("recover", "erxfs")
-        run("undoafterdraft", "erfru")
+        run("gcedit", "eg")
+        run("gceditfields", "egfg")
+        run("gcfields", "fg")
+        run("gcdraft", "ergf")
         File(App.instance.getExternalFilesDir(null), "editseq.txt").writeText(report.toString())
         File("/sdcard/Download/editseq.txt").runCatching { writeText(report.toString()) }
     }
