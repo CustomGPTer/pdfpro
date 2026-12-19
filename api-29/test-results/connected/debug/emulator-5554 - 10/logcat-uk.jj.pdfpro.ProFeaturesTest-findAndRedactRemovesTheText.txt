@@ -1,0 +1,3 @@
+12-19 05:44:48.598  5656  5881 I TestRunner: started: findAndRedactRemovesTheText(uk.jj.pdfpro.ProFeaturesTest)
+12-19 05:44:48.631  5656  5881 I ProTest : redact found 6: [jon@example.com, 07700 900123, jon@example.com, 07700 900123, jon@example.com, 07700 900123]
+12-19 05:44:48.657  5656  5881 I TestRunner: finished: findAndRedactRemovesTheText(uk.jj.pdfpro.ProFeaturesTest)

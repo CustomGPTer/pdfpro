@@ -1,12 +1,119 @@
 
-
-emulator-5554primary‡
-a
-EditSequenceTestuk.jj.pdfpro	sequences2√ óŸÄ∂Ó˘:« óŸ¿ı€õB
+
+emulator-5554primaryﬁ
+_
+EditSequenceTestuk.jj.pdfpro	sequences2À≥òŸÄªÀè:
+–≥òŸÄâzB
 emulator-5554primary"¥
 
 logcatandroidû
 õ/home/runner/work/pdfpro/pdfpro/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 10/logcat-uk.jj.pdfpro.EditSequenceTest-sequences.txt"ì
+
+device-infoandroidy
+w/home/runner/work/pdfpro/pdfpro/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 10/device-info.pb"î
+
+device-info.meminfoandroidr
+p/home/runner/work/pdfpro/pdfpro/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 10/meminfo"î
+
+device-info.cpuinfoandroidr
+p/home/runner/work/pdfpro/pdfpro/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 10/cpuinfoÉ
+r
+ProFeaturesTestuk.jj.pdfproconversionsMakeReadableFiles2–≥òŸÄ„æ
+:–≥òŸÄßÚ¶B
+emulator-5554primary"∆
+
+logcatandroid∞
+≠/home/runner/work/pdfpro/pdfpro/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 10/logcat-uk.jj.pdfpro.ProFeaturesTest-conversionsMakeReadableFiles.txt"ì
+
+device-infoandroidy
+w/home/runner/work/pdfpro/pdfpro/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 10/device-info.pb"î
+
+device-info.meminfoandroidr
+p/home/runner/work/pdfpro/pdfpro/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 10/meminfo"î
+
+device-info.cpuinfoandroidr
+p/home/runner/work/pdfpro/pdfpro/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 10/cpuinfoà
+u
+ProFeaturesTestuk.jj.pdfproversionHistoryKeepsAndRestores2–≥òŸÄ¬‡©:–≥òŸÄ˘ÍÂB
+emulator-5554primary"»
+
+logcatandroid≤
+Ø/home/runner/work/pdfpro/pdfpro/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 10/logcat-uk.jj.pdfpro.ProFeaturesTest-versionHistoryKeepsAndRestores.txt"ì
+
+device-infoandroidy
+w/home/runner/work/pdfpro/pdfpro/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 10/device-info.pb"î
+
+device-info.meminfoandroidr
+p/home/runner/work/pdfpro/pdfpro/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 10/meminfo"î
+
+device-info.cpuinfoandroidr
+p/home/runner/work/pdfpro/pdfpro/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 10/cpuinfoÊ
+d
+ProFeaturesTestuk.jj.pdfproarchiveCopies2–≥òŸ¿èúË:—≥òŸÄ‰ı∫B
+emulator-5554primary"∑
+
+logcatandroid°
+û/home/runner/work/pdfpro/pdfpro/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 10/logcat-uk.jj.pdfpro.ProFeaturesTest-archiveCopies.txt"ì
+
+device-infoandroidy
+w/home/runner/work/pdfpro/pdfpro/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 10/device-info.pb"î
+
+device-info.meminfoandroidr
+p/home/runner/work/pdfpro/pdfpro/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 10/meminfo"î
+
+device-info.cpuinfoandroidr
+p/home/runner/work/pdfpro/pdfpro/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 10/cpuinfoà
+u
+ProFeaturesTestuk.jj.pdfprohiddenDataCleanKeepsFieldNames2—≥òŸ¿Ò¨º:—≥òŸ¿€í’B
+emulator-5554primary"»
+
+logcatandroid≤
+Ø/home/runner/work/pdfpro/pdfpro/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 10/logcat-uk.jj.pdfpro.ProFeaturesTest-hiddenDataCleanKeepsFieldNames.txt"ì
+
+device-infoandroidy
+w/home/runner/work/pdfpro/pdfpro/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 10/device-info.pb"î
+
+device-info.meminfoandroidr
+p/home/runner/work/pdfpro/pdfpro/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 10/meminfo"î
+
+device-info.cpuinfoandroidr
+p/home/runner/work/pdfpro/pdfpro/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 10/cpuinfoÚ
+j
+ProFeaturesTestuk.jj.pdfprostarterWorkflowsRun2—≥òŸ¿‰å÷:—≥òŸÄ´°ÜB
+emulator-5554primary"Ω
+
+logcatandroidß
+§/home/runner/work/pdfpro/pdfpro/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 10/logcat-uk.jj.pdfpro.ProFeaturesTest-starterWorkflowsRun.txt"ì
+
+device-infoandroidy
+w/home/runner/work/pdfpro/pdfpro/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 10/device-info.pb"î
+
+device-info.meminfoandroidr
+p/home/runner/work/pdfpro/pdfpro/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 10/meminfo"î
+
+device-info.cpuinfoandroidr
+p/home/runner/work/pdfpro/pdfpro/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 10/cpuinfoÇ
+r
+ProFeaturesTestuk.jj.pdfprofindAndRedactRemovesTheText2—≥òŸ¿∏ÿá:—≥òŸ¿¢æ†B
+emulator-5554primary"≈
+
+logcatandroidØ
+¨/home/runner/work/pdfpro/pdfpro/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 10/logcat-uk.jj.pdfpro.ProFeaturesTest-findAndRedactRemovesTheText.txt"ì
+
+device-infoandroidy
+w/home/runner/work/pdfpro/pdfpro/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 10/device-info.pb"î
+
+device-info.meminfoandroidr
+p/home/runner/work/pdfpro/pdfpro/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 10/meminfo"î
+
+device-info.cpuinfoandroidr
+p/home/runner/work/pdfpro/pdfpro/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 10/cpuinfoò
+}
+ProFeaturesTestuk.jj.pdfpro&vaultSealsOpensAndSurvivesAStopPartWay2—≥òŸÄ∞ı°:”≥òŸÄ“ä≥B
+emulator-5554primary"–
+
+logcatandroid∫
+∑/home/runner/work/pdfpro/pdfpro/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 10/logcat-uk.jj.pdfpro.ProFeaturesTest-vaultSealsOpensAndSurvivesAStopPartWay.txt"ì
 
 device-infoandroidy
 w/home/runner/work/pdfpro/pdfpro/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 10/device-info.pb"î

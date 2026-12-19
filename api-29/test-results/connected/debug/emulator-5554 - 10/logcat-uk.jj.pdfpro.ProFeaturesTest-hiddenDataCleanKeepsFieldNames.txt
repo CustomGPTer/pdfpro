@@ -1,0 +1,4 @@
+12-19 05:44:48.435  5656  5881 I TestRunner: started: hiddenDataCleanKeepsFieldNames(uk.jj.pdfpro.ProFeaturesTest)
+12-19 05:44:48.487  5656  5881 I ProTest : clean removed []
+12-19 05:44:48.491  5656  5881 I ProTest : fields after clean: [Name, Name: ____________________   Date, Name, Name: ____________________   Date, Name, Name: ____________________   Date]
+12-19 05:44:48.491  5656  5881 I TestRunner: finished: hiddenDataCleanKeepsFieldNames(uk.jj.pdfpro.ProFeaturesTest)

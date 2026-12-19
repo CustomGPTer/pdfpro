@@ -1,0 +1,97 @@
+12-19 05:44:47.544  5656  5881 I TestRunner: started: archiveCopies(uk.jj.pdfpro.ProFeaturesTest)
+12-19 05:44:47.545  2057  2057 I GCoreUlr: Unbound from all signal providers.
+12-19 05:44:47.545  2057  2057 I GCoreUlr: Stopping handler for UlrDispSvcFast
+12-19 05:44:47.553  2057  5978 I GCoreUlr: DispatchingService ignoring Intent { act=android.net.wifi.WIFI_STATE_CHANGED flg=0x4000010 (has extras) } because ULR inactive
+12-19 05:44:47.590  1909  1939 E memtrack: Couldn't load memtrack module
+12-19 05:44:47.590  1909  1939 W android.os.Debug: failed to get memory consumption info: -1
+12-19 05:44:47.597  2057  2057 I GeofencerStateMachine: sendQueryLocationOptIn
+12-19 05:44:47.606  5240  5240 E GooglePartnerSetup: Phenotype client.register: true
+12-19 05:44:47.615  2057  2057 I GeofencerStateMachine: sendQueryLocationOptIn
+12-19 05:44:47.691  5608  5723 W ConnectionTracker: Exception thrown while unbinding
+12-19 05:44:47.691  5608  5723 W ConnectionTracker: java.lang.IllegalArgumentException: Service not registered: tel@c6cf36f
+12-19 05:44:47.691  5608  5723 W ConnectionTracker: 	at android.app.LoadedApk.forgetServiceDispatcher(LoadedApk.java:1751)
+12-19 05:44:47.691  5608  5723 W ConnectionTracker: 	at android.app.ContextImpl.unbindService(ContextImpl.java:1776)
+12-19 05:44:47.691  5608  5723 W ConnectionTracker: 	at android.content.ContextWrapper.unbindService(ContextWrapper.java:741)
+12-19 05:44:47.691  5608  5723 W ConnectionTracker: 	at sib.b(PG:29)
+12-19 05:44:47.691  5608  5723 W ConnectionTracker: 	at sib.a(PG:25)
+12-19 05:44:47.691  5608  5723 W ConnectionTracker: 	at tem.q(PG:48)
+12-19 05:44:47.691  5608  5723 W ConnectionTracker: 	at tdx.a(PG:5)
+12-19 05:44:47.691  5608  5723 W ConnectionTracker: 	at svs.run(PG:5)
+12-19 05:44:47.691  5608  5723 W ConnectionTracker: 	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:462)
+12-19 05:44:47.691  5608  5723 W ConnectionTracker: 	at java.util.concurrent.FutureTask.run(FutureTask.java:266)
+12-19 05:44:47.691  5608  5723 W ConnectionTracker: 	at tbd.run(PG:36)
+12-19 05:44:47.721  1661  1661 I Zygote  : Process 5183 exited due to signal 9 (Killed)
+12-19 05:44:47.739  2057  5532 W aorl    : Phenotype platform registration failed for com.google.android.gms.settings.platform.boot [CONTEXT service_id=204 ]
+12-19 05:44:47.739  2057  5532 W aorl    : java.util.concurrent.TimeoutException: Timed out waiting for Task
+12-19 05:44:47.739  2057  5532 W aorl    : 	at avmp.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):22)
+12-19 05:44:47.739  2057  5532 W aorl    : 	at aorl.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):10)
+12-19 05:44:47.739  2057  5532 W aorl    : 	at aorl.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):3)
+12-19 05:44:47.739  2057  5532 W aorl    : 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.d(:com.google.android.gms@202414023@20.24.14 (040800-319035315):4)
+12-19 05:44:47.739  2057  5532 W aorl    : 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.c(:com.google.android.gms@202414023@20.24.14 (040800-319035315):1)
+12-19 05:44:47.739  2057  5532 W aorl    : 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.onHandleIntent(:com.google.android.gms@202414023@20.24.14 (040800-319035315):16)
+12-19 05:44:47.739  2057  5532 W aorl    : 	at com.google.android.chimera.IntentOperation.onHandleIntent(:com.google.android.gms@202414023@20.24.14 (040800-319035315):2)
+12-19 05:44:47.739  2057  5532 W aorl    : 	at qlx.onHandleIntent(:com.google.android.gms@202414023@20.24.14 (040800-319035315):4)
+12-19 05:44:47.739  2057  5532 W aorl    : 	at cuo.run(:com.google.android.gms@202414023@20.24.14 (040800-319035315):5)
+12-19 05:44:47.739  2057  5532 W aorl    : 	at cun.run(:com.google.android.gms@202414023@20.24.14 (040800-319035315):10)
+12-19 05:44:47.739  2057  5532 W aorl    : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
+12-19 05:44:47.739  2057  5532 W aorl    : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
+12-19 05:44:47.739  2057  5532 W aorl    : 	at java.lang.Thread.run(Thread.java:919)
+12-19 05:44:47.750  2260  5050 I GCM-GMS : Scheduling task to register GMS
+12-19 05:44:47.792  1662  1662 I Zygote  : Process 5152 exited due to signal 9 (Killed)
+12-19 05:44:47.796  2260  4613 I MobileDataHub: Scheduling periodic tasks
+12-19 05:44:47.796  2260  4613 W MobileDataHub: [Service] appsupload-periodic periodic task disabled
+12-19 05:44:47.811  1909  1942 I libprocessgroup: Successfully killed process cgroup uid 10135 pid 5152 in 178ms
+12-19 05:44:47.822  2260  2659 I GmsModuleFndr: Beginning GMS chimera module scan
+12-19 05:44:47.823  2260  2659 I ModuleSetMgr: Computing pending module set with APKs: [[AdsFdrDynamite.integ:21460000000], [Cronetdynamite:202414040800], [Dynamiteloader:202414040800], [Dynamitemodulesa:202414040000], [Dynamitemodulesc:202414040000], [Googlecertificates:202414040000], [Mapsdynamite:202414040000], [Measurementdynamite:202414040000]]
+12-19 05:44:47.823  2260  2659 I ModuleSetMgr: Pending container module APKs: []
+12-19 05:44:47.824  2260  2659 I ModuleSetMgr: Pending non-container module APKs: []
+12-19 05:44:47.826  2260  2292 I gle.android.gm: Background young concurrent copying GC freed 70458(3797KB) AllocSpace objects, 31(1508KB) LOS objects, 25% free, 13MB/18MB, paused 22.084ms total 287.387ms
+12-19 05:44:47.833  1909  1942 I libprocessgroup: Successfully killed process cgroup uid 10112 pid 5183 in 0ms
+12-19 05:44:47.862  1909  1939 E memtrack: Couldn't load memtrack module
+12-19 05:44:47.862  1909  1939 W android.os.Debug: failed to get memory consumption info: -1
+12-19 05:44:47.874  5656  5881 D PdfBox-Android: Type 4 GSUB lookup table is not supported and will be ignored
+12-19 05:44:47.874  5656  5881 D PdfBox-Android: Type 4 GSUB lookup table is not supported and will be ignored
+12-19 05:44:47.874  5656  5881 D PdfBox-Android: Type 6 GSUB lookup table is not supported and will be ignored
+12-19 05:44:47.874  5656  5881 D PdfBox-Android: Type 4 GSUB lookup table is not supported and will be ignored
+12-19 05:44:47.874  5656  5881 D PdfBox-Android: Type 4 GSUB lookup table is not supported and will be ignored
+12-19 05:44:47.901  2260  3592 W Icing   : No valid account for uploading user actions
+12-19 05:44:47.916  5656  5881 W PdfBox-Android: Using fallback font Roboto-Regular for base font Times-Italic
+12-19 05:44:47.923  5656  5881 W PdfBox-Android: Using fallback font Roboto-Bold for base font Times-BoldItalic
+12-19 05:44:47.936  2260  4752 I MdiSyncModule: flag handling is skipping irrelevant intent.
+12-19 05:44:47.936  2260  4752 W PrereqChecker: CPU ABIs [x86_64, ] are not supported.
+12-19 05:44:47.936  2260  4752 I OcrModelUpStIntentOp: Updating ocr activity enabled=false (phenotypeFlag=true, lowRamDevice=false, prereqCheck=false)
+12-19 05:44:47.938  5656  5881 W PdfBox-Android: Using fallback font Roboto-Regular for base font Helvetica-Oblique
+12-19 05:44:47.939  2260  4752 I OcrModelUpStIntentOp: Downloading text recognizer
+12-19 05:44:47.944  5656  5881 W PdfBox-Android: Using fallback font Roboto-Bold for base font Helvetica-BoldOblique
+12-19 05:44:47.969  5656  5881 W PdfBox-Android: Using fallback font Roboto-Regular for base font Symbol
+12-19 05:44:47.976  1909  2007 I InputReader: Reconfiguring input devices.  changes=0x00000010
+12-19 05:44:47.994  5656  5881 W PdfBox-Android: Using fallback font Roboto-Regular for base font ZapfDingbats
+12-19 05:44:48.001  5656  5881 I ProTest : pdfa standard fonts: These fonts aren't built into the PDF, so it can't be made into PDF/A: Helvetica. Print it to PDF again with fonts embedded, then try once more.
+12-19 05:44:48.018  5656  5668 I uk.jj.pdfpro: Background concurrent copying GC freed 91424(2630KB) AllocSpace objects, 11(772KB) LOS objects, 39% free, 9454KB/15MB, paused 6.384ms total 252.320ms
+12-19 05:44:48.032  1909  1909 W system_server: Long monitor contention with owner NetworkPolicy.uid (2015) at boolean com.android.server.usage.AppStandbyController.isCarrierApp(java.lang.String)(AppStandbyController.java:1334) waiters=0 in void com.android.server.usage.AppStandbyController.setLastJobRunTime(java.lang.String, int, long) for 356ms
+12-19 05:44:48.035  1909  2944 W system_server: Long monitor contention with owner AlarmManager (2000) at void com.android.server.AlarmManagerService$AlarmThread.run()(AlarmManagerService.java:4023) waiters=0 in void com.android.server.AlarmManagerService$3.remove(android.app.PendingIntent, android.app.IAlarmListener) for 286ms
+12-19 05:44:48.043  1909  3754 W system_server: Long monitor contention with owner AlarmManager (2000) at void com.android.server.AlarmManagerService$AlarmThread.run()(AlarmManagerService.java:4023) waiters=2 in void com.android.server.AlarmManagerService.setImpl(int, long, long, long, android.app.PendingIntent, android.app.IAlarmListener, java.lang.String, int, android.os.WorkSource, android.app.AlarmManager$AlarmClockInfo, int, java.lang.String) for 101ms
+12-19 05:44:48.061  5656  6081 D ProfileInstaller: Installing profile for uk.jj.pdfpro
+12-19 05:44:48.073  2260  4152 I SystemUpdate: [Installation,ReceiverIntentOperation] Received intent: Intent { act=com.google.gservices.intent.action.GSERVICES_CHANGED flg=0x1000010 cmp=com.google.android.gms/.chimera.GmsIntentOperationService$PersistentInternalReceiver }.
+12-19 05:44:48.090  2260  5049 I SystemUpdate: [Execution,InstallationEventIntentOperation] Handling event of type 2.
+12-19 05:44:48.092  2260  5050 I SystemUpdate: [Execution,InstallationIntentOperation] Received intent: Intent { act=com.google.android.gms.update.INSTALL_UPDATE cat=[targeted_intent_op_prefix:.update.execution.InstallationIntentOperation] cmp=com.google.android.gms/.chimera.GmsIntentOperationService }.
+12-19 05:44:48.094  2260  5050 I SystemUpdate: [Execution,ExecutionManager] Action finished-execution executed for 0.00 seconds.
+12-19 05:44:48.128  2260  3592 I Icing   : Usage reports ok 0, Failed Usage reports 0, indexed 0, rejected 0
+12-19 05:44:48.151  2390  2390 D CarrierSvcBindHelper: No carrier app for: 0
+12-19 05:44:48.194  1909  2465 I system_server: IncrementDisableThreadFlip blocked for 7.004ms
+12-19 05:44:48.201  1909  2750 I system_server: IncrementDisableThreadFlip blocked for 14.258ms
+12-19 05:44:48.202  1909  1928 I system_server: IncrementDisableThreadFlip blocked for 14.765ms
+12-19 05:44:48.213  2260  3953 I Icing   : IndexChimeraService.getServiceInterface callingPackage=com.google.android.gms componentName=null serviceId=30
+12-19 05:44:48.223  2057  5121 I Fitness : OnPackageChangedOperation got intent: Intent { act=android.intent.action.PACKAGE_CHANGED dat=package:com.google.android.gms flg=0x45000010 cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) } [CONTEXT service_id=17 ]
+12-19 05:44:48.232  2260  3592 I Icing   : updateResources: need to parse acek{com.google.android.gms}
+12-19 05:44:48.245  1909  1939 W system_server: Long monitor contention with owner android.fg (1931) at boolean com.android.server.am.ActivityManagerService.unbindService(android.app.IServiceConnection)(ActivityManagerService.java:14080) waiters=3 in int com.android.server.am.ActivityManagerService.broadcastIntent(android.app.IApplicationThread, android.content.Intent, java.lang.String, android.content.IIntentReceiver, int, java.lang.String, android.os.Bundle, java.lang.String[], int, android.os.Bundle, boolean, boolean, int) for 207ms
+12-19 05:44:48.268  3379  3379 I BgTaskExecutorImpl: Starting NONEXCLUSIVE background task UPDATE_GSERVICES_CONFIG.
+12-19 05:44:48.271  3379  3687 I GservicesUpdateTask: Updating Gservices keys
+12-19 05:44:48.285  2057  5959 I Fitness : FitCleanupIntentOperation received Intent android.intent.action.PACKAGE_CHANGED [CONTEXT service_id=17 ]
+12-19 05:44:48.326  5656  5881 D PdfBox-Android: Type 4 GSUB lookup table is not supported and will be ignored
+12-19 05:44:48.326  5656  5881 D PdfBox-Android: Type 4 GSUB lookup table is not supported and will be ignored
+12-19 05:44:48.327  5656  5881 D PdfBox-Android: Type 6 GSUB lookup table is not supported and will be ignored
+12-19 05:44:48.327  5656  5881 D PdfBox-Android: Type 4 GSUB lookup table is not supported and will be ignored
+12-19 05:44:48.327  5656  5881 D PdfBox-Android: Type 4 GSUB lookup table is not supported and will be ignored
+12-19 05:44:48.433  5656  5881 I ProTest : pdfa made: fonts-pdfa.pdf 235548, scan-pdfa.pdf 9160
+12-19 05:44:48.433  5656  5881 I TestRunner: finished: archiveCopies(uk.jj.pdfpro.ProFeaturesTest)

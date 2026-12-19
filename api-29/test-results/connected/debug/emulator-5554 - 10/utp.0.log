@@ -12,7 +12,7 @@ INFO: Configuring Android Instrumentation driver: android_instrumentation_runtim
     }
     args_map {
       key: "class"
-      value: "uk.jj.pdfpro.EditSequenceTest"
+      value: "uk.jj.pdfpro.EditSequenceTest,uk.jj.pdfpro.ProFeaturesTest"
     }
   }
 }
@@ -42,3 +42,10 @@ INFO: Stop logcat streaming.
 INFO: Uninstalling uk.jj.pdfpro for device emulator-5554.
 INFO: Uninstalling uk.jj.pdfpro.test for device emulator-5554.
 INFO: Execute uk.jj.pdfpro.EditSequenceTest.sequences: PASSED
+INFO: Execute uk.jj.pdfpro.ProFeaturesTest.conversionsMakeReadableFiles: PASSED
+INFO: Execute uk.jj.pdfpro.ProFeaturesTest.versionHistoryKeepsAndRestores: PASSED
+INFO: Execute uk.jj.pdfpro.ProFeaturesTest.archiveCopies: PASSED
+INFO: Execute uk.jj.pdfpro.ProFeaturesTest.hiddenDataCleanKeepsFieldNames: PASSED
+INFO: Execute uk.jj.pdfpro.ProFeaturesTest.starterWorkflowsRun: PASSED
+INFO: Execute uk.jj.pdfpro.ProFeaturesTest.findAndRedactRemovesTheText: PASSED
+INFO: Execute uk.jj.pdfpro.ProFeaturesTest.vaultSealsOpensAndSurvivesAStopPartWay: PASSED
