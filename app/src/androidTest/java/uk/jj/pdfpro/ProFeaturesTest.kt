@@ -103,13 +103,13 @@ class ProFeaturesTest {
     }
 
     @Test fun archiveCopies() {
-        // Unembedded fonts: refused with a clear message.
-        val f = sample()
-        val r = runCatching { Archive.toPdfA(f.path, File(dir, "a.pdf").path, null) }
-        log("pdfa standard fonts: ${r.exceptionOrNull()?.message ?: "made"}")
-        assertTrue(r.isFailure && r.exceptionOrNull()?.message.orEmpty().contains("font", true))
-        // Embedded fonts and a scan-style picture PDF: made, then checked by veraPDF in the device check.
+        // Every copy is checked by veraPDF in the device check.
         val outDir = File(App.instance.cacheDir, "pdfa-out").apply { deleteRecursively(); mkdirs() }
+        // Standard fonts that aren't built in (Helvetica): stand-ins are embedded and the text is unchanged.
+        val f = sample()
+        val std = File(outDir, "standard-pdfa.pdf")
+        Archive.toPdfA(f.path, std.path, null)
+        assertEquals(text(f), text(std))
         val fonts = File(dir, "fonts.pdf").also { o -> InstrumentationRegistry.getInstrumentation().context.assets.open("sample-fonts.pdf").use { i -> o.outputStream().use { i.copyTo(it) } } }
         Archive.toPdfA(fonts.path, File(outDir, "fonts-pdfa.pdf").path, null)
         // The same with a note and a form field added in PDF Pro.
@@ -127,7 +127,7 @@ class ProFeaturesTest {
         val scan = File(dir, "scan.pdf"); PdfTools.imagesToPdf(listOf(pic.path), scan.path, true)
         Archive.toPdfA(scan.path, File(outDir, "scan-pdfa.pdf").path, null)
         log("pdfa made: " + outDir.listFiles()!!.joinToString { "${it.name} ${it.length()}" })
-        assertEquals(3, outDir.listFiles()!!.size)
+        assertEquals(4, outDir.listFiles()!!.size)
     }
 
     @Test fun versionHistoryKeepsAndRestores() {

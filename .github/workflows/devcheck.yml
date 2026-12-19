@@ -37,7 +37,7 @@ jobs:
           target: google_apis
           profile: pixel_6
           disable-animations: false
-          script: mkdir -p out-${{ matrix.api }}; [ -f .github/devcheck/tests-only ] || bash .github/devcheck/run.sh out-${{ matrix.api }}; ./gradlew --no-daemon :app:connectedDebugAndroidTest -Pandroid.injected.androidTest.leaveApksInstalledAfterRun=true -Pandroid.testInstrumentationRunnerArguments.class=uk.jj.pdfpro.EditSequenceTest,uk.jj.pdfpro.ProFeaturesTest || true; adb logcat -d -s EditSeq:I ProTest:I TestRunner:* > out-${{ matrix.api }}/editseq.txt; cp -r app/build/outputs/androidTest-results out-${{ matrix.api }}/test-results || true; mkdir -p out-${{ matrix.api }}/pdfa; for f in fonts-pdfa.pdf scan-pdfa.pdf marked-pdfa.pdf; do adb exec-out run-as uk.jj.pdfpro cat cache/pdfa-out/$f > out-${{ matrix.api }}/pdfa/$f || true; done
+          script: mkdir -p out-${{ matrix.api }}; [ -f .github/devcheck/tests-only ] || bash .github/devcheck/run.sh out-${{ matrix.api }}; ./gradlew --no-daemon :app:connectedDebugAndroidTest -Pandroid.injected.androidTest.leaveApksInstalledAfterRun=true -Pandroid.testInstrumentationRunnerArguments.class=uk.jj.pdfpro.EditSequenceTest,uk.jj.pdfpro.ProFeaturesTest || true; adb logcat -d -s EditSeq:I ProTest:I TestRunner:* > out-${{ matrix.api }}/editseq.txt; cp -r app/build/outputs/androidTest-results out-${{ matrix.api }}/test-results || true; mkdir -p out-${{ matrix.api }}/pdfa; for f in fonts-pdfa.pdf scan-pdfa.pdf marked-pdfa.pdf standard-pdfa.pdf; do adb exec-out run-as uk.jj.pdfpro cat cache/pdfa-out/$f > out-${{ matrix.api }}/pdfa/$f || true; done
       - name: Check PDF/A copies with veraPDF
         run: |
           for f in out-${{ matrix.api }}/pdfa/*.pdf; do

@@ -15,8 +15,10 @@ import java.util.Locale
 import java.util.TimeZone
 
 /**
- * Makes a PDF/A-2b archive copy. It checks that every font is built into the file (PDF/A needs
- * that, and it can't be fixed afterwards without the original fonts), removes what PDF/A forbids
+ * Makes a PDF/A-2b archive copy. Every font must be built into the file. The standard PDF fonts
+ * (Helvetica, Times and Courier, which PDF Pro's own notes and fields use too) are replaced with the
+ * bundled Liberation fonts, which have the same letter widths, so nothing moves on the page. Any other
+ * font that isn't built in can't be fixed without the original, so the copy is refused. It removes what PDF/A forbids
  * (encryption, JavaScript, attached files, launch actions), makes comments printable, and adds the
  * sRGB colour profile and the matching XMP metadata that identify the file as PDF/A-2b.
  */
@@ -28,10 +30,13 @@ object Archive {
 
             val missing = sortedSetOf<String>()
             val seen = HashSet<Any>()
+            val standIns = HashMap<String, com.tom_roush.pdfbox.pdmodel.font.PDFont>()
             fun scan(res: PDResources?, depth: Int) {
                 if (res == null || depth > 6 || !seen.add(res.cosObject)) return
                 for (name in res.fontNames) runCatching { res.getFont(name) }.getOrNull()?.let { f ->
-                    if (!f.isEmbedded && f.cosObject.getNameAsString(COSName.SUBTYPE) != "Type3") missing.add(f.name ?: name.name)
+                    val standIn = if (!f.isEmbedded) standIn(doc, f, standIns) else null
+                    if (standIn != null) res.put(name, standIn)
+                    else if (!f.isEmbedded && f.cosObject.getNameAsString(COSName.SUBTYPE) != "Type3") missing.add(f.name ?: name.name)
                     // PDF/A wants an explicit CIDToGIDMap on TrueType CID fonts. Leaving it out means
                     // Identity, so writing Identity changes nothing in how the text looks.
                     (f as? com.tom_roush.pdfbox.pdmodel.font.PDType0Font)?.descendantFont?.cosObject?.let { cid ->
@@ -43,7 +48,19 @@ object Archive {
             }
             for (page in doc.pages) {
                 scan(page.resources, 0)
-                for (a in runCatching { page.annotations }.getOrDefault(emptyList())) a.appearance?.normalAppearance?.appearanceStream?.let { scan(it.resources, 1) }
+                for (a in runCatching { page.annotations }.getOrDefault(emptyList())) {
+                    val ap = a.appearance ?: continue
+                    // Every appearance (normal, rollover, down, and each on/off state) is scanned.
+                    for (entry in listOfNotNull(ap.normalAppearance, ap.rolloverAppearance, ap.downAppearance)) {
+                        if (entry.isStream) scan(entry.appearanceStream?.resources, 1)
+                        else entry.subDictionary?.values?.forEach { scan(it.resources, 1) }
+                    }
+                }
+            }
+            doc.documentCatalog.acroForm?.let { form ->
+                scan(form.defaultResources, 1)
+                // PDF/A doesn't allow viewers to be asked to redraw fields.
+                form.cosObject.removeItem(COSName.getPDFName("NeedAppearances"))
             }
             require(missing.isEmpty()) {
                 "These fonts aren't built into the PDF, so it can't be made into PDF/A: ${missing.take(6).joinToString(", ")}" +
@@ -99,5 +116,32 @@ object Archive {
             val tmp = File("$out.part")
             try { doc.save(tmp); check(tmp.length() > 0); java.nio.file.Files.move(tmp.toPath(), File(out).toPath()) } finally { tmp.delete() }
         }
+    }
+
+    /** Bundled Liberation stand-ins for the standard PDF fonts: the same widths, so text stays where it was. */
+    private fun standIn(doc: PDDocument, f: com.tom_roush.pdfbox.pdmodel.font.PDFont, cache: HashMap<String, com.tom_roush.pdfbox.pdmodel.font.PDFont>): com.tom_roush.pdfbox.pdmodel.font.PDFont? {
+        val simple = f as? com.tom_roush.pdfbox.pdmodel.font.PDSimpleFont ?: return null
+        if (f.cosObject.getNameAsString(COSName.SUBTYPE) !in setOf("Type1", "TrueType", "MMType1")) return null
+        val base = (f.name ?: return null).substringAfter('+').replace(" ", "").replace(",", "-")
+        val family = when {
+            base.startsWith("Helvetica", true) || base.startsWith("Arial", true) || base.equals("Helv", true) -> "Sans"
+            base.startsWith("Times", true) || base.equals("TiRo", true) -> "Serif"
+            base.startsWith("Courier", true) || base.equals("Cour", true) -> "Mono"
+            else -> return null
+        }
+        val lower = base.lowercase()
+        val bold = "bold" in lower
+        val italic = "italic" in lower || "oblique" in lower
+        val style = when { bold && italic -> "BoldItalic"; bold -> "Bold"; italic -> "Italic"; else -> "Regular" }
+        val encoding = simple.encoding ?: com.tom_roush.pdfbox.pdmodel.font.encoding.WinAnsiEncoding.INSTANCE
+        // A font whose encoding was built from its own glyph list can't be re-encoded safely.
+        if (encoding is com.tom_roush.pdfbox.pdmodel.font.encoding.BuiltInEncoding) return null
+        val key = "$family-$style-${System.identityHashCode(encoding)}"
+        cache[key]?.let { return it }
+        return runCatching {
+            App.instance.assets.open("fonts/Liberation$family-$style.ttf").use { input ->
+                com.tom_roush.pdfbox.pdmodel.font.PDTrueTypeFont.load(doc, input, encoding)
+            }
+        }.getOrNull()?.also { cache[key] = it }
     }
 }
