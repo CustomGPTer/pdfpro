@@ -1,111 +1,102 @@
-12-19 06:08:52.066  5527  5682 I TestRunner: started: vaultSealsOpensAndSurvivesAStopPartWay(uk.jj.pdfpro.ProFeaturesTest)
-12-19 06:08:52.081  1762  1762 I keystore: del USRPKEY_pdfpro-fingerprint 10146
-12-19 06:08:52.082  1762  1762 I keystore: del USRSKEY_pdfpro-fingerprint 10146
-12-19 06:08:52.082  1762  1762 I keystore: del USRCERT_pdfpro-fingerprint 10146
-12-19 06:08:52.082  1762  1762 I keystore: del CACERT_pdfpro-fingerprint 10146
-12-19 06:08:52.119  5940  5969 D libEGL  : loaded /vendor/lib64/egl/libGLESv2_emulation.so
-12-19 06:08:52.176  2208  2537 I Icing   : updateResources: need to parse acek{com.google.android.gms}
-12-19 06:08:51.870  5940  5940 W DefaultPool3: type=1400 audit(0.0:53): avc: denied { write } for name="property_service" dev="tmpfs" ino=6844 scontext=u:r:untrusted_app:s0:c139,c256,c512,c768 tcontext=u:object_r:property_socket:s0 tclass=sock_file permissive=0 app=com.google.android.apps.maps
-12-19 06:08:52.211  5940  5973 W droid.apps.map: Long monitor contention with owner DefaultPool2 (5968) at void java.util.LinkedHashMap.afterNodeInsertion(boolean)(LinkedHashMap.java:323) waiters=1 in byhf aomq.getGroup(byhh) for 265ms
-12-19 06:08:52.245  1913  2003 I InputReader: Reconfiguring input devices.  changes=0x00000010
-12-19 06:08:52.288  5527  5556 I uk.jj.pdfpro: Background young concurrent copying GC freed 46817(2294KB) AllocSpace objects, 14(824KB) LOS objects, 0% free, 32MB/32MB, paused 524us total 137.223ms
-12-19 06:08:52.322  2386  2386 D CarrierSvcBindHelper: No carrier app for: 0
-12-19 06:08:52.364  2056  5910 I GCoreUlr: WorldUpdater:init: Ensuring that reporting is stopped because of reasons: (no Google accounts)
-12-19 06:08:52.412  5527  5556 I uk.jj.pdfpro: Background concurrent copying GC freed 58044(1944KB) AllocSpace objects, 4(532KB) LOS objects, 13% free, 39MB/45MB, paused 31.227ms total 109.458ms
-12-19 06:08:52.465  2056  5910 I GCoreUlr: Unbound from all signal providers.
-12-19 06:08:52.475  5527  5987 D ProfileInstaller: Installing profile for uk.jj.pdfpro
-12-19 06:08:52.516  2208  2221 W System  : A resource failed to call close.
-12-19 06:08:52.544  2056  2056 I GCoreUlr: Unbound from all signal providers.
-12-19 06:08:52.544  2056  2056 I GCoreUlr: Stopping handler for UlrDispSvcFast
-12-19 06:08:52.545  2056  5927 I Fitness : OnPackageChangedOperation got intent: Intent { act=android.intent.action.PACKAGE_CHANGED dat=package:com.google.android.gms flg=0x45000010 cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) } [CONTEXT service_id=17 ]
-12-19 06:08:52.565  1762  1762 I keystore: del USRPKEY_pdfpro-fingerprint 10146
-12-19 06:08:52.565  1762  1762 I keystore: del USRSKEY_pdfpro-fingerprint 10146
-12-19 06:08:52.565  1762  1762 I keystore: del USRCERT_pdfpro-fingerprint 10146
-12-19 06:08:52.565  1762  1762 I keystore: del CACERT_pdfpro-fingerprint 10146
-12-19 06:08:52.650  4201  4210 I id.gms.unstabl: Background concurrent copying GC freed 13721(1094KB) AllocSpace objects, 13(724KB) LOS objects, 49% free, 2551KB/5103KB, paused 494us total 226.491ms
-12-19 06:08:52.656  2056  5932 I Fitness : FitCleanupIntentOperation received Intent android.intent.action.PACKAGE_CHANGED [CONTEXT service_id=17 ]
-12-19 06:08:52.681  1762  1762 I keystore: del USRPKEY_unstable.c7202ece89390c490b1b94d5b71225e1.A6293155444889129316 10118
-12-19 06:08:52.681  1762  1762 I keystore: del USRSKEY_unstable.c7202ece89390c490b1b94d5b71225e1.A6293155444889129316 10118
-12-19 06:08:52.681  1762  1762 I keystore: del USRCERT_unstable.c7202ece89390c490b1b94d5b71225e1.A6293155444889129316 10118
-12-19 06:08:52.681  1762  1762 I keystore: del CACERT_unstable.c7202ece89390c490b1b94d5b71225e1.A6293155444889129316 10118
-12-19 06:08:52.695  1762  5989 D DropBoxManager: About to call service->add()
-12-19 06:08:52.698  1762  5989 D DropBoxManager: service->add returned No error
-12-19 06:08:52.729  1762  1762 I keystore: del USRPKEY_unstable.c7202ece89390c490b1b94d5b71225e1.A6293155444889129316 10118
-12-19 06:08:52.729  1762  1762 I keystore: del USRCERT_unstable.c7202ece89390c490b1b94d5b71225e1.A6293155444889129316 10118
-12-19 06:08:52.730  1762  1762 I keystore: del CACERT_unstable.c7202ece89390c490b1b94d5b71225e1.A6293155444889129316 10118
-12-19 06:08:52.731  1762  1762 I keystore: del USRPKEY_unstable.c7202ece89390c490b1b94d5b71225e1.B6293155444889129316 10118
-12-19 06:08:52.731  1762  1762 I keystore: del USRSKEY_unstable.c7202ece89390c490b1b94d5b71225e1.B6293155444889129316 10118
-12-19 06:08:52.731  1762  1762 I keystore: del USRCERT_unstable.c7202ece89390c490b1b94d5b71225e1.B6293155444889129316 10118
-12-19 06:08:52.731  1762  1762 I keystore: del CACERT_unstable.c7202ece89390c490b1b94d5b71225e1.B6293155444889129316 10118
-12-19 06:08:52.844  1913  1924 I system_server: Background concurrent copying GC freed 86496(4890KB) AllocSpace objects, 22(1228KB) LOS objects, 34% free, 11MB/17MB, paused 521us total 459.117ms
-12-19 06:08:52.912  5593  5909 W YouTube : Could not register for notifications with InnerTube:
-12-19 06:08:52.912  5593  5909 W YouTube : abwi: java.util.concurrent.ExecutionException: aacl: Precondition check failed.
-12-19 06:08:52.912  5593  5909 W YouTube : 	at abwa.b(PG:18)
-12-19 06:08:52.912  5593  5909 W YouTube : 	at aicr.f(PG:65)
-12-19 06:08:52.912  5593  5909 W YouTube : 	at aicr.g(PG:133)
-12-19 06:08:52.912  5593  5909 W YouTube : 	at aicr.b(PG:99)
-12-19 06:08:52.912  5593  5909 W YouTube : 	at ahyh.run(Unknown Source:1)
-12-19 06:08:52.912  5593  5909 W YouTube : 	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:462)
-12-19 06:08:52.912  5593  5909 W YouTube : 	at java.util.concurrent.FutureTask.run(FutureTask.java:266)
-12-19 06:08:52.912  5593  5909 W YouTube : 	at aosv.run(Unknown Source:1)
-12-19 06:08:52.912  5593  5909 W YouTube : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
-12-19 06:08:52.912  5593  5909 W YouTube : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
-12-19 06:08:52.912  5593  5909 W YouTube : 	at zdm.run(PG:13)
-12-19 06:08:52.912  5593  5909 W YouTube : 	at java.lang.Thread.run(Thread.java:919)
-12-19 06:08:52.912  5593  5909 W YouTube : Caused by: java.util.concurrent.ExecutionException: aacl: Precondition check failed.
-12-19 06:08:52.912  5593  5909 W YouTube : 	at apmr.a(PG:135)
-12-19 06:08:52.912  5593  5909 W YouTube : 	at apmr.get(PG:89)
-12-19 06:08:52.912  5593  5909 W YouTube : 	at abwa.b(PG:17)
-12-19 06:08:52.912  5593  5909 W YouTube : 	... 11 more
-12-19 06:08:52.912  5593  5909 W YouTube : Caused by: aacl: Precondition check failed.
-12-19 06:08:52.912  5593  5909 W YouTube : 	at abuo.c(PG:106)
-12-19 06:08:52.912  5593  5909 W YouTube : 	at znq.a(PG:62)
-12-19 06:08:52.912  5593  5909 W YouTube : 	at zmp.run(Unknown Source:18)
-12-19 06:08:52.912  5593  5909 W YouTube : 	... 4 more
-12-19 06:08:52.912  5593  5909 W YouTube : Caused by: btc
-12-19 06:08:52.912  5593  5909 W YouTube : 	at zmp.run(Unknown Source:6)
-12-19 06:08:52.912  5593  5909 W YouTube : 	... 4 more
-12-19 06:08:52.912  2208  2537 W Icing   : No valid account for uploading user actions
-12-19 06:08:52.970  2208  2537 I Icing   : Usage reports ok 0, Failed Usage reports 0, indexed 0, rejected 0
-12-19 06:08:52.984  4201  5790 D EGL_emulation: eglCreateContext: 0x7c265be2a760: maj 3 min 0 rcv 3
-12-19 06:08:52.985  4201  5790 D EGL_emulation: eglMakeCurrent: 0x7c265be2a760: ver 3 0 (tinfo 0x7c260dacda00)
-12-19 06:08:53.020  1913  1942 E memtrack: Couldn't load memtrack module
-12-19 06:08:53.020  1913  1942 W android.os.Debug: failed to get memory consumption info: -1
-12-19 06:08:53.344  2208  2537 I Icing   : updateResources: need to parse acek{com.google.android.gms}
-12-19 06:08:53.429  5940  5969 D HostConnection: HostConnection::get() New Host Connection established 0x7c265c24a720, tid 5969
-12-19 06:08:53.430  5940  5969 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0
-12-19 06:08:53.450  5527  5556 I uk.jj.pdfpro: Background concurrent copying GC freed 39005(1016KB) AllocSpace objects, 260(33MB) LOS objects, 19% free, 24MB/30MB, paused 1.303ms total 107.498ms
-12-19 06:08:53.577  5940  5940 W droid.apps.map: Long monitor contention with owner NativeLibLoader (5960) at java.lang.String java.lang.Runtime.nativeLoad(java.lang.String, java.lang.ClassLoader, java.lang.Class)(Runtime.java:-2) waiters=0 in void com.google.android.apps.gmm.map.util.jni.NativeHelper.a() for 1.170s
-12-19 06:08:53.587  5940  5968 W droid.apps.map: Long monitor contention with owner main (5940) at void com.google.android.apps.gmm.map.util.jni.NativeHelper.a()(PG:2) waiters=0 in vvp eeu.b() for 1.173s
-12-19 06:08:53.634  5940  5969 D EGL_emulation: eglCreateContext: 0x7c265c24a900: maj 3 min 0 rcv 3
-12-19 06:08:53.635  5940  5969 D EGL_emulation: eglMakeCurrent: 0x7c265c24a900: ver 3 0 (tinfo 0x7c265c218e80)
-12-19 06:08:53.665  5527  5556 I uk.jj.pdfpro: Background concurrent copying GC freed 51(17KB) AllocSpace objects, 0(0B) LOS objects, 13% free, 37MB/43MB, paused 781us total 127.581ms
-12-19 06:08:53.707  1913  1942 E memtrack: Couldn't load memtrack module
-12-19 06:08:53.707  1913  1942 W android.os.Debug: failed to get memory consumption info: -1
-12-19 06:08:53.720  2208  2537 I Icing   : Indexing com.google.android.gms-internal.3p:MobileApplication from com.google.android.gms
-12-19 06:08:53.775  5940  5997 E BluetoothAdapter: Bluetooth binder is null
-12-19 06:08:53.781  1666  1666 D Zygote  : Forked child process 6003
-12-19 06:08:53.830  6003  6003 W s.messaging:rc: Unexpected CPU variant for X86 using defaults: x86_64
-12-19 06:08:53.867  4201  5790 W SystemServiceRegistry: No service published for: persistent_data_block
-12-19 06:08:53.882  6003  6003 D ApplicationLoaders: Returning zygote-cached class loader: /system/framework/android.hidl.base-V1.0-java.jar
-12-19 06:08:53.882  6003  6003 D ApplicationLoaders: Returning zygote-cached class loader: /system/framework/android.hidl.manager-V1.0-java.jar
-12-19 06:08:53.882  6003  6003 D ApplicationLoaders: Returning zygote-cached class loader: /system/framework/android.hidl.base-V1.0-java.jar
-12-19 06:08:53.882  6003  6003 I s.messaging:rc: The ClassLoaderContext is a special shared library.
-12-19 06:08:53.896  6003  6003 I s.messaging:rc: The ClassLoaderContext is a special shared library.
-12-19 06:08:53.937  6003  6003 I MultiDex: VM with version 2.1.0 has multidex support
-12-19 06:08:53.937  6003  6003 I MultiDex: install
-12-19 06:08:53.937  6003  6003 I MultiDex: VM has multidex support, MultiDex support library is disabled.
-12-19 06:08:53.985  5527  5556 I uk.jj.pdfpro: Background concurrent copying GC freed 73(37KB) AllocSpace objects, 258(33MB) LOS objects, 13% free, 37MB/43MB, paused 484us total 271.839ms
-12-19 06:08:54.113  2208  5451 I CheckinRequestBuilder: Checkin reason type: 1 attempt count: 3 [CONTEXT service_id=130 ]
-12-19 06:08:54.125  6003  6024 I Bugle   : GServicesValues:
-12-19 06:08:54.125  6003  6024 I Bugle   : bugle_enable_primes_crash_metrics: true
-12-19 06:08:54.125  6003  6024 I Bugle   : bugle_max_telemetry_upload_retries: 10
-12-19 06:08:54.125  6003  6024 I Bugle   : bugle_sticker_set_list_version: 3
-12-19 06:08:54.129  6003  6003 W BugleStartup: StartupHandler: ContentProvider startup tasks did not execute before Application onCreate(), executed in onApplicationCreated().
-12-19 06:08:54.130  6003  6003 I Bugle   : BugleApplicationBase: Bugle version: 4.1.067 (ettin_rc12_alldpi.x86.phone)
-12-19 06:08:54.184  1762  1762 I keystore: del USRPKEY_pdfpro-fingerprint 10146
-12-19 06:08:54.184  1762  1762 I keystore: del USRSKEY_pdfpro-fingerprint 10146
-12-19 06:08:54.184  1762  1762 I keystore: del USRCERT_pdfpro-fingerprint 10146
-12-19 06:08:54.184  1762  1762 I keystore: del CACERT_pdfpro-fingerprint 10146
-12-19 06:08:54.184  5527  5682 I ProTest : vault ok
-12-19 06:08:54.184  5527  5682 I TestRunner: finished: vaultSealsOpensAndSurvivesAStopPartWay(uk.jj.pdfpro.ProFeaturesTest)
+12-19 06:18:15.254  4768  4848 I TestRunner: started: vaultSealsOpensAndSurvivesAStopPartWay(uk.jj.pdfpro.ProFeaturesTest)
+12-19 06:18:15.269  1801  1801 I keystore: del USRPKEY_pdfpro-fingerprint 10146
+12-19 06:18:15.275  1801  1801 I keystore: del USRSKEY_pdfpro-fingerprint 10146
+12-19 06:18:15.278  1801  1801 I keystore: del USRCERT_pdfpro-fingerprint 10146
+12-19 06:18:15.278  1801  1801 I keystore: del CACERT_pdfpro-fingerprint 10146
+12-19 06:18:15.308  3872  3996 W .gms.persisten: Long monitor contention with owner netscheduler-queue-handler (4023) at int aqtk.a(aqte, aauy)(:com.google.android.gms@202414023@20.24.14 (040800-319035315):88) waiters=0 in void aqtk.a(boolean, aeoe) for 168ms
+12-19 06:18:15.394  3872  4845 I Fitness : FitCleanupIntentOperation received Intent android.intent.action.PACKAGE_CHANGED [CONTEXT service_id=17 ]
+12-19 06:18:15.395  4768  4848 I uk.jj.pdfpro: Waiting for a blocking GC Alloc
+12-19 06:18:15.416  4768  4779 I uk.jj.pdfpro: Clamp target GC heap from 17MB to 16MB
+12-19 06:18:15.416  4768  4848 I uk.jj.pdfpro: WaitForGcToComplete blocked Alloc on HeapTrim for 21.311ms
+12-19 06:18:15.416  4768  4848 I uk.jj.pdfpro: Starting a blocking GC Alloc
+12-19 06:18:15.437  4768  4848 I chatty  : uid=10146(uk.jj.pdfpro) roidJUnitRunner identical 1 line
+12-19 06:18:15.437  4768  4848 I uk.jj.pdfpro: Starting a blocking GC Alloc
+12-19 06:18:15.442  4768  4848 I uk.jj.pdfpro: Alloc young concurrent copying GC freed 0(0B) AllocSpace objects, 0(0B) LOS objects, 0% free, 15MB/16MB, paused 989us total 5.030ms
+12-19 06:18:15.442  4768  4848 I uk.jj.pdfpro: Starting a blocking GC Alloc
+12-19 06:18:15.455  4768  4848 I uk.jj.pdfpro: Clamp target GC heap from 21MB to 16MB
+12-19 06:18:15.455  4768  4848 I uk.jj.pdfpro: Alloc concurrent copying GC freed 1(32B) AllocSpace objects, 0(0B) LOS objects, 0% free, 15MB/16MB, paused 1.118ms total 13.125ms
+12-19 06:18:15.455  4768  4848 I uk.jj.pdfpro: Forcing collection of SoftReferences for 128KB allocation
+12-19 06:18:15.455  4768  4848 I uk.jj.pdfpro: Starting a blocking GC Alloc
+12-19 06:18:15.495  4768  4848 I uk.jj.pdfpro: Clamp target GC heap from 21MB to 16MB
+12-19 06:18:15.495  4768  4848 I uk.jj.pdfpro: Alloc concurrent copying GC freed 474(30KB) AllocSpace objects, 0(0B) LOS objects, 0% free, 15MB/16MB, paused 2.181ms total 39.436ms
+12-19 06:18:15.496  4768  4848 I uk.jj.pdfpro: Starting a blocking GC Alloc
+12-19 06:18:15.496  4768  4848 I chatty  : uid=10146(uk.jj.pdfpro) identical 1 line
+12-19 06:18:15.501  4768  4848 I uk.jj.pdfpro: Starting a blocking GC Alloc
+12-19 06:18:15.511  4768  4848 I uk.jj.pdfpro: Clamp target GC heap from 19MB to 16MB
+12-19 06:18:15.512  4768  4848 I uk.jj.pdfpro: Alloc concurrent copying GC freed 46534(1244KB) AllocSpace objects, 4(856KB) LOS objects, 12% free, 13MB/16MB, paused 1.056ms total 10.709ms
+12-19 06:18:15.513  4768  4779 I uk.jj.pdfpro: WaitForGcToComplete blocked Background on HeapTrim for 9.481ms
+12-19 06:18:15.521  4768  4848 I uk.jj.pdfpro: Starting a blocking GC Alloc
+12-19 06:18:15.521  4768  4848 I uk.jj.pdfpro: Starting a blocking GC Alloc
+12-19 06:18:15.528  4768  4848 I uk.jj.pdfpro: Alloc young concurrent copying GC freed 0(15KB) AllocSpace objects, 0(0B) LOS objects, 0% free, 15MB/16MB, paused 3.502ms total 7.038ms
+12-19 06:18:15.528  4768  4779 I uk.jj.pdfpro: WaitForGcToComplete blocked Background on HeapTrim for 5.666ms
+12-19 06:18:15.534  4768  4848 I uk.jj.pdfpro: Waiting for a blocking GC Alloc
+12-19 06:18:15.543  2325  2472 I Icing   : updateResources: need to parse acek{com.google.android.gms}
+12-19 06:18:15.550  4768  4779 I uk.jj.pdfpro: Clamp target GC heap from 21MB to 16MB
+12-19 06:18:15.550  4768  4848 I uk.jj.pdfpro: WaitForGcToComplete blocked Alloc on HeapTrim for 16.076ms
+12-19 06:18:15.550  4768  4848 I uk.jj.pdfpro: Starting a blocking GC Alloc
+12-19 06:18:15.551  4768  4848 I uk.jj.pdfpro: Starting a blocking GC Alloc
+12-19 06:18:15.556  4768  4848 I uk.jj.pdfpro: Alloc young concurrent copying GC freed 0(0B) AllocSpace objects, 0(0B) LOS objects, 0% free, 15MB/16MB, paused 1.042ms total 5.109ms
+12-19 06:18:15.556  4768  4848 I uk.jj.pdfpro: Starting a blocking GC Alloc
+12-19 06:18:15.567  4768  4848 I uk.jj.pdfpro: Clamp target GC heap from 21MB to 16MB
+12-19 06:18:15.567  4768  4848 I uk.jj.pdfpro: Alloc concurrent copying GC freed 0(0B) AllocSpace objects, 0(0B) LOS objects, 0% free, 15MB/16MB, paused 1.063ms total 10.577ms
+12-19 06:18:15.567  4768  4848 I uk.jj.pdfpro: Forcing collection of SoftReferences for 128KB allocation
+12-19 06:18:15.567  4768  4848 I uk.jj.pdfpro: Starting a blocking GC Alloc
+12-19 06:18:15.579  4768  4848 I uk.jj.pdfpro: Clamp target GC heap from 21MB to 16MB
+12-19 06:18:15.579  4768  4848 I uk.jj.pdfpro: Alloc concurrent copying GC freed 2726(88KB) AllocSpace objects, 0(0B) LOS objects, 0% free, 15MB/16MB, paused 1.244ms total 12.677ms
+12-19 06:18:15.580  4768  4848 W uk.jj.pdfpro: Throwing OutOfMemoryError "Failed to allocate a 131084 byte allocation with 101104 free bytes and 98KB until OOM, target footprint 16777216, growth limit 16777216" (VmSize 3964456 kB)
+12-19 06:18:15.580  4768  4848 I uk.jj.pdfpro: Starting a blocking GC Alloc
+12-19 06:18:15.580  4768  4848 I chatty  : uid=10146(uk.jj.pdfpro) identical 1 line
+12-19 06:18:15.585  4768  4848 I uk.jj.pdfpro: Starting a blocking GC Alloc
+12-19 06:18:15.595  4768  4848 I uk.jj.pdfpro: Clamp target GC heap from 21MB to 16MB
+12-19 06:18:15.595  4768  4848 I uk.jj.pdfpro: Alloc concurrent copying GC freed 3(72B) AllocSpace objects, 0(0B) LOS objects, 0% free, 15MB/16MB, paused 1.273ms total 9.839ms
+12-19 06:18:15.595  4768  4848 I uk.jj.pdfpro: Forcing collection of SoftReferences for 128KB allocation
+12-19 06:18:15.595  4768  4848 I uk.jj.pdfpro: Starting a blocking GC Alloc
+12-19 06:18:15.609  4768  4848 I uk.jj.pdfpro: Clamp target GC heap from 21MB to 16MB
+12-19 06:18:15.609  4768  4848 I uk.jj.pdfpro: Alloc concurrent copying GC freed 6(144B) AllocSpace objects, 0(0B) LOS objects, 0% free, 15MB/16MB, paused 2.428ms total 13.576ms
+12-19 06:18:15.609  4768  4779 I uk.jj.pdfpro: WaitForGcToComplete blocked Background on HeapTrim for 35.886ms
+12-19 06:18:15.613  4768  4848 W uk.jj.pdfpro: Throwing OutOfMemoryError "Failed to allocate a 131088 byte allocation with 101104 free bytes and 98KB until OOM, target footprint 16777216, growth limit 16777216" (VmSize 3964456 kB)
+12-19 06:18:15.615  4768  4848 E TestRunner: failed: vaultSealsOpensAndSurvivesAStopPartWay(uk.jj.pdfpro.ProFeaturesTest)
+12-19 06:18:15.616  4768  4848 E TestRunner: ----- begin exception -----
+12-19 06:18:15.616  4768  4848 E TestRunner: java.lang.OutOfMemoryError: Failed to allocate a 131088 byte allocation with 101104 free bytes and 98KB until OOM, target footprint 16777216, growth limit 16777216
+12-19 06:18:15.616  4768  4848 E TestRunner: 	at org.bouncycastle.crypto.generators.SCrypt.SMix(Unknown Source:44)
+12-19 06:18:15.616  4768  4848 E TestRunner: 	at org.bouncycastle.crypto.generators.SCrypt.MFcrypt(Unknown Source:37)
+12-19 06:18:15.616  4768  4848 E TestRunner: 	at org.bouncycastle.crypto.generators.SCrypt.generate(Unknown Source:44)
+12-19 06:18:15.616  4768  4848 E TestRunner: 	at uk.jj.pdfpro.security.ProLock.derive(ProLock.kt:44)
+12-19 06:18:15.616  4768  4848 E TestRunner: 	at uk.jj.pdfpro.security.ProLock.setSecret(ProLock.kt:53)
+12-19 06:18:15.616  4768  4848 E TestRunner: 	at uk.jj.pdfpro.security.ProLock.setSecret$default(ProLock.kt:50)
+12-19 06:18:15.616  4768  4848 E TestRunner: 	at uk.jj.pdfpro.ProFeaturesTest.vaultSealsOpensAndSurvivesAStopPartWay(ProFeaturesTest.kt:150)
+12-19 06:18:15.616  4768  4848 E TestRunner: 	at java.lang.reflect.Method.invoke(Native Method)
+12-19 06:18:15.616  4768  4848 E TestRunner: 	at org.junit.runners.model.FrameworkMethod$1.runReflectiveCall(FrameworkMethod.java:59)
+12-19 06:18:15.616  4768  4848 E TestRunner: 	at org.junit.internal.runners.model.ReflectiveCallable.run(ReflectiveCallable.java:12)
+12-19 06:18:15.616  4768  4848 E TestRunner: 	at org.junit.runners.model.FrameworkMethod.invokeExplosively(FrameworkMethod.java:56)
+12-19 06:18:15.616  4768  4848 E TestRunner: 	at org.junit.internal.runners.statements.InvokeMethod.evaluate(InvokeMethod.java:17)
+12-19 06:18:15.616  4768  4848 E TestRunner: 	at org.junit.runners.ParentRunner$3.evaluate(ParentRunner.java:306)
+12-19 06:18:15.616  4768  4848 E TestRunner: 	at org.junit.runners.BlockJUnit4ClassRunner$1.evaluate(BlockJUnit4ClassRunner.java:100)
+12-19 06:18:15.616  4768  4848 E TestRunner: 	at org.junit.runners.ParentRunner.runLeaf(ParentRunner.java:366)
+12-19 06:18:15.616  4768  4848 E TestRunner: 	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:103)
+12-19 06:18:15.616  4768  4848 E TestRunner: 	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:63)
+12-19 06:18:15.616  4768  4848 E TestRunner: 	at org.junit.runners.ParentRunner$4.run(ParentRunner.java:331)
+12-19 06:18:15.616  4768  4848 E TestRunner: 	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:79)
+12-19 06:18:15.616  4768  4848 E TestRunner: 	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:329)
+12-19 06:18:15.616  4768  4848 E TestRunner: 	at org.junit.runners.ParentRunner.access$100(ParentRunner.java:66)
+12-19 06:18:15.616  4768  4848 E TestRunner: 	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:293)
+12-19 06:18:15.616  4768  4848 E TestRunner: 	at org.junit.runners.ParentRunner$3.evaluate(ParentRunner.java:306)
+12-19 06:18:15.616  4768  4848 E TestRunner: 	at org.junit.runners.ParentRunner.run(ParentRunner.java:413)
+12-19 06:18:15.616  4768  4848 E TestRunner: 	at androidx.test.ext.junit.runners.AndroidJUnit4.run(AndroidJUnit4.java:162)
+12-19 06:18:15.616  4768  4848 E TestRunner: 	at org.junit.runners.Suite.runChild(Suite.java:128)
+12-19 06:18:15.616  4768  4848 E TestRunner: 	at org.junit.runners.Suite.runChild(Suite.java:27)
+12-19 06:18:15.616  4768  4848 E TestRunner: 	at org.junit.runners.ParentRunner$4.run(ParentRunner.java:331)
+12-19 06:18:15.616  4768  4848 E TestRunner: 	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:79)
+12-19 06:18:15.616  4768  4848 E TestRunner: 	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:329)
+12-19 06:18:15.616  4768  4848 E TestRunner: 	at org.junit.runners.ParentRunner.access$100(ParentRunner.java:66)
+12-19 06:18:15.616  4768  4848 E TestRunner: 	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:293)
+12-19 06:18:15.616  4768  4848 E TestRunner: 	at org.junit.runners.ParentRunner$3.evaluate(ParentRunner.java:306)
+12-19 06:18:15.616  4768  4848 E TestRunner: 	at org.junit.runners.ParentRunner.run(ParentRunner.java:413)
+12-19 06:18:15.616  4768  4848 E TestRunner: 	at org.junit.runner.JUnitCore.run(JUnitCore.java:137)
+12-19 06:18:15.616  4768  4848 E TestRunner: 	at org.junit.runner.JUnitCore.run(JUnitCore.java:115)
+12-19 06:18:15.616  4768  4848 E TestRunner: 	at androidx.test.internal.runner.TestExecutor.execute(TestExecutor.java:68)
+12-19 06:18:15.616  4768  4848 E TestRunner: 	at androidx.test.internal.runner.TestExecutor.execute(TestExecutor.java:59)
+12-19 06:18:15.616  4768  4848 E TestRunner: 	at androidx.test.runner.AndroidJUnitRunner.onStart(AndroidJUnitRunner.java:463)
+12-19 06:18:15.616  4768  4848 E TestRunner: 	at android.app.Instrumentation$InstrumentationThread.run(Instrumentation.java:2189)
+12-19 06:18:15.616  4768  4848 E TestRunner: ----- end exception -----
+12-19 06:18:15.621  4768  4848 I TestRunner: finished: vaultSealsOpensAndSurvivesAStopPartWay(uk.jj.pdfpro.ProFeaturesTest)

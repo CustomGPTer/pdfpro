@@ -53,82 +53,97 @@ INSTRUMENTATION_STATUS: class=uk.jj.pdfpro.ProFeaturesTest
 INSTRUMENTATION_STATUS: current=4
 INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
 INSTRUMENTATION_STATUS: numtests=8
-INSTRUMENTATION_STATUS: stack=java.lang.IllegalArgumentException: These fonts aren't built into the PDF, so it can't be made into PDF/A: ZapfDingbats. Print it to PDF again with fonts embedded, then try once more.
-at uk.jj.pdfpro.pdf.Archive.toPdfA(Archive.kt:65)
-at uk.jj.pdfpro.ProFeaturesTest.archiveCopies(ProFeaturesTest.kt:123)
-
-INSTRUMENTATION_STATUS: stream=
-Error in archiveCopies(uk.jj.pdfpro.ProFeaturesTest):
-java.lang.IllegalArgumentException: These fonts aren't built into the PDF, so it can't be made into PDF/A: ZapfDingbats. Print it to PDF again with fonts embedded, then try once more.
-at uk.jj.pdfpro.pdf.Archive.toPdfA(Archive.kt:65)
-at uk.jj.pdfpro.ProFeaturesTest.archiveCopies(ProFeaturesTest.kt:123)
-
+INSTRUMENTATION_STATUS: stream=.
 INSTRUMENTATION_STATUS: test=archiveCopies
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=uk.jj.pdfpro.ProFeaturesTest
+INSTRUMENTATION_STATUS: current=5
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=8
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=hiddenDataCleanKeepsFieldNames
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=uk.jj.pdfpro.ProFeaturesTest
+INSTRUMENTATION_STATUS: current=5
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=8
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=hiddenDataCleanKeepsFieldNames
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=uk.jj.pdfpro.ProFeaturesTest
+INSTRUMENTATION_STATUS: current=6
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=8
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=starterWorkflowsRun
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=uk.jj.pdfpro.ProFeaturesTest
+INSTRUMENTATION_STATUS: current=6
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=8
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=starterWorkflowsRun
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=uk.jj.pdfpro.ProFeaturesTest
+INSTRUMENTATION_STATUS: current=7
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=8
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=findAndRedactRemovesTheText
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=uk.jj.pdfpro.ProFeaturesTest
+INSTRUMENTATION_STATUS: current=7
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=8
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=findAndRedactRemovesTheText
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=uk.jj.pdfpro.ProFeaturesTest
+INSTRUMENTATION_STATUS: current=8
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=8
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=vaultSealsOpensAndSurvivesAStopPartWay
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=uk.jj.pdfpro.ProFeaturesTest
+INSTRUMENTATION_STATUS: current=8
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=8
+INSTRUMENTATION_STATUS: stack=java.lang.OutOfMemoryError: Failed to allocate a 131088 byte allocation with 101104 free bytes and 98KB until OOM, target footprint 16777216, growth limit 16777216
+at org.bouncycastle.crypto.generators.SCrypt.SMix(Unknown Source:44)
+at org.bouncycastle.crypto.generators.SCrypt.MFcrypt(Unknown Source:37)
+at org.bouncycastle.crypto.generators.SCrypt.generate(Unknown Source:44)
+at uk.jj.pdfpro.security.ProLock.derive(ProLock.kt:44)
+at uk.jj.pdfpro.security.ProLock.setSecret(ProLock.kt:53)
+at uk.jj.pdfpro.security.ProLock.setSecret$default(ProLock.kt:50)
+at uk.jj.pdfpro.ProFeaturesTest.vaultSealsOpensAndSurvivesAStopPartWay(ProFeaturesTest.kt:150)
+
+INSTRUMENTATION_STATUS: stream=
+Error in vaultSealsOpensAndSurvivesAStopPartWay(uk.jj.pdfpro.ProFeaturesTest):
+java.lang.OutOfMemoryError: Failed to allocate a 131088 byte allocation with 101104 free bytes and 98KB until OOM, target footprint 16777216, growth limit 16777216
+at org.bouncycastle.crypto.generators.SCrypt.SMix(Unknown Source:44)
+at org.bouncycastle.crypto.generators.SCrypt.MFcrypt(Unknown Source:37)
+at org.bouncycastle.crypto.generators.SCrypt.generate(Unknown Source:44)
+at uk.jj.pdfpro.security.ProLock.derive(ProLock.kt:44)
+at uk.jj.pdfpro.security.ProLock.setSecret(ProLock.kt:53)
+at uk.jj.pdfpro.security.ProLock.setSecret$default(ProLock.kt:50)
+at uk.jj.pdfpro.ProFeaturesTest.vaultSealsOpensAndSurvivesAStopPartWay(ProFeaturesTest.kt:150)
+
+INSTRUMENTATION_STATUS: test=vaultSealsOpensAndSurvivesAStopPartWay
 INSTRUMENTATION_STATUS_CODE: -2
-INSTRUMENTATION_STATUS: class=uk.jj.pdfpro.ProFeaturesTest
-INSTRUMENTATION_STATUS: current=5
-INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
-INSTRUMENTATION_STATUS: numtests=8
-INSTRUMENTATION_STATUS: stream=
-INSTRUMENTATION_STATUS: test=hiddenDataCleanKeepsFieldNames
-INSTRUMENTATION_STATUS_CODE: 1
-INSTRUMENTATION_STATUS: class=uk.jj.pdfpro.ProFeaturesTest
-INSTRUMENTATION_STATUS: current=5
-INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
-INSTRUMENTATION_STATUS: numtests=8
-INSTRUMENTATION_STATUS: stream=.
-INSTRUMENTATION_STATUS: test=hiddenDataCleanKeepsFieldNames
-INSTRUMENTATION_STATUS_CODE: 0
-INSTRUMENTATION_STATUS: class=uk.jj.pdfpro.ProFeaturesTest
-INSTRUMENTATION_STATUS: current=6
-INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
-INSTRUMENTATION_STATUS: numtests=8
-INSTRUMENTATION_STATUS: stream=
-INSTRUMENTATION_STATUS: test=starterWorkflowsRun
-INSTRUMENTATION_STATUS_CODE: 1
-INSTRUMENTATION_STATUS: class=uk.jj.pdfpro.ProFeaturesTest
-INSTRUMENTATION_STATUS: current=6
-INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
-INSTRUMENTATION_STATUS: numtests=8
-INSTRUMENTATION_STATUS: stream=.
-INSTRUMENTATION_STATUS: test=starterWorkflowsRun
-INSTRUMENTATION_STATUS_CODE: 0
-INSTRUMENTATION_STATUS: class=uk.jj.pdfpro.ProFeaturesTest
-INSTRUMENTATION_STATUS: current=7
-INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
-INSTRUMENTATION_STATUS: numtests=8
-INSTRUMENTATION_STATUS: stream=
-INSTRUMENTATION_STATUS: test=findAndRedactRemovesTheText
-INSTRUMENTATION_STATUS_CODE: 1
-INSTRUMENTATION_STATUS: class=uk.jj.pdfpro.ProFeaturesTest
-INSTRUMENTATION_STATUS: current=7
-INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
-INSTRUMENTATION_STATUS: numtests=8
-INSTRUMENTATION_STATUS: stream=.
-INSTRUMENTATION_STATUS: test=findAndRedactRemovesTheText
-INSTRUMENTATION_STATUS_CODE: 0
-INSTRUMENTATION_STATUS: class=uk.jj.pdfpro.ProFeaturesTest
-INSTRUMENTATION_STATUS: current=8
-INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
-INSTRUMENTATION_STATUS: numtests=8
-INSTRUMENTATION_STATUS: stream=
-INSTRUMENTATION_STATUS: test=vaultSealsOpensAndSurvivesAStopPartWay
-INSTRUMENTATION_STATUS_CODE: 1
-INSTRUMENTATION_STATUS: class=uk.jj.pdfpro.ProFeaturesTest
-INSTRUMENTATION_STATUS: current=8
-INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
-INSTRUMENTATION_STATUS: numtests=8
-INSTRUMENTATION_STATUS: stream=.
-INSTRUMENTATION_STATUS: test=vaultSealsOpensAndSurvivesAStopPartWay
-INSTRUMENTATION_STATUS_CODE: 0
 INSTRUMENTATION_RESULT: stream=
 
-Time: 7.602
+Time: 7.353
 There was 1 failure:
-1) archiveCopies(uk.jj.pdfpro.ProFeaturesTest)
-java.lang.IllegalArgumentException: These fonts aren't built into the PDF, so it can't be made into PDF/A: ZapfDingbats. Print it to PDF again with fonts embedded, then try once more.
-at uk.jj.pdfpro.pdf.Archive.toPdfA(Archive.kt:65)
-at uk.jj.pdfpro.ProFeaturesTest.archiveCopies(ProFeaturesTest.kt:123)
+1) vaultSealsOpensAndSurvivesAStopPartWay(uk.jj.pdfpro.ProFeaturesTest)
+java.lang.OutOfMemoryError: Failed to allocate a 131088 byte allocation with 101104 free bytes and 98KB until OOM, target footprint 16777216, growth limit 16777216
+at org.bouncycastle.crypto.generators.SCrypt.SMix(Unknown Source:44)
+at org.bouncycastle.crypto.generators.SCrypt.MFcrypt(Unknown Source:37)
+at org.bouncycastle.crypto.generators.SCrypt.generate(Unknown Source:44)
+at uk.jj.pdfpro.security.ProLock.derive(ProLock.kt:44)
+at uk.jj.pdfpro.security.ProLock.setSecret(ProLock.kt:53)
+at uk.jj.pdfpro.security.ProLock.setSecret$default(ProLock.kt:50)
+at uk.jj.pdfpro.ProFeaturesTest.vaultSealsOpensAndSurvivesAStopPartWay(ProFeaturesTest.kt:150)
 
 FAILURES!!!
 Tests run: 8,  Failures: 1

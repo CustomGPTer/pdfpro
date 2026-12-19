@@ -1,401 +1,690 @@
-12-19 06:08:46.587  5527  5682 I TestRunner: started: sequences(uk.jj.pdfpro.EditSequenceTest)
-12-19 06:08:46.593  5527  5682 I EditSeq : == gcedit
-12-19 06:08:46.684  5593  5643 W android.youtub: Long monitor contention with owner yt-background1-1 (5614) at boolean android.os.BinderProxy.transactNative(int, android.os.Parcel, android.os.Parcel, int)(BinderProxy.java:-2) waiters=0 in java.lang.Object bfyf.get() for 1.016s
-12-19 06:08:46.695  5527  5682 I EditSeq :   start contents=[ref6:stream,ref7:stream,ref8:stream,ref9:stream,ref10:stream,ref11:stream,ref12:stream,ref13:stream,ref14:stream,ref15:stream,ref16:stream,ref17:stream,ref18:stream,ref19:stream,ref20:stream]
-12-19 06:08:46.711  5593  5615 W android.youtub: Skipping duplicate class check due to unsupported classloader
-12-19 06:08:46.737  5527  5682 I uk.jj.pdfpro: Waiting for a blocking GC ClassLinker
-12-19 06:08:46.784  5527  5682 I EditSeq :   edit ok=true note=The new text is longer than the space the paragraph had and runs into the text below. Shorten it, or undo.
-12-19 06:08:46.787  5527  5682 I EditSeq :   after e contents=[ref59:stream,ref57:stream,ref60:stream] render=ok
-12-19 06:08:46.796  5527  5682 I uk.jj.pdfpro: Explicit concurrent copying GC freed 13646(428KB) AllocSpace objects, 0(0B) LOS objects, 50% free, 1516KB/3052KB, paused 492us total 8.578ms
-12-19 06:08:46.801  5593  5618 V NativeCrypto: Registering com/google/android/gms/org/conscrypt/NativeCrypto's 286 native methods...
-12-19 06:08:46.806  2208  4011 W gle.android.gm: Long monitor contention with owner lowpool[1] (2537) at int acek.b(boolean)(:com.google.android.gms@202414023@20.24.14 (040800-319035315):18) waiters=0 in long acwx.p(java.lang.String) for 234ms
-12-19 06:08:46.819  5593  5615 D DynamitePackage: Instantiated singleton DynamitePackage.
-12-19 06:08:46.819  5593  5615 D DynamitePackage: Instantiating com.google.android.gms.ads.adshield.ChimeraAdShieldCreatorImpl
-12-19 06:08:46.889  1913  2985 W system_server: Long monitor contention with owner android.bg (1942) at void com.android.server.net.NetworkPolicyManagerService$AppIdleStateChangeListener.onAppIdleStateChanged(java.lang.String, int, boolean, int, int)(NetworkPolicyManagerService.java:4380) waiters=0 in boolean com.android.server.net.NetworkPolicyManagerService$NetworkPolicyManagerInternalImpl.isUidNetworkingBlocked(int, java.lang.String) for 342ms
-12-19 06:08:46.899  1913  2003 I InputReader: Reconfiguring input devices.  changes=0x00000010
-12-19 06:08:46.908  5593  5593 V MediaRouter: Selecting route: RouteInfo{ name=Phone, description=null, status=null, category=RouteCategory{ name=System types=ROUTE_TYPE_LIVE_AUDIO ROUTE_TYPE_LIVE_VIDEO  groupable=false }, supportedTypes=ROUTE_TYPE_LIVE_AUDIO ROUTE_TYPE_LIVE_VIDEO , presentationDisplay=null }
-12-19 06:08:46.960  5527  5682 I uk.jj.pdfpro: Explicit concurrent copying GC freed 274(39KB) AllocSpace objects, 0(0B) LOS objects, 50% free, 1508KB/3044KB, paused 557us total 4.939ms
-12-19 06:08:46.982  5593  5618 D NetworkSecurityConfig: Using Network Security Config from resource network_security_config debugBuild: false
-12-19 06:08:46.997  5593  5618 I ProviderInstaller: Installed default security provider GmsCore_OpenSSL
-12-19 06:08:47.019  1913  2017 D WifiNetworkFactory: got request NetworkRequest [ TRACK_DEFAULT id=25, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10144] ] with score 60 and serial -1
-12-19 06:08:47.019  1913  2017 D UntrustedWifiNetworkFactory: got request NetworkRequest [ TRACK_DEFAULT id=25, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10144] ] with score 60 and serial -1
-12-19 06:08:47.022  3362  3362 I Dialer  : VvmTaskReceiver - task received
-12-19 06:08:47.022  2386  2386 D CarrierSvcBindHelper: No carrier app for: 0
-12-19 06:08:47.022  2386  2386 D PhoneSwitcherNetworkRequstListener: got request NetworkRequest [ TRACK_DEFAULT id=25, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10144] ] with score 60 and serial -1
-12-19 06:08:47.024  3362  3362 I Dialer  : VvmTaskReceiver - TaskExecutor already running
-12-19 06:08:47.025  3362  3362 I Dialer  : Task.createTask - create task:com.android.voicemail.impl.ActivationTask
-12-19 06:08:47.028  3362  3362 I Dialer  : TaskQueue.add - duplicated task added
-12-19 06:08:47.028  3362  3362 I Dialer  : VvmTaskExecutor - com.android.voicemail.impl.ActivationTask@22b8358 added
-12-19 06:08:47.068  1665  1665 D Zygote  : Forked child process 5750
-12-19 06:08:47.073  2208  5246 I Fido    : [FidoInitIntentOperation] Initializing Fido module, InitRuntimeState=12
-12-19 06:08:47.076  2056  5022 I Fitness : OnPackageChangedOperation got intent: Intent { act=android.intent.action.PACKAGE_CHANGED dat=package:com.google.android.gms flg=0x45000010 cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) } [CONTEXT service_id=17 ]
-12-19 06:08:47.103  2056  5022 I Fitness : FitCleanupIntentOperation received Intent android.intent.action.PACKAGE_CHANGED [CONTEXT service_id=17 ]
-12-19 06:08:47.115  5527  5682 I uk.jj.pdfpro: Explicit concurrent copying GC freed 5(32KB) AllocSpace objects, 0(0B) LOS objects, 50% free, 1508KB/3044KB, paused 491us total 3.717ms
-12-19 06:08:47.122  5750  5750 W ndroid.calenda: Unexpected CPU variant for X86 using defaults: x86_64
-12-19 06:08:47.181  2208  5451 E MDD     : MDDManager Failed to init shared file metadata.
-12-19 06:08:47.188  5750  5750 I ndroid.calenda: The ClassLoaderContext is a special shared library.
-12-19 06:08:47.191  5750  5750 I ndroid.calenda: The ClassLoaderContext is a special shared library.
-12-19 06:08:47.273  5527  5682 I uk.jj.pdfpro: Explicit concurrent copying GC freed 5(32KB) AllocSpace objects, 0(0B) LOS objects, 50% free, 1508KB/3044KB, paused 511us total 3.928ms
-12-19 06:08:47.438  5527  5682 I EditSeq :   gc
-12-19 06:08:47.439  5527  5682 I EditSeq :   after g contents=[ref59:stream,ref57:stream,ref60:stream] render=ok
-12-19 06:08:47.444  5527  5682 I EditSeq :   save: ok
-12-19 06:08:47.444  5527  5682 I EditSeq : == gceditfields
-12-19 06:08:47.445  5527  5682 I EditSeq :   start contents=[ref6:stream,ref7:stream,ref8:stream,ref9:stream,ref10:stream,ref11:stream,ref12:stream,ref13:stream,ref14:stream,ref15:stream,ref16:stream,ref17:stream,ref18:stream,ref19:stream,ref20:stream]
-12-19 06:08:47.468  1913  1942 E system_server: No package ID 7f found for ID 0x7f020117.
-12-19 06:08:47.469  1913  1942 E system_server: No package ID 7f found for ID 0x7f13034f.
-12-19 06:08:47.469  1913  1942 E system_server: No package ID 7f found for ID 0x7f13034c.
-12-19 06:08:47.469  1913  1942 E system_server: No package ID 7f found for ID 0x7f020119.
-12-19 06:08:47.469  1913  1942 E system_server: No package ID 7f found for ID 0x7f130350.
-12-19 06:08:47.469  1913  1942 E system_server: No package ID 7f found for ID 0x7f13034d.
-12-19 06:08:47.469  1913  1942 E system_server: No package ID 7f found for ID 0x7f02011b.
-12-19 06:08:47.469  1913  1942 E system_server: No package ID 7f found for ID 0x7f130351.
-12-19 06:08:47.469  1913  1942 E system_server: No package ID 7f found for ID 0x7f13034e.
-12-19 06:08:47.493  5527  5682 I EditSeq :   edit ok=true note=The new text is longer than the space the paragraph had and runs into the text below. Shorten it, or undo.
-12-19 06:08:47.495  5527  5682 I EditSeq :   after e contents=[ref59:stream,ref57:stream,ref60:stream] render=ok
-12-19 06:08:47.500  5527  5682 I uk.jj.pdfpro: Explicit concurrent copying GC freed 14987(572KB) AllocSpace objects, 1(68KB) LOS objects, 49% free, 1736KB/3473KB, paused 473us total 4.734ms
-12-19 06:08:47.635  2208  5026 W MDM     : [204] agll.b: Unable to set as device admin.
-12-19 06:08:47.635  2208  5026 W MDM     : java.lang.reflect.InvocationTargetException
-12-19 06:08:47.635  2208  5026 W MDM     : 	at java.lang.reflect.Method.invoke(Native Method)
-12-19 06:08:47.635  2208  5026 W MDM     : 	at agkz.c(:com.google.android.gms@202414023@20.24.14 (040800-319035315):7)
-12-19 06:08:47.635  2208  5026 W MDM     : 	at agkz.b(:com.google.android.gms@202414023@20.24.14 (040800-319035315):3)
-12-19 06:08:47.635  2208  5026 W MDM     : 	at com.google.android.gms.security.snet.SecurityModuleInitIntentOperation.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):5)
-12-19 06:08:47.635  2208  5026 W MDM     : 	at com.google.android.gms.security.snet.SecurityModuleInitIntentOperation.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):13)
-12-19 06:08:47.635  2208  5026 W MDM     : 	at qme.onHandleIntent(:com.google.android.gms@202414023@20.24.14 (040800-319035315):7)
-12-19 06:08:47.635  2208  5026 W MDM     : 	at com.google.android.chimera.IntentOperation.onHandleIntent(:com.google.android.gms@202414023@20.24.14 (040800-319035315):2)
-12-19 06:08:47.635  2208  5026 W MDM     : 	at qlx.onHandleIntent(:com.google.android.gms@202414023@20.24.14 (040800-319035315):4)
-12-19 06:08:47.635  2208  5026 W MDM     : 	at cuo.run(:com.google.android.gms@202414023@20.24.14 (040800-319035315):5)
-12-19 06:08:47.635  2208  5026 W MDM     : 	at cun.run(:com.google.android.gms@202414023@20.24.14 (040800-319035315):10)
-12-19 06:08:47.635  2208  5026 W MDM     : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
-12-19 06:08:47.635  2208  5026 W MDM     : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
-12-19 06:08:47.635  2208  5026 W MDM     : 	at java.lang.Thread.run(Thread.java:919)
-12-19 06:08:47.635  2208  5026 W MDM     : Caused by: java.lang.SecurityException: Neither user 10118 nor current process has android.permission.MANAGE_DEVICE_ADMINS.
-12-19 06:08:47.635  2208  5026 W MDM     : 	at android.os.Parcel.createException(Parcel.java:2071)
-12-19 06:08:47.635  2208  5026 W MDM     : 	at android.os.Parcel.readException(Parcel.java:2039)
-12-19 06:08:47.635  2208  5026 W MDM     : 	at android.os.Parcel.readException(Parcel.java:1987)
-12-19 06:08:47.635  2208  5026 W MDM     : 	at android.app.admin.IDevicePolicyManager$Stub$Proxy.setActiveAdmin(IDevicePolicyManager.java:8021)
-12-19 06:08:47.635  2208  5026 W MDM     : 	at android.app.admin.DevicePolicyManager.setActiveAdmin(DevicePolicyManager.java:5666)
-12-19 06:08:47.635  2208  5026 W MDM     : 	at android.app.admin.DevicePolicyManager.setActiveAdmin(DevicePolicyManager.java:5678)
-12-19 06:08:47.635  2208  5026 W MDM     : 	... 13 more
-12-19 06:08:47.635  2208  5026 W MDM     : Caused by: android.os.RemoteException: Remote stack trace:
-12-19 06:08:47.635  2208  5026 W MDM     : 	at android.app.ContextImpl.enforce(ContextImpl.java:1896)
-12-19 06:08:47.635  2208  5026 W MDM     : 	at android.app.ContextImpl.enforceCallingOrSelfPermission(ContextImpl.java:1924)
-12-19 06:08:47.635  2208  5026 W MDM     : 	at com.android.server.devicepolicy.DevicePolicyManagerService.setActiveAdmin(DevicePolicyManagerService.java:3788)
-12-19 06:08:47.635  2208  5026 W MDM     : 	at com.android.server.devicepolicy.DevicePolicyManagerService.setActiveAdmin(DevicePolicyManagerService.java:3783)
-12-19 06:08:47.635  2208  5026 W MDM     : 	at android.app.admin.IDevicePolicyManager$Stub.onTransact(IDevicePolicyManager.java:3060)
-12-19 06:08:47.635  2208  5026 W MDM     :
-12-19 06:08:47.678  5527  5682 I uk.jj.pdfpro: Explicit concurrent copying GC freed 8195(256KB) AllocSpace objects, 0(0B) LOS objects, 50% free, 1512KB/3048KB, paused 708us total 20.962ms
-12-19 06:08:47.679  1665  1665 I Zygote  : Process 4848 exited due to signal 9 (Killed)
-12-19 06:08:47.717  1913  1945 I libprocessgroup: Successfully killed process cgroup uid 10104 pid 4848 in 167ms
-12-19 06:08:47.738  2208  5025 I NewModuleOp: Enable component: com.google.android.gms.languageprofile.GcmReceiverService [CONTEXT service_id=167 ]
-12-19 06:08:47.739  2208  5025 I NewModuleOp: Enable component: com.google.android.gms.languageprofile.GcmTaskService [CONTEXT service_id=167 ]
-12-19 06:08:47.740  2208  5025 I NewModuleOp: Schedule LanguageProfileGcmTaskChimeraService tasks. [CONTEXT service_id=167 ]
-12-19 06:08:47.805  5750  5750 W Primes  : Primes not initialized, returning default (no-op) Primes instance which will ignore all calls. Please call Primes.initialize(...) before using any Primes API.
-12-19 06:08:47.833  5527  5682 I uk.jj.pdfpro: Explicit concurrent copying GC freed 5(32KB) AllocSpace objects, 0(0B) LOS objects, 50% free, 1512KB/3048KB, paused 475us total 3.751ms
-12-19 06:08:47.862  2208  5025 I LPGcmTaskChimeraService: Unscheduling sync tasks. [CONTEXT service_id=167 ]
-12-19 06:08:47.909  2208  2219 I gle.android.gm: Background young concurrent copying GC freed 41120(2957KB) AllocSpace objects, 51(2620KB) LOS objects, 30% free, 11MB/17MB, paused 548us total 168.904ms
-12-19 06:08:47.946  1762  1762 I keystore: del USRPKEY_unstable.c7202ece89390c490b1b94d5b71225e1.A6896773203066062267 10118
-12-19 06:08:47.946  1762  1762 I keystore: del USRSKEY_unstable.c7202ece89390c490b1b94d5b71225e1.A6896773203066062267 10118
-12-19 06:08:47.946  1762  1762 I keystore: del USRCERT_unstable.c7202ece89390c490b1b94d5b71225e1.A6896773203066062267 10118
-12-19 06:08:47.946  1762  1762 I keystore: del CACERT_unstable.c7202ece89390c490b1b94d5b71225e1.A6896773203066062267 10118
-12-19 06:08:47.948  2208  5026 V Backup  : [MigrateUtil] Clearing migrate temp dir: /data/user/0/com.google.android.gms/files/migrate_dir
-12-19 06:08:47.948  2208  5026 D Backup  : [MigrateCleaner] D2D transport was not selected, not selecting cloud transport.
-12-19 06:08:47.968  1762  5801 D DropBoxManager: About to call service->add()
-12-19 06:08:47.971  1762  5801 D DropBoxManager: service->add returned No error
-12-19 06:08:47.989  5527  5682 I uk.jj.pdfpro: Explicit concurrent copying GC freed 5(32KB) AllocSpace objects, 0(0B) LOS objects, 50% free, 1512KB/3048KB, paused 574us total 5.191ms
-12-19 06:08:47.999  2208  5026 I TelephonySpam: TelephonySpamInit - onModuleUpdated TelephonySpam module initialized
-12-19 06:08:47.999  2208  5026 I TelephonySpam: SpamListSync - scheduleSyncTasks
-12-19 06:08:47.999  2208  5026 I TelephonySpam: SpamListSync - schedulePeriodicTask
-12-19 06:08:48.004  2208  2537 I Icing   : updateResources: need to parse acek{com.google.android.gms}
-12-19 06:08:48.008  1762  1762 I keystore: del USRPKEY_unstable.c7202ece89390c490b1b94d5b71225e1.A6896773203066062267 10118
-12-19 06:08:48.008  1762  1762 I keystore: del USRCERT_unstable.c7202ece89390c490b1b94d5b71225e1.A6896773203066062267 10118
-12-19 06:08:48.008  1762  1762 I keystore: del CACERT_unstable.c7202ece89390c490b1b94d5b71225e1.A6896773203066062267 10118
-12-19 06:08:48.008  1762  1762 I keystore: del USRPKEY_unstable.c7202ece89390c490b1b94d5b71225e1.B6896773203066062267 10118
-12-19 06:08:48.008  1762  1762 I keystore: del USRSKEY_unstable.c7202ece89390c490b1b94d5b71225e1.B6896773203066062267 10118
-12-19 06:08:48.008  1762  1762 I keystore: del USRCERT_unstable.c7202ece89390c490b1b94d5b71225e1.B6896773203066062267 10118
-12-19 06:08:48.008  1762  1762 I keystore: del CACERT_unstable.c7202ece89390c490b1b94d5b71225e1.B6896773203066062267 10118
-12-19 06:08:48.049  4201  4614 W SystemServiceRegistry: No service published for: persistent_data_block
-12-19 06:08:48.054  2208  5026 I TelephonySpam: SpamListSync - scheduleOneTimeTask
-12-19 06:08:48.066  1664  5816 E ResolverController: No valid NAT64 prefix (100, <unspecified>/0)
-12-19 06:08:48.109  4201  4614 D EGL_emulation: eglCreateContext: 0x7c265c249e60: maj 3 min 0 rcv 3
-12-19 06:08:48.110  4201  4614 D EGL_emulation: eglMakeCurrent: 0x7c265c249e60: ver 3 0 (tinfo 0x7c265c30e060)
-12-19 06:08:48.139  5527  5682 I EditSeq :   gc
-12-19 06:08:48.142  5527  5682 I EditSeq :   after g contents=[ref59:stream,ref57:stream,ref60:stream] render=ok
-12-19 06:08:48.158  1913  2003 I InputReader: Reconfiguring input devices.  changes=0x00000010
-12-19 06:08:48.175  5527  5682 I EditSeq :   fields found=6 added=6
-12-19 06:08:48.176  5527  5682 I EditSeq :   after f contents=[ref59:stream,ref57:stream,ref60:stream] render=ok
-12-19 06:08:48.183  5527  5682 I uk.jj.pdfpro: Explicit concurrent copying GC freed 12117(434KB) AllocSpace objects, 0(0B) LOS objects, 49% free, 1734KB/3468KB, paused 593us total 6.383ms
-12-19 06:08:48.238  2386  2386 D CarrierSvcBindHelper: No carrier app for: 0
-12-19 06:08:48.264  1913  1924 I system_server: Background young concurrent copying GC freed 87986(4525KB) AllocSpace objects, 16(1760KB) LOS objects, 29% free, 12MB/17MB, paused 468us total 146.199ms
-12-19 06:08:48.331  2056  5022 I Fitness : OnPackageChangedOperation got intent: Intent { act=android.intent.action.PACKAGE_CHANGED dat=package:com.google.android.gms flg=0x45000010 cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) } [CONTEXT service_id=17 ]
-12-19 06:08:48.351  5527  5682 I uk.jj.pdfpro: Explicit concurrent copying GC freed 7835(246KB) AllocSpace objects, 0(0B) LOS objects, 50% free, 1519KB/3055KB, paused 601us total 4.141ms
-12-19 06:08:48.360  2056  5022 I Fitness : FitCleanupIntentOperation received Intent android.intent.action.PACKAGE_CHANGED [CONTEXT service_id=17 ]
-12-19 06:08:48.369  2208  2537 I Icing   : Indexing done com.google.android.gms-apps
-12-19 06:08:48.420  2056  3210 W GCoreFlp: No location to return for getLastLocation()
-12-19 06:08:48.460  2208  5026 I MdiSyncModule: initializing module...
-12-19 06:08:48.506  5527  5682 I uk.jj.pdfpro: Explicit concurrent copying GC freed 5(32KB) AllocSpace objects, 0(0B) LOS objects, 50% free, 1519KB/3055KB, paused 472us total 4.519ms
-12-19 06:08:48.529  2208  3609 I GmsSyncPolicyEngine: Periodic sync 3 disabled
-12-19 06:08:48.530  2208  5026 I MdiSyncModule: module initialization completed
-12-19 06:08:48.575  2056  4561 W GLSUser : [DeviceKeyStore] Cannot load key: Device key file not found.
-12-19 06:08:48.622  2208  2537 I Icing   : updateResources: need to parse acek{com.google.android.gms}
-12-19 06:08:48.655  2208  5026 I Ads     : Parental control value is stale. Refreshing.
-12-19 06:08:48.655  2208  5026 W Ads     : Play store is not installed or the service for parental controls is not available.
-12-19 06:08:48.656  2208  5026 I Ads     : Initialized AdMob in container 20.24.14 (040800-319035315)
-12-19 06:08:48.660  5527  5682 I uk.jj.pdfpro: Explicit concurrent copying GC freed 5(32KB) AllocSpace objects, 0(0B) LOS objects, 50% free, 1519KB/3055KB, paused 583us total 3.808ms
-12-19 06:08:48.689  2208  5026 I MobileDataHub: Scheduling periodic tasks
-12-19 06:08:48.709  1665  1665 D Zygote  : Forked child process 5823
-12-19 06:08:48.725  5823  5823 W d.configupdate: Unexpected CPU variant for X86 using defaults: x86_64
-12-19 06:08:48.740  1762  1762 I keystore: del USRPKEY_unstable.c7202ece89390c490b1b94d5b71225e1.A1551396702486749259 10118
-12-19 06:08:48.742  1762  1762 I keystore: del USRSKEY_unstable.c7202ece89390c490b1b94d5b71225e1.A1551396702486749259 10118
-12-19 06:08:48.742  1762  1762 I keystore: del USRCERT_unstable.c7202ece89390c490b1b94d5b71225e1.A1551396702486749259 10118
-12-19 06:08:48.743  1762  1762 I keystore: del CACERT_unstable.c7202ece89390c490b1b94d5b71225e1.A1551396702486749259 10118
-12-19 06:08:48.757  1762  5840 D DropBoxManager: About to call service->add()
-12-19 06:08:48.763  1762  5840 D DropBoxManager: service->add returned No error
-12-19 06:08:48.765  2208  5026 W MobileDataHub: [Service] appsupload-periodic periodic task disabled
-12-19 06:08:48.772  2056  3143 I aopq    : Scheduling Phenotype for a PhenotypeSyncImmediately(6, com.google.android.partnersetup) one off with window [1, 2] in seconds [CONTEXT service_id=51 ]
-12-19 06:08:48.786  5823  5823 D ApplicationLoaders: Returning zygote-cached class loader: /system/framework/android.hidl.base-V1.0-java.jar
-12-19 06:08:48.786  5823  5823 D ApplicationLoaders: Returning zygote-cached class loader: /system/framework/android.hidl.manager-V1.0-java.jar
-12-19 06:08:48.786  5823  5823 D ApplicationLoaders: Returning zygote-cached class loader: /system/framework/android.hidl.base-V1.0-java.jar
-12-19 06:08:48.786  1762  1762 I keystore: del USRPKEY_unstable.c7202ece89390c490b1b94d5b71225e1.A1551396702486749259 10118
-12-19 06:08:48.787  1762  1762 I keystore: del USRCERT_unstable.c7202ece89390c490b1b94d5b71225e1.A1551396702486749259 10118
-12-19 06:08:48.788  1762  1762 I keystore: del CACERT_unstable.c7202ece89390c490b1b94d5b71225e1.A1551396702486749259 10118
-12-19 06:08:48.788  5823  5823 I d.configupdate: The ClassLoaderContext is a special shared library.
-12-19 06:08:48.788  1762  1762 I keystore: del USRPKEY_unstable.c7202ece89390c490b1b94d5b71225e1.B1551396702486749259 10118
-12-19 06:08:48.788  1762  1762 I keystore: del USRSKEY_unstable.c7202ece89390c490b1b94d5b71225e1.B1551396702486749259 10118
-12-19 06:08:48.788  1762  1762 I keystore: del USRCERT_unstable.c7202ece89390c490b1b94d5b71225e1.B1551396702486749259 10118
-12-19 06:08:48.788  1762  1762 I keystore: del CACERT_unstable.c7202ece89390c490b1b94d5b71225e1.B1551396702486749259 10118
-12-19 06:08:48.807  5201  5201 E GooglePartnerSetup: Phenotype client.register: true
-12-19 06:08:48.812  5527  5682 I EditSeq :   gc
-12-19 06:08:48.813  5527  5682 I EditSeq :   after g contents=[ref59:stream,ref57:stream,ref60:stream] render=ok
-12-19 06:08:48.817  5527  5682 I EditSeq :   save: ok
-12-19 06:08:48.817  5527  5682 I EditSeq : == gcfields
-12-19 06:08:48.819  5527  5682 I EditSeq :   start contents=[ref6:stream,ref7:stream,ref8:stream,ref9:stream,ref10:stream,ref11:stream,ref12:stream,ref13:stream,ref14:stream,ref15:stream,ref16:stream,ref17:stream,ref18:stream,ref19:stream,ref20:stream]
-12-19 06:08:48.828  5527  5682 I EditSeq :   fields found=6 added=6
-12-19 06:08:48.830  5527  5682 I EditSeq :   after f contents=[ref6:stream,ref7:stream,ref8:stream,ref9:stream,ref10:stream,ref11:stream,ref12:stream,ref13:stream,ref14:stream,ref15:stream,ref16:stream,ref17:stream,ref18:stream,ref19:stream,ref20:stream] render=ok
-12-19 06:08:48.835  5527  5682 I uk.jj.pdfpro: Explicit concurrent copying GC freed 12378(443KB) AllocSpace objects, 1(68KB) LOS objects, 49% free, 1748KB/3496KB, paused 491us total 5.158ms
-12-19 06:08:48.855  5593  5678 I FA      : App measurement disabled by setAnalyticsCollectionEnabled(false)
-12-19 06:08:48.873  2208  5245 W PhenotypeRegOp: Phenotype bulk registration failed [CONTEXT service_id=231 ]
-12-19 06:08:48.873  2208  5245 W PhenotypeRegOp: java.util.concurrent.TimeoutException: Timed out waiting for Task
-12-19 06:08:48.873  2208  5245 W PhenotypeRegOp: 	at avmp.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):22)
-12-19 06:08:48.873  2208  5245 W PhenotypeRegOp: 	at com.google.android.gms.common.config.PhenotypeRegistrationOperation.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):18)
-12-19 06:08:48.873  2208  5245 W PhenotypeRegOp: 	at com.google.android.gms.common.config.PhenotypeRegistrationOperation.onHandleIntent(:com.google.android.gms@202414023@20.24.14 (040800-319035315):17)
-12-19 06:08:48.873  2208  5245 W PhenotypeRegOp: 	at com.google.android.chimera.IntentOperation.onHandleIntent(:com.google.android.gms@202414023@20.24.14 (040800-319035315):2)
-12-19 06:08:48.873  2208  5245 W PhenotypeRegOp: 	at qlx.onHandleIntent(:com.google.android.gms@202414023@20.24.14 (040800-319035315):4)
-12-19 06:08:48.873  2208  5245 W PhenotypeRegOp: 	at cuo.run(:com.google.android.gms@202414023@20.24.14 (040800-319035315):5)
-12-19 06:08:48.873  2208  5245 W PhenotypeRegOp: 	at cun.run(:com.google.android.gms@202414023@20.24.14 (040800-319035315):10)
-12-19 06:08:48.873  2208  5245 W PhenotypeRegOp: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
-12-19 06:08:48.873  2208  5245 W PhenotypeRegOp: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
-12-19 06:08:48.873  2208  5245 W PhenotypeRegOp: 	at java.lang.Thread.run(Thread.java:919)
-12-19 06:08:48.877  2208  5025 I SystemUpdate: [Installation,ReceiverIntentOperation] Received intent: Intent { act=com.google.android.gms.update.BASE_MODULE_INIT cat=[targeted_intent_op_prefix:.update.control.ReceiverIntentOperation] cmp=com.google.android.gms/.chimera.GmsIntentOperationService }.
-12-19 06:08:48.895  2208  4000 W SystemServiceRegistry: No service published for: persistent_data_block
-12-19 06:08:48.896  2208  5389 I Auth    : [FRP,FrpUpdateIntentOperation] Frp is not supported for this device / user
-12-19 06:08:48.903  2208  5245 I Auth    : [WorkAccount] update authenticator enabled for boot or update
-12-19 06:08:48.908  1665  1665 I Zygote  : Process 4893 exited due to signal 9 (Killed)
-12-19 06:08:48.910  5593  5678 I FA      : App measurement initialized, version: 26017
-12-19 06:08:48.911  5593  5678 I FA      : To enable debug logging run: adb shell setprop log.tag.FA VERBOSE
-12-19 06:08:48.911  5593  5678 I FA      : To enable faster debug mode event logging run:
-12-19 06:08:48.911  5593  5678 I FA      :   adb shell setprop debug.firebase.analytics.app com.google.android.youtube
-12-19 06:08:48.938  2056  5855 W WakefulBroadcastReceiv.: No active wake lock id #4
-12-19 06:08:48.948  1913  1945 I libprocessgroup: Successfully killed process cgroup uid 10143 pid 4893 in 76ms
-12-19 06:08:48.954  2208  2537 I Icing   : doRemovePackageData com.google.android.apps.enterprise.dmagent
-12-19 06:08:48.960  2056  2335 I Auth    : [WorkAccountServiceImpl] init work authenticator
-12-19 06:08:48.975  2208  5246 I SystemUpdate: [Execution,InstallationEventIntentOperation] Handling event of type 1.
-12-19 06:08:48.984  2208  5389 I SystemUpdate: [Execution,InstallationIntentOperation] Received intent: Intent { act=com.google.android.gms.update.INSTALL_UPDATE cat=[targeted_intent_op_prefix:.update.execution.InstallationIntentOperation] cmp=com.google.android.gms/.chimera.GmsIntentOperationService }.
-12-19 06:08:48.985  2208  5389 I SystemUpdate: [Execution,ExecutionManager] Action finished-execution executed for 0.00 seconds.
-12-19 06:08:48.991  2208  2537 I Icing   : updateResources: need to parse acek{com.google.android.gms}
-12-19 06:08:48.995  5527  5682 I uk.jj.pdfpro: Explicit concurrent copying GC freed 8359(260KB) AllocSpace objects, 0(0B) LOS objects, 50% free, 1519KB/3055KB, paused 514us total 3.970ms
-12-19 06:08:49.060  2208  5451 I Icing   : MaintenanceDriver: Registering all GCM Tasks.
-12-19 06:08:49.068  2208  5245 I Ads     : Initialized AdMob in container 20.24.14 (040800-319035315)
-12-19 06:08:49.084  2208  5245 I Auth    : [SupervisedAccountIntentOperation] onHandleIntent(): android.intent.action.BOOT_COMPLETED
-12-19 06:08:49.084  2208  5245 I Auth    : [SupervisedAccountIntentOperation] This operation is disabled
-12-19 06:08:49.101  4201  4614 D EGL_emulation: eglCreateContext: 0x7c265c24bee0: maj 3 min 0 rcv 3
-12-19 06:08:49.104  4201  4614 D EGL_emulation: eglMakeCurrent: 0x7c265c24bee0: ver 3 0 (tinfo 0x7c265c30e060)
-12-19 06:08:49.112  2208  4588 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Updating password complexity components state.
-12-19 06:08:49.112  2208  4588 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.admin.DeviceAdminReceiver
-12-19 06:08:49.112  2208  4588 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.ui.SetNewPasswordActivity
-12-19 06:08:49.120  2208  5869 I Authzen : [AuthZenEventHandler] Handling event: android.intent.action.BOOT_COMPLETED
-12-19 06:08:49.121  2208  4588 I AutofillModuleInitInten: AutofillModuleInitIntentOperation onInitRuntimeState(2) [CONTEXT service_id=177 ]
-12-19 06:08:49.125  2056  2056 E BluetoothAdapter: Bluetooth binder is null
-12-19 06:08:49.140  2208  5869 I Authzen : [TransactionCache] Clearing transaction cache
-12-19 06:08:49.140  2208  4588 V Backup  : [SettingsModuleInit] onInitRuntimeState
-12-19 06:08:49.144  2208  5315 V Backup  : [MigrateUtil] Clearing migrate temp dir: /data/user/0/com.google.android.gms/files/migrate_dir
-12-19 06:08:49.146  2208  2219 I gle.android.gm: ThreadFlipBegin blocked for 5.324ms
-12-19 06:08:49.147  2208  5315 D Backup  : [MigrateCleaner] D2D transport was not selected, not selecting cloud transport.
-12-19 06:08:49.148  2208  4588 I gle.android.gm: IncrementDisableThreadFlip blocked for 7.704ms
-12-19 06:08:49.149  2208  4588 V Backup  : [NoBackupNotification] Disabled, not scheduling
-12-19 06:08:49.150  2208  3609 I gle.android.gm: IncrementDisableThreadFlip blocked for 5.397ms
-12-19 06:08:49.150  5527  5682 I uk.jj.pdfpro: Explicit concurrent copying GC freed 5(32KB) AllocSpace objects, 0(0B) LOS objects, 50% free, 1519KB/3055KB, paused 450us total 4.408ms
-12-19 06:08:49.150  2208  5232 I gle.android.gm: IncrementDisableThreadFlip blocked for 8.889ms
-12-19 06:08:49.153  2208  5315 V Backup  : [BackupAccountChangedIO] Received intent, action = android.intent.action.BOOT_COMPLETED
-12-19 06:08:49.155  2208  5869 I gle.android.gm: IncrementDisableThreadFlip blocked for 14.219ms
-12-19 06:08:49.158  2208  2537 I gle.android.gm: IncrementDisableThreadFlip blocked for 12.097ms
-12-19 06:08:49.159  2208  5451 I gle.android.gm: IncrementDisableThreadFlip blocked for 12.707ms
-12-19 06:08:49.165  2208  4588 I Backup  : [TargetEnabler] Setting target components to enabled = false
-12-19 06:08:49.166  2208  4588 I Backup  : [TargetEnabler] Enabling D2dMigrateHelperService on non-Pixel on P+
-12-19 06:08:49.167  2208  4588 I Backup  : [SourceEnabler] Setting source components to enabled = true
-12-19 06:08:49.178  2208  4588 V Backup  : [MigrateUtil] Using O+ select transport api
-12-19 06:08:49.183  2056  5022 W EasyUnlock: [EasyUnlockSupportReporterIntentOperation] Invalid account list.
-12-19 06:08:49.190  2208  4588 W Backup  : [ComponentEnablerUtil] Unable to set component 'com.google.android.gms.backup.component.D2dMigrateFlowActivity' to enabled=false
-12-19 06:08:49.194  2208  4588 V Backup  : [GmsBackupScheduler] Disabled, not scheduling.
-12-19 06:08:49.196  2208  4588 V Backup  : [GmsBackupSchedulerLog] Logging to Clearcut eventCode: 30, event: # mob@967eeb27
-12-19 06:08:49.206  2208  5315 I Backup  : [GmsBackupAccountManager] Backup account not found in gmscore.
-12-19 06:08:49.274  2056  5022 V Backup  : [BackupAccountNotifier] Handling new intent. Show notification: true
-12-19 06:08:49.282  2208  5315 I Backup  : [GmsBackupAccountManager] Backup account not found in gmscore.
-12-19 06:08:49.295  2056  5022 V Backup  : [BackupAccountNotifier] Handling new intent. Show notification: true
-12-19 06:08:49.296  2208  5315 V Backup  : [BackupAccountChangedIO] currentDestinationString: null
-12-19 06:08:49.304  5527  5682 I uk.jj.pdfpro: Explicit concurrent copying GC freed 5(32KB) AllocSpace objects, 0(0B) LOS objects, 50% free, 1519KB/3055KB, paused 456us total 3.538ms
-12-19 06:08:49.332  2208  5389 I ChromeSync: [Sync,SyncIntentOperation] Handling the intent: Intent { act=android.intent.action.BOOT_COMPLETED flg=0x89000010 cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }.
-12-19 06:08:49.339  2208  2208 I Checkin : [CheckinChimeraService] onStartCommand
-12-19 06:08:49.342  2208  4588 V Backup  : [MmsBackupScheduler] Scheduled task to run in 1440 minutes, while idle: true, require charging: true, require wifi: true
-12-19 06:08:49.350  2208  4588 I constellation: [intent_handler] Received onBootCompleted intent
-12-19 06:08:49.350  2208  4588 I constellation: [reboot_checker] Reboot checker check status.
-12-19 06:08:49.352  2208  2208 I Checkin : [CheckinChimeraService] runCheckinOnNewThread
-12-19 06:08:49.352  2208  2208 I Checkin : [CheckinChimeraService] Check queued to run. Is task waiting: false
-12-19 06:08:49.343  2208  2219 I gle.android.gm: Background young concurrent copying GC freed 20133(1500KB) AllocSpace objects, 55(2828KB) LOS objects, 18% free, 13MB/17MB, paused 422us total 183.631ms
-12-19 06:08:49.363  2208  2208 I Checkin : [CheckinChimeraService] Run checkin on new thread return:1
-12-19 06:08:49.363  2208  5451 I Checkin : [CheckinChimeraService] Starting Checkin Task: CheckinNowTaskTag Reason : 1 Force : false UserId: 0
-12-19 06:08:49.378  2208  4588 I constellation: [reboot_checker] Reboot Sync didn't run.
-12-19 06:08:49.379  2208  4588 I constellation: [intent_handler] on init with intent Intent { act=android.intent.action.BOOT_COMPLETED flg=0x89000010 cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }
-12-19 06:08:49.391  2208  5315 E JavaBinder: !!! FAILED BINDER TRANSACTION !!!  (parcel size = 1056768)
-12-19 06:08:49.391  4201  4614 W SystemServiceRegistry: No service published for: persistent_data_block
-12-19 06:08:49.455  5527  5682 I EditSeq :   gc
-12-19 06:08:49.457  5527  5682 I EditSeq :   after g contents=[ref6:stream,ref7:stream,ref8:stream,ref9:stream,ref10:stream,ref11:stream,ref12:stream,ref13:stream,ref14:stream,ref15:stream,ref16:stream,ref17:stream,ref18:stream,ref19:stream,ref20:stream] render=ok
-12-19 06:08:49.461  5527  5682 I EditSeq :   save: ok
-12-19 06:08:49.461  5527  5682 I EditSeq : == gcdraft
-12-19 06:08:49.462  5527  5682 I EditSeq :   start contents=[ref6:stream,ref7:stream,ref8:stream,ref9:stream,ref10:stream,ref11:stream,ref12:stream,ref13:stream,ref14:stream,ref15:stream,ref16:stream,ref17:stream,ref18:stream,ref19:stream,ref20:stream]
-12-19 06:08:49.518  5527  5682 I EditSeq :   edit ok=true note=The new text is longer than the space the paragraph had and runs into the text below. Shorten it, or undo.
-12-19 06:08:49.537  5527  5682 I EditSeq :   after e contents=[ref59:stream,ref57:stream,ref60:stream] render=ok
-12-19 06:08:49.548  2208  4588 I Fido    : [FidoInitIntentOperation] Initializing Fido module, InitRuntimeState=2
-12-19 06:08:49.556  5527  5682 I EditSeq :   draft: ok
-12-19 06:08:49.558  5527  5682 I EditSeq :   after r contents=[ref59:stream,ref57:stream,ref60:stream] render=ok
-12-19 06:08:49.563  5527  5682 I uk.jj.pdfpro: Explicit concurrent copying GC freed 15189(574KB) AllocSpace objects, 1(68KB) LOS objects, 49% free, 1761KB/3522KB, paused 466us total 4.630ms
-12-19 06:08:49.587  2799  3225 I GservicesProvider: main update completed
-12-19 06:08:49.600  2056  2056 E BluetoothAdapter: Bluetooth binder is null
-12-19 06:08:49.603  2208  5025 I GCM-GMS : Scheduling task to register GMS
-12-19 06:08:49.633  3887  3887 I CarrierServices: [2] cum.e: Carrier Services GServices flags:
-12-19 06:08:49.633  3887  3887 I CarrierServices:    carrier_services_security_flags_ec_api_white_listed_packages: com.google.android.apps.messaging,com.google.android.dialer,com.android.contacts,com.android.incallui,com.huawei.incallui.appfeature.rcsfeature
-12-19 06:08:49.633  3887  3887 I CarrierServices:    carrier_services_security_flags_ec_api_white_listed_signatures: B28C3EDB665DF32686224DF800F603E9959BBE4E,0980A12BE993528C19107BC21AD811478C63CEFC,B38FA7B5ECFAEC44620A020752B07E063B3120A8,203997BC46B8792DC9747ABD230569071F9A0439,760EBB9F4200B3DFB1B817B40FF0563A3C150D39,1CDD04F1E4A732BB0352FDFAEE26D2315526DF85,025D5212BF3B5F5CDA6117A518721D70A94D84E0
-12-19 06:08:49.633  3887  3887 I CarrierServices:    carrier_services_security_flags_test_service_white_listed_packages: com.google.android.ims.mobly.snippets
-12-19 06:08:49.633  3887  3887 I CarrierServices:    carrier_services_security_flags_test_service_white_listed_signatures: AE41481F52E0F58DF2806D5A38EB3DBCA5AE02B0,E165542B31953CC282AA4EF2F4D5F07F7663A2A2
-12-19 06:08:49.633  3887  3887 I CarrierServices:    carrier_services_security_flags_white_listed_packages: com.google.android.apps.messaging,com.google.android.dialer,com.android.contacts,com.android.incallui,com.huawei.incallui.appfeature.rcsfeature
-12-19 06:08:49.633  3887  3887 I CarrierServices:    carrier_services_security_flags_white_listed_signatures: B28C3EDB665DF32686224DF800F603E9959BBE4E,0980A12BE993528C19107BC21AD811478C63CEFC,B38FA7B5ECFAEC44620A020752B07E063B3120A8,203997BC46B8792DC9747ABD230569071F9A0439,760EBB9F4200B3DFB1B817B40FF0563A3C150D39,1CDD04F1E4A732BB0352FDFAEE26D2315526DF85,025D5212BF3B5F5CDA6117A518721D70A94D84E0
-12-19 06:08:49.633  3887  3887 I CarrierServices:    carrier_services_sip_flags_should_use_tycho_version_for_sip_header: true
-12-19 06:08:49.633  3887  3887 I CarrierServices:    carrier_services_video_share_disabled_user_agent_substrings: SM-G930,SM-G935,SM-A320
-12-19 06:08:49.633  3887  3887 I CarrierServices: ====================
-12-19 06:08:49.636  3558  5893 I Bugle   : ApnsOta: OTA version -1
-12-19 06:08:49.661  2208  3428 I Checkin : [CheckinRequestProcessor] CheckinNowTaskTag : Checkin Succeeded: https://android.googleapis.com/checkin (fragment #1).
-12-19 06:08:49.671  2056  5095 I Herrevad: [251] absm.a: updateListenState
-12-19 06:08:49.705  1913  2003 I InputReader: Reconfiguring input devices.  changes=0x00000010
-12-19 06:08:49.717  1913  2981 I system_server: IncrementDisableThreadFlip blocked for 5.037ms
-12-19 06:08:49.718  1913  1943 I system_server: IncrementDisableThreadFlip blocked for 5.207ms
-12-19 06:08:49.718  1913  2194 I system_server: IncrementDisableThreadFlip blocked for 5.243ms
-12-19 06:08:49.718  1913  1928 I system_server: IncrementDisableThreadFlip blocked for 5.274ms
-12-19 06:08:49.722  5527  5682 I uk.jj.pdfpro: Explicit concurrent copying GC freed 8676(269KB) AllocSpace objects, 0(0B) LOS objects, 50% free, 1524KB/3060KB, paused 447us total 6.123ms
-12-19 06:08:49.829  2386  2386 D CarrierSvcBindHelper: No carrier app for: 0
-12-19 06:08:49.831  2208  2537 I Icing   : updateResources: need to parse acek{com.google.android.gms}
-12-19 06:08:49.844  2208  5025 I Backup  : [TargetEnabler] Setting target components to enabled = false
-12-19 06:08:49.850  2208  5025 I Backup  : [TargetEnabler] Enabling D2dMigrateHelperService on non-Pixel on P+
-12-19 06:08:49.852  1913  1924 I system_server: Background young concurrent copying GC freed 76547(3923KB) AllocSpace objects, 15(1024KB) LOS objects, 22% free, 13MB/17MB, paused 592us total 142.880ms
-12-19 06:08:49.861  2208  5025 I Backup  : [SourceEnabler] Setting source components to enabled = true
-12-19 06:08:49.870  2208  2208 D Backup  : [D2dTransport] Moved from state 0 to 0
-12-19 06:08:49.874  2208  5025 V Backup  : [MigrateUtil] Using O+ select transport api
-12-19 06:08:49.875  2208  5025 W Backup  : [ComponentEnablerUtil] Unable to set component 'com.google.android.gms.backup.component.D2dMigrateFlowActivity' to enabled=false
-12-19 06:08:49.875  1913  2706 W Binder  : Outgoing transactions from this process must be FLAG_ONEWAY
-12-19 06:08:49.875  1913  2706 W Binder  : java.lang.Throwable
-12-19 06:08:49.875  1913  2706 W Binder  : 	at android.os.BinderProxy.transact(BinderProxy.java:480)
-12-19 06:08:49.875  1913  2706 W Binder  : 	at com.android.internal.backup.IBackupTransport$Stub$Proxy.name(IBackupTransport.java:869)
-12-19 06:08:49.875  1913  2706 W Binder  : 	at com.android.server.backup.TransportManager.registerTransport(TransportManager.java:653)
-12-19 06:08:49.875  1913  2706 W Binder  : 	at com.android.server.backup.TransportManager.registerTransportsForIntent(TransportManager.java:588)
-12-19 06:08:49.875  1913  2706 W Binder  : 	at com.android.server.backup.TransportManager.registerTransportsFromPackage(TransportManager.java:571)
-12-19 06:08:49.875  1913  2706 W Binder  : 	at com.android.server.backup.TransportManager.onPackageChanged(TransportManager.java:141)
-12-19 06:08:49.875  1913  2706 W Binder  : 	at com.android.server.backup.UserBackupManagerService$2.lambda$onReceive$0$UserBackupManagerService$2(UserBackupManagerService.java:1201)
-12-19 06:08:49.875  1913  2706 W Binder  : 	at com.android.server.backup.-$$Lambda$UserBackupManagerService$2$VpHOYQHCWBG618oharjEXEDr57U.run(Unknown Source:6)
-12-19 06:08:49.875  1913  2706 W Binder  : 	at android.os.Handler.handleCallback(Handler.java:883)
-12-19 06:08:49.875  1913  2706 W Binder  : 	at android.os.Handler.dispatchMessage(Handler.java:100)
-12-19 06:08:49.875  1913  2706 W Binder  : 	at android.os.Looper.loop(Looper.java:214)
-12-19 06:08:49.875  1913  2706 W Binder  : 	at android.os.HandlerThread.run(HandlerThread.java:67)
-12-19 06:08:49.877  5527  5682 I uk.jj.pdfpro: Explicit concurrent copying GC freed 5(32KB) AllocSpace objects, 0(0B) LOS objects, 50% free, 1524KB/3060KB, paused 462us total 4.011ms
-12-19 06:08:49.880  2208  5025 V Backup  : [GmsBackupScheduler] Disabled, not scheduling.
-12-19 06:08:49.882  2208  5025 V Backup  : [GmsBackupSchedulerLog] Logging to Clearcut eventCode: 30, event: # mob@967eeb27
-12-19 06:08:49.883  2208  4588 I MobileDataHub: Scheduling periodic tasks
-12-19 06:08:49.887  2208  4588 W MobileDataHub: [Service] appsupload-periodic periodic task disabled
-12-19 06:08:49.932  2056  3732 W ProximityAuth: [GetMyPublicKey] Failed to fetch public key.
-12-19 06:08:49.932  2056  3732 E bsfg    : RuntimeException while executing runnable bsfs{jda@3cbb24a} with executor MoreExecutors.directExecutor()
-12-19 06:08:49.932  2056  3732 E bsfg    : java.lang.NullPointerException: Attempt to get length of null array
-12-19 06:08:49.932  2056  3732 E bsfg    : 	at android.util.Base64.encode(Base64.java:495)
-12-19 06:08:49.932  2056  3732 E bsfg    : 	at android.util.Base64.encodeToString(Base64.java:457)
-12-19 06:08:49.932  2056  3732 E bsfg    : 	at com.google.android.gms.auth.proximity.RemoteDevice.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):1)
-12-19 06:08:49.932  2056  3732 E bsfg    : 	at jda.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
-12-19 06:08:49.932  2056  3732 E bsfg    : 	at bsfs.run(:com.google.android.gms@202414023@20.24.14 (040800-319035315):6)
-12-19 06:08:49.932  2056  3732 E bsfg    : 	at bsfd.execute(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
-12-19 06:08:49.932  2056  3732 E bsfg    : 	at bsfg.b(:com.google.android.gms@202414023@20.24.14 (040800-319035315):1)
-12-19 06:08:49.932  2056  3732 E bsfg    : 	at bsfg.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):4)
-12-19 06:08:49.932  2056  3732 E bsfg    : 	at spd.done(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
-12-19 06:08:49.932  2056  3732 E bsfg    : 	at java.util.concurrent.FutureTask.finishCompletion(FutureTask.java:383)
-12-19 06:08:49.932  2056  3732 E bsfg    : 	at java.util.concurrent.FutureTask.set(FutureTask.java:234)
-12-19 06:08:49.932  2056  3732 E bsfg    : 	at java.util.concurrent.FutureTask.run(FutureTask.java:274)
-12-19 06:08:49.932  2056  3732 E bsfg    : 	at soy.b(:com.google.android.gms@202414023@20.24.14 (040800-319035315):12)
-12-19 06:08:49.932  2056  3732 E bsfg    : 	at soy.run(:com.google.android.gms@202414023@20.24.14 (040800-319035315):7)
-12-19 06:08:49.932  2056  3732 E bsfg    : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
-12-19 06:08:49.932  2056  3732 E bsfg    : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
-12-19 06:08:49.932  2056  3732 E bsfg    : 	at sux.run(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
-12-19 06:08:49.932  2056  3732 E bsfg    : 	at java.lang.Thread.run(Thread.java:919)
-12-19 06:08:49.936  2208  5025 V Backup  : [MmsBackupScheduler] Scheduled task to run in 1440 minutes, while idle: true, require charging: true, require wifi: true
-12-19 06:08:49.938  1913  1942 E memtrack: Couldn't load memtrack module
-12-19 06:08:49.938  1913  1942 W android.os.Debug: failed to get memory consumption info: -1
-12-19 06:08:49.948  2208  5026 V SmartDevice: [service,SmartDeviceIntentHandlers] OnUpgradeOrBootOperation got intent: Intent { act=com.google.android.chimera.IntentOperation.NEW_MODULE (has extras) } with flag 12
-12-19 06:08:49.958  1762  1762 I keystore: del USRPKEY_unstable.c7202ece89390c490b1b94d5b71225e1.A8610502393702832364 10118
-12-19 06:08:49.959  1762  1762 I keystore: del USRSKEY_unstable.c7202ece89390c490b1b94d5b71225e1.A8610502393702832364 10118
-12-19 06:08:49.959  1762  1762 I keystore: del USRCERT_unstable.c7202ece89390c490b1b94d5b71225e1.A8610502393702832364 10118
-12-19 06:08:49.959  1762  1762 I keystore: del CACERT_unstable.c7202ece89390c490b1b94d5b71225e1.A8610502393702832364 10118
-12-19 06:08:49.961  2208  5026 I ChimeraCfgMgr: Received com.google.android.chimera.IntentOperation.NEW_MODULE(2/0): 2,true
-12-19 06:08:49.974  2208  5451 I Checkin : [EventLogChimeraService] Opted in for usage reporting: false
-12-19 06:08:49.977  2208  4588 I NewModuleOp: Schedule LanguageProfileGcmTaskChimeraService tasks. [CONTEXT service_id=167 ]
-12-19 06:08:49.977  2208  4588 I LPGcmTaskChimeraService: Unscheduling sync tasks. [CONTEXT service_id=167 ]
-12-19 06:08:49.995  2056  5486 I Fitness : OnPackageChangedOperation got intent: Intent { act=android.intent.action.PACKAGE_CHANGED dat=package:com.google.android.gms flg=0x45000010 cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) } [CONTEXT service_id=17 ]
-12-19 06:08:50.000  1762  5903 D DropBoxManager: About to call service->add()
-12-19 06:08:50.002  1762  5903 D DropBoxManager: service->add returned No error
-12-19 06:08:50.018  3887  5296 D CarrierServices: log_saver already enabled
-12-19 06:08:50.020  5750  5805 E PhenotypeFlagCommitter: Retrieving snapshot for com.google.android.calendar failed
-12-19 06:08:50.020  5750  5805 E PhenotypeFlagCommitter: java.util.concurrent.TimeoutException: Timed out waiting for Task
-12-19 06:08:50.020  5750  5805 E PhenotypeFlagCommitter: 	at com.google.android.gms.tasks.Tasks.await(Tasks.java:127)
-12-19 06:08:50.020  5750  5805 E PhenotypeFlagCommitter: 	at com.google.android.gms.phenotype.PhenotypeFlagCommitter.getConfigurations(PhenotypeFlagCommitter.java:146)
-12-19 06:08:50.020  5750  5805 E PhenotypeFlagCommitter: 	at com.google.android.gms.phenotype.PhenotypeFlagCommitter.commitForUserInternal(PhenotypeFlagCommitter.java:159)
-12-19 06:08:50.020  5750  5805 E PhenotypeFlagCommitter: 	at com.google.android.apps.calendar.config.phenotypesupport.broadcast.PhenotypeBroadcastReceiver$$Lambda$0.call(Unknown Source:138)
-12-19 06:08:50.020  5750  5805 E PhenotypeFlagCommitter: 	at com.google.common.util.concurrent.TrustedListenableFutureTask$TrustedFutureInterruptibleTask.runInterruptibly(TrustedListenableFutureTask.java:125)
-12-19 06:08:50.020  5750  5805 E PhenotypeFlagCommitter: 	at com.google.common.util.concurrent.InterruptibleTask.run(InterruptibleTask.java:69)
-12-19 06:08:50.020  5750  5805 E PhenotypeFlagCommitter: 	at com.google.common.util.concurrent.TrustedListenableFutureTask.run(TrustedListenableFutureTask.java:78)
-12-19 06:08:50.020  5750  5805 E PhenotypeFlagCommitter: 	at com.google.android.apps.calendar.util.concurrent.ExecutorFactory$1$$Lambda$0.run(Unknown Source:179)
-12-19 06:08:50.020  5750  5805 E PhenotypeFlagCommitter: 	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:462)
-12-19 06:08:50.020  5750  5805 E PhenotypeFlagCommitter: 	at java.util.concurrent.FutureTask.run(FutureTask.java:266)
-12-19 06:08:50.020  5750  5805 E PhenotypeFlagCommitter: 	at java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:301)
-12-19 06:08:50.020  5750  5805 E PhenotypeFlagCommitter: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
-12-19 06:08:50.020  5750  5805 E PhenotypeFlagCommitter: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
-12-19 06:08:50.020  5750  5805 E PhenotypeFlagCommitter: 	at com.google.android.apps.calendar.util.concurrent.ExecutorFactory$$Lambda$1.run(Unknown Source:161)
-12-19 06:08:50.020  5750  5805 E PhenotypeFlagCommitter: 	at java.lang.Thread.run(Thread.java:919)
-12-19 06:08:50.033  5527  5682 I uk.jj.pdfpro: Explicit concurrent copying GC freed 5(32KB) AllocSpace objects, 0(0B) LOS objects, 50% free, 1524KB/3060KB, paused 621us total 4.443ms
-12-19 06:08:50.038  2208  5451 I Checkin : [EventLogChimeraService] Opted in for usage reporting: false
-12-19 06:08:50.038  2208  5451 I Checkin : [EventLogChimeraService] Accumulating logs since 1797660520046
-12-19 06:08:50.049  1762  1762 I keystore: del USRPKEY_unstable.c7202ece89390c490b1b94d5b71225e1.A8610502393702832364 10118
-12-19 06:08:50.049  1762  1762 I keystore: del USRCERT_unstable.c7202ece89390c490b1b94d5b71225e1.A8610502393702832364 10118
-12-19 06:08:50.049  1762  1762 I keystore: del CACERT_unstable.c7202ece89390c490b1b94d5b71225e1.A8610502393702832364 10118
-12-19 06:08:50.049  1762  1762 I keystore: del USRPKEY_unstable.c7202ece89390c490b1b94d5b71225e1.B8610502393702832364 10118
-12-19 06:08:50.049  1762  1762 I keystore: del USRSKEY_unstable.c7202ece89390c490b1b94d5b71225e1.B8610502393702832364 10118
-12-19 06:08:50.049  1762  1762 I keystore: del USRCERT_unstable.c7202ece89390c490b1b94d5b71225e1.B8610502393702832364 10118
-12-19 06:08:50.049  1762  1762 I keystore: del CACERT_unstable.c7202ece89390c490b1b94d5b71225e1.B8610502393702832364 10118
-12-19 06:08:50.066  2056  5486 I Fitness : FitCleanupIntentOperation received Intent android.intent.action.PACKAGE_CHANGED [CONTEXT service_id=17 ]
-12-19 06:08:50.079  2208  4588 W MagicTether: [MagicTetherInitializer] Invalid account list.
-12-19 06:08:50.083  2208  2219 I gle.android.gm: Background concurrent copying GC freed 68651(3701KB) AllocSpace objects, 44(2256KB) LOS objects, 33% free, 11MB/17MB, paused 2.992ms total 261.244ms
-12-19 06:08:50.087  2208  2221 W System  : A resource failed to call close.
-12-19 06:08:50.092  5593  5610 I android.youtub: Waiting for a blocking GC ProfileSaver
-12-19 06:08:50.136  3887  5296 I CarrierServices: [104] cut.a: KEY_CONFIG_IMS_PACKAGE_OVERRIDE_STRING: com.google.android.ims
-12-19 06:08:50.137  2056  5095 I Fitness : OnPackageChangedOperation got intent: Intent { act=android.intent.action.PACKAGE_CHANGED dat=package:com.android.nfc flg=0x5000010 cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) } [CONTEXT service_id=17 ]
-12-19 06:08:50.141  2056  3210 W GCoreFlp: No location to return for getLastLocation()
-12-19 06:08:50.144  2056  5486 I Fitness : FitCleanupIntentOperation received Intent android.intent.action.PACKAGE_CHANGED [CONTEXT service_id=17 ]
-12-19 06:08:50.183  5527  5682 I EditSeq :   gc
-12-19 06:08:50.185  5527  5682 I EditSeq :   after g contents=[ref59:stream,ref57:stream,ref60:stream] render=ok
-12-19 06:08:50.189  2208  4588 I MdiSyncModule: initializing module...
-12-19 06:08:50.195  5527  5682 I EditSeq :   fields found=6 added=6
-12-19 06:08:50.207  5527  5682 I EditSeq :   after f contents=[ref59:stream,ref57:stream,ref60:stream] render=ok
-12-19 06:08:50.210  5527  5682 I EditSeq :   save: ok
-12-19 06:08:50.212  5593  5610 I android.youtub: WaitForGcToComplete blocked ProfileSaver on ClassLinker for 120.041ms
-12-19 06:08:50.217  5527  5682 I TestRunner: finished: sequences(uk.jj.pdfpro.EditSequenceTest)
+12-19 06:18:08.285  4768  4848 I TestRunner: started: sequences(uk.jj.pdfpro.EditSequenceTest)
+12-19 06:18:08.292  4768  4848 I EditSeq : == gcedit
+12-19 06:18:08.326  2325  2325 I gle.android.gm: Alloc concurrent copying GC freed 118173(6077KB) AllocSpace objects, 3(52KB) LOS objects, 49% free, 6045KB/11MB, paused 1.046ms total 130.269ms
+12-19 06:18:08.326  2325  2376 I gle.android.gm: WaitForGcToComplete blocked Alloc on HeapTrim for 126.217ms
+12-19 06:18:08.326  2325  2376 I gle.android.gm: Starting a blocking GC Alloc
+12-19 06:18:08.330  2325  2338 I gle.android.gm: WaitForGcToComplete blocked Alloc on HeapTrim for 129.867ms
+12-19 06:18:08.330  2325  2338 I gle.android.gm: Starting a blocking GC Alloc
+12-19 06:18:08.439  4768  4848 I EditSeq :   start contents=[ref6:stream,ref7:stream,ref8:stream,ref9:stream,ref10:stream,ref11:stream,ref12:stream,ref13:stream,ref14:stream,ref15:stream,ref16:stream,ref17:stream,ref18:stream,ref19:stream,ref20:stream]
+12-19 06:18:08.453  3955  3967 I earchbox:searc: WaitForGcToComplete blocked HeapTrim on None for 110.231ms
+12-19 06:18:08.471  1913  2708 I system_server: Starting a blocking GC Alloc
+12-19 06:18:08.471  1913  2708 I system_server: Starting a blocking GC Alloc
+12-19 06:18:08.518  2325  4839 I GCM-GMS : Scheduling task to register GMS
+12-19 06:18:08.524  2325  4852 I Auth    : [SupervisedAccountIntentOperation] onHandleIntent(): android.intent.action.PACKAGE_ADDED
+12-19 06:18:08.524  2325  4852 I Auth    : [SupervisedAccountIntentOperation] This operation is disabled
+12-19 06:18:08.555  2325  4647 I ChromeSync: [Sync,SyncIntentOperation] Handling the intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package:uk.jj.pdfpro flg=0x4000010 cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }.
+12-19 06:18:08.558  4768  4848 I uk.jj.pdfpro: Waiting for a blocking GC ClassLinker
+12-19 06:18:08.589  1913  2476 I system_server: Waiting for a blocking GC Alloc
+12-19 06:18:08.591  4768  4779 I uk.jj.pdfpro: Background young concurrent copying GC freed 7667(749KB) AllocSpace objects, 1(68KB) LOS objects, 15% free, 2130KB/2508KB, paused 692us total 132.705ms
+12-19 06:18:08.591  4768  4848 I uk.jj.pdfpro: WaitForGcToComplete blocked ClassLinker on ClassLinker for 32.666ms
+12-19 06:18:08.598  1913  2749 I system_server: Waiting for a blocking GC Alloc
+12-19 06:18:08.599  1913  3047 I system_server: Waiting for a blocking GC Alloc
+12-19 06:18:08.603  1913  3035 I system_server: IncrementDisableThreadFlip blocked for 8.970ms
+12-19 06:18:08.623  1913  3299 I system_server: Waiting for a blocking GC Alloc
+12-19 06:18:08.641  1913  2708 I system_server: Clamp target GC heap from 16MB to 16MB
+12-19 06:18:08.641  1913  2708 I system_server: Alloc concurrent copying GC freed 12314(1152KB) AllocSpace objects, 0(0B) LOS objects, 33% free, 10MB/16MB, paused 1.066ms total 169.887ms
+12-19 06:18:08.641  1913  2476 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 52.441ms
+12-19 06:18:08.641  1913  2476 I system_server: Starting a blocking GC Alloc
+12-19 06:18:08.642  1913  2749 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 43.934ms
+12-19 06:18:08.642  1913  2749 I system_server: Starting a blocking GC Alloc
+12-19 06:18:08.642  1913  3047 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 43.434ms
+12-19 06:18:08.642  1913  3047 I system_server: Starting a blocking GC Alloc
+12-19 06:18:08.686  1913  3299 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 19.095ms
+12-19 06:18:08.686  1913  3299 I system_server: Starting a blocking GC Alloc
+12-19 06:18:08.718  2325  4304 I Icing   : IndexChimeraService.getServiceInterface callingPackage=com.google.android.gms componentName=null serviceId=30
+12-19 06:18:08.725  4768  4848 I EditSeq :   edit ok=true note=The new text is longer than the space the paragraph had and runs into the text below. Shorten it, or undo.
+12-19 06:18:08.731  4768  4848 I EditSeq :   after e contents=[ref59:stream,ref57:stream,ref60:stream] render=ok
+12-19 06:18:08.731  4768  4848 I uk.jj.pdfpro: Waiting for a blocking GC Explicit
+12-19 06:18:08.751  4768  4779 I uk.jj.pdfpro: Background concurrent copying GC freed 9600(373KB) AllocSpace objects, 0(0B) LOS objects, 49% free, 1917KB/3834KB, paused 1.112ms total 148.932ms
+12-19 06:18:08.752  4768  4848 I uk.jj.pdfpro: WaitForGcToComplete blocked Explicit on ClassLinker for 20.811ms
+12-19 06:18:08.754  3872  3996 E NetworkScheduler: com.google.android.apps.docs requested task be persisted for tag: 'GrowthKit.PeriodicSyncJob' but does not hold the permission android.permission.RECEIVE_BOOT_COMPLETED. This task won't be persisted. [CONTEXT service_id=218 ]
+12-19 06:18:08.758  3872  3996 E NetworkScheduler: com.google.android.apps.docs requested task be persisted for tag: 'GrowthKit.StorageCleanupJob' but does not hold the permission android.permission.RECEIVE_BOOT_COMPLETED. This task won't be persisted. [CONTEXT service_id=218 ]
+12-19 06:18:08.826  4768  4848 I uk.jj.pdfpro: Explicit concurrent copying GC freed 8244(293KB) AllocSpace objects, 0(0B) LOS objects, 49% free, 1639KB/3279KB, paused 1.087ms total 73.609ms
+12-19 06:18:08.902  1913  1938 E memtrack: Couldn't load memtrack module
+12-19 06:18:08.902  1913  1938 W android.os.Debug: failed to get memory consumption info: -1
+12-19 06:18:08.969  1913  1938 E memtrack: Couldn't load memtrack module
+12-19 06:18:08.969  1913  1938 W android.os.Debug: failed to get memory consumption info: -1
+12-19 06:18:08.986  4768  4848 I uk.jj.pdfpro: Explicit concurrent copying GC freed 4804(163KB) AllocSpace objects, 0(0B) LOS objects, 50% free, 1508KB/3044KB, paused 1.073ms total 7.337ms
+12-19 06:18:09.014  1801  1801 I keystore: del USRPKEY_unstable.c7202ece89390c490b1b94d5b71225e1.A-637623516572219658 10119
+12-19 06:18:09.014  1801  1801 I keystore: del USRSKEY_unstable.c7202ece89390c490b1b94d5b71225e1.A-637623516572219658 10119
+12-19 06:18:09.014  1801  1801 I keystore: del USRCERT_unstable.c7202ece89390c490b1b94d5b71225e1.A-637623516572219658 10119
+12-19 06:18:09.014  1801  1801 I keystore: del CACERT_unstable.c7202ece89390c490b1b94d5b71225e1.A-637623516572219658 10119
+12-19 06:18:09.037  1801  4860 D DropBoxManager: About to call service->add()
+12-19 06:18:09.052  1801  4860 D DropBoxManager: service->add returned No error
+12-19 06:18:09.082  1801  1801 I keystore: del USRPKEY_unstable.c7202ece89390c490b1b94d5b71225e1.A-637623516572219658 10119
+12-19 06:18:09.082  1801  1801 I keystore: del USRCERT_unstable.c7202ece89390c490b1b94d5b71225e1.A-637623516572219658 10119
+12-19 06:18:09.082  1801  1801 I keystore: del CACERT_unstable.c7202ece89390c490b1b94d5b71225e1.A-637623516572219658 10119
+12-19 06:18:09.083  1801  1801 I keystore: del USRPKEY_unstable.c7202ece89390c490b1b94d5b71225e1.B-637623516572219658 10119
+12-19 06:18:09.083  1801  1801 I keystore: del USRSKEY_unstable.c7202ece89390c490b1b94d5b71225e1.B-637623516572219658 10119
+12-19 06:18:09.083  1801  1801 I keystore: del USRCERT_unstable.c7202ece89390c490b1b94d5b71225e1.B-637623516572219658 10119
+12-19 06:18:09.083  1801  1801 I keystore: del CACERT_unstable.c7202ece89390c490b1b94d5b71225e1.B-637623516572219658 10119
+12-19 06:18:09.150  4768  4848 I uk.jj.pdfpro: Explicit concurrent copying GC freed 5(32KB) AllocSpace objects, 0(0B) LOS objects, 50% free, 1508KB/3044KB, paused 1.473ms total 6.986ms
+12-19 06:18:09.311  4768  4848 I uk.jj.pdfpro: Explicit concurrent copying GC freed 5(32KB) AllocSpace objects, 0(0B) LOS objects, 50% free, 1508KB/3044KB, paused 707us total 5.107ms
+12-19 06:18:09.360  1697  4865 E ResolverController: No valid NAT64 prefix (100, <unspecified>/0)
+12-19 06:18:09.371  4574  4672 D HostConnection: HostConnection::get() New Host Connection established 0x70f82ba71300, tid 4672
+12-19 06:18:09.377  4574  4672 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0
+12-19 06:18:09.380  4574  4672 D EGL_emulation: eglCreateContext: 0x70f82ba71440: maj 3 min 0 rcv 3
+12-19 06:18:09.382  4574  4672 D EGL_emulation: eglMakeCurrent: 0x70f82ba71440: ver 3 0 (tinfo 0x70f82ba18a80)
+12-19 06:18:09.463  4768  4848 I EditSeq :   gc
+12-19 06:18:09.466  4768  4848 I EditSeq :   after g contents=[ref59:stream,ref57:stream,ref60:stream] render=ok
+12-19 06:18:09.484  1913  3058 I system_server: Starting a blocking GC Alloc
+12-19 06:18:09.484  1913  3058 I system_server: Starting a blocking GC Alloc
+12-19 06:18:09.484  1913  2189 I system_server: Waiting for a blocking GC Alloc
+12-19 06:18:09.484  1913  2345 I system_server: Waiting for a blocking GC Alloc
+12-19 06:18:09.493  4768  4848 I EditSeq :   save: ok
+12-19 06:18:09.493  4768  4848 I EditSeq : == gceditfields
+12-19 06:18:09.495  4768  4848 I EditSeq :   start contents=[ref6:stream,ref7:stream,ref8:stream,ref9:stream,ref10:stream,ref11:stream,ref12:stream,ref13:stream,ref14:stream,ref15:stream,ref16:stream,ref17:stream,ref18:stream,ref19:stream,ref20:stream]
+12-19 06:18:09.516  1913  2001 I system_server: Waiting for a blocking GC Alloc
+12-19 06:18:09.549  2325  4647 I ChromeSync: [Persistence,AffiliationManager] One of affiliation or grouping data for android://Ef08RNsBbVj-2ce9o6gM6O1hAXloV9zutiKCkDKhWPkgeUwPgE_wwyeAnft-FqVmBzkHOrXgyzB7b5i-OKPm8w==@uk.jj.pdfpro/ was not found. Marking affiliation data as stale...
+12-19 06:18:09.594  1913  3058 I system_server: ThreadFlipBegin blocked for 5.873ms
+12-19 06:18:09.597  1913  3037 I system_server: IncrementDisableThreadFlip blocked for 8.983ms
+12-19 06:18:09.597  1913  3032 I system_server: IncrementDisableThreadFlip blocked for 9.088ms
+12-19 06:18:09.598  1913  2382 I system_server: IncrementDisableThreadFlip blocked for 9.481ms
+12-19 06:18:09.617  1913  2749 I system_server: IncrementDisableThreadFlip blocked for 22.818ms
+12-19 06:18:09.630  4768  4848 I EditSeq :   edit ok=true note=The new text is longer than the space the paragraph had and runs into the text below. Shorten it, or undo.
+12-19 06:18:09.633  4768  4848 I EditSeq :   after e contents=[ref59:stream,ref57:stream,ref60:stream] render=ok
+12-19 06:18:09.635  1913  3035 I system_server: Waiting for a blocking GC Alloc
+12-19 06:18:09.642  4768  4848 I uk.jj.pdfpro: Explicit concurrent copying GC freed 14987(572KB) AllocSpace objects, 1(68KB) LOS objects, 49% free, 1735KB/3471KB, paused 1.291ms total 8.940ms
+12-19 06:18:09.642  1913  3058 I system_server: Alloc young concurrent copying GC freed 17887(1292KB) AllocSpace objects, 9(892KB) LOS objects, 31% free, 10MB/16MB, paused 2.383ms total 158.539ms
+12-19 06:18:09.644  1913  2189 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 159.754ms
+12-19 06:18:09.644  1913  2189 I system_server: Starting a blocking GC Alloc
+12-19 06:18:09.645  1913  2345 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 161.031ms
+12-19 06:18:09.645  1913  2345 I system_server: Starting a blocking GC Alloc
+12-19 06:18:09.646  1913  2001 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 129.618ms
+12-19 06:18:09.646  1913  2001 I system_server: Starting a blocking GC Alloc
+12-19 06:18:09.651  1913  3035 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 15.681ms
+12-19 06:18:09.651  1913  3035 I system_server: Starting a blocking GC Alloc
+12-19 06:18:09.652  1913  2001 I InputReader: Reconfiguring input devices.  changes=0x00000010
+12-19 06:18:09.691  4574  4672 W SystemServiceRegistry: No service published for: persistent_data_block
+12-19 06:18:09.812  4768  4848 I uk.jj.pdfpro: Explicit concurrent copying GC freed 8195(256KB) AllocSpace objects, 0(0B) LOS objects, 50% free, 1511KB/3047KB, paused 1.049ms total 7.623ms
+12-19 06:18:09.831  1913  1943 I system_server: Starting a blocking GC Alloc
+12-19 06:18:09.831  1913  1943 I system_server: Starting a blocking GC Alloc
+12-19 06:18:09.892  2394  2394 D CarrierSvcBindHelper: No carrier app for: 0
+12-19 06:18:09.900  1913  1932 I system_server: Waiting for a blocking GC Alloc
+12-19 06:18:09.933  1913  1943 I system_server: ThreadFlipBegin blocked for 13.837ms
+12-19 06:18:09.935  1913  2341 I system_server: Waiting for a blocking GC Alloc
+12-19 06:18:09.936  1913  3037 I system_server: Waiting for a blocking GC Alloc
+12-19 06:18:09.938  1913  3058 I system_server: IncrementDisableThreadFlip blocked for 17.929ms
+12-19 06:18:09.938  1913  2708 I system_server: IncrementDisableThreadFlip blocked for 18.272ms
+12-19 06:18:09.939  1913  2345 I system_server: IncrementDisableThreadFlip blocked for 13.677ms
+12-19 06:18:09.942  1913  3299 I system_server: Waiting for a blocking GC Alloc
+12-19 06:18:09.943  1913  2708 I system_server: Waiting for a blocking GC Alloc
+12-19 06:18:09.951  1913  2476 I system_server: Waiting for a blocking GC Alloc
+12-19 06:18:09.970  4768  4848 I uk.jj.pdfpro: Explicit concurrent copying GC freed 5(32KB) AllocSpace objects, 0(0B) LOS objects, 50% free, 1511KB/3047KB, paused 1.094ms total 5.738ms
+12-19 06:18:09.977  1913  2345 I system_server: Waiting for a blocking GC Alloc
+12-19 06:18:09.977  1913  2189 I system_server: IncrementDisableThreadFlip blocked for 44.193ms
+12-19 06:18:09.977  1913  2189 I system_server: Waiting for a blocking GC Alloc
+12-19 06:18:09.978  1913  3032 I system_server: Waiting for a blocking GC Alloc
+12-19 06:18:09.978  1913  3058 I system_server: Waiting for a blocking GC Alloc
+12-19 06:18:09.993  1913  1943 I system_server: Clamp target GC heap from 16MB to 16MB
+12-19 06:18:09.993  1913  1943 I system_server: Alloc concurrent copying GC freed 21640(1284KB) AllocSpace objects, 1(20KB) LOS objects, 32% free, 10MB/16MB, paused 1.209ms total 161.662ms
+12-19 06:18:09.993  1913  1932 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 93.444ms
+12-19 06:18:09.993  1913  1932 I system_server: Starting a blocking GC Alloc
+12-19 06:18:09.994  1913  2341 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 58.273ms
+12-19 06:18:09.994  1913  2341 I system_server: Starting a blocking GC Alloc
+12-19 06:18:09.994  1913  3037 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 57.940ms
+12-19 06:18:09.994  1913  3037 I system_server: Starting a blocking GC Alloc
+12-19 06:18:09.994  1913  3299 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 52.576ms
+12-19 06:18:09.994  1913  3299 I system_server: Starting a blocking GC Alloc
+12-19 06:18:09.995  1913  2708 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 52.134ms
+12-19 06:18:09.995  1913  2708 I system_server: Starting a blocking GC Alloc
+12-19 06:18:09.996  1913  2476 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 44.112ms
+12-19 06:18:09.996  1913  2476 I system_server: Starting a blocking GC Alloc
+12-19 06:18:09.997  1913  2345 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 20.125ms
+12-19 06:18:09.997  1913  2345 I system_server: Starting a blocking GC Alloc
+12-19 06:18:10.003  1913  2189 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 25.490ms
+12-19 06:18:10.003  1913  2189 I system_server: Starting a blocking GC Alloc
+12-19 06:18:10.003  1913  3032 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 25.490ms
+12-19 06:18:10.003  1913  3032 I system_server: Starting a blocking GC Alloc
+12-19 06:18:10.004  1913  3058 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 25.839ms
+12-19 06:18:10.004  1913  3058 I system_server: Starting a blocking GC Alloc
+12-19 06:18:10.022  1913  2749 W system_server: Long monitor contention with owner Binder:1913_5 (2189) at android.content.ComponentName com.android.server.am.ActivityManagerService.startService(android.app.IApplicationThread, android.content.Intent, java.lang.String, boolean, java.lang.String, int)(ActivityManagerService.java:13909) waiters=1 in void com.android.server.am.ActivityManagerService.publishService(android.os.IBinder, android.content.Intent, android.os.IBinder) for 111ms
+12-19 06:18:10.037  3872  3993 I .gms.persisten: Starting a blocking GC Alloc
+12-19 06:18:10.037  3872  3993 I .gms.persisten: Starting a blocking GC Alloc
+12-19 06:18:10.038  3872  4039 I .gms.persisten: Waiting for a blocking GC Alloc
+12-19 06:18:10.039  2325  2472 I Icing   : Usage reports ok 2, Failed Usage reports 0, indexed 0, rejected 0
+12-19 06:18:10.082  3872  4023 I .gms.persisten: Waiting for a blocking GC Alloc
+12-19 06:18:10.085  3872  3872 I .gms.persisten: Waiting for a blocking GC Alloc
+12-19 06:18:10.091  3872  3993 I .gms.persisten: Alloc young concurrent copying GC freed 33469(2106KB) AllocSpace objects, 0(0B) LOS objects, 44% free, 7303KB/12MB, paused 1.191ms total 53.389ms
+12-19 06:18:10.091  3872  4039 I .gms.persisten: WaitForGcToComplete blocked Alloc on HeapTrim for 53.334ms
+12-19 06:18:10.091  3872  4039 I .gms.persisten: Starting a blocking GC Alloc
+12-19 06:18:10.091  3872  4023 I .gms.persisten: WaitForGcToComplete blocked Alloc on HeapTrim for 9.455ms
+12-19 06:18:10.092  3872  4023 I .gms.persisten: Starting a blocking GC Alloc
+12-19 06:18:10.092  3872  3872 I .gms.persisten: WaitForGcToComplete blocked Alloc on HeapTrim for 6.752ms
+12-19 06:18:10.092  3872  3872 I .gms.persisten: Starting a blocking GC Alloc
+12-19 06:18:10.092  3872  3996 W .gms.persisten: Long monitor contention with owner netscheduler-queue-handler (4023) at int aqtk.a(aqte, aauy)(:com.google.android.gms@202414023@20.24.14 (040800-319035315):88) waiters=0 in void aqtk.a(aqqo, int) for 357ms
+12-19 06:18:10.137  4768  4848 I uk.jj.pdfpro: Explicit concurrent copying GC freed 5(32KB) AllocSpace objects, 0(0B) LOS objects, 50% free, 1511KB/3047KB, paused 1.048ms total 6.068ms
+12-19 06:18:10.144  2325  2472 W Icing   : No valid account for uploading user actions
+12-19 06:18:10.173  2325  2472 I Icing   : Usage reports ok 0, Failed Usage reports 0, indexed 0, rejected 0
+12-19 06:18:10.179  2325  2472 W Icing   : No valid account for uploading user actions
+12-19 06:18:10.228  2325  2472 I Icing   : Usage reports ok 0, Failed Usage reports 0, indexed 0, rejected 0
+12-19 06:18:10.232  2325  2472 W Icing   : No valid account for uploading user actions
+12-19 06:18:10.269  2325  2472 I Icing   : Usage reports ok 0, Failed Usage reports 0, indexed 0, rejected 0
+12-19 06:18:10.293  4768  4848 I EditSeq :   gc
+12-19 06:18:10.295  4768  4848 I EditSeq :   after g contents=[ref59:stream,ref57:stream,ref60:stream] render=ok
+12-19 06:18:10.324  3872  4665 I Fitness : OnPackageChangedOperation got intent: Intent { act=android.intent.action.PACKAGE_CHANGED dat=package:com.google.android.gms flg=0x45000010 cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) } [CONTEXT service_id=17 ]
+12-19 06:18:10.345  4768  4848 I EditSeq :   fields found=6 added=6
+12-19 06:18:10.346  4768  4848 I EditSeq :   after f contents=[ref59:stream,ref57:stream,ref60:stream] render=ok
+12-19 06:18:10.356  4768  4848 I uk.jj.pdfpro: Explicit concurrent copying GC freed 12117(434KB) AllocSpace objects, 0(0B) LOS objects, 49% free, 1733KB/3467KB, paused 1.559ms total 9.428ms
+12-19 06:18:10.413  3872  4216 I Fitness : FitCleanupIntentOperation received Intent android.intent.action.PACKAGE_CHANGED [CONTEXT service_id=17 ]
+12-19 06:18:10.426  3872  4007 E GCM     : Missing checkin config file
+12-19 06:18:10.426  3872  4007 W GCM     : GCM FAILED TO INITIALIZE - missing checkin
+12-19 06:18:10.428  2325  2472 W Icing   : No valid account for uploading user actions
+12-19 06:18:10.437  3700  3859 E FirebaseInstanceId: Token retrieval failed: AUTHENTICATION_FAILED
+12-19 06:18:10.438  2325  2472 I Icing   : Usage reports ok 0, Failed Usage reports 0, indexed 0, rejected 0
+12-19 06:18:10.445  2325  2472 W Icing   : No valid account for uploading user actions
+12-19 06:18:10.450  2868  2868 D GoogleLoginService: no legacy android id exists to migrate
+12-19 06:18:10.450  2868  2868 D GoogleLoginService: skipping migration because /data/user/0/com.google.android.gsf/databases/accounts.db doesn't exist
+12-19 06:18:10.450  2868  2868 D GoogleLoginService: disabling the migration script since the migration is complete
+12-19 06:18:10.455  2325  2472 I Icing   : Usage reports ok 0, Failed Usage reports 0, indexed 0, rejected 0
+12-19 06:18:10.468  2325  2472 I Icing   : updateResources: need to parse acek{com.google.android.gms}
+12-19 06:18:10.518  2325  2666 I gle.android.gm: Starting a blocking GC Alloc
+12-19 06:18:10.518  2325  2666 I gle.android.gm: Starting a blocking GC Alloc
+12-19 06:18:10.522  4768  4848 I uk.jj.pdfpro: Explicit concurrent copying GC freed 7835(246KB) AllocSpace objects, 0(0B) LOS objects, 50% free, 1519KB/3055KB, paused 1.016ms total 5.632ms
+12-19 06:18:10.603  2325  4647 I gle.android.gm: Waiting for a blocking GC Alloc
+12-19 06:18:10.603  2325  2325 I gle.android.gm: Waiting for a blocking GC Alloc
+12-19 06:18:10.643  3872  4875 I NetworkManagementSocketTagger: tagSocketFd(-1, 805307399, -1) failed with errno-9
+12-19 06:18:10.645  2325  4304 I gle.android.gm: Waiting for a blocking GC Alloc
+12-19 06:18:10.653  2325  4839 I gle.android.gm: Waiting for a blocking GC Alloc
+12-19 06:18:10.687  3872  4023 I NetworkScheduler: ignoring stale queue check message
+12-19 06:18:10.731  4768  4848 I uk.jj.pdfpro: Explicit concurrent copying GC freed 5(32KB) AllocSpace objects, 0(0B) LOS objects, 50% free, 1519KB/3055KB, paused 730us total 51.148ms
+12-19 06:18:10.753  3955  3955 I BgTaskExecutorImpl: Starting EXCLUSIVE background task FETCH_CONFIGS_FROM_PHENOTYPE.
+12-19 06:18:10.780  2325  2472 I gle.android.gm: Waiting for a blocking GC Alloc
+12-19 06:18:10.789  1913  3299 D WificondControl: Scan result ready event
+12-19 06:18:10.790  1913  2016 I system_server: Starting a blocking GC Alloc
+12-19 06:18:10.791  1913  2016 I system_server: Starting a blocking GC Alloc
+12-19 06:18:10.791  2523  2523 I PhenotypeUpdate: onReceive() urgent = false
+12-19 06:18:10.814  2325  2666 I gle.android.gm: Alloc young concurrent copying GC freed 49143(3304KB) AllocSpace objects, 33(1628KB) LOS objects, 44% free, 6715KB/11MB, paused 1.167ms total 295.566ms
+12-19 06:18:10.814  2325  4647 I gle.android.gm: WaitForGcToComplete blocked Alloc on HeapTrim for 210.812ms
+12-19 06:18:10.814  2325  4647 I gle.android.gm: Starting a blocking GC Alloc
+12-19 06:18:10.815  2325  2325 I gle.android.gm: WaitForGcToComplete blocked Alloc on HeapTrim for 211.649ms
+12-19 06:18:10.815  2325  2325 I gle.android.gm: Starting a blocking GC Alloc
+12-19 06:18:10.819  2325  4304 I gle.android.gm: WaitForGcToComplete blocked Alloc on HeapTrim for 200.512ms
+12-19 06:18:10.819  2325  4304 I gle.android.gm: Starting a blocking GC Alloc
+12-19 06:18:10.819  2325  4839 I gle.android.gm: WaitForGcToComplete blocked Alloc on HeapTrim for 165.928ms
+12-19 06:18:10.819  2325  4839 I gle.android.gm: Starting a blocking GC Alloc
+12-19 06:18:10.820  2325  2472 I gle.android.gm: WaitForGcToComplete blocked Alloc on HeapTrim for 39.708ms
+12-19 06:18:10.820  2325  2472 I gle.android.gm: Starting a blocking GC Alloc
+12-19 06:18:10.824  1913  3299 I system_server: Waiting for a blocking GC Alloc
+12-19 06:18:10.824  1913  2189 I system_server: Waiting for a blocking GC Alloc
+12-19 06:18:10.824  1913  3047 I system_server: Waiting for a blocking GC Alloc
+12-19 06:18:10.825  1913  3032 I system_server: Waiting for a blocking GC Alloc
+12-19 06:18:10.825  1913  2341 I system_server: Waiting for a blocking GC Alloc
+12-19 06:18:10.826  1913  2476 I system_server: Waiting for a blocking GC Alloc
+12-19 06:18:10.826  1913  3035 I system_server: Waiting for a blocking GC Alloc
+12-19 06:18:10.826  1913  2749 I system_server: Waiting for a blocking GC Alloc
+12-19 06:18:10.827  1913  3037 I system_server: Waiting for a blocking GC Alloc
+12-19 06:18:10.829  1913  2708 I system_server: Waiting for a blocking GC Alloc
+12-19 06:18:10.834  1913  2382 I system_server: Waiting for a blocking GC Alloc
+12-19 06:18:10.836  1913  2016 I system_server: Alloc young concurrent copying GC freed 9326(623KB) AllocSpace objects, 0(0B) LOS objects, 31% free, 10MB/16MB, paused 32.060ms total 45.300ms
+12-19 06:18:10.836  1913  3299 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 12.287ms
+12-19 06:18:10.836  1913  3299 I system_server: Starting a blocking GC Alloc
+12-19 06:18:10.836  1913  2189 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 12.302ms
+12-19 06:18:10.836  1913  2189 I system_server: Starting a blocking GC Alloc
+12-19 06:18:10.837  1913  3047 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 13.197ms
+12-19 06:18:10.837  1913  3047 I system_server: Starting a blocking GC Alloc
+12-19 06:18:10.838  1913  3032 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 12.639ms
+12-19 06:18:10.838  1913  3032 I system_server: Starting a blocking GC Alloc
+12-19 06:18:10.843  1913  2341 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 13.877ms
+12-19 06:18:10.843  1913  2341 I system_server: Starting a blocking GC Alloc
+12-19 06:18:10.846  1913  2476 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 20.499ms
+12-19 06:18:10.846  1913  2476 I system_server: Starting a blocking GC Alloc
+12-19 06:18:10.849  1913  3035 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 22.688ms
+12-19 06:18:10.849  1913  3035 I system_server: Starting a blocking GC Alloc
+12-19 06:18:10.851  1913  2749 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 24.533ms
+12-19 06:18:10.851  1913  2749 I system_server: Starting a blocking GC Alloc
+12-19 06:18:10.851  1913  3037 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 24.408ms
+12-19 06:18:10.851  1913  3037 I system_server: Starting a blocking GC Alloc
+12-19 06:18:10.851  1913  2708 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 22.287ms
+12-19 06:18:10.851  1913  2708 I system_server: Starting a blocking GC Alloc
+12-19 06:18:10.852  1913  2382 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 18.778ms
+12-19 06:18:10.853  1913  2382 I system_server: Starting a blocking GC Alloc
+12-19 06:18:10.869  2325  4647 I constellation: [sim_state_checker] Handling intent Intent { act=android.intent.action.SIM_STATE_CHANGED flg=0x5000010 cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }
+12-19 06:18:10.888  4768  4848 I uk.jj.pdfpro: Explicit concurrent copying GC freed 5(32KB) AllocSpace objects, 0(0B) LOS objects, 50% free, 1519KB/3055KB, paused 1.312ms total 5.931ms
+12-19 06:18:10.894  1913  1938 E memtrack: Couldn't load memtrack module
+12-19 06:18:10.894  1913  1938 W android.os.Debug: failed to get memory consumption info: -1
+12-19 06:18:10.921  1913  1931 I system_server: Starting a blocking GC Alloc
+12-19 06:18:10.921  1913  1931 I system_server: Starting a blocking GC Alloc
+12-19 06:18:10.929  1913  1940 I system_server: Waiting for a blocking GC Alloc
+12-19 06:18:10.963  1913  2708 I system_server: Waiting for a blocking GC Alloc
+12-19 06:18:10.963  1913  3037 I system_server: Waiting for a blocking GC Alloc
+12-19 06:18:10.964  1913  3047 I system_server: Waiting for a blocking GC Alloc
+12-19 06:18:10.972  1913  3299 I system_server: Waiting for a blocking GC Alloc
+12-19 06:18:10.974  1913  2476 I system_server: Waiting for a blocking GC Alloc
+12-19 06:18:10.976  1913  2382 I system_server: Waiting for a blocking GC Alloc
+12-19 06:18:10.977  1913  2189 I system_server: Waiting for a blocking GC Alloc
+12-19 06:18:10.978  1913  2345 I system_server: Waiting for a blocking GC Alloc
+12-19 06:18:10.983  1913  2749 I system_server: Waiting for a blocking GC Alloc
+12-19 06:18:11.015  1913  2341 I system_server: Waiting for a blocking GC Alloc
+12-19 06:18:11.019  1913  1931 I system_server: Alloc young concurrent copying GC freed 4100(467KB) AllocSpace objects, 0(0B) LOS objects, 31% free, 11MB/16MB, paused 1.130ms total 97.719ms
+12-19 06:18:11.021  1913  1940 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 91.835ms
+12-19 06:18:11.021  1913  1940 I system_server: Starting a blocking GC Alloc
+12-19 06:18:11.021  1913  2708 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 62.774ms
+12-19 06:18:11.021  1913  2708 I system_server: Starting a blocking GC Alloc
+12-19 06:18:11.021  1913  3037 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 58.496ms
+12-19 06:18:11.021  1913  3037 I system_server: Starting a blocking GC Alloc
+12-19 06:18:11.022  1913  3047 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 58.034ms
+12-19 06:18:11.022  1913  3047 I system_server: Starting a blocking GC Alloc
+12-19 06:18:11.024  1913  3299 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 51.525ms
+12-19 06:18:11.024  1913  3299 I system_server: Starting a blocking GC Alloc
+12-19 06:18:11.024  1913  2476 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 49.859ms
+12-19 06:18:11.024  1913  2476 I system_server: Starting a blocking GC Alloc
+12-19 06:18:11.026  1699  1699 D Zygote  : Forked child process 4879
+12-19 06:18:11.028  1913  2382 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 51.597ms
+12-19 06:18:11.028  1913  2382 I system_server: Starting a blocking GC Alloc
+12-19 06:18:11.029  1913  2189 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 51.932ms
+12-19 06:18:11.029  1913  2189 I system_server: Starting a blocking GC Alloc
+12-19 06:18:11.029  1913  2345 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 50.758ms
+12-19 06:18:11.029  1913  2345 I system_server: Starting a blocking GC Alloc
+12-19 06:18:11.029  1913  2749 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 46.316ms
+12-19 06:18:11.029  1913  2749 I system_server: Starting a blocking GC Alloc
+12-19 06:18:11.030  1913  2341 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 14.310ms
+12-19 06:18:11.030  1913  2341 I system_server: Starting a blocking GC Alloc
+12-19 06:18:11.030  3872  4875 E GCM     : Missing checkin config file
+12-19 06:18:11.032  3872  4875 W GCM     : GCM FAILED TO INITIALIZE - missing checkin
+12-19 06:18:11.037  4879  4879 W s.messaging:rc: Unexpected CPU variant for X86 using defaults: x86_64
+12-19 06:18:11.043  4768  4848 I EditSeq :   gc
+12-19 06:18:11.044  4768  4848 I EditSeq :   after g contents=[ref59:stream,ref57:stream,ref60:stream] render=ok
+12-19 06:18:11.058  4768  4848 I EditSeq :   save: ok
+12-19 06:18:11.058  4768  4848 I EditSeq : == gcfields
+12-19 06:18:11.062  4768  4848 I EditSeq :   start contents=[ref6:stream,ref7:stream,ref8:stream,ref9:stream,ref10:stream,ref11:stream,ref12:stream,ref13:stream,ref14:stream,ref15:stream,ref16:stream,ref17:stream,ref18:stream,ref19:stream,ref20:stream]
+12-19 06:18:11.085  4768  4848 I EditSeq :   fields found=6 added=6
+12-19 06:18:11.094  4768  4848 I EditSeq :   after f contents=[ref6:stream,ref7:stream,ref8:stream,ref9:stream,ref10:stream,ref11:stream,ref12:stream,ref13:stream,ref14:stream,ref15:stream,ref16:stream,ref17:stream,ref18:stream,ref19:stream,ref20:stream] render=ok
+12-19 06:18:11.104  4768  4848 I uk.jj.pdfpro: Explicit concurrent copying GC freed 12378(443KB) AllocSpace objects, 1(68KB) LOS objects, 49% free, 1747KB/3495KB, paused 1.155ms total 9.794ms
+12-19 06:18:11.109  3872  4875 E GCM     : Missing checkin config file
+12-19 06:18:11.109  3872  4875 W GCM     : GCM FAILED TO INITIALIZE - missing checkin
+12-19 06:18:11.150  3872  4027 I .gms.persisten: Starting a blocking GC Alloc
+12-19 06:18:11.151  3872  4027 I .gms.persisten: Starting a blocking GC Alloc
+12-19 06:18:11.174  3872  4216 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Updating password complexity components state.
+12-19 06:18:11.179  3872  4216 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.admin.DeviceAdminReceiver
+12-19 06:18:11.179  3872  4216 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.ui.SetNewPasswordActivity
+12-19 06:18:11.195  3872  4897 I .gms.persisten: Waiting for a blocking GC Alloc
+12-19 06:18:11.214  3872  4899 I .gms.persisten: Waiting for a blocking GC Alloc
+12-19 06:18:11.232  3872  4023 I .gms.persisten: Waiting for a blocking GC Alloc
+12-19 06:18:11.236  3872  4026 I .gms.persisten: Waiting for a blocking GC Alloc
+12-19 06:18:11.241  3872  4876 I .gms.persisten: Waiting for a blocking GC Alloc
+12-19 06:18:11.248  3872  4027 I .gms.persisten: Alloc young concurrent copying GC freed 36186(2095KB) AllocSpace objects, 0(0B) LOS objects, 41% free, 7722KB/12MB, paused 3.491ms total 97.487ms
+12-19 06:18:11.248  4879  4879 D ApplicationLoaders: Returning zygote-cached class loader: /system/framework/android.hidl.base-V1.0-java.jar
+12-19 06:18:11.248  4879  4879 D ApplicationLoaders: Returning zygote-cached class loader: /system/framework/android.hidl.manager-V1.0-java.jar
+12-19 06:18:11.248  4879  4879 D ApplicationLoaders: Returning zygote-cached class loader: /system/framework/android.hidl.base-V1.0-java.jar
+12-19 06:18:11.250  3872  4897 I .gms.persisten: WaitForGcToComplete blocked Alloc on HeapTrim for 55.428ms
+12-19 06:18:11.250  3872  4897 I .gms.persisten: Starting a blocking GC Alloc
+12-19 06:18:11.251  3872  4899 I .gms.persisten: WaitForGcToComplete blocked Alloc on HeapTrim for 37.464ms
+12-19 06:18:11.251  3872  4899 I .gms.persisten: Starting a blocking GC Alloc
+12-19 06:18:11.252  3872  4875 E WakeLock: GCM_HB_ALARM release without a matched acquire!
+12-19 06:18:11.252  3872  4875 W WakeLock: GCM_HB_ALARM counter does not exist
+12-19 06:18:11.253  3872  4023 I .gms.persisten: WaitForGcToComplete blocked Alloc on HeapTrim for 20.632ms
+12-19 06:18:11.253  3872  4023 I .gms.persisten: Starting a blocking GC Alloc
+12-19 06:18:11.253  3872  4026 I .gms.persisten: WaitForGcToComplete blocked Alloc on HeapTrim for 16.995ms
+12-19 06:18:11.254  3872  4026 I .gms.persisten: Starting a blocking GC Alloc
+12-19 06:18:11.255  3872  4876 I .gms.persisten: WaitForGcToComplete blocked Alloc on HeapTrim for 14.732ms
+12-19 06:18:11.255  3872  4876 I .gms.persisten: Starting a blocking GC Alloc
+12-19 06:18:11.256  4879  4879 I s.messaging:rc: The ClassLoaderContext is a special shared library.
+12-19 06:18:11.260  4879  4879 I s.messaging:rc: The ClassLoaderContext is a special shared library.
+12-19 06:18:11.276  4768  4848 I uk.jj.pdfpro: Explicit concurrent copying GC freed 8359(260KB) AllocSpace objects, 0(0B) LOS objects, 50% free, 1519KB/3055KB, paused 1.097ms total 6.255ms
+12-19 06:18:11.283  1913  1994 I system_server: Starting a blocking GC Alloc
+12-19 06:18:11.283  1913  1994 I system_server: Starting a blocking GC Alloc
+12-19 06:18:11.295  3872  4026 E AsyncOperation: serviceID=51, operation=GetExperimentTokensOperationCall
+12-19 06:18:11.295  3872  4026 E AsyncOperation: OperationException[Status{statusCode=No config packages for log source, or config package not registered, resolution=null}]
+12-19 06:18:11.295  3872  4026 E AsyncOperation: 	at aoob.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):93)
+12-19 06:18:11.295  3872  4026 E AsyncOperation: 	at aoob.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):86)
+12-19 06:18:11.295  3872  4026 E AsyncOperation: 	at aabt.run(:com.google.android.gms@202414023@20.24.14 (040800-319035315):9)
+12-19 06:18:11.295  3872  4026 E AsyncOperation: 	at bnin.run(:com.google.android.gms@202414023@20.24.14 (040800-319035315):2)
+12-19 06:18:11.295  3872  4026 E AsyncOperation: 	at soy.b(:com.google.android.gms@202414023@20.24.14 (040800-319035315):12)
+12-19 06:18:11.295  3872  4026 E AsyncOperation: 	at soy.run(:com.google.android.gms@202414023@20.24.14 (040800-319035315):7)
+12-19 06:18:11.295  3872  4026 E AsyncOperation: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
+12-19 06:18:11.295  3872  4026 E AsyncOperation: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
+12-19 06:18:11.295  3872  4026 E AsyncOperation: 	at sux.run(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
+12-19 06:18:11.295  3872  4026 E AsyncOperation: 	at java.lang.Thread.run(Thread.java:919)
+12-19 06:18:11.315  1913  1913 I system_server: Waiting for a blocking GC Alloc
+12-19 06:18:11.349  1913  3037 I system_server: Waiting for a blocking GC Alloc
+12-19 06:18:11.360  1913  1994 I system_server: Clamp target GC heap from 17MB to 16MB
+12-19 06:18:11.360  1913  1994 I system_server: Alloc concurrent copying GC freed 7521(856KB) AllocSpace objects, 4(296KB) LOS objects, 30% free, 11MB/16MB, paused 1.363ms total 76.784ms
+12-19 06:18:11.360  1913  1913 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 45.474ms
+12-19 06:18:11.360  1913  1913 I system_server: Starting a blocking GC Alloc
+12-19 06:18:11.361  1913  3037 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 11.518ms
+12-19 06:18:11.361  1913  3037 I system_server: Starting a blocking GC Alloc
+12-19 06:18:11.414  4879  4879 I MultiDex: VM with version 2.1.0 has multidex support
+12-19 06:18:11.414  4879  4879 I MultiDex: install
+12-19 06:18:11.414  4879  4879 I MultiDex: VM has multidex support, MultiDex support library is disabled.
+12-19 06:18:11.423  1913  2001 I InputReader: Reconfiguring input devices.  changes=0x00000010
+12-19 06:18:11.443  2325  2472 W Icing   : No valid account for uploading user actions
+12-19 06:18:11.449  4768  4848 I uk.jj.pdfpro: Explicit concurrent copying GC freed 5(32KB) AllocSpace objects, 0(0B) LOS objects, 50% free, 1519KB/3055KB, paused 1.085ms total 9.213ms
+12-19 06:18:11.467  1913  2189 W system_server: Long monitor contention with owner ActivityManager (1939) at void com.android.server.am.BroadcastQueue.processNextBroadcast(boolean)(BroadcastQueue.java:948) waiters=4 in int com.android.server.am.ActivityManagerService.broadcastIntent(android.app.IApplicationThread, android.content.Intent, java.lang.String, android.content.IIntentReceiver, int, java.lang.String, android.os.Bundle, java.lang.String[], int, android.os.Bundle, boolean, boolean, int) for 171ms
+12-19 06:18:11.480  3872  4901 I NetworkManagementSocketTagger: tagSocketFd(-1, 805307399, -1) failed with errno-9
+12-19 06:18:11.484  1913  1941 I system_server: Starting a blocking GC Alloc
+12-19 06:18:11.484  1913  1941 I system_server: Starting a blocking GC Alloc
+12-19 06:18:11.485  1913  1931 I system_server: Waiting for a blocking GC Alloc
+12-19 06:18:11.486  1913  1951 I system_server: Waiting for a blocking GC Alloc
+12-19 06:18:11.492  2325  2472 I Icing   : Usage reports ok 0, Failed Usage reports 0, indexed 0, rejected 0
+12-19 06:18:11.521  1913  2372 I system_server: Waiting for a blocking GC Alloc
+12-19 06:18:11.521  1913  2476 I system_server: Waiting for a blocking GC Alloc
+12-19 06:18:11.523  1698  1698 I Zygote  : Process 3013 exited due to signal 9 (Killed)
+12-19 06:18:11.529  1913  3037 I system_server: Waiting for a blocking GC Alloc
+12-19 06:18:11.529  1913  2708 I system_server: IncrementDisableThreadFlip blocked for 12.644ms
+12-19 06:18:11.530  1913  2708 I system_server: Waiting for a blocking GC Alloc
+12-19 06:18:11.533  2325  2472 W Icing   : No valid account for uploading user actions
+12-19 06:18:11.535  1913  2341 I system_server: Waiting for a blocking GC Alloc
+12-19 06:18:11.539  1913  1941 I system_server: Alloc young concurrent copying GC freed 8762(643KB) AllocSpace objects, 3(264KB) LOS objects, 30% free, 11MB/16MB, paused 1.060ms total 54.013ms
+12-19 06:18:11.539  1913  1941 I libprocessgroup: Successfully killed process cgroup uid 10076 pid 3013 in 0ms
+12-19 06:18:11.540  1913  1931 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 54.977ms
+12-19 06:18:11.540  1913  1931 I system_server: Starting a blocking GC Alloc
+12-19 06:18:11.540  1913  1951 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 54.840ms
+12-19 06:18:11.540  1913  1951 I system_server: Starting a blocking GC Alloc
+12-19 06:18:11.541  1913  2372 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 20.241ms
+12-19 06:18:11.541  1913  2372 I system_server: Starting a blocking GC Alloc
+12-19 06:18:11.541  1913  2476 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 20.493ms
+12-19 06:18:11.541  1913  2476 I system_server: Starting a blocking GC Alloc
+12-19 06:18:11.542  1913  3037 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 12.513ms
+12-19 06:18:11.542  1913  3037 I system_server: Starting a blocking GC Alloc
+12-19 06:18:11.543  1913  2708 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 13.130ms
+12-19 06:18:11.543  1913  2708 I system_server: Starting a blocking GC Alloc
+12-19 06:18:11.544  1913  2341 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 8.871ms
+12-19 06:18:11.544  1913  2341 I system_server: Starting a blocking GC Alloc
+12-19 06:18:11.560  2325  2472 I Icing   : Usage reports ok 0, Failed Usage reports 0, indexed 0, rejected 0
+12-19 06:18:11.580  1913  2345 W system_server: Long monitor contention with owner Binder:1913_6 (2341) at android.content.ComponentName com.android.server.am.ActivityManagerService.startService(android.app.IApplicationThread, android.content.Intent, java.lang.String, boolean, java.lang.String, int)(ActivityManagerService.java:13909) waiters=8 in void com.android.server.am.ActivityManagerService.publishContentProviders(android.app.IApplicationThread, java.util.List) for 125ms
+12-19 06:18:11.582  1913  3047 W system_server: Long monitor contention with owner Binder:1913_6 (2341) at android.content.ComponentName com.android.server.am.ActivityManagerService.startService(android.app.IApplicationThread, android.content.Intent, java.lang.String, boolean, java.lang.String, int)(ActivityManagerService.java:13909) waiters=9 in boolean com.android.server.am.ActivityManagerService.refContentProvider(android.os.IBinder, int, int) for 127ms
+12-19 06:18:11.587  1913  2001 I InputReader: Reconfiguring input devices.  changes=0x00000010
+12-19 06:18:11.589  3955  4061 W PhenotypeToGsaConfigs: Can't format flag AndroidGsaVelourJars__velour_birthdaydoodle_jar__name to integer.
+12-19 06:18:11.589  3955  4061 W PhenotypeToGsaConfigs: Can't format flag AndroidGsaVelourJars__velour_call_jar__name to integer.
+12-19 06:18:11.589  3955  4061 W PhenotypeToGsaConfigs: Can't format flag AndroidGsaVelourJars__velour_canvas_jar__name to integer.
+12-19 06:18:11.589  3955  4061 W PhenotypeToGsaConfigs: Can't format flag AndroidGsaVelourJars__velour_chkpkg_jar__name to integer.
+12-19 06:18:11.589  3955  4061 W PhenotypeToGsaConfigs: Can't format flag AndroidGsaVelourJars__velour_crashtest_jar__name to integer.
+12-19 06:18:11.589  3955  4061 W PhenotypeToGsaConfigs: Can't format flag AndroidGsaVelourJars__velour_dining_jar__name to integer.
+12-19 06:18:11.589  3955  4061 W PhenotypeToGsaConfigs: Can't format flag AndroidGsaVelourJars__velour_doodle_notifications_jar__name to integer.
+12-19 06:18:11.589  3955  4061 W PhenotypeToGsaConfigs: Can't format flag AndroidGsaVelourJars__velour_imageviewer_jar__name to integer.
+12-19 06:18:11.590  3955  4061 W PhenotypeToGsaConfigs: Can't format flag AndroidGsaVelourJars__velour_ipa_jar__name to integer.
+12-19 06:18:11.590  3955  4061 W PhenotypeToGsaConfigs: Can't format flag AndroidGsaVelourJars__velour_jslocation_jar__name to integer.
+12-19 06:18:11.590  3955  4061 W PhenotypeToGsaConfigs: Can't format flag AndroidGsaVelourJars__velour_localintent_jar__name to integer.
+12-19 06:18:11.590  3955  4061 W PhenotypeToGsaConfigs: Can't format flag AndroidGsaVelourJars__velour_messaging_jar__name to integer.
+12-19 06:18:11.590  3955  4061 W PhenotypeToGsaConfigs: Can't format flag AndroidGsaVelourJars__velour_nativesrp_activity_jar__name to integer.
+12-19 06:18:11.590  3955  4061 W PhenotypeToGsaConfigs: Can't format flag AndroidGsaVelourJars__velour_nativesrp_presenter_jar__name to integer.
+12-19 06:18:11.590  3955  4061 W PhenotypeToGsaConfigs: Can't format flag AndroidGsaVelourJars__velour_nowcontent_jar__name to integer.
+12-19 06:18:11.590  3955  4061 W PhenotypeToGsaConfigs: Can't format flag AndroidGsaVelourJars__velour_recents_activity_jar__name to integer.
+12-19 06:18:11.590  3955  4061 W PhenotypeToGsaConfigs: Can't format flag AndroidGsaVelourJars__velour_save_jar__name to integer.
+12-19 06:18:11.590  3955  4061 W PhenotypeToGsaConfigs: Can't format flag AndroidGsaVelourJars__velour_searchresults_activity_jar__name to integer.
+12-19 06:18:11.590  3955  4061 W PhenotypeToGsaConfigs: Can't format flag AndroidGsaVelourJars__velour_test_jar__name to integer.
+12-19 06:18:11.590  3955  4061 W PhenotypeToGsaConfigs: Can't format flag AndroidGsaVelourJars__velour_weather_jar__name to integer.
+12-19 06:18:11.590  3955  4061 W PhenotypeToGsaConfigs: Can't format flag bindle_flags__bloblobber_blob to integer.
+12-19 06:18:11.590  3955  4061 W PhenotypeToGsaConfigs: Can't format flag bindle_flags__velour_jar to integer.
+12-19 06:18:11.607  4768  4848 I uk.jj.pdfpro: Explicit concurrent copying GC freed 5(32KB) AllocSpace objects, 0(0B) LOS objects, 50% free, 1519KB/3055KB, paused 599us total 6.267ms
+12-19 06:18:11.646  3955  4050 I ModelDownloadListener: Schdedule model download
+12-19 06:18:11.654  2394  2394 D CarrierSvcBindHelper: No carrier app for: 0
+12-19 06:18:11.655  1913  2011 I system_server: Starting a blocking GC Alloc
+12-19 06:18:11.656  1913  2011 I system_server: Starting a blocking GC Alloc
+12-19 06:18:11.657  1913  2013 I system_server: Waiting for a blocking GC Alloc
+12-19 06:18:11.657  1913  1913 I system_server: Waiting for a blocking GC Alloc
+12-19 06:18:11.657  1913  3058 I system_server: Waiting for a blocking GC Alloc
+12-19 06:18:11.658  1913  1930 I system_server: Waiting for a blocking GC Alloc
+12-19 06:18:11.665  1913  3299 I system_server: Waiting for a blocking GC Alloc
+12-19 06:18:11.674  1913  2749 I system_server: Waiting for a blocking GC Alloc
+12-19 06:18:11.674  1913  3037 I system_server: IncrementDisableThreadFlip blocked for 14.616ms
+12-19 06:18:11.675  1913  3037 I system_server: Waiting for a blocking GC Alloc
+12-19 06:18:11.676  1913  3035 I system_server: IncrementDisableThreadFlip blocked for 16.664ms
+12-19 06:18:11.692  1913  2011 I system_server: Alloc young concurrent copying GC freed 12970(856KB) AllocSpace objects, 2(40KB) LOS objects, 30% free, 11MB/16MB, paused 1.059ms total 35.105ms
+12-19 06:18:11.692  1913  2013 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 35.301ms
+12-19 06:18:11.692  1913  2013 I system_server: Starting a blocking GC Alloc
+12-19 06:18:11.693  1913  1913 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 36.276ms
+12-19 06:18:11.693  1913  1913 I system_server: Starting a blocking GC Alloc
+12-19 06:18:11.694  1913  3058 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 37.123ms
+12-19 06:18:11.695  1913  3058 I system_server: Starting a blocking GC Alloc
+12-19 06:18:11.695  1913  1930 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 37.293ms
+12-19 06:18:11.695  1913  1930 I system_server: Starting a blocking GC Alloc
+12-19 06:18:11.696  1913  3299 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 31.547ms
+12-19 06:18:11.696  1913  3299 I system_server: Starting a blocking GC Alloc
+12-19 06:18:11.697  1913  2749 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 23.816ms
+12-19 06:18:11.697  1913  2749 I system_server: Starting a blocking GC Alloc
+12-19 06:18:11.698  1913  3037 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 23.271ms
+12-19 06:18:11.698  1913  3037 I system_server: Starting a blocking GC Alloc
+12-19 06:18:11.700  1913  1938 E memtrack: Couldn't load memtrack module
+12-19 06:18:11.700  1913  1938 W android.os.Debug: failed to get memory consumption info: -1
+12-19 06:18:11.756  3872  4901 E GCM     : Missing checkin config file
+12-19 06:18:11.756  3872  4901 W GCM     : GCM FAILED TO INITIALIZE - missing checkin
+12-19 06:18:11.761  4768  4848 I EditSeq :   gc
+12-19 06:18:11.769  4768  4848 I EditSeq :   after g contents=[ref6:stream,ref7:stream,ref8:stream,ref9:stream,ref10:stream,ref11:stream,ref12:stream,ref13:stream,ref14:stream,ref15:stream,ref16:stream,ref17:stream,ref18:stream,ref19:stream,ref20:stream] render=ok
+12-19 06:18:11.775  4768  4848 I EditSeq :   save: ok
+12-19 06:18:11.775  4768  4848 I EditSeq : == gcdraft
+12-19 06:18:11.777  4768  4848 I EditSeq :   start contents=[ref6:stream,ref7:stream,ref8:stream,ref9:stream,ref10:stream,ref11:stream,ref12:stream,ref13:stream,ref14:stream,ref15:stream,ref16:stream,ref17:stream,ref18:stream,ref19:stream,ref20:stream]
+12-19 06:18:11.784  3872  4665 I aorp    : updateFromConfigurations using legacy put method [CONTEXT service_id=204 ]
+12-19 06:18:11.824  1808  1827 E statsd  : Found dropped events: 1 error -5 last atom tag 41 from uid 1000
+12-19 06:18:11.830  1913  1913 I system_server: Starting a blocking GC Alloc
+12-19 06:18:11.830  1913  1913 I system_server: Starting a blocking GC Alloc
+12-19 06:18:11.874  1913  1913 I system_server: ThreadFlipBegin blocked for 10.303ms
+12-19 06:18:11.882  1913  2341 I system_server: IncrementDisableThreadFlip blocked for 17.917ms
+12-19 06:18:11.889  4768  4848 I EditSeq :   edit ok=true note=The new text is longer than the space the paragraph had and runs into the text below. Shorten it, or undo.
+12-19 06:18:11.892  4768  4848 I EditSeq :   after e contents=[ref59:stream,ref57:stream,ref60:stream] render=ok
+12-19 06:18:11.898  1913  3037 I system_server: Waiting for a blocking GC Alloc
+12-19 06:18:11.903  1913  3058 I system_server: IncrementDisableThreadFlip blocked for 39.224ms
+12-19 06:18:11.905  4768  4848 I EditSeq :   draft: ok
+12-19 06:18:11.907  4768  4848 I EditSeq :   after r contents=[ref59:stream,ref57:stream,ref60:stream] render=ok
+12-19 06:18:11.912  1913  3058 I system_server: Waiting for a blocking GC Alloc
+12-19 06:18:11.914  1913  2345 I system_server: Waiting for a blocking GC Alloc
+12-19 06:18:11.917  1913  2372 I system_server: Waiting for a blocking GC Alloc
+12-19 06:18:11.922  1913  1913 I system_server: Alloc young concurrent copying GC freed 5142(632KB) AllocSpace objects, 3(140KB) LOS objects, 28% free, 11MB/16MB, paused 6.775ms total 91.489ms
+12-19 06:18:11.922  1913  3037 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 24.030ms
+12-19 06:18:11.922  1913  3037 I system_server: Starting a blocking GC Alloc
+12-19 06:18:11.924  2325  2472 I Icing   : updateResources: need to parse acek{com.google.android.googlequicksearchbox}
+12-19 06:18:11.927  1913  3058 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 14.920ms
+12-19 06:18:11.927  1913  3058 I system_server: Starting a blocking GC Alloc
+12-19 06:18:11.927  1913  2345 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 12.328ms
+12-19 06:18:11.927  1913  2345 I system_server: Starting a blocking GC Alloc
+12-19 06:18:11.933  1913  2372 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 15.545ms
+12-19 06:18:11.933  1913  2372 I system_server: Starting a blocking GC Alloc
+12-19 06:18:11.933  1913  2712 W system_server: Long monitor contention with owner Binder:1913_1F (3299) at android.content.pm.PackageInfo com.android.server.pm.PackageManagerService.getPackageInfoInternal(java.lang.String, long, int, int, int)(PackageManagerService.java:4214) waiters=1 in android.content.pm.PackageInfo com.android.server.pm.PackageManagerService.getPackageInfoInternal(java.lang.String, long, int, int, int) for 105ms
+12-19 06:18:11.941  2325  4304 I Icing   : IndexChimeraService.getServiceInterface callingPackage=com.google.android.googlequicksearchbox componentName=agsa_icing_connection serviceId=32
+12-19 06:18:11.950  4768  4848 I uk.jj.pdfpro: Explicit concurrent copying GC freed 15189(574KB) AllocSpace objects, 1(68KB) LOS objects, 49% free, 1760KB/3521KB, paused 1.040ms total 42.493ms
+12-19 06:18:11.989  3872  4216 I Fitness : OnPackageChangedOperation got intent: Intent { act=android.intent.action.PACKAGE_CHANGED dat=package:com.google.android.gms flg=0x45000010 cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) } [CONTEXT service_id=17 ]
+12-19 06:18:11.990  3872  4845 I .gms.persisten: Starting a blocking GC Alloc
+12-19 06:18:11.990  3872  4845 I .gms.persisten: Starting a blocking GC Alloc
+12-19 06:18:12.014  3872  4905 I .gms.persisten: Waiting for a blocking GC Alloc
+12-19 06:18:12.030  3872  4665 I .gms.persisten: Waiting for a blocking GC Alloc
+12-19 06:18:12.031  3872  4650 I .gms.persisten: Waiting for a blocking GC Alloc
+12-19 06:18:12.033  3872  4117 I .gms.persisten: Waiting for a blocking GC Alloc
+12-19 06:18:12.038  3872  4216 I .gms.persisten: Waiting for a blocking GC Alloc
+12-19 06:18:12.040  3872  3872 I .gms.persisten: Waiting for a blocking GC Alloc
+12-19 06:18:12.044  1913  1945 I system_server: Starting a blocking GC Alloc
+12-19 06:18:12.044  1913  1945 I system_server: Starting a blocking GC Alloc
+12-19 06:18:12.044  3872  4876 I .gms.persisten: Waiting for a blocking GC Alloc
+12-19 06:18:12.050  3872  4027 I .gms.persisten: Waiting for a blocking GC Alloc
+12-19 06:18:12.052  3872  4845 I .gms.persisten: Alloc young concurrent copying GC freed 61095(3068KB) AllocSpace objects, 20(1308KB) LOS objects, 40% free, 7823KB/12MB, paused 3.123ms total 61.633ms
+12-19 06:18:12.055  2325  4304 I Icing   : IndexChimeraService.getServiceInterface callingPackage=com.google.android.googlequicksearchbox componentName=agsa_icing_connection serviceId=33
+12-19 06:18:12.055  3872  4905 I .gms.persisten: WaitForGcToComplete blocked Alloc on HeapTrim for 39.061ms
+12-19 06:18:12.055  3872  4905 I .gms.persisten: Starting a blocking GC Alloc
+12-19 06:18:12.055  3872  4665 I .gms.persisten: WaitForGcToComplete blocked Alloc on HeapTrim for 25.085ms
+12-19 06:18:12.055  3872  4665 I .gms.persisten: Starting a blocking GC Alloc
+12-19 06:18:12.056  3872  4650 I .gms.persisten: WaitForGcToComplete blocked Alloc on HeapTrim for 24.918ms
+12-19 06:18:12.056  3872  4650 I .gms.persisten: Starting a blocking GC Alloc
+12-19 06:18:12.056  3872  4117 I .gms.persisten: WaitForGcToComplete blocked Alloc on HeapTrim for 22.568ms
+12-19 06:18:12.056  3872  4117 I .gms.persisten: Starting a blocking GC Alloc
+12-19 06:18:12.056  3872  4216 I .gms.persisten: WaitForGcToComplete blocked Alloc on HeapTrim for 17.962ms
+12-19 06:18:12.056  3872  4216 I .gms.persisten: Starting a blocking GC Alloc
+12-19 06:18:12.058  3872  3872 I .gms.persisten: WaitForGcToComplete blocked Alloc on HeapTrim for 17.717ms
+12-19 06:18:12.058  3872  3872 I .gms.persisten: Starting a blocking GC Alloc
+12-19 06:18:12.058  3872  4876 I .gms.persisten: WaitForGcToComplete blocked Alloc on HeapTrim for 14.186ms
+12-19 06:18:12.058  3872  4876 I .gms.persisten: Starting a blocking GC Alloc
+12-19 06:18:12.062  3872  4027 I .gms.persisten: WaitForGcToComplete blocked Alloc on HeapTrim for 12.223ms
+12-19 06:18:12.062  3872  4027 I .gms.persisten: Starting a blocking GC Alloc
+12-19 06:18:12.075  1913  1943 I system_server: Waiting for a blocking GC Alloc
+12-19 06:18:12.078  1913  1932 I system_server: Waiting for a blocking GC Alloc
+12-19 06:18:12.086  4879  4904 I Bugle   : GServicesValues:
+12-19 06:18:12.086  4879  4904 I Bugle   : No bugle gservices keys/values
+12-19 06:18:12.106  4879  4879 W BugleStartup: StartupHandler: ContentProvider startup tasks did not execute before Application onCreate(), executed in onApplicationCreated().
+12-19 06:18:12.110  4879  4879 I Bugle   : BugleApplicationBase: Bugle version: 4.1.067 (ettin_rc12_alldpi.x86.phone)
+12-19 06:18:12.123  3872  4901 E GCM     : Missing checkin config file
+12-19 06:18:12.124  3872  4901 W GCM     : GCM FAILED TO INITIALIZE - missing checkin
+12-19 06:18:12.126  4768  4848 I uk.jj.pdfpro: Explicit concurrent copying GC freed 8676(269KB) AllocSpace objects, 0(0B) LOS objects, 50% free, 1523KB/3059KB, paused 1.045ms total 11.275ms
+12-19 06:18:12.138  1913  1947 I system_server: Waiting for a blocking GC Alloc
+12-19 06:18:12.148  1913  1913 I system_server: Waiting for a blocking GC Alloc
+12-19 06:18:12.148  1913  2345 I system_server: Waiting for a blocking GC Alloc
+12-19 06:18:12.148  1913  2189 I system_server: Waiting for a blocking GC Alloc
+12-19 06:18:12.148  1913  1938 I system_server: Waiting for a blocking GC Alloc
+12-19 06:18:12.148  1913  2712 I system_server: Waiting for a blocking GC Alloc
+12-19 06:18:12.149  1913  3299 I system_server: Waiting for a blocking GC Alloc
+12-19 06:18:12.149  1913  3047 I system_server: Waiting for a blocking GC Alloc
+12-19 06:18:12.149  1913  3035 I system_server: Waiting for a blocking GC Alloc
+12-19 06:18:12.149  1913  3032 I system_server: Waiting for a blocking GC Alloc
+12-19 06:18:12.150  1913  2708 I system_server: Waiting for a blocking GC Alloc
+12-19 06:18:12.150  1913  2341 I system_server: Waiting for a blocking GC Alloc
+12-19 06:18:12.150  1913  2476 I system_server: Waiting for a blocking GC Alloc
+12-19 06:18:12.150  1913  2382 I system_server: Waiting for a blocking GC Alloc
+12-19 06:18:12.150  1913  3037 I system_server: Waiting for a blocking GC Alloc
+12-19 06:18:12.150  1913  2372 I system_server: Waiting for a blocking GC Alloc
+12-19 06:18:12.152  1913  3058 I system_server: Waiting for a blocking GC Alloc
+12-19 06:18:12.152  1913  2749 I system_server: Waiting for a blocking GC Alloc
+12-19 06:18:12.164  1913  2086 I system_server: Waiting for a blocking GC Alloc
+12-19 06:18:12.193  1913  1945 I system_server: Clamp target GC heap from 16MB to 16MB
+12-19 06:18:12.193  1913  1945 I system_server: Alloc concurrent copying GC freed 14120(1154KB) AllocSpace objects, 4(1004KB) LOS objects, 32% free, 10MB/16MB, paused 2.219ms total 149.038ms
+12-19 06:18:12.194  1913  1943 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 118.760ms
+12-19 06:18:12.194  1913  1943 I system_server: Starting a blocking GC Alloc
+12-19 06:18:12.195  1913  1932 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 116.292ms
+12-19 06:18:12.195  1913  1932 I system_server: Starting a blocking GC Alloc
+12-19 06:18:12.196  1913  1947 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 58.560ms
+12-19 06:18:12.196  1913  1947 I system_server: Starting a blocking GC Alloc
+12-19 06:18:12.196  1913  1913 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 48.777ms
+12-19 06:18:12.196  1913  1913 I system_server: Starting a blocking GC Alloc
+12-19 06:18:12.197  1913  2345 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 48.956ms
+12-19 06:18:12.197  1913  2345 I system_server: Starting a blocking GC Alloc
+12-19 06:18:12.197  1913  2189 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 49.214ms
+12-19 06:18:12.197  1913  2189 I system_server: Starting a blocking GC Alloc
+12-19 06:18:12.198  1913  1938 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 50.160ms
+12-19 06:18:12.198  1913  1938 I system_server: Starting a blocking GC Alloc
+12-19 06:18:12.198  1913  2712 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 50.240ms
+12-19 06:18:12.198  1913  2712 I system_server: Starting a blocking GC Alloc
+12-19 06:18:12.198  1913  3299 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 49.925ms
+12-19 06:18:12.198  1913  3299 I system_server: Starting a blocking GC Alloc
+12-19 06:18:12.199  1913  3047 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 49.563ms
+12-19 06:18:12.199  1913  3047 I system_server: Starting a blocking GC Alloc
+12-19 06:18:12.199  1913  3035 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 49.296ms
+12-19 06:18:12.199  1913  3035 I system_server: Starting a blocking GC Alloc
+12-19 06:18:12.199  1913  3032 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 49.326ms
+12-19 06:18:12.199  1913  3032 I system_server: Starting a blocking GC Alloc
+12-19 06:18:12.199  1913  2708 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 49.311ms
+12-19 06:18:12.199  1913  2708 I system_server: Starting a blocking GC Alloc
+12-19 06:18:12.199  1913  2341 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 49.314ms
+12-19 06:18:12.199  1913  2341 I system_server: Starting a blocking GC Alloc
+12-19 06:18:12.199  1913  2476 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 49.285ms
+12-19 06:18:12.199  1913  2476 I system_server: Starting a blocking GC Alloc
+12-19 06:18:12.199  1913  2382 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 49.297ms
+12-19 06:18:12.199  1913  2382 I system_server: Starting a blocking GC Alloc
+12-19 06:18:12.199  1913  3037 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 49.115ms
+12-19 06:18:12.200  1913  3037 I system_server: Starting a blocking GC Alloc
+12-19 06:18:12.200  1913  2372 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 49.529ms
+12-19 06:18:12.200  1913  2372 I system_server: Starting a blocking GC Alloc
+12-19 06:18:12.201  1913  2749 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 48.967ms
+12-19 06:18:12.201  1913  2749 I system_server: Starting a blocking GC Alloc
+12-19 06:18:12.203  1913  3058 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 51.852ms
+12-19 06:18:12.203  1913  3058 I system_server: Starting a blocking GC Alloc
+12-19 06:18:12.203  1913  2086 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 39.657ms
+12-19 06:18:12.203  1913  2086 I system_server: Starting a blocking GC Alloc
+12-19 06:18:12.212  3955  3955 I BgTaskExecutorImpl: Starting EXCLUSIVE background task UPDATE_HOTWORD_MODELS.
+12-19 06:18:12.226  3955  3989 I ModelDownloadController: requestHotwordModelUpdate modelType-OK_HEY_GOOGLE modelLocale-en-US
+12-19 06:18:12.226  3955  3989 I ModelDownloadController: #requestHotwordModelDownload
+12-19 06:18:12.226  3955  3989 I ModelDownloadController: Model download canceled - previously pending request found
+12-19 06:18:12.226  3955  3989 I ModelDownloadController: Model download failed
+12-19 06:18:12.272  2394  2394 D CarrierSvcBindHelper: No carrier app for: 0
+12-19 06:18:12.289  4768  4848 I uk.jj.pdfpro: Explicit concurrent copying GC freed 5(32KB) AllocSpace objects, 0(0B) LOS objects, 50% free, 1523KB/3059KB, paused 1.191ms total 12.829ms
+12-19 06:18:12.298  2325  2472 W Icing   : No valid account for uploading user actions
+12-19 06:18:12.302  3872  4216 I Fitness : FitCleanupIntentOperation received Intent android.intent.action.PACKAGE_CHANGED [CONTEXT service_id=17 ]
+12-19 06:18:12.322  2325  2472 I Icing   : Usage reports ok 0, Failed Usage reports 0, indexed 0, rejected 0
+12-19 06:18:12.329  1913  1932 I system_server: Starting a blocking GC Alloc
+12-19 06:18:12.329  1913  1932 I system_server: Starting a blocking GC Alloc
+12-19 06:18:12.332  1913  1930 I GnssBlacklistHelper: Update GNSS satellite blacklist:
+12-19 06:18:12.341  3872  4665 I aorp    : updateFromConfigurations using legacy put method [CONTEXT service_id=204 ]
+12-19 06:18:12.353  1913  4915 I system_server: Waiting for a blocking GC Alloc
+12-19 06:18:12.372  1913  1932 I system_server: ThreadFlipBegin blocked for 15.458ms
+12-19 06:18:12.374  1913  1930 I GnssLocationProvider: No GNSS Satellite Blacklist interface available
+12-19 06:18:12.374  3872  4901 E WakeLock: GCM_HB_ALARM release without a matched acquire!
+12-19 06:18:12.374  3872  4901 W WakeLock: GCM_HB_ALARM counter does not exist
+12-19 06:18:12.383  1913  2372 I system_server: IncrementDisableThreadFlip blocked for 22.933ms
+12-19 06:18:12.383  1913  2372 I system_server: Waiting for a blocking GC Alloc
+12-19 06:18:12.383  1913  2345 I system_server: Waiting for a blocking GC Alloc
+12-19 06:18:12.383  1913  1938 I system_server: IncrementDisableThreadFlip blocked for 22.622ms
+12-19 06:18:12.384  1913  1938 I system_server: Waiting for a blocking GC Alloc
+12-19 06:18:12.384  1913  3058 I system_server: IncrementDisableThreadFlip blocked for 12.789ms
+12-19 06:18:12.385  1913  3058 I system_server: Waiting for a blocking GC Alloc
+12-19 06:18:12.386  1913  3037 I system_server: IncrementDisableThreadFlip blocked for 14.507ms
+12-19 06:18:12.386  1913  3037 I system_server: Waiting for a blocking GC Alloc
+12-19 06:18:12.386  1913  2341 I system_server: IncrementDisableThreadFlip blocked for 22.928ms
+12-19 06:18:12.387  1913  2341 I system_server: Waiting for a blocking GC Alloc
+12-19 06:18:12.387  1913  3047 I system_server: Waiting for a blocking GC Alloc
+12-19 06:18:12.388  1913  1913 I system_server: Waiting for a blocking GC Alloc
+12-19 06:18:12.388  1913  3299 I system_server: Waiting for a blocking GC Alloc
+12-19 06:18:12.389  1913  1930 I system_server: Waiting for a blocking GC Alloc
+12-19 06:18:12.394  1913  3035 I system_server: Waiting for a blocking GC Alloc
+12-19 06:18:12.399  1913  1932 I system_server: Alloc young concurrent copying GC freed 9119(858KB) AllocSpace objects, 1(20KB) LOS objects, 32% free, 10MB/16MB, paused 9.587ms total 69.559ms
+12-19 06:18:12.401  1913  4915 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 48.542ms
+12-19 06:18:12.401  1913  4915 I system_server: Starting a blocking GC Alloc
+12-19 06:18:12.402  1913  2372 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 18.584ms
+12-19 06:18:12.402  1913  2372 I system_server: Starting a blocking GC Alloc
+12-19 06:18:12.402  1913  2345 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 18.775ms
+12-19 06:18:12.402  1913  2345 I system_server: Starting a blocking GC Alloc
+12-19 06:18:12.402  1913  1938 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 18.031ms
+12-19 06:18:12.402  1913  1938 I system_server: Starting a blocking GC Alloc
+12-19 06:18:12.402  1913  3058 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 16.824ms
+12-19 06:18:12.402  1913  3058 I system_server: Starting a blocking GC Alloc
+12-19 06:18:12.403  1913  3037 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 17.046ms
+12-19 06:18:12.403  1913  3037 I system_server: Starting a blocking GC Alloc
+12-19 06:18:12.404  1913  2341 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 16.952ms
+12-19 06:18:12.404  1913  2341 I system_server: Starting a blocking GC Alloc
+12-19 06:18:12.404  1913  3047 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 17.392ms
+12-19 06:18:12.404  1913  3047 I system_server: Starting a blocking GC Alloc
+12-19 06:18:12.404  1913  1913 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 16.848ms
+12-19 06:18:12.404  1913  1913 I system_server: Starting a blocking GC Alloc
+12-19 06:18:12.405  1913  3299 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 16.913ms
+12-19 06:18:12.405  1913  3299 I system_server: Starting a blocking GC Alloc
+12-19 06:18:12.406  1913  1930 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 16.278ms
+12-19 06:18:12.406  1913  1930 I system_server: Starting a blocking GC Alloc
+12-19 06:18:12.407  1913  3035 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 13.616ms
+12-19 06:18:12.407  1913  3035 I system_server: Starting a blocking GC Alloc
+12-19 06:18:12.417  2325  2472 W Icing   : No valid account for uploading user actions
+12-19 06:18:12.438  2268  2693 D NetworkMonitor/100: Forcing reevaluation for UID 10119. Dns signal count: 0
+12-19 06:18:12.449  2325  2472 I Icing   : Usage reports ok 0, Failed Usage reports 0, indexed 0, rejected 0
+12-19 06:18:12.455  4768  4848 I uk.jj.pdfpro: Explicit concurrent copying GC freed 5(32KB) AllocSpace objects, 0(0B) LOS objects, 50% free, 1523KB/3059KB, paused 1.037ms total 14.211ms
+12-19 06:18:12.514  2268  4929 D NetworkMonitor/100: PROBE_DNS connectivitycheck.gstatic.com 39ms OK 142.251.150.120,2001:4860:4826:7800::
+12-19 06:18:12.533  1913  2002 I system_server: Starting a blocking GC Alloc
+12-19 06:18:12.533  1913  2002 I system_server: Starting a blocking GC Alloc
+12-19 06:18:12.535  1913  2712 I system_server: Waiting for a blocking GC Alloc
+12-19 06:18:12.542  1913  4948 I system_server: Waiting for a blocking GC Alloc
+12-19 06:18:12.551  1913  2189 I system_server: Waiting for a blocking GC Alloc
+12-19 06:18:12.551  1913  3058 I system_server: Waiting for a blocking GC Alloc
+12-19 06:18:12.552  1913  3299 I system_server: Waiting for a blocking GC Alloc
+12-19 06:18:12.553  1913  2476 I system_server: IncrementDisableThreadFlip blocked for 6.121ms
+12-19 06:18:12.553  1913  2476 I system_server: Waiting for a blocking GC Alloc
+12-19 06:18:12.558  2268  4929 D NetworkMonitor/100: PROBE_HTTP http://connectivitycheck.gstatic.com/generate_204 time=38ms ret=204 request={Connection=[close], User-Agent=[Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/60.0.3112.32 Safari/537.36]} headers={null=[HTTP/1.1 204 No Content], Connection=[close], Content-Length=[0], Cross-Origin-Resource-Policy=[cross-origin], Date=[Sat, 19 Dec 2026 06:18:13 GMT], X-Android-Received-Millis=[1797661092557], X-Android-Response-Source=[NETWORK 204], X-Android-Selected-Protocol=[http/1.1], X-Android-Sent-Millis=[1797661092554]}
+12-19 06:18:12.559  1913  3037 I system_server: Waiting for a blocking GC Alloc
+12-19 06:18:12.560  1913  2345 I system_server: Waiting for a blocking GC Alloc
+12-19 06:18:12.560  1913  3035 I system_server: Waiting for a blocking GC Alloc
+12-19 06:18:12.560  1913  1913 I system_server: Waiting for a blocking GC Alloc
+12-19 06:18:12.563  1913  1995 I system_server: Waiting for a blocking GC Alloc
+12-19 06:18:12.568  1913  2002 I system_server: Alloc young concurrent copying GC freed 2095(481KB) AllocSpace objects, 0(0B) LOS objects, 31% free, 10MB/16MB, paused 2.522ms total 34.556ms
+12-19 06:18:12.568  1913  2712 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 32.880ms
+12-19 06:18:12.568  1913  2712 I system_server: Starting a blocking GC Alloc
+12-19 06:18:12.569  1913  4948 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 26.396ms
+12-19 06:18:12.569  1913  4948 I system_server: Starting a blocking GC Alloc
+12-19 06:18:12.569  1913  2189 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 18.198ms
+12-19 06:18:12.569  1913  2189 I system_server: Starting a blocking GC Alloc
+12-19 06:18:12.569  1913  3058 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 17.851ms
+12-19 06:18:12.569  1913  3058 I system_server: Starting a blocking GC Alloc
+12-19 06:18:12.569  1913  3299 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 17.006ms
+12-19 06:18:12.570  1913  3299 I system_server: Starting a blocking GC Alloc
+12-19 06:18:12.570  1913  2476 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 16.520ms
+12-19 06:18:12.570  1913  2476 I system_server: Starting a blocking GC Alloc
+12-19 06:18:12.570  1913  3037 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 11.294ms
+12-19 06:18:12.570  1913  3037 I system_server: Starting a blocking GC Alloc
+12-19 06:18:12.571  1913  2345 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 10.536ms
+12-19 06:18:12.571  1913  2345 I system_server: Starting a blocking GC Alloc
+12-19 06:18:12.571  1913  3035 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 10.453ms
+12-19 06:18:12.571  1913  3035 I system_server: Starting a blocking GC Alloc
+12-19 06:18:12.571  1913  1913 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 10.292ms
+12-19 06:18:12.571  1913  1913 I system_server: Starting a blocking GC Alloc
+12-19 06:18:12.571  1913  1995 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 7.414ms
+12-19 06:18:12.571  1913  1995 I system_server: Starting a blocking GC Alloc
+12-19 06:18:12.599  2268  4928 D NetworkMonitor/100: PROBE_DNS www.google.com 123ms OK 142.251.154.119,142.251.155.119,142.251.150.119,142.251.152.119,142.251.153.119,142.251.151.119,142.251.157.119,142.251.156.119,2001:4860:4828:7700::,2001:4860:482d:7700::,2001:4860:4829:7700::,2001:4860:482a:7700::,2001:4860:4827:7700::,2001:4860:482c:7700::,2001:4860:4826:7700::,2001:4860:482b:7700::
+12-19 06:18:12.607  4768  4848 I EditSeq :   gc
+12-19 06:18:12.609  4879  4879 W s.messaging:rc: Long monitor contention with owner GoogleApiHandler (4911) at boolean leo.a(len, android.content.ServiceConnection, java.lang.String)(SourceFile:9) waiters=0 in void lep.onServiceConnected(android.content.ComponentName, android.os.IBinder) for 102ms
+12-19 06:18:12.614  4768  4848 I EditSeq :   after g contents=[ref59:stream,ref57:stream,ref60:stream] render=ok
+12-19 06:18:12.624  3872  4845 I Fitness : OnPackageChangedOperation got intent: Intent { act=android.intent.action.PACKAGE_CHANGED dat=package:com.google.android.gsf flg=0x45000010 cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) } [CONTEXT service_id=17 ]
+12-19 06:18:12.635  4768  4848 I EditSeq :   fields found=6 added=6
+12-19 06:18:12.636  4768  4848 I EditSeq :   after f contents=[ref59:stream,ref57:stream,ref60:stream] render=ok
+12-19 06:18:12.640  4768  4848 I EditSeq :   save: ok
+12-19 06:18:12.662  4768  4848 I TestRunner: finished: sequences(uk.jj.pdfpro.EditSequenceTest)

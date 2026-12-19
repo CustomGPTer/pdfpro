@@ -1,9 +1,12 @@
-12-19 06:08:51.867  5527  5682 I TestRunner: started: starterWorkflowsRun(uk.jj.pdfpro.ProFeaturesTest)
-12-19 06:08:51.878  5940  5969 D libEGL  : Emulator has host GPU support, qemu.gles is set to 1.
-12-19 06:08:51.891  2056  5910 I GCoreUlr: WorldUpdater received intent Intent { act=com.google.android.location.reporting.ACTION_UPDATE_WORLD cmp=com.google.android.gms/com.google.android.location.reporting.service.DispatchingService (has extras) } with receiverAction init
-12-19 06:08:51.891  5940  5969 W libc    : Unable to set property "qemu.gles" to "1": connection failed; errno=13 (Permission denied)
-12-19 06:08:51.959  5940  5969 D libEGL  : loaded /vendor/lib64/egl/libEGL_emulation.so
-12-19 06:08:51.961  5527  5682 I ProTest : workflow Ready to email: 2104 bytes, 3 pages
-12-19 06:08:51.972  5527  5682 I ProTest : workflow Draft for review: 14135 bytes, 3 pages
-12-19 06:08:51.983  5527  5556 I uk.jj.pdfpro: Background concurrent copying GC freed 80887(4501KB) AllocSpace objects, 11(1856KB) LOS objects, 37% free, 10MB/16MB, paused 4.562ms total 313.810ms
-12-19 06:08:51.986  5527  5682 I TestRunner: finished: starterWorkflowsRun(uk.jj.pdfpro.ProFeaturesTest)
+12-19 06:18:15.066  4768  4848 I TestRunner: started: starterWorkflowsRun(uk.jj.pdfpro.ProFeaturesTest)
+12-19 06:18:15.104  2394  2394 D CarrierSvcBindHelper: No carrier app for: 0
+12-19 06:18:15.114  3872  4983 I .gms.persisten: Alloc young concurrent copying GC freed 23148(1705KB) AllocSpace objects, 9(436KB) LOS objects, 37% free, 8187KB/12MB, paused 1.084ms total 307.708ms
+12-19 06:18:15.115  3872  3872 I .gms.persisten: WaitForGcToComplete blocked Alloc on HeapTrim for 255.440ms
+12-19 06:18:15.115  3872  3872 I .gms.persisten: Starting a blocking GC Alloc
+12-19 06:18:15.117  3872  4037 I .gms.persisten: WaitForGcToComplete blocked Alloc on HeapTrim for 256.356ms
+12-19 06:18:15.117  3872  4037 I .gms.persisten: Starting a blocking GC Alloc
+12-19 06:18:15.118  3872  4845 I .gms.persisten: WaitForGcToComplete blocked Alloc on HeapTrim for 71.132ms
+12-19 06:18:15.118  3872  4845 I .gms.persisten: Starting a blocking GC Alloc
+12-19 06:18:15.124  4768  4848 I ProTest : workflow Ready to email: 2104 bytes, 3 pages
+12-19 06:18:15.145  4768  4848 I ProTest : workflow Draft for review: 14135 bytes, 3 pages
+12-19 06:18:15.156  4768  4848 I TestRunner: finished: starterWorkflowsRun(uk.jj.pdfpro.ProFeaturesTest)

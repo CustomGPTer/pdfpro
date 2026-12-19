@@ -2,7 +2,7 @@
 
 emulator-5554primaryß
 `
-EditSequenceTestuk.jj.pdfpro	sequences2ï¾˜ÙÀÁÀ:ò¾˜ÙÀŠÑÆB
+EditSequenceTestuk.jj.pdfpro	sequences2¡Ã˜ÙÀÏ1:¥Ã˜ÙÀÕ™ıB
 emulator-5554primary"´
 
 logcatandroid
@@ -17,7 +17,7 @@ p/home/runner/work/pdfpro/pdfpro/app/build/outputs/androidTest-results/connected
 device-info.cpuinfoandroidr
 p/home/runner/work/pdfpro/pdfpro/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 10/cpuinfoƒ
 r
-ProFeaturesTestuk.jj.pdfproconversionsMakeReadableFiles2ò¾˜Ù€àØÏ:ó¾˜Ù€›îB
+ProFeaturesTestuk.jj.pdfproconversionsMakeReadableFiles2¥Ã˜Ù€½•ˆ:¦Ã˜Ù€›îB
 emulator-5554primary"Æ
 
 logcatandroid°
@@ -32,7 +32,7 @@ p/home/runner/work/pdfpro/pdfpro/app/build/outputs/androidTest-results/connected
 device-info.cpuinfoandroidr
 p/home/runner/work/pdfpro/pdfpro/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 10/cpuinfo†
 s
-ProFeaturesTestuk.jj.pdfproversionHistoryKeepsAndRestores2ó¾˜ÙÀ¨¥:ó¾˜Ù€ÎB
+ProFeaturesTestuk.jj.pdfproversionHistoryKeepsAndRestores2¦Ã˜ÙÀ¨¥:¦Ã˜Ù€ï¹4B
 emulator-5554primary"È
 
 logcatandroid²
@@ -45,18 +45,10 @@ w/home/runner/work/pdfpro/pdfpro/app/build/outputs/androidTest-results/connected
 p/home/runner/work/pdfpro/pdfpro/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 10/meminfo"”
 
 device-info.cpuinfoandroidr
-p/home/runner/work/pdfpro/pdfpro/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 10/cpuinfoò
-
+p/home/runner/work/pdfpro/pdfpro/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 10/cpuinfoå
 c
-ProFeaturesTestuk.jj.pdfproarchiveCopies2ó¾˜ÙÀ¤ÿ:ô¾˜ÙÀÌ–‚B
-emulator-5554primaryŠ
-°java.lang.IllegalArgumentException: These fonts aren't built into the PDF, so it can't be made into PDF/A: ZapfDingbats. Print it to PDF again with fonts embedded, then try once more.
-at uk.jj.pdfpro.pdf.Archive.toPdfA(Archive.kt:65)
-at uk.jj.pdfpro.ProFeaturesTest.archiveCopies(ProFeaturesTest.kt:123)
-"java.lang.IllegalArgumentException°java.lang.IllegalArgumentException: These fonts aren't built into the PDF, so it can't be made into PDF/A: ZapfDingbats. Print it to PDF again with fonts embedded, then try once more.
-at uk.jj.pdfpro.pdf.Archive.toPdfA(Archive.kt:65)
-at uk.jj.pdfpro.ProFeaturesTest.archiveCopies(ProFeaturesTest.kt:123)
-"·
+ProFeaturesTestuk.jj.pdfproarchiveCopies2¦Ã˜ÙÀüğ5:§Ã˜Ù€üôˆB
+emulator-5554primary"·
 
 logcatandroid¡
 /home/runner/work/pdfpro/pdfpro/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 10/logcat-uk.jj.pdfpro.ProFeaturesTest-archiveCopies.txt"“
@@ -70,7 +62,7 @@ p/home/runner/work/pdfpro/pdfpro/app/build/outputs/androidTest-results/connected
 device-info.cpuinfoandroidr
 p/home/runner/work/pdfpro/pdfpro/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 10/cpuinfoˆ
 u
-ProFeaturesTestuk.jj.pdfprohiddenDataCleanKeepsFieldNames2ô¾˜ÙÀç„…:ô¾˜Ù€Í­B
+ProFeaturesTestuk.jj.pdfprohiddenDataCleanKeepsFieldNames2§Ã˜ÙÀşŞ–:§Ã˜Ù€øÎ£B
 emulator-5554primary"È
 
 logcatandroid²
@@ -85,7 +77,7 @@ p/home/runner/work/pdfpro/pdfpro/app/build/outputs/androidTest-results/connected
 device-info.cpuinfoandroidr
 p/home/runner/work/pdfpro/pdfpro/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 10/cpuinfoò
 j
-ProFeaturesTestuk.jj.pdfprostarterWorkflowsRun2ô¾˜Ù€ß¡Ÿ:ô¾˜Ù€ªóÏB
+ProFeaturesTestuk.jj.pdfprostarterWorkflowsRun2§Ã˜Ù€É¤:§Ã˜Ù€ÌšÕB
 emulator-5554primary"½
 
 logcatandroid§
@@ -98,9 +90,9 @@ w/home/runner/work/pdfpro/pdfpro/app/build/outputs/androidTest-results/connected
 p/home/runner/work/pdfpro/pdfpro/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 10/meminfo"”
 
 device-info.cpuinfoandroidr
-p/home/runner/work/pdfpro/pdfpro/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 10/cpuinfo‚
-r
-ProFeaturesTestuk.jj.pdfprofindAndRedactRemovesTheText2ô¾˜ÙÀÀ¤Ò:ô¾˜Ù€›€÷B
+p/home/runner/work/pdfpro/pdfpro/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 10/cpuinfo
+q
+ProFeaturesTestuk.jj.pdfprofindAndRedactRemovesTheText2§Ã˜Ù€Õ”Ö:¨Ã˜ÙÀ›…B
 emulator-5554primary"Å
 
 logcatandroid¯
@@ -113,10 +105,28 @@ w/home/runner/work/pdfpro/pdfpro/app/build/outputs/androidTest-results/connected
 p/home/runner/work/pdfpro/pdfpro/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 10/meminfo"”
 
 device-info.cpuinfoandroidr
-p/home/runner/work/pdfpro/pdfpro/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 10/cpuinfo˜
-}
-ProFeaturesTestuk.jj.pdfpro&vaultSealsOpensAndSurvivesAStopPartWay2ô¾˜Ù€­ôø:ö¾˜Ù€ˆç¸B
-emulator-5554primary"Ğ
+p/home/runner/work/pdfpro/pdfpro/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 10/cpuinfoÔ
+|
+ProFeaturesTestuk.jj.pdfpro&vaultSealsOpensAndSurvivesAStopPartWay2¨Ã˜Ù€•õ*:¨Ã˜ÙÀÉÓB
+emulator-5554primaryº
+
+Œjava.lang.OutOfMemoryError: Failed to allocate a 131088 byte allocation with 101104 free bytes and 98KB until OOM, target footprint 16777216, growth limit 16777216
+at org.bouncycastle.crypto.generators.SCrypt.SMix(Unknown Source:44)
+at org.bouncycastle.crypto.generators.SCrypt.MFcrypt(Unknown Source:37)
+at org.bouncycastle.crypto.generators.SCrypt.generate(Unknown Source:44)
+at uk.jj.pdfpro.security.ProLock.derive(ProLock.kt:44)
+at uk.jj.pdfpro.security.ProLock.setSecret(ProLock.kt:53)
+at uk.jj.pdfpro.security.ProLock.setSecret$default(ProLock.kt:50)
+at uk.jj.pdfpro.ProFeaturesTest.vaultSealsOpensAndSurvivesAStopPartWay(ProFeaturesTest.kt:150)
+java.lang.OutOfMemoryErrorŒjava.lang.OutOfMemoryError: Failed to allocate a 131088 byte allocation with 101104 free bytes and 98KB until OOM, target footprint 16777216, growth limit 16777216
+at org.bouncycastle.crypto.generators.SCrypt.SMix(Unknown Source:44)
+at org.bouncycastle.crypto.generators.SCrypt.MFcrypt(Unknown Source:37)
+at org.bouncycastle.crypto.generators.SCrypt.generate(Unknown Source:44)
+at uk.jj.pdfpro.security.ProLock.derive(ProLock.kt:44)
+at uk.jj.pdfpro.security.ProLock.setSecret(ProLock.kt:53)
+at uk.jj.pdfpro.security.ProLock.setSecret$default(ProLock.kt:50)
+at uk.jj.pdfpro.ProFeaturesTest.vaultSealsOpensAndSurvivesAStopPartWay(ProFeaturesTest.kt:150)
+"Ğ
 
 logcatandroidº
 ·/home/runner/work/pdfpro/pdfpro/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 10/logcat-uk.jj.pdfpro.ProFeaturesTest-vaultSealsOpensAndSurvivesAStopPartWay.txt"“

@@ -1,25 +1,86 @@
-12-19 06:08:50.222  5527  5682 I TestRunner: started: conversionsMakeReadableFiles(uk.jj.pdfpro.ProFeaturesTest)
-12-19 06:08:50.289  2056  3822 I MagicTether: [HostValidator] InvalidHost. MobileData: true, Tethering: true, whitelist: false, ble: false
-12-19 06:08:50.295  1913  2343 I WifiService: getWifiApConfiguration uid=10118
-12-19 06:08:50.300  2208  3609 I GmsSyncPolicyEngine: Periodic sync 3 disabled
-12-19 06:08:50.301  2208  4588 I MdiSyncModule: module initialization completed
-12-19 06:08:50.309  2056  2056 I MagicTether: [AutoDisconnectIntentOperation] Canceling task.
-12-19 06:08:50.360  2208  5025 I NearbyDiscovery: FastPair: HeadsetPieceImage, grant permission files:0 [CONTEXT service_id=49 ]
-12-19 06:08:50.360  2208  5025 I ExposureNotification: ExposureNotificationInitIntentOperation.onInitRuntimeState [CONTEXT service_id=236 ]
-12-19 06:08:50.381  2208  5025 I NearbySharing: Runtime state initialization complete. Sharing is disabled. [CONTEXT service_id=194 ]
-12-19 06:08:50.408  2056  2056 I ExposureNotification: ExposureNotificationInternalService.onCreate, com.google.android.gms.nearby.exposurenotification.service.ExposureNotificationInternalChimeraService@a5e7582 [CONTEXT service_id=236 ]
-12-19 06:08:50.410  2056  2056 I ExposureNotification: ExposureServiceInternalService.onStartCommand, Intent { act=com.google.android.gms.nearby.exposurenotification.service.ACTION_CLIENT_CHANGE cmp=com.google.android.gms/.nearby.exposurenotification.service.ExposureNotificationInternalService } [CONTEXT service_id=236 ]
-12-19 06:08:50.447  1664  5920 E ResolverController: No valid NAT64 prefix (100, <unspecified>/0)
-12-19 06:08:50.466  2208  2537 I Icing   : updateResources: need to parse acek{com.google.android.gms}
-12-19 06:08:50.468  2056  5486 I MagicTether: [AutoDisconnectIntentOperation] Canceling task.
-12-19 06:08:50.471  2208  5246 I DeletedNullContactsCleanup: Scheduling the service.
-12-19 06:08:50.479  2056  2056 I ExposureNotification: Utils#isSupported enabled=true, isDeviceSupported=true, isBluetoothSupported=false, BluetoothAdapter.isMultipleAdvertisementSupported=false [CONTEXT service_id=236 ]
-12-19 06:08:50.480  2056  2056 I ExposureNotification: Exposure notifications disabled. [CONTEXT service_id=236 ]
-12-19 06:08:50.480  2056  2056 I ExposureNotification: ExposureServiceInternalService.stopTracing [CONTEXT service_id=236 ]
-12-19 06:08:50.483  2056  3732 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
-12-19 06:08:50.483  2056  3732 W Conscrypt: 	at com.google.android.gms.org.conscrypt.Platform.setSocketWriteTimeout(:com.google.android.gms@202414023@20.24.14 (040800-319035315):2)
-12-19 06:08:50.483  2056  3732 W Conscrypt: 	at com.google.android.gms.org.conscrypt.ConscryptFileDescriptorSocket.setSoWriteTimeout(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
-12-19 06:08:50.505  2056  2056 I ExposureNotification: AlarmManagerImpl.opportunisticSchedule called, delay=1800000ms [CONTEXT service_id=236 ]
-12-19 06:08:50.506  2208  5246 I BackupAndSyncValidation: Scheduling the service.
-12-19 06:08:50.540  5527  5682 I ProTest : pptx 474084 epub 2979 html 4732
-12-19 06:08:50.540  5527  5682 I TestRunner: finished: conversionsMakeReadableFiles(uk.jj.pdfpro.ProFeaturesTest)
+12-19 06:18:12.665  4768  4848 I TestRunner: started: conversionsMakeReadableFiles(uk.jj.pdfpro.ProFeaturesTest)
+12-19 06:18:12.684  1913  1947 I system_server: Starting a blocking GC Alloc
+12-19 06:18:12.684  1913  1947 I system_server: Starting a blocking GC Alloc
+12-19 06:18:12.686  1913  1941 I system_server: Waiting for a blocking GC Alloc
+12-19 06:18:12.687  1913  1932 I system_server: Waiting for a blocking GC Alloc
+12-19 06:18:12.687  1913  1931 I system_server: Waiting for a blocking GC Alloc
+12-19 06:18:12.709  1913  2052 I system_server: Waiting for a blocking GC Alloc
+12-19 06:18:12.720  1698  1698 I Zygote  : Process 3265 exited due to signal 9 (Killed)
+12-19 06:18:12.721  1913  2749 I system_server: Waiting for a blocking GC Alloc
+12-19 06:18:12.725  1913  4967 I system_server: Waiting for a blocking GC Alloc
+12-19 06:18:12.738  1913  2341 I system_server: Waiting for a blocking GC Alloc
+12-19 06:18:12.738  1913  3032 I system_server: IncrementDisableThreadFlip blocked for 8.230ms
+12-19 06:18:12.738  1913  2372 I system_server: IncrementDisableThreadFlip blocked for 8.492ms
+12-19 06:18:12.738  1913  2372 I system_server: Waiting for a blocking GC Alloc
+12-19 06:18:12.738  1913  3035 I system_server: Waiting for a blocking GC Alloc
+12-19 06:18:12.751  2268  4928 D NetworkMonitor/100: PROBE_HTTPS https://www.google.com/generate_204 time=143ms ret=204 request={Connection=[close], User-Agent=[Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/60.0.3112.32 Safari/537.36]} headers={null=[HTTP/1.1 204 No Content], Alt-Svc=[h3=":443"; ma=2592000,h3-29=":443"; ma=2592000], Connection=[close], Content-Length=[0], Cross-Origin-Resource-Policy=[cross-origin], Date=[Sat, 19 Dec 2026 06:18:13 GMT], X-Android-Received-Millis=[1797661092751], X-Android-Response-Source=[NETWORK 204], X-Android-Selected-Protocol=[http/1.1], X-Android-Sent-Millis=[1797661092748]}
+12-19 06:18:12.752  1913  3299 I system_server: Waiting for a blocking GC Alloc
+12-19 06:18:12.753  1913  3032 I system_server: Waiting for a blocking GC Alloc
+12-19 06:18:12.753  1913  1938 I system_server: Waiting for a blocking GC Alloc
+12-19 06:18:12.758  1913  1947 I system_server: Alloc young concurrent copying GC freed 2582(408KB) AllocSpace objects, 2(104KB) LOS objects, 31% free, 10MB/16MB, paused 998us total 74.544ms
+12-19 06:18:12.759  1913  1941 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 72.195ms
+12-19 06:18:12.759  1913  1941 I system_server: Starting a blocking GC Alloc
+12-19 06:18:12.759  1913  1941 I libprocessgroup: Successfully killed process cgroup uid 10055 pid 3265 in 0ms
+12-19 06:18:12.759  1913  1932 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 72.794ms
+12-19 06:18:12.760  1913  1932 I system_server: Starting a blocking GC Alloc
+12-19 06:18:12.760  1913  1931 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 72.944ms
+12-19 06:18:12.760  1913  1931 I system_server: Starting a blocking GC Alloc
+12-19 06:18:12.761  1913  2052 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 51.518ms
+12-19 06:18:12.761  1913  2052 I system_server: Starting a blocking GC Alloc
+12-19 06:18:12.762  1913  2749 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 40.514ms
+12-19 06:18:12.762  1913  2749 I system_server: Starting a blocking GC Alloc
+12-19 06:18:12.763  1913  4967 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 37.554ms
+12-19 06:18:12.763  1913  4967 I system_server: Starting a blocking GC Alloc
+12-19 06:18:12.763  1913  2341 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 25.626ms
+12-19 06:18:12.763  1913  2341 I system_server: Starting a blocking GC Alloc
+12-19 06:18:12.764  1913  2372 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 25.772ms
+12-19 06:18:12.764  1913  2372 I system_server: Starting a blocking GC Alloc
+12-19 06:18:12.764  1913  3035 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 25.915ms
+12-19 06:18:12.764  1913  3035 I system_server: Starting a blocking GC Alloc
+12-19 06:18:12.765  1913  3299 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 13.487ms
+12-19 06:18:12.765  1913  3299 I system_server: Starting a blocking GC Alloc
+12-19 06:18:12.766  1913  3032 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 13.095ms
+12-19 06:18:12.766  1913  3032 I system_server: Starting a blocking GC Alloc
+12-19 06:18:12.767  1913  1938 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 14.247ms
+12-19 06:18:12.768  1913  1938 I system_server: Starting a blocking GC Alloc
+12-19 06:18:12.838  2268  4926 D NetworkMonitor/100: isCaptivePortal: isSuccessful()=true isPortal()=false RedirectUrl=null isPartialConnectivity()=false Time=303ms
+12-19 06:18:12.840  1913  2017 I system_server: Starting a blocking GC Alloc
+12-19 06:18:12.840  1913  2017 I system_server: Starting a blocking GC Alloc
+12-19 06:18:12.868  2325  2472 I Icing   : updateResources: need to parse acek{com.google.android.gm}
+12-19 06:18:12.889  1913  1943 I system_server: Waiting for a blocking GC Alloc
+12-19 06:18:12.943  1698  1698 I Zygote  : Process 3103 exited due to signal 9 (Killed)
+12-19 06:18:12.955  1913  1941 I libprocessgroup: Successfully killed process cgroup uid 1000 pid 3103 in 39ms
+12-19 06:18:12.963  4768  4848 W uk.jj.pdfpro: JNI critical lock held for 19.940ms on Thread[15,tid=4848,Runnable,Thread*=0x70f8b941d800,peer=0x12c80cd0,"Instr: androidx.test.runner.AndroidJUnitRunner"]
+12-19 06:18:12.993  4768  4848 W uk.jj.pdfpro: JNI critical lock held for 19.937ms on Thread[15,tid=4848,Runnable,Thread*=0x70f8b941d800,peer=0x12c80cd0,"Instr: androidx.test.runner.AndroidJUnitRunner"]
+12-19 06:18:13.033  1913  2372 I system_server: Waiting for a blocking GC Alloc
+12-19 06:18:13.033  1913  3058 I system_server: Waiting for a blocking GC Alloc
+12-19 06:18:13.034  1913  3035 I system_server: Waiting for a blocking GC Alloc
+12-19 06:18:13.035  1913  3037 I system_server: Waiting for a blocking GC Alloc
+12-19 06:18:13.036  1913  2382 I system_server: Waiting for a blocking GC Alloc
+12-19 06:18:13.044  1913  1938 I system_server: Waiting for a blocking GC Alloc
+12-19 06:18:13.054  1913  3032 I system_server: Waiting for a blocking GC Alloc
+12-19 06:18:13.056  1913  3299 I system_server: Waiting for a blocking GC Alloc
+12-19 06:18:13.059  4768  4779 I uk.jj.pdfpro: Background young concurrent copying GC freed 2938(282KB) AllocSpace objects, 15(1548KB) LOS objects, 18% free, 2885KB/3542KB, paused 1.404ms total 130.752ms
+12-19 06:18:13.072  1913  2017 I system_server: Clamp target GC heap from 16MB to 16MB
+12-19 06:18:13.072  1913  2017 I system_server: Alloc concurrent copying GC freed 7299(654KB) AllocSpace objects, 1(20KB) LOS objects, 32% free, 10MB/16MB, paused 1.070ms total 232.386ms
+12-19 06:18:13.072  1913  1943 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 183.102ms
+12-19 06:18:13.072  1913  1943 I system_server: Starting a blocking GC Alloc
+12-19 06:18:13.073  1913  2372 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 39.512ms
+12-19 06:18:13.073  1913  2372 I system_server: Starting a blocking GC Alloc
+12-19 06:18:13.073  1913  3058 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 39.593ms
+12-19 06:18:13.073  1913  3058 I system_server: Starting a blocking GC Alloc
+12-19 06:18:13.073  1913  3035 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 39.182ms
+12-19 06:18:13.073  1913  3035 I system_server: Starting a blocking GC Alloc
+12-19 06:18:13.074  1913  3037 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 38.783ms
+12-19 06:18:13.074  1913  3037 I system_server: Starting a blocking GC Alloc
+12-19 06:18:13.074  1913  2382 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 37.637ms
+12-19 06:18:13.074  1913  2382 I system_server: Starting a blocking GC Alloc
+12-19 06:18:13.074  1913  1938 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 30.071ms
+12-19 06:18:13.074  1913  1938 I system_server: Starting a blocking GC Alloc
+12-19 06:18:13.075  1913  3032 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 20.379ms
+12-19 06:18:13.075  1913  3032 I system_server: Starting a blocking GC Alloc
+12-19 06:18:13.075  1913  3299 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 19.531ms
+12-19 06:18:13.075  1913  3299 I system_server: Starting a blocking GC Alloc
+12-19 06:18:13.112  2325  2472 I Icing   : updateResources: need to parse acek{com.google.android.gms}
+12-19 06:18:13.173  4768  4848 I ProTest : pptx 474084 epub 2978 html 4732
+12-19 06:18:13.173  4768  4848 I TestRunner: finished: conversionsMakeReadableFiles(uk.jj.pdfpro.ProFeaturesTest)

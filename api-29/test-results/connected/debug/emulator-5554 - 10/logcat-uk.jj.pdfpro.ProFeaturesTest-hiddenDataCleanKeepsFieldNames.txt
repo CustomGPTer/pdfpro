@@ -1,5 +1,5 @@
-12-19 06:08:51.825  5527  5682 I TestRunner: started: hiddenDataCleanKeepsFieldNames(uk.jj.pdfpro.ProFeaturesTest)
-12-19 06:08:51.841  1664  5978 E ResolverController: No valid NAT64 prefix (100, <unspecified>/0)
-12-19 06:08:51.861  5527  5682 I ProTest : clean removed []
-12-19 06:08:51.863  5527  5682 I ProTest : fields after clean: [Name, Date, Name, Date, Name, Date]
-12-19 06:08:51.863  5527  5682 I TestRunner: finished: hiddenDataCleanKeepsFieldNames(uk.jj.pdfpro.ProFeaturesTest)
+12-19 06:18:15.008  4768  4848 I TestRunner: started: hiddenDataCleanKeepsFieldNames(uk.jj.pdfpro.ProFeaturesTest)
+12-19 06:18:15.047  3872  4845 I .gms.persisten: Waiting for a blocking GC Alloc
+12-19 06:18:15.052  4768  4848 I ProTest : clean removed []
+12-19 06:18:15.055  4768  4848 I ProTest : fields after clean: [Name, Date, Name, Date, Name, Date]
+12-19 06:18:15.056  4768  4848 I TestRunner: finished: hiddenDataCleanKeepsFieldNames(uk.jj.pdfpro.ProFeaturesTest)

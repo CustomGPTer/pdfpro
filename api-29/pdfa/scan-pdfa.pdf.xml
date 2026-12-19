@@ -5,24 +5,21 @@
     <releaseDetails id="validation-model" version="1.30.4" buildDate="2026-11-09T13:11:00Z"></releaseDetails>
     <releaseDetails id="apps" version="1.30.4" buildDate="2026-11-09T13:40:00Z"></releaseDetails>
   </buildInformation>
-  <jobsDec 19, 2026 6:09:09 AM org.verapdf.processor.ProcessorImpl process
-WARNING: /data/scan-pdfa.pdf doesn't appear to be a valid PDF.
->
+  <jobs>
     <job>
-      <item size="61">
+      <item size="9160">
         <name>/data/scan-pdfa.pdf</name>
       </item>
-      <taskException type="PARSE" isExecuted="true" isSuccess="false">
-        <duration start="1797660549896" finish="1797660549930">00:00:00.034</duration>
-        <exceptionMessage>Exception: Couldn't parse stream caused by exception: End of file is reached</exceptionMessage>
-      </taskException>
-      <duration start="1797660549896" finish="1797660549930">00:00:00.034</duration>
+      <validationReport jobEndStatus="normal" profileName="PDF/A-2b validation profile" statement="PDF file is compliant with Validation Profile requirements." isCompliant="true">
+        <details passedRules="144" failedRules="0" passedChecks="242" failedChecks="0"></details>
+      </validationReport>
+      <duration start="1797661118141" finish="1797661118569">00:00:00.428</duration>
     </job>
   </jobs>
-  <batchSummary totalJobs="1" failedToParse="1" encrypted="0" outOfMemory="0" veraExceptions="0">
-    <validationReports compliant="0" nonCompliant="0" failedJobs="1">1</validationReports>
+  <batchSummary totalJobs="1" failedToParse="0" encrypted="0" outOfMemory="0" veraExceptions="0">
+    <validationReports compliant="1" nonCompliant="0" failedJobs="0">1</validationReports>
     <featureReports failedJobs="0">0</featureReports>
     <repairReports failedJobs="0">0</repairReports>
-    <duration start="1797660549889" finish="1797660549938">00:00:00.049</duration>
+    <duration start="1797661118087" finish="1797661118587">00:00:00.500</duration>
   </batchSummary>
 </report>
