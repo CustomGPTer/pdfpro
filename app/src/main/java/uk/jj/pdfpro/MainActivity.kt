@@ -105,7 +105,8 @@ class MainActivity : FragmentActivity() {
                 var opening by androidx.compose.runtime.saveable.rememberSaveable { mutableStateOf(first) }
                 var welcome by androidx.compose.runtime.saveable.rememberSaveable { mutableStateOf(fromIcon && !App.prefs.bool("welcomed")) }
                 Root()
-                if (welcome && !opening) Welcome({ App.prefs.set("welcomed", true); welcome = false })
+                // A document opened from another app comes first; the welcome waits until it is closed.
+                if (welcome && !opening && Reader.current == null) Welcome({ App.prefs.set("welcomed", true); welcome = false })
                 if (opening) OpeningScreen(onFinished = { opening = false })
             }
         }
