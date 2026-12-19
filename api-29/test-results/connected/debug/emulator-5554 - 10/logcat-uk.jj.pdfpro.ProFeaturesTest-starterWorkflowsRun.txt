@@ -1,5 +1,8 @@
-12-19 05:44:48.494  5656  5881 I TestRunner: started: starterWorkflowsRun(uk.jj.pdfpro.ProFeaturesTest)
-12-19 05:44:48.549  5656  5881 I ProTest : workflow Ready to email: 2104 bytes, 3 pages
-12-19 05:44:48.566  5656  5670 W System  : A resource failed to call close.
-12-19 05:44:48.588  5656  5881 I ProTest : workflow Draft for review: 14135 bytes, 3 pages
-12-19 05:44:48.594  5656  5881 I TestRunner: finished: starterWorkflowsRun(uk.jj.pdfpro.ProFeaturesTest)
+12-19 05:51:23.032  5602  5765 I TestRunner: started: starterWorkflowsRun(uk.jj.pdfpro.ProFeaturesTest)
+12-19 05:51:23.086  5942  5970 D EGL_emulation: eglMakeCurrent: 0x74f281513ac0: ver 3 0 (tinfo 0x74f28163db40)
+12-19 05:51:23.094  2204  2223 I gle.android.gm: Background young concurrent copying GC freed 13478(1099KB) AllocSpace objects, 8(352KB) LOS objects, 4% free, 19MB/20MB, paused 434us total 100.462ms
+12-19 05:51:23.100  5602  5765 I ProTest : workflow Ready to email: 2104 bytes, 3 pages
+12-19 05:51:23.108  1909  1920 I system_server: Background young concurrent copying GC freed 37985(2962KB) AllocSpace objects, 32(2216KB) LOS objects, 0% free, 18MB/18MB, paused 35.193ms total 325.004ms
+12-19 05:51:23.122  1909  1997 I InputReader: Reconfiguring input devices.  changes=0x00000010
+12-19 05:51:23.137  5602  5765 I ProTest : workflow Draft for review: 14135 bytes, 3 pages
+12-19 05:51:23.142  5602  5765 I TestRunner: finished: starterWorkflowsRun(uk.jj.pdfpro.ProFeaturesTest)

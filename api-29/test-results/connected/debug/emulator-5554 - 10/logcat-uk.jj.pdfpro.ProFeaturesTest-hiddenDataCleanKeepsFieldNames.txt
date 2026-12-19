@@ -1,4 +1,5 @@
-12-19 05:44:48.435  5656  5881 I TestRunner: started: hiddenDataCleanKeepsFieldNames(uk.jj.pdfpro.ProFeaturesTest)
-12-19 05:44:48.487  5656  5881 I ProTest : clean removed []
-12-19 05:44:48.491  5656  5881 I ProTest : fields after clean: [Name, Name: ____________________   Date, Name, Name: ____________________   Date, Name, Name: ____________________   Date]
-12-19 05:44:48.491  5656  5881 I TestRunner: finished: hiddenDataCleanKeepsFieldNames(uk.jj.pdfpro.ProFeaturesTest)
+12-19 05:51:22.953  5602  5765 I TestRunner: started: hiddenDataCleanKeepsFieldNames(uk.jj.pdfpro.ProFeaturesTest)
+12-19 05:51:22.983  2385  2385 D CarrierSvcBindHelper: No carrier app for: 0
+12-19 05:51:23.007  5602  5765 I ProTest : clean removed []
+12-19 05:51:23.018  5602  5765 I ProTest : fields after clean: [Name, Date, Name, Date, Name, Date]
+12-19 05:51:23.018  5602  5765 I TestRunner: finished: hiddenDataCleanKeepsFieldNames(uk.jj.pdfpro.ProFeaturesTest)

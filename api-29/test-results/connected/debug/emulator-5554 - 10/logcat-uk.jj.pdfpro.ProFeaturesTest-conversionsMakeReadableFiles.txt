@@ -1,30 +1,7 @@
-12-19 05:44:47.047  5656  5881 I TestRunner: started: conversionsMakeReadableFiles(uk.jj.pdfpro.ProFeaturesTest)
-12-19 05:44:47.047  2057  2057 I GeofencerStateMachine: sendQueryLocationOptIn
-12-19 05:44:47.076  2057  2057 I GeofencerStateMachine: sendQueryLocationOptIn
-12-19 05:44:47.116  2260  4613 W PrereqChecker: CPU ABIs [x86_64, ] are not supported.
-12-19 05:44:47.116  2260  4613 I OcrModelUpStIntentOp: Updating ocr activity enabled=false (phenotypeFlag=true, lowRamDevice=false, prereqCheck=false)
-12-19 05:44:47.117  2260  4613 I OcrModelUpStIntentOp: Downloading text recognizer
-12-19 05:44:47.121  2260  4152 I SystemUpdate: [Installation,ReceiverIntentOperation] Received intent: Intent { act=com.google.gservices.intent.action.GSERVICES_CHANGED flg=0x1000010 cmp=com.google.android.gms/.chimera.GmsIntentOperationService$PersistentInternalReceiver }.
-12-19 05:44:47.155  2260  2380 W gle.android.gm: Long monitor contention with owner highpool[0] (2659) at boolean cth.a(cxo, ctf, java.util.Set, java.lang.String, java.lang.String, boolean, int, java.util.Map)(:com.google.android.gms@202414023@20.24.14 (040800-319035315):188) waiters=0 in cxo cth.a(ctb) for 255ms
-12-19 05:44:47.156  2260  4775 W gle.android.gm: Long monitor contention with owner highpool[0] (2659) at boolean cth.a(cxo, ctf, java.util.Set, java.lang.String, java.lang.String, boolean, int, java.util.Map)(:com.google.android.gms@202414023@20.24.14 (040800-319035315):188) waiters=1 in cxo cth.a(ctb) for 250ms
-12-19 05:44:47.166  2260  5041 I FontLog : Pulling font file for id = 4, cache size = 4 [CONTEXT service_id=132 ]
-12-19 05:44:47.177  5656  5668 I uk.jj.pdfpro: NativeAlloc concurrent copying GC freed 12765(539KB) AllocSpace objects, 0(0B) LOS objects, 49% free, 3180KB/6360KB, paused 449us total 117.147ms
-12-19 05:44:47.206  2057  5959 I Herrevad: [371] absm.a: updateListenState
-12-19 05:44:47.207  2057  4081 I NetRec  : [151] alod.a: onConfigChanged()
-12-19 05:44:47.212  2057  5121 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Updating password complexity components state.
-12-19 05:44:47.212  2057  5121 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.admin.DeviceAdminReceiver
-12-19 05:44:47.213  2057  5121 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.ui.SetNewPasswordActivity
-12-19 05:44:47.246  1909  1939 E memtrack: Couldn't load memtrack module
-12-19 05:44:47.246  1909  1939 W android.os.Debug: failed to get memory consumption info: -1
-12-19 05:44:47.260  2260  5050 I SystemUpdate: [Execution,InstallationEventIntentOperation] Handling event of type 2.
-12-19 05:44:47.296  2057  5121 I NetRec  : [284] ClearDatabaseService.onHandleIntent: Clearing score cache
-12-19 05:44:47.297  2057  4081 I NetRec  : [151] alod.a: Cancelling all NetRec GCM tasks
-12-19 05:44:47.321  2260  5050 I SystemUpdate: [Execution,InstallationIntentOperation] Received intent: Intent { act=com.google.android.gms.update.INSTALL_UPDATE cat=[targeted_intent_op_prefix:.update.execution.InstallationIntentOperation] cmp=com.google.android.gms/.chimera.GmsIntentOperationService }.
-12-19 05:44:47.348  2260  5050 I SystemUpdate: [Execution,ExecutionManager] Action finished-execution executed for 0.00 seconds.
-12-19 05:44:47.377  2057  2057 I GeofencerStateMachine: sendQueryLocationOptIn
-12-19 05:44:47.381  2260  5051 I GmsModuleFndr: Beginning GMS chimera module scan
-12-19 05:44:47.382  2260  5051 I ModuleSetMgr: Computing pending module set with APKs: [[AdsFdrDynamite.integ:21460000000], [Cronetdynamite:202414040800], [Dynamiteloader:202414040800], [Dynamitemodulesa:202414040000], [Dynamitemodulesc:202414040000], [Googlecertificates:202414040000], [Mapsdynamite:202414040000], [Measurementdynamite:202414040000]]
-12-19 05:44:47.391  2260  5051 I ModuleSetMgr: Pending container module APKs: []
-12-19 05:44:47.391  2260  5051 I ModuleSetMgr: Pending non-container module APKs: []
-12-19 05:44:47.392  5656  5881 I ProTest : pptx 474084 epub 2980 html 4732
-12-19 05:44:47.392  5656  5881 I TestRunner: finished: conversionsMakeReadableFiles(uk.jj.pdfpro.ProFeaturesTest)
+12-19 05:51:22.144  5602  5765 I TestRunner: started: conversionsMakeReadableFiles(uk.jj.pdfpro.ProFeaturesTest)
+12-19 05:51:22.195  2204  2354 W Icing   : No valid account for uploading user actions
+12-19 05:51:22.226  5942  5942 W droid.apps.map: Long monitor contention with owner DefaultPool1 (5964) at void edt.<init>(cxn, int)(PG:-1) waiters=0 in vvp eeu.b() for 454ms
+12-19 05:51:22.241  4136  4202 W SystemServiceRegistry: No service published for: persistent_data_block
+12-19 05:51:22.325  5602  5619 I uk.jj.pdfpro: NativeAlloc concurrent copying GC freed 12754(535KB) AllocSpace objects, 0(0B) LOS objects, 49% free, 5312KB/10MB, paused 25.901ms total 164.844ms
+12-19 05:51:22.331  5602  5765 I ProTest : pptx 474084 epub 2978 html 4732
+12-19 05:51:22.331  5602  5765 I TestRunner: finished: conversionsMakeReadableFiles(uk.jj.pdfpro.ProFeaturesTest)

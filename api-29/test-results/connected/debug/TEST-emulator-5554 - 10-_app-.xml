@@ -1,16 +1,16 @@
 <?xml version='1.0' encoding='UTF-8' ?>
-<testsuite name="uk.jj.pdfpro.EditSequenceTest" tests="8" failures="0" errors="0" skipped="0" time="10.679" timestamp="2026-12-19T05:44:54" hostname="localhost">
+<testsuite name="uk.jj.pdfpro.EditSequenceTest" tests="8" failures="0" errors="0" skipped="0" time="7.699" timestamp="2026-12-19T05:51:26" hostname="localhost">
   <properties>
     <property name="device" value="emulator-5554 - 10" />
     <property name="flavor" value="" />
     <property name="project" value=":app" />
   </properties>
-  <testcase name="sequences" classname="uk.jj.pdfpro.EditSequenceTest" time="4.068" />
-  <testcase name="conversionsMakeReadableFiles" classname="uk.jj.pdfpro.ProFeaturesTest" time="0.314" />
-  <testcase name="versionHistoryKeepsAndRestores" classname="uk.jj.pdfpro.ProFeaturesTest" time="0.132" />
-  <testcase name="archiveCopies" classname="uk.jj.pdfpro.ProFeaturesTest" time="0.908" />
-  <testcase name="hiddenDataCleanKeepsFieldNames" classname="uk.jj.pdfpro.ProFeaturesTest" time="0.05" />
-  <testcase name="starterWorkflowsRun" classname="uk.jj.pdfpro.ProFeaturesTest" time="0.103" />
-  <testcase name="findAndRedactRemovesTheText" classname="uk.jj.pdfpro.ProFeaturesTest" time="0.054" />
-  <testcase name="vaultSealsOpensAndSurvivesAStopPartWay" classname="uk.jj.pdfpro.ProFeaturesTest" time="2.037" />
+  <testcase name="sequences" classname="uk.jj.pdfpro.EditSequenceTest" time="3.434" />
+  <testcase name="conversionsMakeReadableFiles" classname="uk.jj.pdfpro.ProFeaturesTest" time="0.16" />
+  <testcase name="versionHistoryKeepsAndRestores" classname="uk.jj.pdfpro.ProFeaturesTest" time="0.053" />
+  <testcase name="archiveCopies" classname="uk.jj.pdfpro.ProFeaturesTest" time="0.556" />
+  <testcase name="hiddenDataCleanKeepsFieldNames" classname="uk.jj.pdfpro.ProFeaturesTest" time="0.077" />
+  <testcase name="starterWorkflowsRun" classname="uk.jj.pdfpro.ProFeaturesTest" time="0.128" />
+  <testcase name="findAndRedactRemovesTheText" classname="uk.jj.pdfpro.ProFeaturesTest" time="0.075" />
+  <testcase name="vaultSealsOpensAndSurvivesAStopPartWay" classname="uk.jj.pdfpro.ProFeaturesTest" time="2.578" />
 </testsuite>

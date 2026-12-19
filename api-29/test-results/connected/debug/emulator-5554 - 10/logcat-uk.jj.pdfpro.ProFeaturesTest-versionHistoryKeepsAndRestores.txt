@@ -1,14 +1,4 @@
-12-19 05:44:47.398  5656  5881 I TestRunner: started: versionHistoryKeepsAndRestores(uk.jj.pdfpro.ProFeaturesTest)
-12-19 05:44:47.411  2057  2057 I GeofencerStateMachine: sendQueryLocationOptIn
-12-19 05:44:47.442  2057  2057 I chatty  : uid=10118 com.google.android.gms.persistent identical 1 line
-12-19 05:44:47.474  2057  2057 I GeofencerStateMachine: sendQueryLocationOptIn
-12-19 05:44:47.478  1909  1939 E memtrack: Couldn't load memtrack module
-12-19 05:44:47.478  1909  1939 W android.os.Debug: failed to get memory consumption info: -1
-12-19 05:44:47.484  2057  3404 I aopq    : Scheduling Phenotype for a PhenotypeSyncImmediately(6, com.google.android.partnersetup) one off with window [1, 2] in seconds [CONTEXT service_id=51 ]
-12-19 05:44:47.485  2057  5978 I GCoreUlr: WorldUpdater received intent Intent { act=com.google.android.location.reporting.ACTION_UPDATE_WORLD cmp=com.google.android.gms/com.google.android.location.reporting.service.DispatchingService (has extras) } with receiverAction com.google.gservices.intent.action.GSERVICES_CHANGED
-12-19 05:44:47.496  2057  5978 I GCoreUlr: WorldUpdater:com.google.gservices.intent.action.GSERVICES_CHANGED: Ensuring that reporting is stopped because of reasons: (no Google accounts)
-12-19 05:44:47.498  2057  5978 I GCoreUlr: Unbound from all signal providers.
-12-19 05:44:47.522  5656  5668 I uk.jj.pdfpro: Background young concurrent copying GC freed 30802(1576KB) AllocSpace objects, 19(1724KB) LOS objects, 51% free, 3107KB/6360KB, paused 475us total 120.764ms
-12-19 05:44:47.523  5656  5881 I ProTest : versions: 1
-12-19 05:44:47.538  2260  4752 I ChromeSync: [Sync,SyncIntentOperation] Handling the intent: Intent { act=com.google.gservices.intent.action.GSERVICES_CHANGED flg=0x1000010 cmp=com.google.android.gms/.chimera.GmsIntentOperationService$PersistentInternalReceiver }.
-12-19 05:44:47.542  5656  5881 I TestRunner: finished: versionHistoryKeepsAndRestores(uk.jj.pdfpro.ProFeaturesTest)
+12-19 05:51:22.336  5602  5765 I TestRunner: started: versionHistoryKeepsAndRestores(uk.jj.pdfpro.ProFeaturesTest)
+12-19 05:51:22.365  5739  5777 W dex2oat : Verification of int androidx.collection.LongList.binarySearch(int, int, int) took 145.052ms
+12-19 05:51:22.366  5602  5765 I ProTest : versions: 1
+12-19 05:51:22.378  5602  5765 I TestRunner: finished: versionHistoryKeepsAndRestores(uk.jj.pdfpro.ProFeaturesTest)

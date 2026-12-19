@@ -1,126 +1,218 @@
-12-19 05:44:48.661  5656  5881 I TestRunner: started: vaultSealsOpensAndSurvivesAStopPartWay(uk.jj.pdfpro.ProFeaturesTest)
-12-19 05:44:48.669  1750  1750 I keystore: del USRPKEY_pdfpro-fingerprint 10146
-12-19 05:44:48.671  1750  1750 I keystore: del USRSKEY_pdfpro-fingerprint 10146
-12-19 05:44:48.671  1750  1750 I keystore: del USRCERT_pdfpro-fingerprint 10146
-12-19 05:44:48.671  1750  1750 I keystore: del CACERT_pdfpro-fingerprint 10146
-12-19 05:44:48.676  3379  3379 I BgTaskExecutorImpl: Starting NONEXCLUSIVE background task UPDATE_GSERVICES_CONFIG.
-12-19 05:44:48.681  3379  3687 I GservicesUpdateTask: Updating Gservices keys
-12-19 05:44:48.725  2260  3592 I Icing   : updateResources: need to parse acek{com.google.android.gms}
-12-19 05:44:48.781  2260  4152 W MDM     : [149] agll.b: Unable to set as device admin.
-12-19 05:44:48.781  2260  4152 W MDM     : java.lang.reflect.InvocationTargetException
-12-19 05:44:48.781  2260  4152 W MDM     : 	at java.lang.reflect.Method.invoke(Native Method)
-12-19 05:44:48.781  2260  4152 W MDM     : 	at agkz.c(:com.google.android.gms@202414023@20.24.14 (040800-319035315):7)
-12-19 05:44:48.781  2260  4152 W MDM     : 	at agkz.b(:com.google.android.gms@202414023@20.24.14 (040800-319035315):3)
-12-19 05:44:48.781  2260  4152 W MDM     : 	at com.google.android.gms.mdm.services.OneTimeInitializerIntentOperation.onHandleIntent(:com.google.android.gms@202414023@20.24.14 (040800-319035315):5)
-12-19 05:44:48.781  2260  4152 W MDM     : 	at com.google.android.chimera.IntentOperation.onHandleIntent(:com.google.android.gms@202414023@20.24.14 (040800-319035315):2)
-12-19 05:44:48.781  2260  4152 W MDM     : 	at qlx.onHandleIntent(:com.google.android.gms@202414023@20.24.14 (040800-319035315):4)
-12-19 05:44:48.781  2260  4152 W MDM     : 	at cuo.run(:com.google.android.gms@202414023@20.24.14 (040800-319035315):5)
-12-19 05:44:48.781  2260  4152 W MDM     : 	at cun.run(:com.google.android.gms@202414023@20.24.14 (040800-319035315):10)
-12-19 05:44:48.781  2260  4152 W MDM     : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
-12-19 05:44:48.781  2260  4152 W MDM     : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
-12-19 05:44:48.781  2260  4152 W MDM     : 	at java.lang.Thread.run(Thread.java:919)
-12-19 05:44:48.781  2260  4152 W MDM     : Caused by: java.lang.SecurityException: Neither user 10118 nor current process has android.permission.MANAGE_DEVICE_ADMINS.
-12-19 05:44:48.781  2260  4152 W MDM     : 	at android.os.Parcel.createException(Parcel.java:2071)
-12-19 05:44:48.781  2260  4152 W MDM     : 	at android.os.Parcel.readException(Parcel.java:2039)
-12-19 05:44:48.781  2260  4152 W MDM     : 	at android.os.Parcel.readException(Parcel.java:1987)
-12-19 05:44:48.781  2260  4152 W MDM     : 	at android.app.admin.IDevicePolicyManager$Stub$Proxy.setActiveAdmin(IDevicePolicyManager.java:8021)
-12-19 05:44:48.781  2260  4152 W MDM     : 	at android.app.admin.DevicePolicyManager.setActiveAdmin(DevicePolicyManager.java:5666)
-12-19 05:44:48.781  2260  4152 W MDM     : 	at android.app.admin.DevicePolicyManager.setActiveAdmin(DevicePolicyManager.java:5678)
-12-19 05:44:48.781  2260  4152 W MDM     : 	... 11 more
-12-19 05:44:48.781  2260  4152 W MDM     : Caused by: android.os.RemoteException: Remote stack trace:
-12-19 05:44:48.781  2260  4152 W MDM     : 	at android.app.ContextImpl.enforce(ContextImpl.java:1896)
-12-19 05:44:48.781  2260  4152 W MDM     : 	at android.app.ContextImpl.enforceCallingOrSelfPermission(ContextImpl.java:1924)
-12-19 05:44:48.781  2260  4152 W MDM     : 	at com.android.server.devicepolicy.DevicePolicyManagerService.setActiveAdmin(DevicePolicyManagerService.java:3788)
-12-19 05:44:48.781  2260  4152 W MDM     : 	at com.android.server.devicepolicy.DevicePolicyManagerService.setActiveAdmin(DevicePolicyManagerService.java:3783)
-12-19 05:44:48.781  2260  4152 W MDM     : 	at android.app.admin.IDevicePolicyManager$Stub.onTransact(IDevicePolicyManager.java:3060)
-12-19 05:44:48.781  2260  4152 W MDM     :
-12-19 05:44:48.809  2057  5959 I Fitness : OnPackageChangedOperation got intent: Intent { act=android.intent.action.PACKAGE_CHANGED dat=package:com.google.android.apps.enterprise.dmagent flg=0x5000010 cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) } [CONTEXT service_id=17 ]
-12-19 05:44:48.864  2057  5121 I Fitness : FitCleanupIntentOperation received Intent android.intent.action.PACKAGE_CHANGED [CONTEXT service_id=17 ]
-12-19 05:44:48.915  3547  6032 I Bugle   : BuglePhenotypeBroadcastReceiver.onReceive
-12-19 05:44:49.008  2057  5121 I Fitness : OnPackageChangedOperation got intent: Intent { act=android.intent.action.PACKAGE_CHANGED dat=package:com.google.android.youtube flg=0x5000010 cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) } [CONTEXT service_id=17 ]
-12-19 05:44:49.013  5656  5668 I uk.jj.pdfpro: Background concurrent copying GC freed 43493(1440KB) AllocSpace objects, 9(1016KB) LOS objects, 13% free, 37MB/43MB, paused 474us total 209.590ms
-12-19 05:44:49.028  2057  5959 I Fitness : FitCleanupIntentOperation received Intent android.intent.action.PACKAGE_CHANGED [CONTEXT service_id=17 ]
-12-19 05:44:49.061  2260  2729 I CheckinRequestBuilder: Checkin reason type: 1 attempt count: 3 [CONTEXT service_id=130 ]
-12-19 05:44:49.075  2057  5121 I Fitness : OnPackageChangedOperation got intent: Intent { act=android.intent.action.PACKAGE_CHANGED dat=package:com.android.vending flg=0x5000010 cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) } [CONTEXT service_id=17 ]
-12-19 05:44:49.112  2057  5121 I Fitness : FitCleanupIntentOperation received Intent android.intent.action.PACKAGE_CHANGED [CONTEXT service_id=17 ]
-12-19 05:44:49.177  1750  1750 I keystore: del USRPKEY_pdfpro-fingerprint 10146
-12-19 05:44:49.178  1750  1750 I keystore: del USRSKEY_pdfpro-fingerprint 10146
-12-19 05:44:49.179  1750  1750 I keystore: del USRCERT_pdfpro-fingerprint 10146
-12-19 05:44:49.180  1750  1750 I keystore: del CACERT_pdfpro-fingerprint 10146
-12-19 05:44:49.189  2057  5121 I Fitness : OnPackageChangedOperation got intent: Intent { act=android.intent.action.PACKAGE_CHANGED dat=package:com.google.android.apps.maps flg=0x5000010 cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) } [CONTEXT service_id=17 ]
-12-19 05:44:49.228  2057  5959 I Fitness : FitCleanupIntentOperation received Intent android.intent.action.PACKAGE_CHANGED [CONTEXT service_id=17 ]
-12-19 05:44:49.283  2260  2292 I gle.android.gm: Background young concurrent copying GC freed 51106(3010KB) AllocSpace objects, 30(1424KB) LOS objects, 24% free, 13MB/18MB, paused 451us total 138.394ms
-12-19 05:44:49.319  2057  5121 I Fitness : OnPackageChangedOperation got intent: Intent { act=android.intent.action.PACKAGE_CHANGED dat=package:com.google.android.videos flg=0x5000010 cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) } [CONTEXT service_id=17 ]
-12-19 05:44:49.332  2057  5959 I Fitness : FitCleanupIntentOperation received Intent android.intent.action.PACKAGE_CHANGED [CONTEXT service_id=17 ]
-12-19 05:44:49.545  2057  3767 W .gms.persisten: Long monitor contention with owner netscheduler-queue-handler (3732) at int aqtk.a(aqte, aauy)(:com.google.android.gms@202414023@20.24.14 (040800-319035315):88) waiters=0 in void aqtk.a(aqqo, int) for 1.107s
-12-19 05:44:49.632  4926  5614 I ConfigUpdater: Update started
-12-19 05:44:49.652  2260  4152 W DownloadServiceState: No pending download found for id 1 [CONTEXT service_id=43 ]
-12-19 05:44:49.654  2260  4752 I Vision  : Requesting optional module download of ocr.
-12-19 05:44:49.660  2260  4752 I Vision  : Checking for download completion for 129067 -- ocr
-12-19 05:44:49.693  2057  2074 I .gms.persisten: Background young concurrent copying GC freed 69196(4156KB) AllocSpace objects, 4(208KB) LOS objects, 32% free, 9435KB/13MB, paused 1.006ms total 152.049ms
-12-19 05:44:49.840  1909  2007 I InputReader: Reconfiguring input devices.  changes=0x00000010
-12-19 05:44:49.844  2260  4778 W gle.android.gm: Long monitor contention with owner lowpool[7] (3960) at android.content.IContentProvider android.app.ActivityThread.acquireExistingProvider(android.content.Context, java.lang.String, int, boolean)(ActivityThread.java:6662) waiters=0 in boolean android.app.ActivityThread.releaseProvider(android.content.IContentProvider, boolean) for 143ms
-12-19 05:44:49.909  5656  5668 I uk.jj.pdfpro: Background concurrent copying GC freed 861(68KB) AllocSpace objects, 256(33MB) LOS objects, 15% free, 33MB/39MB, paused 952us total 202.656ms
-12-19 05:44:49.926  4926  5614 I ConfigUpdater: Update started
-12-19 05:44:49.953  1909  3340 I system_server: IncrementDisableThreadFlip blocked for 9.818ms
-12-19 05:44:49.954  1909  2201 I system_server: IncrementDisableThreadFlip blocked for 11.217ms
-12-19 05:44:49.960  5608  5880 W YouTube : Could not register for notifications with InnerTube:
-12-19 05:44:49.960  5608  5880 W YouTube : abwi: java.util.concurrent.ExecutionException: aacl: Precondition check failed.
-12-19 05:44:49.960  5608  5880 W YouTube : 	at abwa.b(PG:18)
-12-19 05:44:49.960  5608  5880 W YouTube : 	at aicr.f(PG:65)
-12-19 05:44:49.960  5608  5880 W YouTube : 	at aicr.g(PG:133)
-12-19 05:44:49.960  5608  5880 W YouTube : 	at aicr.b(PG:99)
-12-19 05:44:49.960  5608  5880 W YouTube : 	at ahyh.run(Unknown Source:1)
-12-19 05:44:49.960  5608  5880 W YouTube : 	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:462)
-12-19 05:44:49.960  5608  5880 W YouTube : 	at java.util.concurrent.FutureTask.run(FutureTask.java:266)
-12-19 05:44:49.960  5608  5880 W YouTube : 	at aosv.run(Unknown Source:1)
-12-19 05:44:49.960  5608  5880 W YouTube : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
-12-19 05:44:49.960  5608  5880 W YouTube : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
-12-19 05:44:49.960  5608  5880 W YouTube : 	at zdm.run(PG:13)
-12-19 05:44:49.960  5608  5880 W YouTube : 	at java.lang.Thread.run(Thread.java:919)
-12-19 05:44:49.960  5608  5880 W YouTube : Caused by: java.util.concurrent.ExecutionException: aacl: Precondition check failed.
-12-19 05:44:49.960  5608  5880 W YouTube : 	at apmr.a(PG:135)
-12-19 05:44:49.960  5608  5880 W YouTube : 	at apmr.get(PG:89)
-12-19 05:44:49.960  5608  5880 W YouTube : 	at abwa.b(PG:17)
-12-19 05:44:49.960  5608  5880 W YouTube : 	... 11 more
-12-19 05:44:49.960  5608  5880 W YouTube : Caused by: aacl: Precondition check failed.
-12-19 05:44:49.960  5608  5880 W YouTube : 	at abuo.c(PG:106)
-12-19 05:44:49.960  5608  5880 W YouTube : 	at znq.a(PG:62)
-12-19 05:44:49.960  5608  5880 W YouTube : 	at zmp.run(Unknown Source:18)
-12-19 05:44:49.960  5608  5880 W YouTube : 	... 4 more
-12-19 05:44:49.960  5608  5880 W YouTube : Caused by: btc
-12-19 05:44:49.960  5608  5880 W YouTube : 	at zmp.run(Unknown Source:6)
-12-19 05:44:49.960  5608  5880 W YouTube : 	... 4 more
-12-19 05:44:49.970  1909  1923 I system_server: Background young concurrent copying GC freed 63703(3426KB) AllocSpace objects, 8(884KB) LOS objects, 19% free, 15MB/18MB, paused 609us total 125.556ms
-12-19 05:44:50.072  2390  2390 D CarrierSvcBindHelper: No carrier app for: 0
-12-19 05:44:50.083  2057  5121 I Fitness : OnPackageChangedOperation got intent: Intent { act=android.intent.action.PACKAGE_CHANGED dat=package:com.google.android.gms flg=0x45000010 cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) } [CONTEXT service_id=17 ]
-12-19 05:44:50.122  2057  5121 I Fitness : FitCleanupIntentOperation received Intent android.intent.action.PACKAGE_CHANGED [CONTEXT service_id=17 ]
-12-19 05:44:50.303  4177  6102 D DownloadManager: [2] Starting
-12-19 05:44:50.305  5993  6010 I ps.pixelmigrat: Waiting for a blocking GC ProfileSaver
-12-19 05:44:50.311  5993  6010 I ps.pixelmigrat: WaitForGcToComplete blocked ProfileSaver on ClassLinker for 6.521ms
-12-19 05:44:50.410  4926  6104 I ConfigUpdater: Update started
-12-19 05:44:50.475  1750  1750 I keystore: del USRPKEY_unstable.c7202ece89390c490b1b94d5b71225e1.A4657757351706028958 10118
-12-19 05:44:50.475  1750  1750 I keystore: del USRSKEY_unstable.c7202ece89390c490b1b94d5b71225e1.A4657757351706028958 10118
-12-19 05:44:50.475  1750  1750 I keystore: del USRCERT_unstable.c7202ece89390c490b1b94d5b71225e1.A4657757351706028958 10118
-12-19 05:44:50.475  1750  1750 I keystore: del CACERT_unstable.c7202ece89390c490b1b94d5b71225e1.A4657757351706028958 10118
-12-19 05:44:50.503  1750  6107 D DropBoxManager: About to call service->add()
-12-19 05:44:50.506  1750  6107 D DropBoxManager: service->add returned No error
-12-19 05:44:50.507  4177  6106 D DownloadManager: [3] Starting
-12-19 05:44:50.511  4177  6102 D NetworkSecurityConfig: No Network Security Config specified, using platform default
-12-19 05:44:50.518  4177  6102 D NetworkSecurityConfig: No Network Security Config specified, using platform default
-12-19 05:44:50.525  5656  5668 I uk.jj.pdfpro: Background concurrent copying GC freed 67(22KB) AllocSpace objects, 258(33MB) LOS objects, 13% free, 37MB/43MB, paused 876us total 391.441ms
-12-19 05:44:50.583  4177  6106 D NetworkSecurityConfig: No Network Security Config specified, using platform default
-12-19 05:44:50.583  4177  6106 D NetworkSecurityConfig: No Network Security Config specified, using platform default
-12-19 05:44:50.600  1750  1750 I keystore: del USRPKEY_unstable.c7202ece89390c490b1b94d5b71225e1.A4657757351706028958 10118
-12-19 05:44:50.600  1750  1750 I keystore: del USRCERT_unstable.c7202ece89390c490b1b94d5b71225e1.A4657757351706028958 10118
-12-19 05:44:50.600  1750  1750 I keystore: del CACERT_unstable.c7202ece89390c490b1b94d5b71225e1.A4657757351706028958 10118
-12-19 05:44:50.600  1750  1750 I keystore: del USRPKEY_unstable.c7202ece89390c490b1b94d5b71225e1.B4657757351706028958 10118
-12-19 05:44:50.600  1750  1750 I keystore: del USRSKEY_unstable.c7202ece89390c490b1b94d5b71225e1.B4657757351706028958 10118
-12-19 05:44:50.601  1750  1750 I keystore: del USRCERT_unstable.c7202ece89390c490b1b94d5b71225e1.B4657757351706028958 10118
-12-19 05:44:50.603  1750  1750 I keystore: del CACERT_unstable.c7202ece89390c490b1b94d5b71225e1.B4657757351706028958 10118
-12-19 05:44:50.685  1750  1750 I keystore: del USRPKEY_pdfpro-fingerprint 10146
-12-19 05:44:50.685  1750  1750 I keystore: del USRSKEY_pdfpro-fingerprint 10146
-12-19 05:44:50.685  1750  1750 I keystore: del USRCERT_pdfpro-fingerprint 10146
-12-19 05:44:50.686  1750  1750 I keystore: del CACERT_pdfpro-fingerprint 10146
-12-19 05:44:50.686  5656  5881 I ProTest : vault ok
-12-19 05:44:50.686  5656  5881 I TestRunner: finished: vaultSealsOpensAndSurvivesAStopPartWay(uk.jj.pdfpro.ProFeaturesTest)
+12-19 05:51:23.243  5602  5765 I TestRunner: started: vaultSealsOpensAndSurvivesAStopPartWay(uk.jj.pdfpro.ProFeaturesTest)
+12-19 05:51:23.255  1909  1997 I InputReader: Reconfiguring input devices.  changes=0x00000010
+12-19 05:51:23.258  1765  1765 I keystore: del USRPKEY_pdfpro-fingerprint 10146
+12-19 05:51:23.258  1765  1765 I keystore: del USRSKEY_pdfpro-fingerprint 10146
+12-19 05:51:23.258  1765  1765 I keystore: del USRCERT_pdfpro-fingerprint 10146
+12-19 05:51:23.259  1765  1765 I keystore: del CACERT_pdfpro-fingerprint 10146
+12-19 05:51:23.279  2385  2385 D CarrierSvcBindHelper: No carrier app for: 0
+12-19 05:51:23.287  5739  5777 W dex2oat : Verification of java.lang.Object androidx.collection.MutableMapWrapper.remove(java.lang.Object) took 272.182ms
+12-19 05:51:23.294  1909  2459 W system_server: Long monitor contention with owner ActivityManager (1935) at void com.android.server.am.BroadcastQueue.processNextBroadcast(boolean)(BroadcastQueue.java:948) waiters=8 in android.content.ComponentName com.android.server.am.ActivityManagerService.startService(android.app.IApplicationThread, android.content.Intent, java.lang.String, boolean, java.lang.String, int) for 117ms
+12-19 05:51:23.294  1909  2924 W system_server: Long monitor contention with owner ActivityManager (1935) at void com.android.server.am.BroadcastQueue.processNextBroadcast(boolean)(BroadcastQueue.java:948) waiters=9 in boolean com.android.server.am.ActivityManagerService.refContentProvider(android.os.IBinder, int, int) for 118ms
+12-19 05:51:23.298  1909  2942 W system_server: Long monitor contention with owner ActivityManager (1935) at void com.android.server.am.BroadcastQueue.processNextBroadcast(boolean)(BroadcastQueue.java:948) waiters=5 in java.lang.String com.android.server.am.ActivityManagerService.checkContentProviderAccess(java.lang.String, int) for 118ms
+12-19 05:51:23.298  1909  3414 W system_server: Long monitor contention with owner ActivityManager (1935) at void com.android.server.am.BroadcastQueue.processNextBroadcast(boolean)(BroadcastQueue.java:948) waiters=7 in void com.android.server.am.ActivityManagerService.serviceDoneExecuting(android.os.IBinder, int, int, int) for 118ms
+12-19 05:51:23.305  2048  5870 I Fitness : FitCleanupIntentOperation received Intent android.intent.action.PACKAGE_CHANGED [CONTEXT service_id=17 ]
+12-19 05:51:23.318  2048  3510 I GCoreUlr: WorldUpdater received intent Intent { act=com.google.android.location.reporting.ACTION_UPDATE_WORLD cmp=com.google.android.gms/com.google.android.location.reporting.service.DispatchingService (has extras) } with receiverAction com.google.gservices.intent.action.GSERVICES_CHANGED
+12-19 05:51:23.343  1909  1997 I InputReader: Reconfiguring input devices.  changes=0x00000010
+12-19 05:51:23.391  1909  1934 E memtrack: Couldn't load memtrack module
+12-19 05:51:23.391  1909  1934 W android.os.Debug: failed to get memory consumption info: -1
+12-19 05:51:23.405  2204  2223 I gle.android.gm: Background young concurrent copying GC freed 4083(429KB) AllocSpace objects, 2(104KB) LOS objects, 3% free, 19MB/20MB, paused 393us total 168.703ms
+12-19 05:51:23.446  2048  2074 I .gms.persisten: Background concurrent copying GC freed 141108(6147KB) AllocSpace objects, 2(36KB) LOS objects, 43% free, 7988KB/13MB, paused 404us total 548.049ms
+12-19 05:51:23.451  2204  2204 D Backup  : [D2dTransport] Moved from state 0 to 0
+12-19 05:51:23.452  2204  3137 I CheckinUtil: Classify the device as Phone. [CONTEXT service_id=130 ]
+12-19 05:51:23.471  2048  5870 I Fitness : OnPackageChangedOperation got intent: Intent { act=android.intent.action.PACKAGE_CHANGED dat=package:com.android.vending flg=0x5000010 cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) } [CONTEXT service_id=17 ]
+12-19 05:51:23.475  2385  2385 D CarrierSvcBindHelper: No carrier app for: 0
+12-19 05:51:23.481  2204  4416 I MobileDataHub: Scheduling periodic tasks
+12-19 05:51:23.481  2204  4416 W MobileDataHub: [Service] appsupload-periodic periodic task disabled
+12-19 05:51:23.506  2204  4881 I MdiSyncModule: flag handling is skipping irrelevant intent.
+12-19 05:51:23.529  1909  3416 W system_server: Long monitor contention with owner NetworkPolicy.uid (2008) at void com.android.server.net.NetworkPolicyManagerService.handleUidChanged(int, int, long)(NetworkPolicyManagerService.java:4600) waiters=0 in boolean com.android.server.net.NetworkPolicyManagerService$NetworkPolicyManagerInternalImpl.isUidNetworkingBlocked(int, java.lang.String) for 348ms
+12-19 05:51:23.533  2048  3510 I GCoreUlr: WorldUpdater:com.google.gservices.intent.action.GSERVICES_CHANGED: Ensuring that reporting is stopped because of reasons: (no Google accounts)
+12-19 05:51:23.536  5739  5777 W dex2oat : Verification of java.lang.String androidx.collection.ObjectIntMap.toString() took 244.103ms
+12-19 05:51:23.541  1909  2692 W Binder  : Outgoing transactions from this process must be FLAG_ONEWAY
+12-19 05:51:23.541  1909  2692 W Binder  : java.lang.Throwable
+12-19 05:51:23.541  1909  2692 W Binder  : 	at android.os.BinderProxy.transact(BinderProxy.java:480)
+12-19 05:51:23.541  1909  2692 W Binder  : 	at com.android.internal.backup.IBackupTransport$Stub$Proxy.name(IBackupTransport.java:869)
+12-19 05:51:23.541  1909  2692 W Binder  : 	at com.android.server.backup.TransportManager.registerTransport(TransportManager.java:653)
+12-19 05:51:23.541  1909  2692 W Binder  : 	at com.android.server.backup.TransportManager.registerTransportsForIntent(TransportManager.java:588)
+12-19 05:51:23.541  1909  2692 W Binder  : 	at com.android.server.backup.TransportManager.registerTransportsFromPackage(TransportManager.java:571)
+12-19 05:51:23.541  1909  2692 W Binder  : 	at com.android.server.backup.TransportManager.onPackageChanged(TransportManager.java:141)
+12-19 05:51:23.541  1909  2692 W Binder  : 	at com.android.server.backup.UserBackupManagerService$2.lambda$onReceive$0$UserBackupManagerService$2(UserBackupManagerService.java:1201)
+12-19 05:51:23.541  1909  2692 W Binder  : 	at com.android.server.backup.-$$Lambda$UserBackupManagerService$2$VpHOYQHCWBG618oharjEXEDr57U.run(Unknown Source:6)
+12-19 05:51:23.541  1909  2692 W Binder  : 	at android.os.Handler.handleCallback(Handler.java:883)
+12-19 05:51:23.541  1909  2692 W Binder  : 	at android.os.Handler.dispatchMessage(Handler.java:100)
+12-19 05:51:23.541  1909  2692 W Binder  : 	at android.os.Looper.loop(Looper.java:214)
+12-19 05:51:23.541  1909  2692 W Binder  : 	at android.os.HandlerThread.run(HandlerThread.java:67)
+12-19 05:51:23.553  2204  5015 W gle.android.gm: Long monitor contention with owner [com.google.android.gms.chimera.GmsIntentOperationService$ChimeraService-Executor] operation loader (3919) at cxo cth.a(ctb)(:com.google.android.gms@202414023@20.24.14 (040800-319035315):39) waiters=0 in boolean cth.a(cxo, ctf, java.util.Set, java.lang.String, java.lang.String, boolean, int, java.util.Map) for 187ms
+12-19 05:51:23.573  5602  5619 I uk.jj.pdfpro: Background concurrent copying GC freed 246365(9621KB) AllocSpace objects, 13(1580KB) LOS objects, 28% free, 15MB/21MB, paused 474us total 745.044ms
+12-19 05:51:23.578  5602  5621 W System  : A resource failed to call close.
+12-19 05:51:23.583  1909  2924 I system_server: IncrementDisableThreadFlip blocked for 17.539ms
+12-19 05:51:23.584  1909  5423 I system_server: IncrementDisableThreadFlip blocked for 18.210ms
+12-19 05:51:23.584  1909  3417 I system_server: IncrementDisableThreadFlip blocked for 18.545ms
+12-19 05:51:23.584  1909  3414 I system_server: IncrementDisableThreadFlip blocked for 18.809ms
+12-19 05:51:23.584  1909  2942 I system_server: IncrementDisableThreadFlip blocked for 19.146ms
+12-19 05:51:23.585  1909  2459 I system_server: IncrementDisableThreadFlip blocked for 19.668ms
+12-19 05:51:23.585  1909  2004 I system_server: IncrementDisableThreadFlip blocked for 19.803ms
+12-19 05:51:23.591  1909  2179 I system_server: IncrementDisableThreadFlip blocked for 24.816ms
+12-19 05:51:23.591  1909  1924 I system_server: IncrementDisableThreadFlip blocked for 26.158ms
+12-19 05:51:23.596  1909  3416 I system_server: IncrementDisableThreadFlip blocked for 30.651ms
+12-19 05:51:23.596  2385  2385 D CarrierSvcBindHelper: No carrier app for: 0
+12-19 05:51:23.620  2048  3510 I GCoreUlr: Unbound from all signal providers.
+12-19 05:51:23.628  2204  4416 I SystemUpdate: [Installation,ReceiverIntentOperation] Received intent: Intent { act=com.google.gservices.intent.action.GSERVICES_CHANGED flg=0x1000010 cmp=com.google.android.gms/.chimera.GmsIntentOperationService$PersistentInternalReceiver }.
+12-19 05:51:23.638  2048  2048 I GeofencerStateMachine: sendQueryLocationOptIn
+12-19 05:51:23.691  2048  2048 I GeofencerStateMachine: sendQueryLocationOptIn
+12-19 05:51:23.693  3469  5987 W StorageManager: fallocate() not supported; falling back to ftruncate()
+12-19 05:51:23.694  2048  5137 I Fitness : OnPackageChangedOperation got intent: Intent { act=android.intent.action.PACKAGE_CHANGED dat=package:com.google.android.gm flg=0x45000010 cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) } [CONTEXT service_id=17 ]
+12-19 05:51:23.697  2048  3510 I GCoreUlr: DispatchingService ignoring Intent { act=android.net.wifi.WIFI_STATE_CHANGED flg=0x4000010 (has extras) } because ULR inactive
+12-19 05:51:23.698  2385  2385 D CarrierSvcBindHelper: No carrier app for: 0
+12-19 05:51:23.704  3469  5986 W StorageManager: fallocate() not supported; falling back to ftruncate()
+12-19 05:51:23.722  2204  4416 I SystemUpdate: [Execution,InstallationEventIntentOperation] Handling event of type 2.
+12-19 05:51:23.727  5602  5619 I uk.jj.pdfpro: Background young concurrent copying GC freed 19532(913KB) AllocSpace objects, 9(532KB) LOS objects, 0% free, 22MB/22MB, paused 1.384ms total 132.194ms
+12-19 05:51:23.765  2385  2385 D CarrierSvcBindHelper: No carrier app for: 0
+12-19 05:51:23.775  2204  6015 I SystemUpdate: [Execution,InstallationIntentOperation] Received intent: Intent { act=com.google.android.gms.update.INSTALL_UPDATE cat=[targeted_intent_op_prefix:.update.execution.InstallationIntentOperation] cmp=com.google.android.gms/.chimera.GmsIntentOperationService }.
+12-19 05:51:23.777  2204  6015 I SystemUpdate: [Execution,ExecutionManager] Action finished-execution executed for 0.00 seconds.
+12-19 05:51:23.783  5602  6017 D ProfileInstaller: Installing profile for uk.jj.pdfpro
+12-19 05:51:23.798  2204  4881 W PrereqChecker: CPU ABIs [x86_64, ] are not supported.
+12-19 05:51:23.798  2204  4881 I OcrModelUpStIntentOp: Updating ocr activity enabled=false (phenotypeFlag=true, lowRamDevice=false, prereqCheck=false)
+12-19 05:51:23.801  2204  4881 I OcrModelUpStIntentOp: Downloading text recognizer
+12-19 05:51:23.807  2385  2385 D CarrierSvcBindHelper: No carrier app for: 0
+12-19 05:51:23.827  2048  5137 I Fitness : FitCleanupIntentOperation received Intent android.intent.action.PACKAGE_CHANGED [CONTEXT service_id=17 ]
+12-19 05:51:23.837  2048  3399 I GeofencerStateMachine: removeGeofences: removeRequest=RemoveGeofencingRequest[REMOVE_BY_IDS Ids=[atn_geofence_request_id], packageName=com.google.android.apps.maps]
+12-19 05:51:23.843  2048  2048 I GeofencerStateMachine: sendQueryLocationOptIn
+12-19 05:51:23.844  2048  2048 I chatty  : uid=10116 com.google.android.gms.persistent identical 1 line
+12-19 05:51:23.852  2048  2048 I GeofencerStateMachine: sendQueryLocationOptIn
+12-19 05:51:23.855  2048  2048 I GCoreUlr: Unbound from all signal providers.
+12-19 05:51:23.855  2048  2048 I GCoreUlr: Stopping handler for UlrDispSvcFast
+12-19 05:51:23.860  2048  5137 I Fitness : FitCleanupIntentOperation received Intent android.intent.action.PACKAGE_CHANGED [CONTEXT service_id=17 ]
+12-19 05:51:23.875  2048  2048 I GeofencerStateMachine: sendQueryLocationOptIn
+12-19 05:51:23.883  2048  5137 I Fitness : OnPackageChangedOperation got intent: Intent { act=android.intent.action.PACKAGE_CHANGED dat=package:com.google.android.setupwizard flg=0x45000010 cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) } [CONTEXT service_id=17 ]
+12-19 05:51:23.944  2204  3137 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+12-19 05:51:23.959  2204  3137 W Conscrypt: 	at com.google.android.gms.org.conscrypt.Platform.setSocketWriteTimeout(:com.google.android.gms@202414023@20.24.14 (040800-319035315):2)
+12-19 05:51:23.959  2204  3137 W Conscrypt: 	at com.google.android.gms.org.conscrypt.ConscryptFileDescriptorSocket.setSoWriteTimeout(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
+12-19 05:51:23.967  2048  5137 I Fitness : FitCleanupIntentOperation received Intent android.intent.action.PACKAGE_CHANGED [CONTEXT service_id=17 ]
+12-19 05:51:23.972  2048  5869 I Fitness : OnPackageChangedOperation got intent: Intent { act=android.intent.action.PACKAGE_CHANGED dat=package:com.google.android.apps.maps flg=0x5000010 cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) } [CONTEXT service_id=17 ]
+12-19 05:51:23.989  2204  3137 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+12-19 05:51:23.989  2204  3137 W Conscrypt: 	at com.google.android.gms.org.conscrypt.Platform.setSocketWriteTimeout(:com.google.android.gms@202414023@20.24.14 (040800-319035315):2)
+12-19 05:51:23.989  2204  3137 W Conscrypt: 	at com.google.android.gms.org.conscrypt.ConscryptFileDescriptorSocket.setSoWriteTimeout(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
+12-19 05:51:23.994  1765  1765 I keystore: del USRPKEY_pdfpro-fingerprint 10146
+12-19 05:51:23.994  1765  1765 I keystore: del USRSKEY_pdfpro-fingerprint 10146
+12-19 05:51:23.995  1765  1765 I keystore: del USRCERT_pdfpro-fingerprint 10146
+12-19 05:51:23.995  1765  1765 I keystore: del CACERT_pdfpro-fingerprint 10146
+12-19 05:51:23.996  1909  1920 I system_server: Background concurrent copying GC freed 88347(7041KB) AllocSpace objects, 62(6308KB) LOS objects, 31% free, 13MB/19MB, paused 16.273ms total 885.839ms
+12-19 05:51:24.009  5602  5619 I uk.jj.pdfpro: Background concurrent copying GC freed 42905(1228KB) AllocSpace objects, 5(488KB) LOS objects, 13% free, 37MB/43MB, paused 402us total 238.300ms
+12-19 05:51:24.048  5639  5720 W ConnectionTracker: Exception thrown while unbinding
+12-19 05:51:24.048  5639  5720 W ConnectionTracker: java.lang.IllegalArgumentException: Service not registered: tel@556e165
+12-19 05:51:24.048  5639  5720 W ConnectionTracker: 	at android.app.LoadedApk.forgetServiceDispatcher(LoadedApk.java:1751)
+12-19 05:51:24.048  5639  5720 W ConnectionTracker: 	at android.app.ContextImpl.unbindService(ContextImpl.java:1776)
+12-19 05:51:24.048  5639  5720 W ConnectionTracker: 	at android.content.ContextWrapper.unbindService(ContextWrapper.java:741)
+12-19 05:51:24.048  5639  5720 W ConnectionTracker: 	at sib.b(PG:29)
+12-19 05:51:24.048  5639  5720 W ConnectionTracker: 	at sib.a(PG:25)
+12-19 05:51:24.048  5639  5720 W ConnectionTracker: 	at tem.q(PG:48)
+12-19 05:51:24.048  5639  5720 W ConnectionTracker: 	at tdx.a(PG:5)
+12-19 05:51:24.048  5639  5720 W ConnectionTracker: 	at svs.run(PG:5)
+12-19 05:51:24.048  5639  5720 W ConnectionTracker: 	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:462)
+12-19 05:51:24.048  5639  5720 W ConnectionTracker: 	at java.util.concurrent.FutureTask.run(FutureTask.java:266)
+12-19 05:51:24.048  5639  5720 W ConnectionTracker: 	at tbd.run(PG:36)
+12-19 05:51:24.074  2048  5869 I Fitness : FitCleanupIntentOperation received Intent android.intent.action.PACKAGE_CHANGED [CONTEXT service_id=17 ]
+12-19 05:51:24.074  2048  5870 I Fitness : OnPackageChangedOperation got intent: Intent { act=android.intent.action.PACKAGE_CHANGED dat=package:com.google.android.gms flg=0x45000010 cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) } [CONTEXT service_id=17 ]
+12-19 05:51:24.121  2204  2223 I gle.android.gm: Background concurrent copying GC freed 161395(7168KB) AllocSpace objects, 30(3240KB) LOS objects, 31% free, 13MB/19MB, paused 422us total 606.104ms
+12-19 05:51:24.123  2204  2225 W System  : A resource failed to call close.
+12-19 05:51:24.123  2204  2225 W System  : A resource failed to call end.
+12-19 05:51:24.177  2204  5270 I GCM-GMS : Scheduling task to register GMS
+12-19 05:51:24.180  2048  5870 I Fitness : FitCleanupIntentOperation received Intent android.intent.action.PACKAGE_CHANGED [CONTEXT service_id=17 ]
+12-19 05:51:24.188  2048  5869 I Fitness : OnPackageChangedOperation got intent: Intent { act=android.intent.action.PACKAGE_CHANGED dat=package:com.google.android.videos flg=0x5000010 cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) } [CONTEXT service_id=17 ]
+12-19 05:51:24.217  2048  5137 I Fitness : FitCleanupIntentOperation received Intent android.intent.action.PACKAGE_CHANGED [CONTEXT service_id=17 ]
+12-19 05:51:24.230  2048  3977 I Fitness : OnPackageChangedOperation got intent: Intent { act=android.intent.action.PACKAGE_CHANGED dat=package:com.google.android.projection.gearhead flg=0x45000010 cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) } [CONTEXT service_id=17 ]
+12-19 05:51:24.248  2048  3977 I Fitness : FitCleanupIntentOperation received Intent android.intent.action.PACKAGE_CHANGED [CONTEXT service_id=17 ]
+12-19 05:51:24.367  3469  4893 W d.process.medi: Long monitor contention with owner Thread-3 (5983) at void com.android.okhttp.okio.AsyncTimeout.scheduleTimeout(com.android.okhttp.okio.AsyncTimeout, long, boolean)(AsyncTimeout.java:-1) waiters=1 in void java.lang.Object.wait(long, int) for 249ms
+12-19 05:51:24.433  2204  3137 I Checkin : [CheckinRequestProcessor] updateCheckinIdTokenFileFromResponse, Reading existing AID
+12-19 05:51:24.478  2204  3137 I Checkin : [CheckinRequestProcessor] CheckinNowTaskTag : Checkin Succeeded: https://android.googleapis.com/checkin (fragment #1).
+12-19 05:51:24.553  1909  1997 I InputReader: Reconfiguring input devices.  changes=0x00000010
+12-19 05:51:24.571  3261  3523 I BugleNotifications: RefreshStatefulNotificationsAction: Refreshing message notifications: for incoming messages = true , for failures = false , isSilent = true , isQuickReply = false , isSmartReplyUpdate = false , conversation{id:null}
+12-19 05:51:24.624  2557  2568 I s.nexuslaunche: NativeAlloc concurrent copying GC freed 20437(1087KB) AllocSpace objects, 12(900KB) LOS objects, 49% free, 3137KB/6274KB, paused 29.606ms total 73.456ms
+12-19 05:51:24.652  2385  2385 D CarrierSvcBindHelper: No carrier app for: 0
+12-19 05:51:24.682  2048  3510 W .gms.persisten: Long monitor contention with owner netscheduler-queue-handler (4025) at int aqtk.a(aqte, aauy)(:com.google.android.gms@202414023@20.24.14 (040800-319035315):88) waiters=0 in void aqtk.a(aqqo, int) for 202ms
+12-19 05:51:24.694  2048  3977 I Fitness : OnPackageChangedOperation got intent: Intent { act=android.intent.action.PACKAGE_CHANGED dat=package:com.google.android.gms flg=0x45000010 cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) } [CONTEXT service_id=17 ]
+12-19 05:51:24.701  2048  5137 I Fitness : FitCleanupIntentOperation received Intent android.intent.action.PACKAGE_CHANGED [CONTEXT service_id=17 ]
+12-19 05:51:24.738  2204  6015 W DownloadServiceState: No pending download found for id 1 [CONTEXT service_id=43 ]
+12-19 05:51:24.742  2204  5270 I Vision  : Requesting optional module download of ocr.
+12-19 05:51:24.743  2204  5270 I Vision  : Checking for download completion for 86801 -- ocr
+12-19 05:51:24.767  5739  5777 W dex2oat : Verification of androidx.compose.animation.core.FiniteAnimationSpec androidx.compose.animation.AnimateBoundsModifierKt$$ExternalSyntheticLambda0.transform(androidx.compose.ui.geometry.Rect, androidx.compose.ui.geometry.Rect) took 295.269ms
+12-19 05:51:24.914  2204  2354 I Icing   : Indexing done com.google.android.gms-apps
+12-19 05:51:24.981  1909  1934 E system_server: No package ID 7f found for ID 0x7f02009c.
+12-19 05:51:24.981  1909  1934 E system_server: No package ID 7f found for ID 0x7f12023d.
+12-19 05:51:25.005  2204  2354 I Icing   : updateResources: need to parse acek{com.google.android.gms}
+12-19 05:51:25.012  1909  1934 E system_server: No package ID 7f found for ID 0x7f0803a7.
+12-19 05:51:25.012  1909  1934 E system_server: No package ID 7f found for ID 0x7f180002.
+12-19 05:51:25.012  1909  1934 E system_server: No package ID 7f found for ID 0x7f080445.
+12-19 05:51:25.012  1909  1934 E system_server: No package ID 7f found for ID 0x7f180009.
+12-19 05:51:25.076  5739  5777 W dex2oat : Verification of int androidx.compose.animation.AnimatedContentTransitionScope$SlideDirection.access$getRight$cp() took 305.154ms
+12-19 05:51:25.095  1909  1934 E system_server: No package ID 7f found for ID 0x7f020117.
+12-19 05:51:25.095  1909  1934 E system_server: No package ID 7f found for ID 0x7f13034f.
+12-19 05:51:25.095  1909  1934 E system_server: No package ID 7f found for ID 0x7f13034c.
+12-19 05:51:25.095  1909  1934 E system_server: No package ID 7f found for ID 0x7f020119.
+12-19 05:51:25.095  1909  1934 E system_server: No package ID 7f found for ID 0x7f130350.
+12-19 05:51:25.095  1909  1934 E system_server: No package ID 7f found for ID 0x7f13034d.
+12-19 05:51:25.095  1909  1934 E system_server: No package ID 7f found for ID 0x7f02011b.
+12-19 05:51:25.095  1909  1934 E system_server: No package ID 7f found for ID 0x7f130351.
+12-19 05:51:25.095  1909  1934 E system_server: No package ID 7f found for ID 0x7f13034e.
+12-19 05:51:25.126  3469  5986 W d.process.medi: Long monitor contention with owner Thread-5 (5987) at void com.android.okhttp.okio.AsyncTimeout.scheduleTimeout(com.android.okhttp.okio.AsyncTimeout, long, boolean)(AsyncTimeout.java:-1) waiters=1 in boolean com.android.okhttp.okio.AsyncTimeout.cancelScheduledTimeout(com.android.okhttp.okio.AsyncTimeout) for 734ms
+12-19 05:51:25.127  3469  5983 W d.process.medi: Long monitor contention with owner Thread-5 (5987) at void com.android.okhttp.okio.AsyncTimeout.scheduleTimeout(com.android.okhttp.okio.AsyncTimeout, long, boolean)(AsyncTimeout.java:-1) waiters=2 in boolean com.android.okhttp.okio.AsyncTimeout.cancelScheduledTimeout(com.android.okhttp.okio.AsyncTimeout) for 646ms
+12-19 05:51:25.129  5739  5739 W dex2oat : Verification of void androidx.collection.SparseArrayCompatKt.commonPut(androidx.collection.SparseArrayCompat, int, java.lang.Object) took 797.531ms
+12-19 05:51:25.153  5602  5619 I uk.jj.pdfpro: Background concurrent copying GC freed 282(38KB) AllocSpace objects, 258(33MB) LOS objects, 23% free, 19MB/25MB, paused 3.879ms total 120.911ms
+12-19 05:51:25.240  1909  2773 I system_server: IncrementDisableThreadFlip blocked for 5.967ms
+12-19 05:51:25.241  1909  2945 I system_server: IncrementDisableThreadFlip blocked for 7.135ms
+12-19 05:51:25.254  5639  5905 W YouTube : Could not register for notifications with InnerTube:
+12-19 05:51:25.254  5639  5905 W YouTube : abwi: java.util.concurrent.ExecutionException: aacl: Precondition check failed.
+12-19 05:51:25.254  5639  5905 W YouTube : 	at abwa.b(PG:18)
+12-19 05:51:25.254  5639  5905 W YouTube : 	at aicr.f(PG:65)
+12-19 05:51:25.254  5639  5905 W YouTube : 	at aicr.g(PG:133)
+12-19 05:51:25.254  5639  5905 W YouTube : 	at aicr.b(PG:99)
+12-19 05:51:25.254  5639  5905 W YouTube : 	at ahyh.run(Unknown Source:1)
+12-19 05:51:25.254  5639  5905 W YouTube : 	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:462)
+12-19 05:51:25.254  5639  5905 W YouTube : 	at java.util.concurrent.FutureTask.run(FutureTask.java:266)
+12-19 05:51:25.254  5639  5905 W YouTube : 	at aosv.run(Unknown Source:1)
+12-19 05:51:25.254  5639  5905 W YouTube : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
+12-19 05:51:25.254  5639  5905 W YouTube : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
+12-19 05:51:25.254  5639  5905 W YouTube : 	at zdm.run(PG:13)
+12-19 05:51:25.254  5639  5905 W YouTube : 	at java.lang.Thread.run(Thread.java:919)
+12-19 05:51:25.254  5639  5905 W YouTube : Caused by: java.util.concurrent.ExecutionException: aacl: Precondition check failed.
+12-19 05:51:25.254  5639  5905 W YouTube : 	at apmr.a(PG:135)
+12-19 05:51:25.254  5639  5905 W YouTube : 	at apmr.get(PG:89)
+12-19 05:51:25.254  5639  5905 W YouTube : 	at abwa.b(PG:17)
+12-19 05:51:25.254  5639  5905 W YouTube : 	... 11 more
+12-19 05:51:25.254  5639  5905 W YouTube : Caused by: aacl: Precondition check failed.
+12-19 05:51:25.254  5639  5905 W YouTube : 	at abuo.c(PG:106)
+12-19 05:51:25.254  5639  5905 W YouTube : 	at znq.a(PG:62)
+12-19 05:51:25.254  5639  5905 W YouTube : 	at zmp.run(Unknown Source:18)
+12-19 05:51:25.254  5639  5905 W YouTube : 	... 4 more
+12-19 05:51:25.254  5639  5905 W YouTube : Caused by: btc
+12-19 05:51:25.254  5639  5905 W YouTube : 	at zmp.run(Unknown Source:6)
+12-19 05:51:25.254  5639  5905 W YouTube : 	... 4 more
+12-19 05:51:25.274  3746  3746 I BgTaskExecutorImpl: Starting NONEXCLUSIVE background task UPDATE_GSERVICES_CONFIG.
+12-19 05:51:25.292  2048  3357 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+12-19 05:51:25.313  2048  3357 W Conscrypt: 	at com.google.android.gms.org.conscrypt.Platform.setSocketWriteTimeout(:com.google.android.gms@202414023@20.24.14 (040800-319035315):2)
+12-19 05:51:25.313  2048  3357 W Conscrypt: 	at com.google.android.gms.org.conscrypt.ConscryptFileDescriptorSocket.setSoWriteTimeout(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
+12-19 05:51:25.339  5602  5619 I uk.jj.pdfpro: Background concurrent copying GC freed 14(16KB) AllocSpace objects, 0(0B) LOS objects, 13% free, 37MB/43MB, paused 7.786ms total 125.522ms
+12-19 05:51:25.362  3746  3860 I GservicesUpdateTask: Updating Gservices keys
+12-19 05:51:25.382  2048  3357 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+12-19 05:51:25.401  1909  1920 I system_server: Background young concurrent copying GC freed 101576(5594KB) AllocSpace objects, 14(1132KB) LOS objects, 32% free, 12MB/18MB, paused 422us total 185.788ms
+12-19 05:51:25.401  2048  3357 W Conscrypt: 	at com.google.android.gms.org.conscrypt.Platform.setSocketWriteTimeout(:com.google.android.gms@202414023@20.24.14 (040800-319035315):2)
+12-19 05:51:25.401  2048  3357 W Conscrypt: 	at com.google.android.gms.org.conscrypt.ConscryptFileDescriptorSocket.setSoWriteTimeout(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
+12-19 05:51:25.475  5837  5858 I s.messaging:rc: Waiting for a blocking GC ProfileSaver
+12-19 05:51:25.536  1909  1934 E memtrack: Couldn't load memtrack module
+12-19 05:51:25.536  1909  1934 W android.os.Debug: failed to get memory consumption info: -1
+12-19 05:51:25.579  1909  1934 E memtrack: Couldn't load memtrack module
+12-19 05:51:25.579  1909  1934 W android.os.Debug: failed to get memory consumption info: -1
+12-19 05:51:25.595  1909  1934 E memtrack: Couldn't load memtrack module
+12-19 05:51:25.595  1909  1934 W android.os.Debug: failed to get memory consumption info: -1
+12-19 05:51:25.611  2204  2354 I Icing   : updateResources: need to parse acek{com.google.android.gms}
+12-19 05:51:25.641  5739  5777 W dex2oat : Verification of void androidx.compose.animation.EnterTransition.<clinit>() took 242.361ms
+12-19 05:51:25.720  3469  5983 W d.process.medi: Long monitor contention with owner Thread-5 (5987) at void com.android.okhttp.okio.AsyncTimeout.scheduleTimeout(com.android.okhttp.okio.AsyncTimeout, long, boolean)(AsyncTimeout.java:-1) waiters=2 in boolean com.android.okhttp.okio.AsyncTimeout.cancelScheduledTimeout(com.android.okhttp.okio.AsyncTimeout) for 338ms
+12-19 05:51:25.739  2204  2354 I Icing   : Indexing com.google.android.gms-apps from com.google.android.gms
+12-19 05:51:25.740  2204  2354 I Icing   : Indexing done com.google.android.gms-apps
+12-19 05:51:25.802  5739  5777 W dex2oat : Verification of void androidx.compose.animation.RenderInTransitionOverlayNode.draw(androidx.compose.ui.graphics.drawscope.ContentDrawScope) took 157.159ms
+12-19 05:51:25.826  1765  1765 I keystore: del USRPKEY_pdfpro-fingerprint 10146
+12-19 05:51:25.833  1765  1765 I keystore: del USRSKEY_pdfpro-fingerprint 10146
+12-19 05:51:25.833  1765  1765 I keystore: del USRCERT_pdfpro-fingerprint 10146
+12-19 05:51:25.834  1765  1765 I keystore: del CACERT_pdfpro-fingerprint 10146
+12-19 05:51:25.834  5602  5765 I ProTest : vault ok
+12-19 05:51:25.834  5602  5765 I TestRunner: finished: vaultSealsOpensAndSurvivesAStopPartWay(uk.jj.pdfpro.ProFeaturesTest)
