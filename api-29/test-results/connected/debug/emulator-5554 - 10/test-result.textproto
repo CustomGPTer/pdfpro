@@ -1,5 +1,5 @@
 # proto-message: google.testing.platform.proto.api.core.TestSuiteResult
-# 2026-12-19T05:51:26.960487686Z:
+# 2026-12-19T06:00:14.172657489Z:
 test_suite_meta_data {
   scheduled_test_case_count: 8
   device {
@@ -7,19 +7,19 @@ test_suite_meta_data {
     friendly_name: "primary"
   }
 }
-test_status: PASSED
+test_status: FAILED
 test_result {
   test_case {
     test_class: "EditSequenceTest"
     test_package: "uk.jj.pdfpro"
     test_method: "sequences"
     start_time {
-      seconds: 1797659479
-      nanos: 172000000
+      seconds: 1797660006
+      nanos: 848000000
     }
     end_time {
-      seconds: 1797659482
-      nanos: 629000000
+      seconds: 1797660010
+      nanos: 717000000
     }
     device {
       id: "emulator-5554"
@@ -70,12 +70,12 @@ test_result {
     test_package: "uk.jj.pdfpro"
     test_method: "conversionsMakeReadableFiles"
     start_time {
-      seconds: 1797659482
-      nanos: 644000000
+      seconds: 1797660010
+      nanos: 735000000
     }
     end_time {
-      seconds: 1797659482
-      nanos: 821000000
+      seconds: 1797660011
+      nanos: 118000000
     }
     device {
       id: "emulator-5554"
@@ -126,12 +126,12 @@ test_result {
     test_package: "uk.jj.pdfpro"
     test_method: "versionHistoryKeepsAndRestores"
     start_time {
-      seconds: 1797659482
-      nanos: 823000000
+      seconds: 1797660011
+      nanos: 121000000
     }
     end_time {
-      seconds: 1797659482
-      nanos: 874000000
+      seconds: 1797660011
+      nanos: 198000000
     }
     device {
       id: "emulator-5554"
@@ -182,19 +182,24 @@ test_result {
     test_package: "uk.jj.pdfpro"
     test_method: "archiveCopies"
     start_time {
-      seconds: 1797659482
-      nanos: 881000000
+      seconds: 1797660011
+      nanos: 201000000
     }
     end_time {
-      seconds: 1797659483
-      nanos: 433000000
+      seconds: 1797660011
+      nanos: 804000000
     }
     device {
       id: "emulator-5554"
       friendly_name: "primary"
     }
   }
-  test_status: PASSED
+  test_status: FAILED
+  error {
+    error_message: "java.lang.IllegalArgumentException: These fonts aren\'t built into the PDF, so it can\'t be made into PDF/A: Helvetica. Print it to PDF again with fonts embedded, then try once more.\nat uk.jj.pdfpro.pdf.Archive.toPdfA(Archive.kt:48)\nat uk.jj.pdfpro.ProFeaturesTest.archiveCopies(ProFeaturesTest.kt:123)\n"
+    error_type: "java.lang.IllegalArgumentException"
+    stack_trace: "java.lang.IllegalArgumentException: These fonts aren\'t built into the PDF, so it can\'t be made into PDF/A: Helvetica. Print it to PDF again with fonts embedded, then try once more.\nat uk.jj.pdfpro.pdf.Archive.toPdfA(Archive.kt:48)\nat uk.jj.pdfpro.ProFeaturesTest.archiveCopies(ProFeaturesTest.kt:123)\n"
+  }
   output_artifact {
     label {
       label: "logcat"
@@ -238,12 +243,12 @@ test_result {
     test_package: "uk.jj.pdfpro"
     test_method: "hiddenDataCleanKeepsFieldNames"
     start_time {
-      seconds: 1797659483
-      nanos: 436000000
+      seconds: 1797660011
+      nanos: 808000000
     }
     end_time {
-      seconds: 1797659483
-      nanos: 512000000
+      seconds: 1797660011
+      nanos: 834000000
     }
     device {
       id: "emulator-5554"
@@ -294,12 +299,12 @@ test_result {
     test_package: "uk.jj.pdfpro"
     test_method: "starterWorkflowsRun"
     start_time {
-      seconds: 1797659483
-      nanos: 514000000
+      seconds: 1797660011
+      nanos: 838000000
     }
     end_time {
-      seconds: 1797659483
-      nanos: 640000000
+      seconds: 1797660011
+      nanos: 918000000
     }
     device {
       id: "emulator-5554"
@@ -350,12 +355,12 @@ test_result {
     test_package: "uk.jj.pdfpro"
     test_method: "findAndRedactRemovesTheText"
     start_time {
-      seconds: 1797659483
-      nanos: 642000000
+      seconds: 1797660011
+      nanos: 920000000
     }
     end_time {
-      seconds: 1797659483
-      nanos: 718000000
+      seconds: 1797660012
+      nanos: 21000000
     }
     device {
       id: "emulator-5554"
@@ -406,12 +411,12 @@ test_result {
     test_package: "uk.jj.pdfpro"
     test_method: "vaultSealsOpensAndSurvivesAStopPartWay"
     start_time {
-      seconds: 1797659483
-      nanos: 745000000
+      seconds: 1797660012
+      nanos: 24000000
     }
     end_time {
-      seconds: 1797659486
-      nanos: 315000000
+      seconds: 1797660013
+      nanos: 537000000
     }
     device {
       id: "emulator-5554"

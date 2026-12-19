@@ -1,8 +1,8 @@
-12-19 05:51:23.032  5602  5765 I TestRunner: started: starterWorkflowsRun(uk.jj.pdfpro.ProFeaturesTest)
-12-19 05:51:23.086  5942  5970 D EGL_emulation: eglMakeCurrent: 0x74f281513ac0: ver 3 0 (tinfo 0x74f28163db40)
-12-19 05:51:23.094  2204  2223 I gle.android.gm: Background young concurrent copying GC freed 13478(1099KB) AllocSpace objects, 8(352KB) LOS objects, 4% free, 19MB/20MB, paused 434us total 100.462ms
-12-19 05:51:23.100  5602  5765 I ProTest : workflow Ready to email: 2104 bytes, 3 pages
-12-19 05:51:23.108  1909  1920 I system_server: Background young concurrent copying GC freed 37985(2962KB) AllocSpace objects, 32(2216KB) LOS objects, 0% free, 18MB/18MB, paused 35.193ms total 325.004ms
-12-19 05:51:23.122  1909  1997 I InputReader: Reconfiguring input devices.  changes=0x00000010
-12-19 05:51:23.137  5602  5765 I ProTest : workflow Draft for review: 14135 bytes, 3 pages
-12-19 05:51:23.142  5602  5765 I TestRunner: finished: starterWorkflowsRun(uk.jj.pdfpro.ProFeaturesTest)
+12-19 06:00:11.474  5216  5588 I TestRunner: started: starterWorkflowsRun(uk.jj.pdfpro.ProFeaturesTest)
+12-19 06:00:11.484  5861  5861 W android.youtub: Verification of afcp dqc.ff() took 165.858ms
+12-19 06:00:11.494  5216  5227 I uk.jj.pdfpro: Background young concurrent copying GC freed 173643(4948KB) AllocSpace objects, 3(444KB) LOS objects, 0% free, 16MB/16MB, paused 648us total 397.083ms
+12-19 06:00:11.510  5861  5892 W android.youtub: Long monitor contention with owner initCrit2-2 (5893) at void bhtn.<clinit>()(PG:-1) waiters=1 in java.lang.Object aoyl.get() for 306ms
+12-19 06:00:11.518  5216  5588 I ProTest : workflow Ready to email: 2104 bytes, 3 pages
+12-19 06:00:11.528  5775  5843 W .android.video: Verification of java.lang.String com.android.org.conscrypt.OpenSSLSocketImpl.toString() took 340.523ms
+12-19 06:00:11.534  5216  5588 I ProTest : workflow Draft for review: 14135 bytes, 3 pages
+12-19 06:00:11.545  5216  5588 I TestRunner: finished: starterWorkflowsRun(uk.jj.pdfpro.ProFeaturesTest)

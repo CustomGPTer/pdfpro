@@ -7,29 +7,19 @@
   </buildInformation>
   <jobs>
     <job>
-      <item size="235548">
+      <item size="235571">
         <name>/data/fonts-pdfa.pdf</name>
       </item>
-      <validationReport jobEndStatus="normal" profileName="PDF/A-2b validation profile" statement="PDF file is not compliant with Validation Profile requirements." isCompliant="false">
-        <details passedRules="143" failedRules="1" passedChecks="3663" failedChecks="1">
-          <rule specification="ISO 19005-2:2011" clause="6.2.11.3.2" testNumber="1" status="failed" failedChecks="1">
-            <description>ISO 32000-1:2008, 9.7.4, Table 117 requires that all embedded Type 2 CIDFonts in the CIDFont dictionary shall contain a CIDToGIDMap entry that shall be a stream mapping from CIDs to glyph indices or the name Identity, as described in ISO 32000-1:2008, 9.7.4, Table 117</description>
-            <object>PDCIDFont</object>
-            <test>Subtype != "CIDFontType2" || CIDToGIDMap != null || containsFontFile == false</test>
-            <check status="failed">
-              <context>root/document[0]/pages[0](6 0 obj PDPage)/contentStream[0]/operators[4]/font[0](LiberationSans)/DescendantFonts[0](LiberationSans)</context>
-              <errorMessage>A Type 2 CIDFont dictionary has missing or invalid CIDToGIDMap entry</errorMessage>
-            </check>
-          </rule>
-        </details>
+      <validationReport jobEndStatus="normal" profileName="PDF/A-2b validation profile" statement="PDF file is compliant with Validation Profile requirements." isCompliant="true">
+        <details passedRules="144" failedRules="0" passedChecks="3666" failedChecks="0"></details>
       </validationReport>
-      <duration start="1797659495318" finish="1797659495672">00:00:00.354</duration>
+      <duration start="1797660026836" finish="1797660027316">00:00:00.480</duration>
     </job>
   </jobs>
   <batchSummary totalJobs="1" failedToParse="0" encrypted="0" outOfMemory="0" veraExceptions="0">
-    <validationReports compliant="0" nonCompliant="1" failedJobs="0">1</validationReports>
+    <validationReports compliant="1" nonCompliant="0" failedJobs="0">1</validationReports>
     <featureReports failedJobs="0">0</featureReports>
     <repairReports failedJobs="0">0</repairReports>
-    <duration start="1797659495290" finish="1797659495686">00:00:00.396</duration>
+    <duration start="1797660026798" finish="1797660027332">00:00:00.534</duration>
   </batchSummary>
 </report>

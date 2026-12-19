@@ -53,9 +53,18 @@ INSTRUMENTATION_STATUS: class=uk.jj.pdfpro.ProFeaturesTest
 INSTRUMENTATION_STATUS: current=4
 INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
 INSTRUMENTATION_STATUS: numtests=8
-INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: stack=java.lang.IllegalArgumentException: These fonts aren't built into the PDF, so it can't be made into PDF/A: Helvetica. Print it to PDF again with fonts embedded, then try once more.
+at uk.jj.pdfpro.pdf.Archive.toPdfA(Archive.kt:48)
+at uk.jj.pdfpro.ProFeaturesTest.archiveCopies(ProFeaturesTest.kt:123)
+
+INSTRUMENTATION_STATUS: stream=
+Error in archiveCopies(uk.jj.pdfpro.ProFeaturesTest):
+java.lang.IllegalArgumentException: These fonts aren't built into the PDF, so it can't be made into PDF/A: Helvetica. Print it to PDF again with fonts embedded, then try once more.
+at uk.jj.pdfpro.pdf.Archive.toPdfA(Archive.kt:48)
+at uk.jj.pdfpro.ProFeaturesTest.archiveCopies(ProFeaturesTest.kt:123)
+
 INSTRUMENTATION_STATUS: test=archiveCopies
-INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS_CODE: -2
 INSTRUMENTATION_STATUS: class=uk.jj.pdfpro.ProFeaturesTest
 INSTRUMENTATION_STATUS: current=5
 INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
@@ -114,9 +123,15 @@ INSTRUMENTATION_STATUS: test=vaultSealsOpensAndSurvivesAStopPartWay
 INSTRUMENTATION_STATUS_CODE: 0
 INSTRUMENTATION_RESULT: stream=
 
-Time: 7.168
+Time: 6.72
+There was 1 failure:
+1) archiveCopies(uk.jj.pdfpro.ProFeaturesTest)
+java.lang.IllegalArgumentException: These fonts aren't built into the PDF, so it can't be made into PDF/A: Helvetica. Print it to PDF again with fonts embedded, then try once more.
+at uk.jj.pdfpro.pdf.Archive.toPdfA(Archive.kt:48)
+at uk.jj.pdfpro.ProFeaturesTest.archiveCopies(ProFeaturesTest.kt:123)
 
-OK (8 tests)
+FAILURES!!!
+Tests run: 8,  Failures: 1
 
 
 INSTRUMENTATION_CODE: -1

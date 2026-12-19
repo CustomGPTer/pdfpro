@@ -1,4 +1,3 @@
-12-19 05:51:22.336  5602  5765 I TestRunner: started: versionHistoryKeepsAndRestores(uk.jj.pdfpro.ProFeaturesTest)
-12-19 05:51:22.365  5739  5777 W dex2oat : Verification of int androidx.collection.LongList.binarySearch(int, int, int) took 145.052ms
-12-19 05:51:22.366  5602  5765 I ProTest : versions: 1
-12-19 05:51:22.378  5602  5765 I TestRunner: finished: versionHistoryKeepsAndRestores(uk.jj.pdfpro.ProFeaturesTest)
+12-19 06:00:10.735  5216  5588 I TestRunner: started: versionHistoryKeepsAndRestores(uk.jj.pdfpro.ProFeaturesTest)
+12-19 06:00:10.797  5216  5588 I ProTest : versions: 1
+12-19 06:00:10.817  5216  5588 I TestRunner: finished: versionHistoryKeepsAndRestores(uk.jj.pdfpro.ProFeaturesTest)

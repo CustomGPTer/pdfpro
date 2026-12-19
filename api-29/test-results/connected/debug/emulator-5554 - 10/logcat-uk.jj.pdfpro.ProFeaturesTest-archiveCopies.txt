@@ -1,93 +1,77 @@
-12-19 05:51:22.380  5602  5765 I TestRunner: started: archiveCopies(uk.jj.pdfpro.ProFeaturesTest)
-12-19 05:51:22.424  2204  4093 I GmsModuleFndr: Beginning GMS chimera module scan
-12-19 05:51:22.426  2048  5137 I Herrevad: [237] absm.a: updateListenState
-12-19 05:51:22.427  2048  5870 I NetRec  : [285] alod.a: onConfigChanged()
-12-19 05:51:22.427  2204  4093 I ModuleSetMgr: Computing pending module set with APKs: [[AdsFdrDynamite.integ:21460000000], [Cronetdynamite:202414040800], [Dynamiteloader:202414040800], [Dynamitemodulesa:202414040000], [Dynamitemodulesc:202414040000], [Googlecertificates:202414040000], [Mapsdynamite:202414040000], [Measurementdynamite:202414040000]]
-12-19 05:51:22.432  2204  4093 I ModuleSetMgr: Pending container module APKs: []
-12-19 05:51:22.432  2204  4093 I ModuleSetMgr: Pending non-container module APKs: []
-12-19 05:51:22.451  3469  3485 I d.process.medi: Background young concurrent copying GC freed 10289(641KB) AllocSpace objects, 0(0B) LOS objects, 5% free, 1906KB/2025KB, paused 16.698ms total 309.204ms
-12-19 05:51:22.538  2204  5272 I ChromeSync: [Sync,SyncIntentOperation] Handling the intent: Intent { act=com.google.gservices.intent.action.GSERVICES_CHANGED flg=0x1000010 cmp=com.google.android.gms/.chimera.GmsIntentOperationService$PersistentInternalReceiver }.
-12-19 05:51:22.562  2048  5870 I NetRec  : [285] alod.a: Cancelling all NetRec GCM tasks
-12-19 05:51:22.568  2048  5869 I NetRec  : [284] ClearDatabaseService.onHandleIntent: Clearing score cache
-12-19 05:51:22.594  2048  3977 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Updating password complexity components state.
-12-19 05:51:22.597  5942  5996 E BluetoothAdapter: Bluetooth binder is null
-12-19 05:51:22.624  1909  1997 I InputReader: Reconfiguring input devices.  changes=0x00000010
-12-19 05:51:22.636  5602  5765 D PdfBox-Android: Type 4 GSUB lookup table is not supported and will be ignored
-12-19 05:51:22.636  5602  5765 D PdfBox-Android: Type 4 GSUB lookup table is not supported and will be ignored
-12-19 05:51:22.636  5602  5765 D PdfBox-Android: Type 6 GSUB lookup table is not supported and will be ignored
-12-19 05:51:22.636  5602  5765 D PdfBox-Android: Type 4 GSUB lookup table is not supported and will be ignored
-12-19 05:51:22.636  5602  5765 D PdfBox-Android: Type 4 GSUB lookup table is not supported and will be ignored
-12-19 05:51:22.661  5602  5765 W PdfBox-Android: Using fallback font Roboto-Regular for base font Times-Italic
-12-19 05:51:22.668  5602  5765 W PdfBox-Android: Using fallback font Roboto-Bold for base font Times-BoldItalic
-12-19 05:51:22.675  1909  1934 E system_server: No package ID 7f found for ID 0x7f080442.
-12-19 05:51:22.676  1909  1934 E system_server: No package ID 7f found for ID 0x7f13084f.
-12-19 05:51:22.676  1909  1934 E system_server: No package ID 7f found for ID 0x7f080444.
-12-19 05:51:22.676  1909  1934 E system_server: No package ID 7f found for ID 0x7f1308d8.
-12-19 05:51:22.676  1909  1934 E system_server: No package ID 7f found for ID 0x7f080440.
-12-19 05:51:22.676  1909  1934 E system_server: No package ID 7f found for ID 0x7f130333.
-12-19 05:51:22.684  5602  5765 W PdfBox-Android: Using fallback font Roboto-Regular for base font Helvetica-Oblique
-12-19 05:51:22.684  5942  5970 D HostConnection: HostConnection::get() New Host Connection established 0x74f2815138e0, tid 5970
-12-19 05:51:22.686  5942  5970 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0
-12-19 05:51:22.688  5602  5765 W PdfBox-Android: Using fallback font Roboto-Bold for base font Helvetica-BoldOblique
-12-19 05:51:22.702  3469  3485 I d.process.medi: Background concurrent copying GC freed 7458(313KB) AllocSpace objects, 0(0B) LOS objects, 49% free, 1721KB/3442KB, paused 420us total 248.628ms
-12-19 05:51:22.707  2048  2074 I .gms.persisten: Background young concurrent copying GC freed 18923(1346KB) AllocSpace objects, 0(0B) LOS objects, 6% free, 12MB/13MB, paused 513us total 277.955ms
-12-19 05:51:22.714  5602  5765 W PdfBox-Android: Using fallback font Roboto-Regular for base font Symbol
-12-19 05:51:22.717  5602  5765 W PdfBox-Android: Using fallback font Roboto-Regular for base font ZapfDingbats
-12-19 05:51:22.719  5602  5765 I ProTest : pdfa standard fonts: These fonts aren't built into the PDF, so it can't be made into PDF/A: Helvetica. Print it to PDF again with fonts embedded, then try once more.
-12-19 05:51:22.736  1909  1997 I InputReader: Reconfiguring input devices.  changes=0x00000010
-12-19 05:51:22.737  2048  3977 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.admin.DeviceAdminReceiver
-12-19 05:51:22.737  2048  3977 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.ui.SetNewPasswordActivity
-12-19 05:51:22.754  2048  5870 I Fitness : OnPackageChangedOperation got intent: Intent { act=android.intent.action.PACKAGE_CHANGED dat=package:com.google.android.youtube flg=0x5000010 cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) } [CONTEXT service_id=17 ]
-12-19 05:51:22.767  3746  3823 I EngineIdGenerator: Refusing EXCLUSIVE task NOW_UPDATE_GCM_REGISTRATION, it is already pending. Try again in 7489 seconds.
-12-19 05:51:22.768  2048  3977 I Fitness : FitCleanupIntentOperation received Intent android.intent.action.PACKAGE_CHANGED [CONTEXT service_id=17 ]
-12-19 05:51:22.818  5602  5619 I uk.jj.pdfpro: Background young concurrent copying GC freed 99041(3718KB) AllocSpace objects, 28(2144KB) LOS objects, 0% free, 11MB/11MB, paused 354us total 224.327ms
-12-19 05:51:22.828  1909  3412 I system_server: IncrementDisableThreadFlip blocked for 35.906ms
-12-19 05:51:22.829  1909  2924 I system_server: IncrementDisableThreadFlip blocked for 36.592ms
-12-19 05:51:22.832  1909  3972 I system_server: IncrementDisableThreadFlip blocked for 40.435ms
-12-19 05:51:22.834  1909  1997 I InputReader: Reconfiguring input devices.  changes=0x00000010
-12-19 05:51:22.837  1909  3410 I system_server: IncrementDisableThreadFlip blocked for 45.354ms
-12-19 05:51:22.848  2557  3054 W QsbUiManager: Doodle is not valid.
-12-19 05:51:22.848  2557  3054 W QsbUiManager: Doodle bitmap is not valid.
-12-19 05:51:22.853  2385  2385 D CarrierSvcBindHelper: No carrier app for: 0
-12-19 05:51:22.865  5602  5765 D PdfBox-Android: Type 4 GSUB lookup table is not supported and will be ignored
-12-19 05:51:22.865  5602  5765 D PdfBox-Android: Type 4 GSUB lookup table is not supported and will be ignored
-12-19 05:51:22.865  5602  5765 D PdfBox-Android: Type 6 GSUB lookup table is not supported and will be ignored
-12-19 05:51:22.865  5602  5765 D PdfBox-Android: Type 4 GSUB lookup table is not supported and will be ignored
-12-19 05:51:22.865  5602  5765 D PdfBox-Android: Type 4 GSUB lookup table is not supported and will be ignored
-12-19 05:51:22.866  5639  5905 W YouTube : Could not register for notifications with InnerTube:
-12-19 05:51:22.866  5639  5905 W YouTube : abwi: java.util.concurrent.ExecutionException: aacl: Precondition check failed.
-12-19 05:51:22.866  5639  5905 W YouTube : 	at abwa.b(PG:18)
-12-19 05:51:22.866  5639  5905 W YouTube : 	at aicr.f(PG:65)
-12-19 05:51:22.866  5639  5905 W YouTube : 	at aicr.g(PG:133)
-12-19 05:51:22.866  5639  5905 W YouTube : 	at aicr.b(PG:99)
-12-19 05:51:22.866  5639  5905 W YouTube : 	at ahyh.run(Unknown Source:1)
-12-19 05:51:22.866  5639  5905 W YouTube : 	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:462)
-12-19 05:51:22.866  5639  5905 W YouTube : 	at java.util.concurrent.FutureTask.run(FutureTask.java:266)
-12-19 05:51:22.866  5639  5905 W YouTube : 	at aosv.run(Unknown Source:1)
-12-19 05:51:22.866  5639  5905 W YouTube : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
-12-19 05:51:22.866  5639  5905 W YouTube : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
-12-19 05:51:22.866  5639  5905 W YouTube : 	at zdm.run(PG:13)
-12-19 05:51:22.866  5639  5905 W YouTube : 	at java.lang.Thread.run(Thread.java:919)
-12-19 05:51:22.866  5639  5905 W YouTube : Caused by: java.util.concurrent.ExecutionException: aacl: Precondition check failed.
-12-19 05:51:22.866  5639  5905 W YouTube : 	at apmr.a(PG:135)
-12-19 05:51:22.866  5639  5905 W YouTube : 	at apmr.get(PG:89)
-12-19 05:51:22.866  5639  5905 W YouTube : 	at abwa.b(PG:17)
-12-19 05:51:22.866  5639  5905 W YouTube : 	... 11 more
-12-19 05:51:22.866  5639  5905 W YouTube : Caused by: aacl: Precondition check failed.
-12-19 05:51:22.866  5639  5905 W YouTube : 	at abuo.c(PG:106)
-12-19 05:51:22.866  5639  5905 W YouTube : 	at znq.a(PG:62)
-12-19 05:51:22.866  5639  5905 W YouTube : 	at zmp.run(Unknown Source:18)
-12-19 05:51:22.866  5639  5905 W YouTube : 	... 4 more
-12-19 05:51:22.866  5639  5905 W YouTube : Caused by: btc
-12-19 05:51:22.866  5639  5905 W YouTube : 	at zmp.run(Unknown Source:6)
-12-19 05:51:22.866  5639  5905 W YouTube : 	... 4 more
-12-19 05:51:22.872  2204  5015 I GmsModuleFndr: Beginning GMS chimera module scan
-12-19 05:51:22.874  2204  2354 I Icing   : Indexing com.google.android.gms-apps from com.google.android.gms
-12-19 05:51:22.891  2204  4093 W gle.android.gm: Long monitor contention with owner [com.google.android.gms.chimera.GmsIntentOperationService$ChimeraService-Executor] processing qlx for action com.google.gservices.intent.action.GSERVICES_CHANGED (4416) at void aemb.a(aeni)(:com.google.android.gms@202414023@20.24.14 (040800-319035315):28) waiters=0 in void aemb.a(aema, java.lang.String) for 335ms
-12-19 05:51:22.896  2048  5137 I Fitness : OnPackageChangedOperation got intent: Intent { act=android.intent.action.PACKAGE_CHANGED dat=package:com.google.android.googlequicksearchbox flg=0x45000010 cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) } [CONTEXT service_id=17 ]
-12-19 05:51:22.943  2204  5015 I ModuleSetMgr: Computing pending module set with APKs: [[AdsFdrDynamite.integ:21460000000], [Cronetdynamite:202414040800], [Dynamiteloader:202414040800], [Dynamitemodulesa:202414040000], [Dynamitemodulesc:202414040000], [Googlecertificates:202414040000], [Mapsdynamite:202414040000], [Measurementdynamite:202414040000]]
-12-19 05:51:22.943  2204  5015 I ModuleSetMgr: Pending container module APKs: []
-12-19 05:51:22.943  2204  5015 I ModuleSetMgr: Pending non-container module APKs: []
-12-19 05:51:22.946  5942  5970 D EGL_emulation: eglCreateContext: 0x74f281513ac0: maj 3 min 0 rcv 3
-12-19 05:51:22.949  5602  5765 I ProTest : pdfa made: fonts-pdfa.pdf 235548, scan-pdfa.pdf 9160
-12-19 05:51:22.949  5602  5765 I TestRunner: finished: archiveCopies(uk.jj.pdfpro.ProFeaturesTest)
+12-19 06:00:10.819  5216  5588 I TestRunner: started: archiveCopies(uk.jj.pdfpro.ProFeaturesTest)
+12-19 06:00:10.841  1760  1760 I keystore: del USRPKEY_c5635988b7157a3a 10117
+12-19 06:00:10.841  1760  1760 I keystore: del USRSKEY_c5635988b7157a3a 10117
+12-19 06:00:10.841  1760  1760 I keystore: del USRCERT_c5635988b7157a3a 10117
+12-19 06:00:10.841  1760  1760 I keystore: del CACERT_c5635988b7157a3a 10117
+12-19 06:00:10.882  1760  5881 D DropBoxManager: About to call service->add()
+12-19 06:00:10.888  1760  5881 D DropBoxManager: service->add returned No error
+12-19 06:00:10.922  2213  2367 I Icing   : updateResources: need to parse acek{com.google.android.gms}
+12-19 06:00:11.003  5216  5227 I uk.jj.pdfpro: Background concurrent copying GC freed 30145(1097KB) AllocSpace objects, 5(100KB) LOS objects, 49% free, 4824KB/9649KB, paused 414us total 108.633ms
+12-19 06:00:11.040  5216  5588 D PdfBox-Android: Type 4 GSUB lookup table is not supported and will be ignored
+12-19 06:00:11.040  5216  5588 D PdfBox-Android: Type 4 GSUB lookup table is not supported and will be ignored
+12-19 06:00:11.040  5216  5588 D PdfBox-Android: Type 6 GSUB lookup table is not supported and will be ignored
+12-19 06:00:11.040  5216  5588 D PdfBox-Android: Type 4 GSUB lookup table is not supported and will be ignored
+12-19 06:00:11.041  5216  5588 D PdfBox-Android: Type 4 GSUB lookup table is not supported and will be ignored
+12-19 06:00:11.048  5861  5861 E YouTube : flushBinderConnectionCallbacks is unverified on SDK 29
+12-19 06:00:11.067  5216  5588 W PdfBox-Android: Using fallback font Roboto-Regular for base font Times-Italic
+12-19 06:00:11.071  5216  5588 W PdfBox-Android: Using fallback font Roboto-Bold for base font Times-BoldItalic
+12-19 06:00:11.081  5216  5588 W PdfBox-Android: Using fallback font Roboto-Regular for base font Helvetica-Oblique
+12-19 06:00:11.088  5216  5588 W PdfBox-Android: Using fallback font Roboto-Bold for base font Helvetica-BoldOblique
+12-19 06:00:11.102  5216  5588 W PdfBox-Android: Using fallback font Roboto-Regular for base font Symbol
+12-19 06:00:11.110  5216  5588 W PdfBox-Android: Using fallback font Roboto-Regular for base font ZapfDingbats
+12-19 06:00:11.112  5216  5588 I ProTest : pdfa standard fonts: These fonts aren't built into the PDF, so it can't be made into PDF/A: Helvetica. Print it to PDF again with fonts embedded, then try once more.
+12-19 06:00:11.166  5861  5894 W YouTube : Fetching the Gservices key 'failsafe_clear_cache_release_13_02' before the end of the bulk initialization
+12-19 06:00:11.254  5216  5588 D PdfBox-Android: Type 4 GSUB lookup table is not supported and will be ignored
+12-19 06:00:11.254  5216  5588 D PdfBox-Android: Type 4 GSUB lookup table is not supported and will be ignored
+12-19 06:00:11.254  5216  5588 D PdfBox-Android: Type 6 GSUB lookup table is not supported and will be ignored
+12-19 06:00:11.254  5216  5588 D PdfBox-Android: Type 4 GSUB lookup table is not supported and will be ignored
+12-19 06:00:11.254  5216  5588 D PdfBox-Android: Type 4 GSUB lookup table is not supported and will be ignored
+12-19 06:00:11.295  1910  2010 I InputReader: Reconfiguring input devices.  changes=0x00000010
+12-19 06:00:11.338  2059  5108 I Fitness : OnPackageChangedOperation got intent: Intent { act=android.intent.action.PACKAGE_CHANGED dat=package:com.google.android.videos flg=0x45000010 cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) } [CONTEXT service_id=17 ]
+12-19 06:00:11.365  2392  2392 D CarrierSvcBindHelper: No carrier app for: 0
+12-19 06:00:11.387  2059  5108 I Fitness : FitCleanupIntentOperation received Intent android.intent.action.PACKAGE_CHANGED [CONTEXT service_id=17 ]
+12-19 06:00:11.421  5216  5588 D PdfBox-Android: Type 4 GSUB lookup table is not supported and will be ignored
+12-19 06:00:11.421  5216  5588 D PdfBox-Android: Type 4 GSUB lookup table is not supported and will be ignored
+12-19 06:00:11.421  5216  5588 D PdfBox-Android: Type 6 GSUB lookup table is not supported and will be ignored
+12-19 06:00:11.421  5216  5588 D PdfBox-Android: Type 4 GSUB lookup table is not supported and will be ignored
+12-19 06:00:11.421  5216  5588 D PdfBox-Android: Type 4 GSUB lookup table is not supported and will be ignored
+12-19 06:00:11.430  5216  5588 E TestRunner: failed: archiveCopies(uk.jj.pdfpro.ProFeaturesTest)
+12-19 06:00:11.431  5216  5588 E TestRunner: ----- begin exception -----
+12-19 06:00:11.431  5216  5588 E TestRunner: java.lang.IllegalArgumentException: These fonts aren't built into the PDF, so it can't be made into PDF/A: Helvetica. Print it to PDF again with fonts embedded, then try once more.
+12-19 06:00:11.431  5216  5588 E TestRunner: 	at uk.jj.pdfpro.pdf.Archive.toPdfA(Archive.kt:48)
+12-19 06:00:11.431  5216  5588 E TestRunner: 	at uk.jj.pdfpro.ProFeaturesTest.archiveCopies(ProFeaturesTest.kt:123)
+12-19 06:00:11.431  5216  5588 E TestRunner: 	at java.lang.reflect.Method.invoke(Native Method)
+12-19 06:00:11.431  5216  5588 E TestRunner: 	at org.junit.runners.model.FrameworkMethod$1.runReflectiveCall(FrameworkMethod.java:59)
+12-19 06:00:11.431  5216  5588 E TestRunner: 	at org.junit.internal.runners.model.ReflectiveCallable.run(ReflectiveCallable.java:12)
+12-19 06:00:11.431  5216  5588 E TestRunner: 	at org.junit.runners.model.FrameworkMethod.invokeExplosively(FrameworkMethod.java:56)
+12-19 06:00:11.431  5216  5588 E TestRunner: 	at org.junit.internal.runners.statements.InvokeMethod.evaluate(InvokeMethod.java:17)
+12-19 06:00:11.431  5216  5588 E TestRunner: 	at org.junit.runners.ParentRunner$3.evaluate(ParentRunner.java:306)
+12-19 06:00:11.431  5216  5588 E TestRunner: 	at org.junit.runners.BlockJUnit4ClassRunner$1.evaluate(BlockJUnit4ClassRunner.java:100)
+12-19 06:00:11.431  5216  5588 E TestRunner: 	at org.junit.runners.ParentRunner.runLeaf(ParentRunner.java:366)
+12-19 06:00:11.431  5216  5588 E TestRunner: 	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:103)
+12-19 06:00:11.431  5216  5588 E TestRunner: 	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:63)
+12-19 06:00:11.431  5216  5588 E TestRunner: 	at org.junit.runners.ParentRunner$4.run(ParentRunner.java:331)
+12-19 06:00:11.431  5216  5588 E TestRunner: 	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:79)
+12-19 06:00:11.431  5216  5588 E TestRunner: 	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:329)
+12-19 06:00:11.431  5216  5588 E TestRunner: 	at org.junit.runners.ParentRunner.access$100(ParentRunner.java:66)
+12-19 06:00:11.431  5216  5588 E TestRunner: 	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:293)
+12-19 06:00:11.431  5216  5588 E TestRunner: 	at org.junit.runners.ParentRunner$3.evaluate(ParentRunner.java:306)
+12-19 06:00:11.431  5216  5588 E TestRunner: 	at org.junit.runners.ParentRunner.run(ParentRunner.java:413)
+12-19 06:00:11.431  5216  5588 E TestRunner: 	at androidx.test.ext.junit.runners.AndroidJUnit4.run(AndroidJUnit4.java:162)
+12-19 06:00:11.431  5216  5588 E TestRunner: 	at org.junit.runners.Suite.runChild(Suite.java:128)
+12-19 06:00:11.431  5216  5588 E TestRunner: 	at org.junit.runners.Suite.runChild(Suite.java:27)
+12-19 06:00:11.431  5216  5588 E TestRunner: 	at org.junit.runners.ParentRunner$4.run(ParentRunner.java:331)
+12-19 06:00:11.431  5216  5588 E TestRunner: 	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:79)
+12-19 06:00:11.431  5216  5588 E TestRunner: 	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:329)
+12-19 06:00:11.431  5216  5588 E TestRunner: 	at org.junit.runners.ParentRunner.access$100(ParentRunner.java:66)
+12-19 06:00:11.431  5216  5588 E TestRunner: 	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:293)
+12-19 06:00:11.431  5216  5588 E TestRunner: 	at org.junit.runners.ParentRunner$3.evaluate(ParentRunner.java:306)
+12-19 06:00:11.431  5216  5588 E TestRunner: 	at org.junit.runners.ParentRunner.run(ParentRunner.java:413)
+12-19 06:00:11.431  5216  5588 E TestRunner: 	at org.junit.runner.JUnitCore.run(JUnitCore.java:137)
+12-19 06:00:11.431  5216  5588 E TestRunner: 	at org.junit.runner.JUnitCore.run(JUnitCore.java:115)
+12-19 06:00:11.431  5216  5588 E TestRunner: 	at androidx.test.internal.runner.TestExecutor.execute(TestExecutor.java:68)
+12-19 06:00:11.431  5216  5588 E TestRunner: 	at androidx.test.internal.runner.TestExecutor.execute(TestExecutor.java:59)
+12-19 06:00:11.431  5216  5588 E TestRunner: 	at androidx.test.runner.AndroidJUnitRunner.onStart(AndroidJUnitRunner.java:463)
+12-19 06:00:11.431  5216  5588 E TestRunner: 	at android.app.Instrumentation$InstrumentationThread.run(Instrumentation.java:2189)
+12-19 06:00:11.431  5216  5588 E TestRunner: ----- end exception -----
+12-19 06:00:11.434  5216  5588 I TestRunner: finished: archiveCopies(uk.jj.pdfpro.ProFeaturesTest)
