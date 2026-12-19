@@ -112,13 +112,22 @@ class ProFeaturesTest {
         val outDir = File(App.instance.cacheDir, "pdfa-out").apply { deleteRecursively(); mkdirs() }
         val fonts = File(dir, "fonts.pdf").also { o -> InstrumentationRegistry.getInstrumentation().context.assets.open("sample-fonts.pdf").use { i -> o.outputStream().use { i.copyTo(it) } } }
         Archive.toPdfA(fonts.path, File(outDir, "fonts-pdfa.pdf").path, null)
+        // The same with a note and a form field added in PDF Pro.
+        val marked = File(dir, "marked.pdf"); fonts.copyTo(marked, overwrite = true)
+        val md = PdfDoc.open(marked.path)
+        try {
+            md.addFreeText(0, android.graphics.RectF(300f, 600f, 520f, 640f), "Checked on site", 12f, android.graphics.Color.BLUE)
+            uk.jj.pdfpro.pdf.Editor.addTextField(md, 0, android.graphics.RectF(300f, 680f, 520f, 700f), false, "Signed by")
+            md.save()
+        } finally { md.close() }
+        Archive.toPdfA(marked.path, File(outDir, "marked-pdfa.pdf").path, null)
         val pic = File(dir, "pic.jpg")
         android.graphics.Bitmap.createBitmap(800, 1100, android.graphics.Bitmap.Config.ARGB_8888).apply { eraseColor(android.graphics.Color.rgb(240, 236, 225)) }
             .compress(android.graphics.Bitmap.CompressFormat.JPEG, 85, pic.outputStream())
         val scan = File(dir, "scan.pdf"); PdfTools.imagesToPdf(listOf(pic.path), scan.path, true)
         Archive.toPdfA(scan.path, File(outDir, "scan-pdfa.pdf").path, null)
         log("pdfa made: " + outDir.listFiles()!!.joinToString { "${it.name} ${it.length()}" })
-        assertEquals(2, outDir.listFiles()!!.size)
+        assertEquals(3, outDir.listFiles()!!.size)
     }
 
     @Test fun versionHistoryKeepsAndRestores() {

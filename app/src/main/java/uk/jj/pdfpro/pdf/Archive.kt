@@ -32,6 +32,12 @@ object Archive {
                 if (res == null || depth > 6 || !seen.add(res.cosObject)) return
                 for (name in res.fontNames) runCatching { res.getFont(name) }.getOrNull()?.let { f ->
                     if (!f.isEmbedded && f.cosObject.getNameAsString(COSName.SUBTYPE) != "Type3") missing.add(f.name ?: name.name)
+                    // PDF/A wants an explicit CIDToGIDMap on TrueType CID fonts. Leaving it out means
+                    // Identity, so writing Identity changes nothing in how the text looks.
+                    (f as? com.tom_roush.pdfbox.pdmodel.font.PDType0Font)?.descendantFont?.cosObject?.let { cid ->
+                        if (cid.getNameAsString(COSName.SUBTYPE) == "CIDFontType2" && !cid.containsKey(COSName.CID_TO_GID_MAP))
+                            cid.setItem(COSName.CID_TO_GID_MAP, COSName.IDENTITY)
+                    }
                 }
                 for (name in res.xObjectNames) (runCatching { res.getXObject(name) }.getOrNull() as? PDFormXObject)?.let { scan(it.resources, depth + 1) }
             }
