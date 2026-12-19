@@ -1,8 +1,8 @@
 
 
-emulator-5554primaryà
-a
-EditSequenceTestuk.jj.pdfpro	sequences2‘º—Ù€¿èú:•º—Ù€²ÚB
+emulator-5554primaryß
+`
+EditSequenceTestuk.jj.pdfpro	sequences2¶¿—Ù€Ûò?:¹¿—Ù€ØŒ…B
 emulator-5554primary"´
 
 logcatandroid

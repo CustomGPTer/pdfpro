@@ -1,0 +1,6 @@
+--------- beginning of system
+--------- beginning of main
+12-19 01:33:02.024  4983  6709 I PdfProDbg: read ok  p1=[6,7,8,9,10,11,12,13,14,15,16,17,18,19,20] draws p2=[23,24,25,26,27,28,29,30,31,32,33,34,35,36,37] draws at invokeSuspend < resumeWith < run < runWorker
+12-19 01:33:16.437  4983  6709 I PdfProDbg: edit ok  p1=[59,57,60] draws p2=[23,24,25,26,27,28,29,30,31,32,33,34,35,36,37] draws at invokeSuspend < resumeWith < run < runWorker
+12-19 01:33:31.584  4983  6709 I PdfProDbg: read ok  p1=[59,57,60] draws p2=[23,24,25,26,27,28,29,30,31,32,33,34,35,36,37] draws at invokeSuspend < resumeWith < run < runWorker
+12-19 01:33:36.221  4983  6709 I PdfProDbg: edit ok  p1=[59,57,60] draws p2=[23,24,25,26,27,28,29,30,31,32,33,34,35,36,37] draws at invokeSuspend < resumeWith < run < runWorker
