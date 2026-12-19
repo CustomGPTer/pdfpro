@@ -84,8 +84,10 @@ fun LockScreen(
         if (busy || entry.isEmpty() || wait > 0) return
         busy = true
         scope.launch {
-            val kek = withContext(Dispatchers.Default) { ProLock.check(entry) }
+            val result = withContext(Dispatchers.Default) { runCatching { ProLock.check(entry) } }
             busy = false
+            result.exceptionOrNull()?.let { error = it.message ?: "Couldn't check it. Try again."; return@launch }
+            val kek = result.getOrNull()
             if (kek != null) { onUnlocked(kek); return@launch }
             entry = ""; wait = ProLock.waitMs()
             error = if (wait > 0) "Too many tries." else "That ${if (pin) "PIN" else "password"} isn't right."

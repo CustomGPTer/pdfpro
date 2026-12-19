@@ -48,6 +48,13 @@ object Archive {
                 }
                 for (name in res.xObjectNames) (runCatching { res.getXObject(name) }.getOrNull() as? PDFormXObject)?.let { scan(it.resources, depth + 1) }
             }
+            // The form comes first: reading it can make missing field appearances, and those need
+            // checking for fonts too, with the pages below.
+            doc.documentCatalog.acroForm?.let { form ->
+                scan(form.defaultResources, 1, rendered = false)
+                // PDF/A doesn't allow viewers to be asked to redraw fields.
+                form.cosObject.removeItem(COSName.getPDFName("NeedAppearances"))
+            }
             for (page in doc.pages) {
                 scan(page.resources, 0)
                 for (a in runCatching { page.annotations }.getOrDefault(emptyList())) {
@@ -58,11 +65,6 @@ object Archive {
                         else entry.subDictionary?.values?.forEach { scan(it.resources, 1) }
                     }
                 }
-            }
-            doc.documentCatalog.acroForm?.let { form ->
-                scan(form.defaultResources, 1, rendered = false)
-                // PDF/A doesn't allow viewers to be asked to redraw fields.
-                form.cosObject.removeItem(COSName.getPDFName("NeedAppearances"))
             }
             require(missing.isEmpty()) {
                 "These fonts aren't built into the PDF, so it can't be made into PDF/A: ${missing.take(6).joinToString(", ")}" +

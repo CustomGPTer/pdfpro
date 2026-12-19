@@ -39,9 +39,16 @@ object ProLock {
     fun b64(b: ByteArray): String = Base64.encodeToString(b, Base64.NO_WRAP)
     fun unb64(s: String): ByteArray = Base64.decode(s, Base64.NO_WRAP)
 
-    /** scrypt with 32 MiB of memory: slow enough to make guessing expensive, quick enough to feel instant. */
-    fun derive(secret: String, salt: ByteArray): ByteArray =
-        SCrypt.generate(secret.toByteArray(Charsets.UTF_8), salt, 1 shl 15, 8, 1, 32)
+    /**
+     * scrypt cost: 2^15 (32 MiB of memory) where the phone lets the app use enough memory, otherwise
+     * 2^14 (16 MiB). Slow enough to make guessing expensive, quick enough to feel instant. The cost
+     * chosen is stored with the secret, so it is always checked the same way.
+     */
+    private fun costForThisPhone(): Int = if (Runtime.getRuntime().maxMemory() >= 128L shl 20) 15 else 14
+    private val cost: Int get() = p.int("secretCost", 15)
+
+    fun derive(secret: String, salt: ByteArray, logN: Int = cost): ByteArray =
+        SCrypt.generate(secret.toByteArray(Charsets.UTF_8), salt, 1 shl logN, 8, 1, 32)
 
     private fun verifier(kek: ByteArray): ByteArray =
         Mac.getInstance("HmacSHA256").apply { init(SecretKeySpec(kek, "HmacSHA256")) }.doFinal("pdfpro-lock-v1".toByteArray())
@@ -50,9 +57,14 @@ object ProLock {
     fun setSecret(kind: String, secret: String, oldKek: ByteArray? = null): ByteArray {
         require(kind == "pin" || kind == "password")
         val salt = ByteArray(16).also(rng::nextBytes)
-        val kek = derive(secret, salt)
+        // Step down if the phone can't spare the memory right now (never below 2^13, 8 MiB).
+        var logN = costForThisPhone()
+        var kek: ByteArray
+        while (true) {
+            try { kek = derive(secret, salt, logN); break } catch (oom: OutOfMemoryError) { if (logN <= 13) throw oom; logN--; System.gc() }
+        }
         if (Vault.exists) Vault.rewrap(checkNotNull(oldKek) { "Enter the current PIN or password first" }, kek)
-        p.set("secretKind", kind); p.set("secretSalt", b64(salt)); p.set("secretVerifier", b64(verifier(kek)))
+        p.set("secretKind", kind); p.set("secretSalt", b64(salt)); p.set("secretVerifier", b64(verifier(kek))); p.set("secretCost", logN)
         p.set("failedAttempts", 0); p.set("lockoutUntil", 0L)
         disableFingerprint()
         return kek
@@ -64,7 +76,11 @@ object ProLock {
     /** Checks [secret]. Returns the unlocking key, or null if wrong (and counts the failure). */
     fun check(secret: String): ByteArray? {
         if (!hasSecret || waitMs() > 0) return null
-        val kek = derive(secret, unb64(p.str("secretSalt")))
+        // If memory is short, free some and try once more; a second failure is reported, not counted as a wrong try.
+        val kek = try { derive(secret, unb64(p.str("secretSalt"))) } catch (oom: OutOfMemoryError) {
+            System.gc()
+            try { derive(secret, unb64(p.str("secretSalt"))) } catch (again: OutOfMemoryError) { throw IllegalStateException("The phone is short of memory. Close some apps and try again.") }
+        }
         if (MessageDigest.isEqual(verifier(kek), unb64(p.str("secretVerifier")))) {
             p.set("failedAttempts", 0); p.set("lockoutUntil", 0L)
             return kek
@@ -76,7 +92,7 @@ object ProLock {
     }
 
     fun clearSecret() {
-        p.remove("secretKind"); p.remove("secretSalt"); p.remove("secretVerifier"); disableFingerprint()
+        p.remove("secretKind"); p.remove("secretSalt"); p.remove("secretVerifier"); p.remove("secretCost"); disableFingerprint()
         if (appLock == "own") appLock = "off"
     }
 

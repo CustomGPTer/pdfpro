@@ -341,8 +341,10 @@ private fun KeyDialog(onDismiss: () -> Unit, onKey: (ByteArray) -> Unit) {
     var error by remember { mutableStateOf("") }
     FormDialog("Confirm it's you", listOf(f), "Continue", error.ifEmpty { "Enter your PDF Pro ${if (ProLock.kind == "pin") "PIN" else "password"}." }, onDismiss = onDismiss) {
         scope.launch {
-            val kek = kotlinx.coroutines.withContext(kotlinx.coroutines.Dispatchers.Default) { ProLock.check(f.value) }
-            if (kek != null) onKey(kek) else { f.value = ""; error = if (ProLock.waitMs() > 0) "Too many tries. Wait a moment." else "That isn't right. Try again." }
+            val result = kotlinx.coroutines.withContext(kotlinx.coroutines.Dispatchers.Default) { runCatching { ProLock.check(f.value) } }
+            val kek = result.getOrNull()
+            if (result.isFailure) { f.value = ""; error = result.exceptionOrNull()?.message ?: "Couldn't check it. Try again." }
+            else if (kek != null) onKey(kek) else { f.value = ""; error = if (ProLock.waitMs() > 0) "Too many tries. Wait a moment." else "That isn't right. Try again." }
         }
     }
 }
