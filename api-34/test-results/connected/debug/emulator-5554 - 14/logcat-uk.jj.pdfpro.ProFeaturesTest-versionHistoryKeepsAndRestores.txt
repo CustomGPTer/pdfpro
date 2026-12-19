@@ -1,11 +1,49 @@
-12-19 06:00:32.805  4927  4955 I TestRunner: started: versionHistoryKeepsAndRestores(uk.jj.pdfpro.ProFeaturesTest)
-12-19 06:00:32.814  5064  5064 D CompatibilityChangeReporter: Compat change id reported: 171979766; UID 10118; state: ENABLED
-12-19 06:00:32.814  5064  5064 D CompatibilityChangeReporter: Compat change id reported: 242716250; UID 10118; state: ENABLED
-12-19 06:00:32.825  5064  5064 D nativeloader: Configuring clns-6 for other apk /system/framework/org.apache.http.legacy.jar. target_sdk_version=34, uses_libraries=ALL, library_path=/product/priv-app/SettingsIntelligenceGooglePrebuilt/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/com.google.android.settings.intelligence
-12-19 06:00:32.825  5064  5064 D ApplicationLoaders: Returning zygote-cached class loader: /system_ext/framework/androidx.window.extensions.jar
-12-19 06:00:32.825  5064  5064 D ApplicationLoaders: Returning zygote-cached class loader: /system_ext/framework/androidx.window.sidecar.jar
-12-19 06:00:32.832  4927  4955 I ProTest : versions: 1
-12-19 06:00:32.841  5064  5064 D nativeloader: InitLlndkLibrariesProduct: libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libRS.so:libandroid_net.so:libbinder_ndk.so:libc.so:libcgrouprc.so:libclang_rt.asan-x86_64-android.so:libcom.android.tethering.connectivity_native.so:libdl.so:libft2.so:liblog.so:libm.so:libmediandk.so:libnativewindow.so:libneuralnetworks.so:libselinux.so:libsync.so:libvndksupport.so:libvulkan.so
-12-19 06:00:32.841  5064  5064 D nativeloader: Configuring product-clns-7 for unbundled product apk /product/priv-app/SettingsIntelligenceGooglePrebuilt/SettingsIntelligenceGooglePrebuilt.apk. target_sdk_version=34, uses_libraries=, library_path=/product/priv-app/SettingsIntelligenceGooglePrebuilt/lib/x86_64:/product/lib64:/system/product/lib64, permitted_path=/data:/mnt/expand:/data/user/0/com.google.android.settings.intelligence:/product/lib64:/system/product/lib64
-12-19 06:00:32.844  5064  5064 D nativeloader: InitVndkspLibrariesProduct: android.hardware.common-V2-ndk.so:android.hardware.common.fmq-V1-ndk.so:android.hardware.graphics.allocator-V2-ndk.so:android.hardware.graphics.common-V4-ndk.so:android.hardware.graphics.common@1.0.so:android.hardware.graphics.common@1.1.so:android.hardware.graphics.common@1.2.so:android.hardware.graphics.composer3-V1-ndk.so:android.hardware.graphics.mapper@2.0.so:android.hardware.graphics.mapper@2.1.so:android.hardware.graphics.mapper@3.0.so:android.hardware.graphics.mapper@4.0.so:android.hardware.renderscript@1.0.so:android.hidl.memory.token@1.0.so:android.hidl.memory@1.0-impl.so:android.hidl.memory@1.0.so:android.hidl.safe_union@1.0.so:libRSCpuRef.so:libRSDriver.so:libRS_internal.so:libbase.so:libbcinfo.so:libblas.so:libc++.so:libcompiler_rt.so:libcutils.so:libdmabufheap.so:libgralloctypes.so:libhardware.so:libhidlbase.so:libhidlmemory.so:libion.so:libjsoncpp.so:liblzma.so:libprocessgroup.so:libunwindstack.so:libutils.so:libutilscallstack.so:libz.so
-12-19 06:00:32.855  4927  4955 I TestRunner: finished: versionHistoryKeepsAndRestores(uk.jj.pdfpro.ProFeaturesTest)
+12-19 06:09:41.166  4971  4989 I TestRunner: started: versionHistoryKeepsAndRestores(uk.jj.pdfpro.ProFeaturesTest)
+12-19 06:09:41.170  1055  1055 D CarrierSvcBindHelper: onPackageModified: uk.jj.pdfpro.test
+12-19 06:09:41.171  1055  1357 D ImsResolver: maybeAddedImsService, packageName: uk.jj.pdfpro
+12-19 06:09:41.171  1055  1055 D CarrierSvcBindHelper: No carrier app for: 0
+12-19 06:09:41.180   844  3090 I PermissionControllerServiceImpl: Updating user sensitive for uid 10193
+12-19 06:09:41.183   526   630 I InputReader: Reconfiguring input devices, changes=KEYBOARD_LAYOUTS
+12-19 06:09:41.185   843   889 D StylusManager: Stylus InputDevice changed: 7 virtio_input_multi_touch_4
+12-19 06:09:41.186  1429  2636 W ProviderHelper: Unknown dynamite feature providerinstaller.dynamite
+12-19 06:09:41.218  3126  3126 I PhenotypeBackgroundRecv: Skipping com.google.android.dialershared.directboot#com.google.android.dialer which doesn't use ProcessStable flags.
+12-19 06:09:41.226  1055  1357 D ImsResolver: maybeAddedImsService, packageName: uk.jj.pdfpro.test
+12-19 06:09:41.247  1753  2822 I DynamiteModule: Considering local module com.google.android.gms.providerinstaller.dynamite:0 and remote module com.google.android.gms.providerinstaller.dynamite:0
+12-19 06:09:41.248  1753  2822 W ProviderInstaller: Failed to load providerinstaller module: No acceptable module com.google.android.gms.providerinstaller.dynamite found. Local version is 0 and remote version is 0.
+12-19 06:09:41.256  1753  2822 D nativeloader: Configuring clns-11 for other apk /system/framework/com.android.media.remotedisplay.jar. target_sdk_version=33, uses_libraries=ALL, library_path=/product/priv-app/PrebuiltGmsCore/lib/x86_64:/product/priv-app/PrebuiltGmsCore/PrebuiltGmsCore.apk!/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/com.google.android.gms
+12-19 06:09:41.258  1753  2822 D nativeloader: Configuring clns-12 for other apk /system/framework/com.android.location.provider.jar. target_sdk_version=33, uses_libraries=ALL, library_path=/product/priv-app/PrebuiltGmsCore/lib/x86_64:/product/priv-app/PrebuiltGmsCore/PrebuiltGmsCore.apk!/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/com.google.android.gms
+12-19 06:09:41.259  1753  2822 D ApplicationLoaders: Returning zygote-cached class loader: /system_ext/framework/androidx.window.extensions.jar
+12-19 06:09:41.259  1753  2822 D ApplicationLoaders: Returning zygote-cached class loader: /system_ext/framework/androidx.window.sidecar.jar
+12-19 06:09:41.260  1429  1529 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
+12-19 06:09:41.262  1753  2822 D nativeloader: Configuring product-clns-13 for unbundled product apk /product/priv-app/PrebuiltGmsCore/PrebuiltGmsCore.apk. target_sdk_version=33, uses_libraries=, library_path=/product/priv-app/PrebuiltGmsCore/lib/x86_64:/product/priv-app/PrebuiltGmsCore/PrebuiltGmsCore.apk!/lib/x86_64:/product/lib64:/system/product/lib64, permitted_path=/data:/mnt/expand:/data/user/0/com.google.android.gms:/product/lib64:/system/product/lib64
+12-19 06:09:41.263   843   889 D StylusManager: Stylus InputDevice changed: 5 virtio_input_multi_touch_2
+12-19 06:09:41.265  1429  4027 W .gms.persistent: Long monitor contention with owner netscheduler-queue-handler (3512) at void bytb.o(int)(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4) waiters=0 in void bytb.u(byps, int) for 412ms
+12-19 06:09:41.267   526   553 E system_server: No package ID 7f found for resource ID 0x7f08007b.
+12-19 06:09:41.267   526   553 E system_server: No package ID 7f found for resource ID 0x7f0e0093.
+12-19 06:09:41.268   843   889 D StylusManager: Stylus InputDevice changed: 14 virtio_input_multi_touch_11
+12-19 06:09:41.267   526   553 E system_server: No package ID 7f found for resource ID 0x7f08007a.
+12-19 06:09:41.270   526   553 E system_server: No package ID 7f found for resource ID 0x7f0e0092.
+12-19 06:09:41.272  1429  1529 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
+12-19 06:09:41.276   843   889 D StylusManager: Stylus InputDevice changed: 13 virtio_input_multi_touch_10
+12-19 06:09:41.276   843   889 D StylusManager: Stylus InputDevice changed: 4 virtio_input_multi_touch_1
+12-19 06:09:41.277  1429  1529 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
+12-19 06:09:41.278  1753  2822 V NativeCrypto: Registering com/google/android/gms/org/conscrypt/NativeCrypto's 295 native methods...
+12-19 06:09:41.281  1659  1659 I AiAiEcho: AppFetcherImplV2 updateApps package:[uk.jj.pdfpro], userId:[0], reason:[package is added.].
+12-19 06:09:41.288  1753  2822 I ProviderInstaller: Installed default security provider GmsCore_OpenSSL
+12-19 06:09:41.290  1659  1659 I AiAiEcho: AppFetcherImplV2 updateApps package:[uk.jj.pdfpro.test], userId:[0], reason:[package is added.].
+12-19 06:09:41.291   843   889 D StylusManager: Stylus InputDevice changed: 9 virtio_input_multi_touch_6
+12-19 06:09:41.302  1504  3561 W gle.android.gms: Long monitor contention with owner lowpool[2] (3241) at void arkj.o()(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6) waiters=1 in long asbw.d(java.lang.String) for 291ms
+12-19 06:09:41.303  1504  2678 W gle.android.gms: Long monitor contention with owner lowpool[2] (3241) at void arkj.o()(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6) waiters=0 in long asbw.d(java.lang.String) for 293ms
+12-19 06:09:41.309   526   553 E system_server: No package ID 7f found for resource ID 0x7f080107.
+12-19 06:09:41.309   526   553 E system_server: No package ID 7f found for resource ID 0x7f150560.
+12-19 06:09:41.314   843   889 D StylusManager: Stylus InputDevice changed: 12 virtio_input_multi_touch_9
+12-19 06:09:41.332  1429  4027 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.phenotype.service.sync.PhenotypeConfigurator started execution. cause:5 exec_start_elapsed_seconds: 120 [CONTEXT service_id=218 ]
+12-19 06:09:41.334  1504  3241 I Icing   : updateResources: need to parse arkh{com.google.android.gms}
+12-19 06:09:41.335  1753  1753 I BgTaskExecutorImpl: Starting NONEXCLUSIVE background task ZIP_DOWNLOAD_PROCESSOR.
+12-19 06:09:41.338  1753  2313 I ModelDnldProcssHelpr: #handleDownloadComplete, downloadId=1
+12-19 06:09:41.343  4971  4989 I ProTest : versions: 1
+12-19 06:09:41.345  1753  2313 E ModelDnldProcssHelpr: pending download info for pending_hotword_model_download_info is null
+12-19 06:09:41.346  1753  2313 E ModelDnldProcssHelpr: pending download info for pending_xgoogle_hotword_model_download_info is null
+12-19 06:09:41.353  1753  2314 E DownloadManagerWrapper: Can't find downloadId=1
+12-19 06:09:41.355  1753  2312 W LanguagePackUpdateContr: Querying download manager failed for ID : 1
+12-19 06:09:41.402  4971  4989 I TestRunner: finished: versionHistoryKeepsAndRestores(uk.jj.pdfpro.ProFeaturesTest)

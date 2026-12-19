@@ -1,22 +1,22 @@
 Unable to find image 'verapdf/cli:latest' locally
 latest: Pulling from verapdf/cli
-55721a874809: Pulling fs layer
-0f8abfd34bfd: Pulling fs layer
 da0a1c98e295: Pulling fs layer
-019b2d058071: Pulling fs layer
 a1b9fae86722: Pulling fs layer
 b53df79707e7: Pulling fs layer
+019b2d058071: Pulling fs layer
+55721a874809: Pulling fs layer
+0f8abfd34bfd: Pulling fs layer
 85b2b8148021: Pulling fs layer
+44136fa355b3: Already exists
+2943a45e7de5: Download complete
+da0a1c98e295: Download complete
 55721a874809: Download complete
 85b2b8148021: Download complete
-a1b9fae86722: Download complete
-da0a1c98e295: Download complete
-44136fa355b3: Already exists
 019b2d058071: Download complete
-0f8abfd34bfd: Download complete
-2943a45e7de5: Download complete
-da0a1c98e295: Pull complete
+a1b9fae86722: Download complete
 019b2d058071: Pull complete
+0f8abfd34bfd: Download complete
+da0a1c98e295: Pull complete
 b53df79707e7: Download complete
 85b2b8148021: Pull complete
 a1b9fae86722: Pull complete
@@ -26,9 +26,10 @@ b53df79707e7: Pull complete
 Digest: sha256:13572fba3d483b63957fa7400a8f20fe6d26352fababc06a0bc36154fc822290
 Status: Downloaded newer image for verapdf/cli:latest
 PASS /data/fonts-pdfa.pdf 2b
-Dec 19, 2026 6:00:52 AM org.verapdf.processor.ProcessorImpl process
+Dec 19, 2026 6:10:06 AM org.verapdf.processor.ProcessorImpl process
 WARNING: /data/marked-pdfa.pdf doesn't appear to be a valid PDF.
 /data/marked-pdfa.pdf does not appear to be a valid PDF file and could not be parsed.
-Dec 19, 2026 6:00:54 AM org.verapdf.processor.ProcessorImpl process
+Dec 19, 2026 6:10:09 AM org.verapdf.processor.ProcessorImpl process
 WARNING: /data/scan-pdfa.pdf doesn't appear to be a valid PDF.
 /data/scan-pdfa.pdf does not appear to be a valid PDF file and could not be parsed.
+PASS /data/standard-pdfa.pdf 2b

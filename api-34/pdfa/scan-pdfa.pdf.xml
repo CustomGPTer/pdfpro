@@ -5,7 +5,7 @@
     <releaseDetails id="validation-model" version="1.30.4" buildDate="2026-11-09T13:11:00Z"></releaseDetails>
     <releaseDetails id="apps" version="1.30.4" buildDate="2026-11-09T13:40:00Z"></releaseDetails>
   </buildInformation>
-  <jobsDec 19, 2026 6:00:56 AM org.verapdf.processor.ProcessorImpl process
+  <jobsDec 19, 2026 6:10:10 AM org.verapdf.processor.ProcessorImpl process
 WARNING: /data/scan-pdfa.pdf doesn't appear to be a valid PDF.
 >
     <job>
@@ -13,16 +13,16 @@ WARNING: /data/scan-pdfa.pdf doesn't appear to be a valid PDF.
         <name>/data/scan-pdfa.pdf</name>
       </item>
       <taskException type="PARSE" isExecuted="true" isSuccess="false">
-        <duration start="1797660056209" finish="1797660056250">00:00:00.041</duration>
+        <duration start="1797660610930" finish="1797660610982">00:00:00.052</duration>
         <exceptionMessage>Exception: Couldn't parse stream caused by exception: End of file is reached</exceptionMessage>
       </taskException>
-      <duration start="1797660056209" finish="1797660056250">00:00:00.041</duration>
+      <duration start="1797660610930" finish="1797660610982">00:00:00.052</duration>
     </job>
   </jobs>
   <batchSummary totalJobs="1" failedToParse="1" encrypted="0" outOfMemory="0" veraExceptions="0">
     <validationReports compliant="0" nonCompliant="0" failedJobs="1">1</validationReports>
     <featureReports failedJobs="0">0</featureReports>
     <repairReports failedJobs="0">0</repairReports>
-    <duration start="1797660056202" finish="1797660056259">00:00:00.057</duration>
+    <duration start="1797660610922" finish="1797660610994">00:00:00.072</duration>
   </batchSummary>
 </report>

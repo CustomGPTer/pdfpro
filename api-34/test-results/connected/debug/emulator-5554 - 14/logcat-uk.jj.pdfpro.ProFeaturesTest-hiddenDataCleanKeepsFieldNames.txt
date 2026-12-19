@@ -1,8 +1,23 @@
-12-19 06:00:35.044  4927  4955 I TestRunner: started: hiddenDataCleanKeepsFieldNames(uk.jj.pdfpro.ProFeaturesTest)
-12-19 06:00:35.079  1648  2230 W TimedProcessReaper: Scheduling killing of process to refresh configuration
-12-19 06:00:35.090   338  5127 I resolv  : GetAddrInfoHandler::run: {100 786532 100 983140 10131 0}
-12-19 06:00:35.095   338  5128 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
-12-19 06:00:35.095   338  5129 I resolv  : res_nmkquery: (QUERY, IN, A)
-12-19 06:00:35.108  4927  4955 I ProTest : clean removed []
-12-19 06:00:35.111  4927  4955 I ProTest : fields after clean: [Name, Date, Name, Date, Name, Date]
-12-19 06:00:35.111  4927  4955 I TestRunner: finished: hiddenDataCleanKeepsFieldNames(uk.jj.pdfpro.ProFeaturesTest)
+12-19 06:09:48.046  4971  4989 I TestRunner: started: hiddenDataCleanKeepsFieldNames(uk.jj.pdfpro.ProFeaturesTest)
+12-19 06:09:48.055   337  5229 I resolv  : GetAddrInfoHandler::run: {100 100 100 983140 10156 0}
+12-19 06:09:48.058   337  5230 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-19 06:09:48.058   337  5230 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x7ba786e1b1d0
+12-19 06:09:48.058   337  5230 I resolv  : doQuery: rcode=0, ancount=8, return value=265
+12-19 06:09:48.065   337  5231 I resolv  : res_nmkquery: (QUERY, IN, A)
+12-19 06:09:48.065   337  5231 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x7ba686e1bdf0
+12-19 06:09:48.066   337  5231 I resolv  : doQuery: rcode=0, ancount=8, return value=169
+12-19 06:09:48.075  4971  4978 I uk.jj.pdfpro: Background concurrent copying GC freed 90667(4999KB) AllocSpace objects, 11(1948KB) LOS objects, 49% free, 11MB/22MB, paused 6.922ms,38us total 292.626ms
+12-19 06:09:48.132  5093  5093 D CompatibilityChangeReporter: Compat change id reported: 119147584; UID 10129; state: ENABLED
+12-19 06:09:48.141  1504  3241 I Icing   : updateResources: need to parse arkh{com.google.android.gms}
+12-19 06:09:48.159  1429  1537 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
+12-19 06:09:48.207   526   553 E system_server: No package ID 7f found for resource ID 0x7f0806ce.
+12-19 06:09:48.219   526   553 E system_server: No package ID 7f found for resource ID 0x7f140b31.
+12-19 06:09:48.222   526   553 E system_server: No package ID 7f found for resource ID 0x7f0806cc.
+12-19 06:09:48.228   526   553 E system_server: No package ID 7f found for resource ID 0x7f140af3.
+12-19 06:09:48.229   526   553 E system_server: No package ID 7f found for resource ID 0x7f0806d0.
+12-19 06:09:48.236   526   553 E system_server: No package ID 7f found for resource ID 0x7f140c3f.
+12-19 06:09:48.237   526   553 E system_server: No package ID 7f found for resource ID 0x7f0806ca.
+12-19 06:09:48.239   526   553 E system_server: No package ID 7f found for resource ID 0x7f140422.
+12-19 06:09:48.251  4971  4989 I ProTest : clean removed []
+12-19 06:09:48.253  4971  4989 I ProTest : fields after clean: [Name, Date, Name, Date, Name, Date]
+12-19 06:09:48.254  4971  4989 I TestRunner: finished: hiddenDataCleanKeepsFieldNames(uk.jj.pdfpro.ProFeaturesTest)

@@ -1,8 +1,8 @@
 
 
-emulator-5554primaryß
-`
-EditSequenceTestuk.jj.pdfpro	sequences2üº˜Ù€¾±J:€»˜Ù€„ÁÓB
+emulator-5554primaryà
+a
+EditSequenceTestuk.jj.pdfpro	sequences2 ¿˜Ù€óñ:¤¿˜ÙÀ…ıªB
 emulator-5554primary"´
 
 logcatandroid
@@ -15,9 +15,9 @@ w/home/runner/work/pdfpro/pdfpro/app/build/outputs/androidTest-results/connected
 p/home/runner/work/pdfpro/pdfpro/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/meminfo"”
 
 device-info.cpuinfoandroidr
-p/home/runner/work/pdfpro/pdfpro/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/cpuinfoƒ
-r
-ProFeaturesTestuk.jj.pdfproconversionsMakeReadableFiles2€»˜Ù€Ì‘Û:»˜ÙÀ–±B
+p/home/runner/work/pdfpro/pdfpro/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/cpuinfo„
+s
+ProFeaturesTestuk.jj.pdfproconversionsMakeReadableFiles2¤¿˜ÙÀƒª¸:¥¿˜ÙÀìØ B
 emulator-5554primary"Æ
 
 logcatandroid°
@@ -30,9 +30,9 @@ w/home/runner/work/pdfpro/pdfpro/app/build/outputs/androidTest-results/connected
 p/home/runner/work/pdfpro/pdfpro/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/meminfo"”
 
 device-info.cpuinfoandroidr
-p/home/runner/work/pdfpro/pdfpro/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/cpuinfo†
-s
-ProFeaturesTestuk.jj.pdfproversionHistoryKeepsAndRestores2»˜ÙÀ¨¥:»˜ÙÀØB
+p/home/runner/work/pdfpro/pdfpro/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/cpuinfoˆ
+u
+ProFeaturesTestuk.jj.pdfproversionHistoryKeepsAndRestores2¥¿˜ÙÀÁ¤:¥¿˜ÙÀ›—’B
 emulator-5554primary"È
 
 logcatandroid²
@@ -45,16 +45,16 @@ w/home/runner/work/pdfpro/pdfpro/app/build/outputs/androidTest-results/connected
 p/home/runner/work/pdfpro/pdfpro/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/meminfo"”
 
 device-info.cpuinfoandroidr
-p/home/runner/work/pdfpro/pdfpro/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/cpuinfoë
+p/home/runner/work/pdfpro/pdfpro/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/cpuinfoò
 
-b
-ProFeaturesTestuk.jj.pdfproarchiveCopies2»˜Ù€Œû):ƒ»˜Ù€çíiB
-emulator-5554primary„
-­java.lang.IllegalArgumentException: These fonts aren't built into the PDF, so it can't be made into PDF/A: Helvetica. Print it to PDF again with fonts embedded, then try once more.
-at uk.jj.pdfpro.pdf.Archive.toPdfA(Archive.kt:48)
+c
+ProFeaturesTestuk.jj.pdfproarchiveCopies2¥¿˜ÙÀ¶…•:¬¿˜ÙÀılB
+emulator-5554primaryŠ
+°java.lang.IllegalArgumentException: These fonts aren't built into the PDF, so it can't be made into PDF/A: ZapfDingbats. Print it to PDF again with fonts embedded, then try once more.
+at uk.jj.pdfpro.pdf.Archive.toPdfA(Archive.kt:65)
 at uk.jj.pdfpro.ProFeaturesTest.archiveCopies(ProFeaturesTest.kt:123)
-"java.lang.IllegalArgumentException­java.lang.IllegalArgumentException: These fonts aren't built into the PDF, so it can't be made into PDF/A: Helvetica. Print it to PDF again with fonts embedded, then try once more.
-at uk.jj.pdfpro.pdf.Archive.toPdfA(Archive.kt:48)
+"java.lang.IllegalArgumentException°java.lang.IllegalArgumentException: These fonts aren't built into the PDF, so it can't be made into PDF/A: ZapfDingbats. Print it to PDF again with fonts embedded, then try once more.
+at uk.jj.pdfpro.pdf.Archive.toPdfA(Archive.kt:65)
 at uk.jj.pdfpro.ProFeaturesTest.archiveCopies(ProFeaturesTest.kt:123)
 "·
 
@@ -70,7 +70,7 @@ p/home/runner/work/pdfpro/pdfpro/app/build/outputs/androidTest-results/connected
 device-info.cpuinfoandroidr
 p/home/runner/work/pdfpro/pdfpro/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/cpuinfo‡
 t
-ProFeaturesTestuk.jj.pdfprohiddenDataCleanKeepsFieldNames2ƒ»˜ÙÀıl:ƒ»˜ÙÀÓ½B
+ProFeaturesTestuk.jj.pdfprohiddenDataCleanKeepsFieldNames2¬¿˜Ù€Êo:¬¿˜Ù€ªóÏB
 emulator-5554primary"È
 
 logcatandroid²
@@ -85,7 +85,7 @@ p/home/runner/work/pdfpro/pdfpro/app/build/outputs/androidTest-results/connected
 device-info.cpuinfoandroidr
 p/home/runner/work/pdfpro/pdfpro/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/cpuinfoò
 j
-ProFeaturesTestuk.jj.pdfprostarterWorkflowsRun2ƒ»˜ÙÀÜ·‘:ƒ»˜Ù€Âà©B
+ProFeaturesTestuk.jj.pdfprostarterWorkflowsRun2¬¿˜ÙÀ·ªÑ:¬¿˜Ù€ÓéB
 emulator-5554primary"½
 
 logcatandroid§
@@ -100,7 +100,7 @@ p/home/runner/work/pdfpro/pdfpro/app/build/outputs/androidTest-results/connected
 device-info.cpuinfoandroidr
 p/home/runner/work/pdfpro/pdfpro/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/cpuinfo‚
 r
-ProFeaturesTestuk.jj.pdfprofindAndRedactRemovesTheText2ƒ»˜ÙÀÏ—«:ƒ»˜ÙÀûÔóB
+ProFeaturesTestuk.jj.pdfprofindAndRedactRemovesTheText2¬¿˜ÙÀªŠë:¬¿˜ÙÀê¨B
 emulator-5554primary"Å
 
 logcatandroid¯
@@ -115,7 +115,7 @@ p/home/runner/work/pdfpro/pdfpro/app/build/outputs/androidTest-results/connected
 device-info.cpuinfoandroidr
 p/home/runner/work/pdfpro/pdfpro/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/cpuinfo˜
 }
-ProFeaturesTestuk.jj.pdfpro&vaultSealsOpensAndSurvivesAStopPartWay2ƒ»˜ÙÀÉõ:‡»˜Ù€²ÚB
+ProFeaturesTestuk.jj.pdfpro&vaultSealsOpensAndSurvivesAStopPartWay2¬¿˜Ù€øÅ©:±¿˜ÙÀ¬ïÑB
 emulator-5554primary"Ğ
 
 logcatandroidº

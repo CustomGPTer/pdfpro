@@ -1,22 +1,7 @@
-12-19 06:00:35.176  4927  4955 I TestRunner: started: findAndRedactRemovesTheText(uk.jj.pdfpro.ProFeaturesTest)
-12-19 06:00:35.196  1446  3692 I Icing   : Indexing com.google.android.gms-apps from com.google.android.gms
-12-19 06:00:35.214  1446  3692 I Icing   : Indexing done com.google.android.gms-apps
-12-19 06:00:35.241  4927  4955 I ProTest : redact found 6: [jon@example.com, 07700 900123, jon@example.com, 07700 900123, jon@example.com, 07700 900123]
-12-19 06:00:35.256  1446  3692 I Icing   : Indexing com.google.android.gms-apps from com.google.android.gms
-12-19 06:00:35.260  1446  3692 I Icing   : Indexing done com.google.android.gms-apps
-12-19 06:00:35.261  1648  1965 W TimedProcessReaper: Scheduling killing of process to refresh configuration
-12-19 06:00:35.269  1726  2119 W TimedProcessReaper: Scheduling killing of process to refresh configuration
-12-19 06:00:35.276  1726  1726 I A       : Refusing EXCLUSIVE task 21, it is already pending. Try again in 358 seconds.
-12-19 06:00:35.292  1403  4981 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
-12-19 06:00:35.292  1403  4981 I NamespaceManager: Package com.google.oslo name not found! Using module version.
-12-19 06:00:35.293  1403  4981 I NamespaceManager: Package com.android.media name not found! Using module version.
-12-19 06:00:35.293  1403  4981 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
-12-19 06:00:35.293  1403  4981 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
-12-19 06:00:35.309  1403  4981 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
-12-19 06:00:35.309  1403  4981 I NamespaceManager: Package com.android.media name not found! Using module version.
-12-19 06:00:35.309  1403  4981 I NamespaceManager: Package 1 name not found! Using module version.
-12-19 06:00:35.310  1446  3692 I Icing   : Indexing com.google.android.gms-internal.3p:MobileApplication from com.google.android.gms
-12-19 06:00:35.310  1446  3692 I Icing   : Indexing done com.google.android.gms-internal.3p:MobileApplication
-12-19 06:00:35.310  1446  3692 I Icing   : Indexing com.google.android.gms-apps from com.google.android.gms
-12-19 06:00:35.311  1446  3692 I Icing   : Indexing done com.google.android.gms-apps
-12-19 06:00:35.319  4927  4955 I TestRunner: finished: findAndRedactRemovesTheText(uk.jj.pdfpro.ProFeaturesTest)
+12-19 06:09:48.308  4971  4989 I TestRunner: started: findAndRedactRemovesTheText(uk.jj.pdfpro.ProFeaturesTest)
+12-19 06:09:48.389  1504  3816 I GmsDebugLogger: [78]
+12-19 06:09:48.403  4971  4989 I ProTest : redact found 6: [jon@example.com, 07700 900123, jon@example.com, 07700 900123, jon@example.com, 07700 900123]
+12-19 06:09:48.417  1429  3464 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+12-19 06:09:48.427  1429  3464 W Conscrypt: 	at com.google.android.gms.org.conscrypt.Platform.setSocketWriteTimeout(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-19 06:09:48.438  1429  3464 W Conscrypt: 	at com.google.android.gms.org.conscrypt.ConscryptFileDescriptorSocket.setSoWriteTimeout(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-19 06:09:48.440  4971  4989 I TestRunner: finished: findAndRedactRemovesTheText(uk.jj.pdfpro.ProFeaturesTest)
