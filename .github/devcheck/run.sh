@@ -5,7 +5,7 @@ out="$1"; mkdir -p "$out"
 pkg=uk.jj.pdfpro
 shot() { adb exec-out screencap -p > "$out/$1.png"; }
 tap_text() { # taps the first on-screen element whose text or description matches $1
-  adb shell uiautomator dump /sdcard/ui.xml >/dev/null 2>&1; adb pull /sdcard/ui.xml /tmp/ui.xml >/dev/null 2>&1
+  rm -f /tmp/ui.xml; for t in 1 2 3 4 5; do adb shell rm -f /sdcard/ui.xml; adb shell uiautomator dump /sdcard/ui.xml >/dev/null 2>&1; adb pull /sdcard/ui.xml /tmp/ui.xml >/dev/null 2>&1 && break; sleep 1; done
   python3 - "$1" <<'PY'
 import re,sys,subprocess,xml.etree.ElementTree as E
 want=sys.argv[1]
