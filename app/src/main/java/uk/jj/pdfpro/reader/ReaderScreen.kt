@@ -511,7 +511,7 @@ private fun ReaderDialogs(s: Session, onPanel: (Panel) -> Unit) {
         is RDialog.EditParagraph -> TextStyleDialog(
             "Edit paragraph", d.para.text, "sans", d.para.bold, d.para.size, d.para.color, d.para.align, "Replace",
             "The paragraph is reset in a standard font, wrapped to its original width.", close,
-        ) { text, family, bold, size, color, align -> close(); s.edit(d.para.page) { uk.jj.pdfpro.pdf.Editor.replaceParagraph(it, d.para, text, family, bold, size, color, align) } }
+        ) { text, family, bold, size, color, align -> close(); s.edit(d.para.page) { if (uk.jj.pdfpro.pdf.Editor.replaceParagraph(it, d.para, text, family, bold, size, color, align)) uk.jj.pdfpro.pdf.Editor.lastNote?.let { n -> s.toast = n } } }
         is RDialog.AddText -> TextStyleDialog("Add text", "", "sans", false, 11f, android.graphics.Color.BLACK, "left", "Add", "The text becomes part of the page, not a note.", close) { text, family, bold, size, color, align ->
             close(); if (text.isNotBlank()) s.edit(d.page) { uk.jj.pdfpro.pdf.Editor.addText(it, d.page, d.rect.left, d.rect.top, d.rect.width().coerceAtLeast(40f), text, family, bold, size, color, align) }
         }

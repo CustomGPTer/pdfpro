@@ -117,10 +117,31 @@ object Editor {
      * Removes the paragraph's text (pictures and drawings underneath stay) and sets [newText] in its
      * place, wrapped to the paragraph's width with the same size, spacing and alignment unless changed.
      */
+    /** Set by [replaceParagraph] when the new text had to be made smaller or runs into the text below. */
+    @Volatile var lastNote: String? = null
+
+    /** How far down the paragraph may grow before it meets other text below it, in page units. */
+    private fun roomBelow(d: PdfDoc, para: ParagraphInfo): Float {
+        val r = para.rect
+        val pageBottom = runCatching { d.pdfPage(para.page)?.bounds?.y1 }.getOrNull() ?: (r.bottom + 400f)
+        var limit = pageBottom - 24f
+        val blocks = runCatching { d.text(para.page).blocks }.getOrNull() ?: return limit
+        for (b in blocks) {
+            val bb = b.bbox
+            if (b.lines?.any { l -> l.chars?.any { !it.isWhitespace } == true } != true) continue
+            if (bb.y0 < r.bottom - 1f || bb.x1 < r.left || bb.x0 > r.right) continue
+            if (abs(bb.y0 - r.top) < 0.5f && abs(bb.x0 - r.left) < 0.5f) continue
+            limit = min(limit, bb.y0 - 1f)
+        }
+        return limit
+    }
+
     fun replaceParagraph(d: PdfDoc, para: ParagraphInfo, newText: String, family: String, bold: Boolean, size: Float, color: Int, align: String): Boolean {
         val font = fontFor(family, bold)
+        lastNote = null
         val ok = d.operation("Edit text") { pdf ->
             val pg = d.pdfPage(para.page) ?: return@operation false
+            val limit = roomBelow(d, para)
             for (r in para.lineRects) {
                 val a = pg.createAnnotation(PDFAnnotation.TYPE_REDACT)
                 a.rect = Rect(r.left + 0.3f, r.top + r.height() * 0.12f, r.right - 0.3f, r.bottom - r.height() * 0.12f)
@@ -130,14 +151,33 @@ object Editor {
             pg.update()
             d.invalidate()
             val width = para.rect.width().coerceAtLeast(size * 4)
-            val leading = para.leading * (size / para.size)
-            val lines = if (newText.isBlank()) emptyList() else wrap(newText.trim(), width, size, font)
-            val placed = lines.mapIndexed { i, t ->
-                val w = PdfTools.measure(t, size, font)
-                val x = when (align) { "centre" -> para.rect.left + (width - w) / 2f; "right" -> para.rect.left + width - w; else -> para.rect.left }
-                Triple(t, x, para.firstBaseline + i * leading)
+            // Keep the new text inside the space the paragraph can use: if it runs into the text
+            // below, make it a little smaller (down to three quarters of the chosen size).
+            var use = size
+            var lines: List<String>
+            var leading: Float
+            while (true) {
+                leading = para.leading * (use / para.size)
+                lines = if (newText.isBlank()) emptyList() else wrap(newText.trim(), width, use, font)
+                val firstBase = para.firstBaseline + (use - size) * 0.8f
+                val bottom = firstBase + (lines.size - 1).coerceAtLeast(0) * leading + use * 0.25f
+                if (bottom <= limit || use <= size * 0.75f) {
+                    lastNote = when {
+                        bottom > limit -> "The new text is longer than the space the paragraph had and runs into the text below. Shorten it, or undo."
+                        use < size -> "The text was set at %.1f pt so it fits the paragraph's space.".format(use)
+                        else -> null
+                    }
+                    break
+                }
+                use -= 0.5f
             }
-            PdfTools.drawLines(pdf, para.page, placed, size, color, font)
+            val firstBase = para.firstBaseline + (use - size) * 0.8f
+            val placed = lines.mapIndexed { i, t ->
+                val w = PdfTools.measure(t, use, font)
+                val x = when (align) { "centre" -> para.rect.left + (width - w) / 2f; "right" -> para.rect.left + width - w; else -> para.rect.left }
+                Triple(t, x, firstBase + i * leading)
+            }
+            PdfTools.drawLines(pdf, para.page, placed, use, color, font)
             true
         } == true
         d.invalidate()
