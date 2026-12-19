@@ -1,0 +1,7 @@
+--------- beginning of main
+12-19 07:17:38.298  4930  4952 I TestRunner: run started: 1 tests
+12-19 07:17:38.299  4930  4952 I TestRunner: started: editFieldsCollectSave(uk.jj.pdfplus.EditSequenceTest)
+12-19 07:17:39.968  4930  4952 I EditSeq : contents [s,s,s]
+12-19 07:17:40.055  4930  4952 I EditSeq : saved ok
+12-19 07:17:40.057  4930  4952 I TestRunner: finished: editFieldsCollectSave(uk.jj.pdfplus.EditSequenceTest)
+12-19 07:17:40.061  4930  4952 I TestRunner: run finished: 1 tests, 0 failed, 0 ignored
