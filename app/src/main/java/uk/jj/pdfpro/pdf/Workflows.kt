@@ -15,7 +15,7 @@ object Workflows {
     class Step(val kind: String, val params: JSONObject = JSONObject()) {
         fun toJson(): JSONObject = JSONObject().put("kind", kind).put("params", params)
         val title: String get() = when (kind) {
-            "ocr" -> "Make searchable (${params.optString("script", "Latin")})"
+            "ocr" -> "Make searchable (${uk.jj.pdfpro.extras.Ocr.label(params.optString("script", "Latin"))})"
             "compress" -> "Compress (" + listOf("light", "balanced", "smallest")[params.optInt("level", 1).coerceIn(0, 2)] + ")"
             "watermark" -> "Watermark “${params.optString("text", "DRAFT")}”"
             "numbers" -> "Page numbers"

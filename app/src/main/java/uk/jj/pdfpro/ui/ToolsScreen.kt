@@ -241,7 +241,7 @@ fun ToolsTab(shortcut: String? = null, consumed: () -> Unit = {}, scanHub: Boole
     if (scanOptions) FormDialog("Scan settings", emptyList(), "Open scanner", onDismiss = { scanOptions = false }, extra = {
         @Composable fun options(label: String, values: List<String>, selected: String, choose: (String) -> Unit) {
             Text(label, style = MaterialTheme.typography.labelLarge)
-            Row(Modifier.horizontalScroll(rememberScrollState())) { values.forEach { FilterChip(it == selected, { choose(it) }, { Text(it) }) } }
+            Row(Modifier.horizontalScroll(rememberScrollState())) { values.forEach { FilterChip(it == selected, { choose(it) }, { Text(Ocr.label(it)) }) } }
         }
         options("Type", listOf("Document", "ID card", "Receipt", "Whiteboard"), scanMode) {
             scanMode = it
@@ -428,11 +428,11 @@ fun ToolsTab(shortcut: String? = null, consumed: () -> Unit = {}, scanHub: Boole
                 var script by remember { mutableStateOf("Latin") }
                 FormDialog("Make searchable", listOf(range), "Recognise", "Select the writing system and pages, for example 1, 3-5. Existing text is retained.", onDismiss = close, extra = {
                     Row(Modifier.horizontalScroll(rememberScrollState())) {
-                        for (item in Ocr.scripts) FilterChip(script == item, { script = item }, { Text(item) })
+                        for (item in Ocr.scripts) FilterChip(script == item, { script = item }, { Text(Ocr.label(item)) })
                     }
                 }) {
                     close()
-                    run("Recognising $script text") { progress ->
+                    run("Recognising ${Ocr.label(script)} text") { progress ->
                         val target = named(f, "searchable")
                         val count = Ocr.makeSearchable(f.path, target.path, progress, script, range.value, passwords[f.path])
                         if (count == 0) { target.delete(); Result(emptyList(), "No new text found on the selected pages.") }
@@ -586,7 +586,7 @@ private fun ScanHub(paper: String, colour: String, script: String, onScan: () ->
                     Icon(ProIcons.Camera, null, Modifier.size(20.dp)); Spacer(Modifier.width(10.dp)); Text("Start scanning", style = MaterialTheme.typography.titleMedium)
                 }
                 Spacer(Modifier.height(10.dp))
-                Text("Edges found and straightened · $paper · $colour · ${if (script == "Off") "no OCR" else "searchable ($script)"}",
+                Text("Edges found and straightened · $paper · $colour · ${if (script == "Off") "no OCR" else "searchable (${Ocr.label(script)})"}",
                     Modifier.fillMaxWidth(), style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant, textAlign = androidx.compose.ui.text.style.TextAlign.Center)
             }
         }
@@ -624,7 +624,7 @@ private fun WorkflowEditor(start: uk.jj.pdfpro.pdf.Workflows.Workflow?, onDismis
                             val p = step.params
                             when (step.kind) {
                                 "ocr" -> Row(Modifier.horizontalScroll(rememberScrollState()), horizontalArrangement = Arrangement.spacedBy(6.dp)) {
-                                    for (sc in Ocr.scripts) FilterChip(p.optString("script", "Latin") == sc, { p.put("script", sc); tick++ }, { Text(sc) })
+                                    for (sc in Ocr.scripts) FilterChip(p.optString("script", "Latin") == sc, { p.put("script", sc); tick++ }, { Text(Ocr.label(sc)) })
                                 }
                                 "compress" -> Row(horizontalArrangement = Arrangement.spacedBy(6.dp)) {
                                     listOf("Light", "Balanced", "Smallest").forEachIndexed { k, l -> FilterChip(p.optInt("level", 1) == k, { p.put("level", k); tick++ }, { Text(l) }) }
