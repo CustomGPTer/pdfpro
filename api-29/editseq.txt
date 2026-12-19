@@ -1,0 +1,33 @@
+--------- beginning of main
+--------- beginning of system
+12-19 00:53:16.514  7854  7875 I EditSeq : == edit
+12-19 00:53:16.526  7854  7875 I EditSeq :   start contents=[ref6:stream,ref7:stream,ref8:stream,ref9:stream,ref10:stream,ref11:stream,ref12:stream,ref13:stream,ref14:stream,ref15:stream,ref16:stream,ref17:stream,ref18:stream,ref19:stream,ref20:stream]
+12-19 00:53:16.604  7854  7875 I EditSeq :   edit ok=true note=The new text is longer than the space the paragraph had and runs into the text below. Shorten it, or undo.
+12-19 00:53:16.608  7854  7875 I EditSeq :   after e contents=[ref59:stream,ref57:stream,ref60:stream] render=ok
+12-19 00:53:16.612  7854  7875 I EditSeq :   save: ok
+12-19 00:53:16.612  7854  7875 I EditSeq : == fields
+12-19 00:53:16.613  7854  7875 I EditSeq :   start contents=[ref6:stream,ref7:stream,ref8:stream,ref9:stream,ref10:stream,ref11:stream,ref12:stream,ref13:stream,ref14:stream,ref15:stream,ref16:stream,ref17:stream,ref18:stream,ref19:stream,ref20:stream]
+12-19 00:53:16.624  7854  7875 I EditSeq :   fields found=6 added=6
+12-19 00:53:16.627  7854  7875 I EditSeq :   after f contents=[ref6:stream,ref7:stream,ref8:stream,ref9:stream,ref10:stream,ref11:stream,ref12:stream,ref13:stream,ref14:stream,ref15:stream,ref16:stream,ref17:stream,ref18:stream,ref19:stream,ref20:stream] render=ok
+12-19 00:53:16.637  7854  7875 I EditSeq :   save: ok
+12-19 00:53:16.637  7854  7875 I EditSeq : == editfields
+12-19 00:53:16.639  7854  7875 I EditSeq :   start contents=[ref6:stream,ref7:stream,ref8:stream,ref9:stream,ref10:stream,ref11:stream,ref12:stream,ref13:stream,ref14:stream,ref15:stream,ref16:stream,ref17:stream,ref18:stream,ref19:stream,ref20:stream]
+12-19 00:53:16.704  7854  7875 I EditSeq :   edit ok=true note=The new text is longer than the space the paragraph had and runs into the text below. Shorten it, or undo.
+12-19 00:53:16.708  7854  7875 I EditSeq :   after e contents=[ref59:stream,ref57:stream,ref60:stream] render=ok
+12-19 00:53:16.719  7854  7875 I EditSeq :   fields found=6 added=6
+12-19 00:53:16.720  7854  7875 I EditSeq :   after f contents=[ref59:stream,ref57:stream,ref60:stream] render=ok
+12-19 00:53:16.758  7854  7875 I EditSeq :   save: ok
+12-19 00:53:16.758  7854  7875 I EditSeq : == fieldsedit
+12-19 00:53:16.760  7854  7875 I EditSeq :   start contents=[ref6:stream,ref7:stream,ref8:stream,ref9:stream,ref10:stream,ref11:stream,ref12:stream,ref13:stream,ref14:stream,ref15:stream,ref16:stream,ref17:stream,ref18:stream,ref19:stream,ref20:stream]
+12-19 00:53:16.815  7854  7875 I EditSeq :   fields found=6 added=6
+12-19 00:53:16.818  7854  7875 I EditSeq :   after f contents=[ref6:stream,ref7:stream,ref8:stream,ref9:stream,ref10:stream,ref11:stream,ref12:stream,ref13:stream,ref14:stream,ref15:stream,ref16:stream,ref17:stream,ref18:stream,ref19:stream,ref20:stream] render=ok
+12-19 00:53:17.133  7854  7875 I EditSeq :   edit ok=true note=The new text is longer than the space the paragraph had and runs into the text below. Shorten it, or undo.
+12-19 00:53:17.137  7854  7875 I EditSeq :   after e contents=[ref66:stream,ref65:stream,ref67:stream] render=ok
+12-19 00:53:17.319  7854  7875 I EditSeq :   save: ok
+12-19 00:53:17.319  7854  7875 I EditSeq : == editedit
+12-19 00:53:17.326  7854  7875 I EditSeq :   start contents=[ref6:stream,ref7:stream,ref8:stream,ref9:stream,ref10:stream,ref11:stream,ref12:stream,ref13:stream,ref14:stream,ref15:stream,ref16:stream,ref17:stream,ref18:stream,ref19:stream,ref20:stream]
+12-19 00:53:17.568  7854  7875 I EditSeq :   edit ok=true note=The new text is longer than the space the paragraph had and runs into the text below. Shorten it, or undo.
+12-19 00:53:17.572  7854  7875 I EditSeq :   after e contents=[ref59:stream,ref57:stream,ref60:stream] render=ok
+12-19 00:53:17.609  7854  7875 I EditSeq :   edit ok=true note=The text was set at 9.9 pt so it fits the paragraph's space.
+12-19 00:53:17.610  7854  7875 I EditSeq :   after e contents=[ref66:stream,ref65:stream,ref67:stream] render=ok
+12-19 00:53:17.612  7854  7875 I EditSeq :   save: ok
