@@ -21,7 +21,7 @@ calm() { # dismisses a system "isn't responding" box if one is showing
     grep -q "responding" /tmp/ui.xml || return 0; tap_text Wait; sleep 2; done
 }
 tap_row() { # $1 = button to find, $2 = a button known to be in the same sideways-scrolling row
-  for i in 1 2 3 4; do
+  for i in 1 2 3 4 5 6 7 8; do
     adb shell uiautomator dump /sdcard/ui.xml >/dev/null 2>&1; adb pull /sdcard/ui.xml /tmp/ui.xml >/dev/null 2>&1
     if grep -q "text=\"$1\"" /tmp/ui.xml; then tap_text "$1"; return; fi
     y=$(python3 -c "
@@ -74,7 +74,7 @@ adb shell input tap 1013 133; sleep 1; shot 24-menu; tap_text Save; sleep 4; sho
 adb shell input tap 1013 133; sleep 1; tap_text "Version history"; sleep 3; shot 25-versions
 tap_text Close; sleep 1
 # Vault set-up from the Files tab
-adb shell am start -W -n $pkg/.MainActivity; sleep 2; shot 26-back-home
+adb shell input keyevent KEYCODE_BACK; sleep 2; shot 26-back-home
 tap_text Files; sleep 2
 tap_row Vault Favourites; sleep 1; shot 27-vault
 tap_text "Set up the vault"; sleep 2; shot 28-vault-setup
