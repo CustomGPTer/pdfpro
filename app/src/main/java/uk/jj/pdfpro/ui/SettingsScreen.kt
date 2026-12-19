@@ -107,7 +107,7 @@ fun SettingsTab(onAuthenticate: (String, () -> Unit) -> Unit, onUpdate: (Updates
         ProGroup {
             Text("Accent", Modifier.padding(start = 16.dp, top = 12.dp), style = MaterialTheme.typography.bodyLarge, fontWeight = androidx.compose.ui.text.font.FontWeight.Medium)
             Row(Modifier.horizontalScroll(rememberScrollState()).padding(horizontal = 12.dp, vertical = 10.dp), horizontalArrangement = Arrangement.spacedBy(10.dp)) {
-                for ((k, l) in THEMES) Column(Modifier.width(72.dp).clip(androidx.compose.foundation.shape.RoundedCornerShape(14.dp)).clickable { p.theme = k }.padding(vertical = 6.dp), horizontalAlignment = Alignment.CenterHorizontally) {
+                for ((k, l) in THEMES.filter { it.first != "wallpaper" || android.os.Build.VERSION.SDK_INT >= 31 }) Column(Modifier.width(72.dp).clip(androidx.compose.foundation.shape.RoundedCornerShape(14.dp)).clickable { p.theme = k }.padding(vertical = 6.dp), horizontalAlignment = Alignment.CenterHorizontally) {
                     Box(Modifier.size(40.dp).clip(androidx.compose.foundation.shape.CircleShape)
                         .background(if (k == "wallpaper") androidx.compose.ui.graphics.Brush.sweepGradient(listOf(Hue.Rose, Hue.Gold, Hue.Green, Hue.Blue, Hue.Violet, Hue.Rose)) else androidx.compose.ui.graphics.SolidColor(themeSwatch(k)))
                         .border(if (p.theme == k) 3.dp else 1.dp, if (p.theme == k) MaterialTheme.colorScheme.onSurface else MaterialTheme.colorScheme.outline, androidx.compose.foundation.shape.CircleShape),

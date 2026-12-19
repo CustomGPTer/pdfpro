@@ -111,6 +111,7 @@ object Autofill {
         for (block in d.text(page).blocks) for (line in block.lines ?: continue) {
             val chars = line.chars ?: continue
             var i = 0
+            var from = 0 // where the words for the next blank start: after the previous blank on the line
             while (i < chars.size) {
                 val c = chars[i].c
                 if (c == '_'.code || c == '.'.code || c == 0x2026) {
@@ -121,8 +122,9 @@ object Autofill {
                         val a = chars[i].quad; val b = chars[j].quad
                         val h = (line.bbox.y1 - line.bbox.y0).coerceAtLeast(10f)
                         val rect = RectF(a.ul_x, line.bbox.y1 - h * 1.25f, b.ur_x, line.bbox.y1 + 1f)
-                        val label = buildString { for (k in 0 until i) appendCodePoint(chars[k].c) }.trim().trimEnd(':', ' ').takeLast(40).trim()
+                        val label = buildString { for (k in from until i) appendCodePoint(chars[k].c) }.trim().trimEnd(':', ' ', '.', '_').takeLast(40).trim()
                         if (existing.none { RectF.intersects(it, rect) } && rect.width() > 20f) out.add(Blank(page, rect, label))
+                        from = j + 1
                     }
                     i = j + 1
                 } else i++

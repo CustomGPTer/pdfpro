@@ -68,6 +68,7 @@ class ProFeaturesTest {
             val names = (0 until d2.pageCount).flatMap { p -> d2.widgets(p).map { it.label } }
             log("fields after clean: $names")
             assertTrue(names.isNotEmpty())
+            assertTrue("labels are the words before each blank", names.containsAll(listOf("Name", "Date")) && names.none { it.contains("_") })
         } finally { d2.close() }
         val doc = Document.openDocument(out.path).asPDF()!!
         try {
@@ -85,6 +86,7 @@ class ProFeaturesTest {
             log("workflow ${wf.name}: ${out.length()} bytes, ${pages(out)} pages")
             assertEquals(3, pages(out))
         }
+        assertTrue("text kept after compress and clean", text(File(dir, "wf-Ready to email.pdf")).contains("Paragraph line 12"))
         val draft = text(File(dir, "wf-Draft for review.pdf"))
         assertTrue(draft.contains("DRAFT")); assertTrue(draft.contains("Page 1 of 3"))
     }
