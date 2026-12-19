@@ -1,9 +1,9 @@
 <?xml version='1.0' encoding='UTF-8' ?>
-<testsuite name="uk.jj.pdfpro.EditSequenceTest" tests="1" failures="0" errors="0" skipped="0" time="3.175" timestamp="2026-12-19T01:04:34" hostname="localhost">
+<testsuite name="uk.jj.pdfpro.EditSequenceTest" tests="1" failures="0" errors="0" skipped="0" time="3.944" timestamp="2026-12-19T01:17:17" hostname="localhost">
   <properties>
     <property name="device" value="emulator-5554 - 10" />
     <property name="flavor" value="" />
     <property name="project" value=":app" />
   </properties>
-  <testcase name="sequences" classname="uk.jj.pdfpro.EditSequenceTest" time="1.234" />
+  <testcase name="sequences" classname="uk.jj.pdfpro.EditSequenceTest" time="1.881" />
 </testsuite>
