@@ -36,35 +36,33 @@ tap_text Settings; sleep 2; shot 11-settings
 adb shell input swipe 500 1600 500 400 400; sleep 1; shot 12-settings-more
 adb shell am start -W -a android.intent.action.VIEW -d file:///sdcard/Download/sample.pdf -t application/pdf -n $pkg/.MainActivity
 sleep 5; shot 13-reader
-adb shell input tap 540 1200; sleep 1; shot 14-reader-bars
-adb shell am start -W -n $pkg/.MainActivity -a uk.jj.pdfpro.SCAN; sleep 3; shot 15-scan-shortcut
-# Paragraph editing on a real page
-adb shell am start -W -a android.intent.action.VIEW -d file:///sdcard/Download/sample.pdf -t application/pdf -n $pkg/.MainActivity; sleep 4
-tap_text Edit; sleep 1; shot 16-edit-tools
+# Paragraph editing on a real page (bars are showing on a fresh open)
+tap_text Edit; sleep 1; shot 14-edit-tools
 tap_text "Edit text"; sleep 1
-adb shell input tap 400 420; sleep 2; shot 17-edit-paragraph
-adb shell input keyevent KEYCODE_MOVE_END; adb shell input text "%sEXTRA%sWORDS%sADDED%sTO%sTEST%sREFLOW"; sleep 1
-tap_text Replace; sleep 3; shot 18-after-edit
+adb shell input tap 400 330; sleep 3; shot 15-edit-paragraph
+adb shell input keyevent KEYCODE_MOVE_END; adb shell input text "%sEXTRA%sWORDS%sADDED%sTO%sTEST%sTHE%sREFLOW"; sleep 1; shot 16-typed
+tap_text Replace; sleep 4; shot 17-after-edit
 tap_text Done; sleep 1
 # Forms: find blanks
-tap_text "Fill & sign"; sleep 1; tap_text Forms; sleep 1; shot 19-forms
-tap_text "Find blanks"; sleep 3; shot 20-blanks; tap_text "Add fields"; sleep 3; shot 21-fields-added
+tap_text Forms; sleep 1; shot 18-forms
+tap_text "Find blanks"; sleep 3; shot 19-blanks; tap_text "Add fields"; sleep 3; shot 20-fields-added
 tap_text Done; sleep 1
 # Find and redact
-tap_text Annotate; sleep 1; tap_text "Find and redact"; sleep 2; shot 22-redact-dialog
-tap_text Find; sleep 4; shot 23-redact-marked
+tap_text Annotate; sleep 1; shot 21-annotate; tap_text "Find and redact"; sleep 2; shot 22-redact-dialog
+tap_text Find; sleep 5; shot 23-redact-marked
 tap_text Done; sleep 1
-# Version history from the menu
-tap_text "More options"; sleep 1; tap_text "Version history"; sleep 3; shot 24-versions
-adb shell input keyevent KEYCODE_BACK; sleep 1; adb shell input keyevent KEYCODE_BACK; sleep 1
-# Vault set-up
-adb shell am start -W -n $pkg/.MainActivity; sleep 2
-adb shell input keyevent KEYCODE_BACK; sleep 1
+# Version history from the menu (save first so a version exists)
+adb shell input tap 1013 133; sleep 1; shot 24-menu; tap_text Save; sleep 3
+adb shell input tap 1013 133; sleep 1; tap_text "Version history"; sleep 3; shot 25-versions
+tap_text Close; sleep 1
+# Vault set-up from the Files tab
+adb shell input keyevent KEYCODE_BACK; sleep 2; shot 26-back-home
 tap_text Files; sleep 2
-adb shell input swipe 900 240 100 240 300; sleep 1; tap_text Vault; sleep 1; shot 25-vault
-tap_text "Set up the vault"; sleep 2; shot 26-vault-setup
-tap_text "~New PIN"; adb shell input text 482916; tap_text "~Type it again"; adb shell input text 482916; sleep 1; shot 27-pin-entered
-tap_text Save; sleep 8; shot 28-vault-open
+adb shell input swipe 900 270 100 270 300; sleep 1; tap_text Vault; sleep 1; shot 27-vault
+tap_text "Set up the vault"; sleep 2; shot 28-vault-setup
+tap_text "~New PIN"; sleep 1; adb shell input text 482916; tap_text "~Type it again"; sleep 1; adb shell input text 482916; sleep 1; adb shell input keyevent KEYCODE_BACK; sleep 1; shot 29-pin-entered
+tap_text Save; sleep 10; shot 30-vault-open
+adb shell am start -W -n $pkg/.MainActivity -a uk.jj.pdfpro.SCAN; sleep 3; shot 31-scan-shortcut
 adb logcat -d > "$out/logcat.txt"
 grep -n -A30 "FATAL EXCEPTION" "$out/logcat.txt" > "$out/crashes.txt" || echo "No crashes" > "$out/crashes.txt"
 echo "sdk $sdk" >> "$out/crashes.txt"
