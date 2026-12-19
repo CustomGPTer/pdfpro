@@ -1,5 +1,5 @@
 # proto-message: google.testing.platform.proto.api.core.TestSuiteResult
-# 2026-12-19T06:18:17.120944314Z:
+# 2026-12-19T06:32:49.409463370Z:
 test_suite_meta_data {
   scheduled_test_case_count: 8
   device {
@@ -7,19 +7,19 @@ test_suite_meta_data {
     friendly_name: "primary"
   }
 }
-test_status: FAILED
+test_status: PASSED
 test_result {
   test_case {
     test_class: "EditSequenceTest"
     test_package: "uk.jj.pdfpro"
     test_method: "sequences"
     start_time {
-      seconds: 1797661089
-      nanos: 103000000
+      seconds: 1797661961
+      nanos: 134000000
     }
     end_time {
-      seconds: 1797661093
-      nanos: 531000000
+      seconds: 1797661965
+      nanos: 239000000
     }
     device {
       id: "emulator-5554"
@@ -70,12 +70,12 @@ test_result {
     test_package: "uk.jj.pdfpro"
     test_method: "conversionsMakeReadableFiles"
     start_time {
-      seconds: 1797661093
-      nanos: 554000000
+      seconds: 1797661965
+      nanos: 255000000
     }
     end_time {
-      seconds: 1797661094
-      nanos: 6000000
+      seconds: 1797661965
+      nanos: 432000000
     }
     device {
       id: "emulator-5554"
@@ -126,12 +126,12 @@ test_result {
     test_package: "uk.jj.pdfpro"
     test_method: "versionHistoryKeepsAndRestores"
     start_time {
-      seconds: 1797661094
-      nanos: 9000000
+      seconds: 1797661965
+      nanos: 435000000
     }
     end_time {
-      seconds: 1797661094
-      nanos: 110000000
+      seconds: 1797661965
+      nanos: 486000000
     }
     device {
       id: "emulator-5554"
@@ -182,12 +182,12 @@ test_result {
     test_package: "uk.jj.pdfpro"
     test_method: "archiveCopies"
     start_time {
-      seconds: 1797661094
-      nanos: 113000000
+      seconds: 1797661965
+      nanos: 488000000
     }
     end_time {
-      seconds: 1797661095
-      nanos: 824000000
+      seconds: 1797661966
+      nanos: 815000000
     }
     device {
       id: "emulator-5554"
@@ -238,12 +238,12 @@ test_result {
     test_package: "uk.jj.pdfpro"
     test_method: "hiddenDataCleanKeepsFieldNames"
     start_time {
-      seconds: 1797661095
-      nanos: 853000000
+      seconds: 1797661966
+      nanos: 819000000
     }
     end_time {
-      seconds: 1797661095
-      nanos: 880000000
+      seconds: 1797661966
+      nanos: 870000000
     }
     device {
       id: "emulator-5554"
@@ -294,12 +294,12 @@ test_result {
     test_package: "uk.jj.pdfpro"
     test_method: "starterWorkflowsRun"
     start_time {
-      seconds: 1797661095
-      nanos: 882000000
+      seconds: 1797661966
+      nanos: 872000000
     }
     end_time {
-      seconds: 1797661095
-      nanos: 984000000
+      seconds: 1797661966
+      nanos: 948000000
     }
     device {
       id: "emulator-5554"
@@ -350,12 +350,12 @@ test_result {
     test_package: "uk.jj.pdfpro"
     test_method: "findAndRedactRemovesTheText"
     start_time {
-      seconds: 1797661095
-      nanos: 986000000
+      seconds: 1797661966
+      nanos: 950000000
     }
     end_time {
-      seconds: 1797661096
-      nanos: 63000000
+      seconds: 1797661967
+      nanos: 1000000
     }
     device {
       id: "emulator-5554"
@@ -406,24 +406,19 @@ test_result {
     test_package: "uk.jj.pdfpro"
     test_method: "vaultSealsOpensAndSurvivesAStopPartWay"
     start_time {
-      seconds: 1797661096
-      nanos: 90000000
+      seconds: 1797661967
+      nanos: 3000000
     }
     end_time {
-      seconds: 1797661096
-      nanos: 443000000
+      seconds: 1797661969
+      nanos: 75000000
     }
     device {
       id: "emulator-5554"
       friendly_name: "primary"
     }
   }
-  test_status: FAILED
-  error {
-    error_message: "java.lang.OutOfMemoryError: Failed to allocate a 131088 byte allocation with 101104 free bytes and 98KB until OOM, target footprint 16777216, growth limit 16777216\nat org.bouncycastle.crypto.generators.SCrypt.SMix(Unknown Source:44)\nat org.bouncycastle.crypto.generators.SCrypt.MFcrypt(Unknown Source:37)\nat org.bouncycastle.crypto.generators.SCrypt.generate(Unknown Source:44)\nat uk.jj.pdfpro.security.ProLock.derive(ProLock.kt:44)\nat uk.jj.pdfpro.security.ProLock.setSecret(ProLock.kt:53)\nat uk.jj.pdfpro.security.ProLock.setSecret$default(ProLock.kt:50)\nat uk.jj.pdfpro.ProFeaturesTest.vaultSealsOpensAndSurvivesAStopPartWay(ProFeaturesTest.kt:150)\n"
-    error_type: "java.lang.OutOfMemoryError"
-    stack_trace: "java.lang.OutOfMemoryError: Failed to allocate a 131088 byte allocation with 101104 free bytes and 98KB until OOM, target footprint 16777216, growth limit 16777216\nat org.bouncycastle.crypto.generators.SCrypt.SMix(Unknown Source:44)\nat org.bouncycastle.crypto.generators.SCrypt.MFcrypt(Unknown Source:37)\nat org.bouncycastle.crypto.generators.SCrypt.generate(Unknown Source:44)\nat uk.jj.pdfpro.security.ProLock.derive(ProLock.kt:44)\nat uk.jj.pdfpro.security.ProLock.setSecret(ProLock.kt:53)\nat uk.jj.pdfpro.security.ProLock.setSecret$default(ProLock.kt:50)\nat uk.jj.pdfpro.ProFeaturesTest.vaultSealsOpensAndSurvivesAStopPartWay(ProFeaturesTest.kt:150)\n"
-  }
+  test_status: PASSED
   output_artifact {
     label {
       label: "logcat"

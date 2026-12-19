@@ -1,102 +1,19 @@
-12-19 06:18:15.254  4768  4848 I TestRunner: started: vaultSealsOpensAndSurvivesAStopPartWay(uk.jj.pdfpro.ProFeaturesTest)
-12-19 06:18:15.269  1801  1801 I keystore: del USRPKEY_pdfpro-fingerprint 10146
-12-19 06:18:15.275  1801  1801 I keystore: del USRSKEY_pdfpro-fingerprint 10146
-12-19 06:18:15.278  1801  1801 I keystore: del USRCERT_pdfpro-fingerprint 10146
-12-19 06:18:15.278  1801  1801 I keystore: del CACERT_pdfpro-fingerprint 10146
-12-19 06:18:15.308  3872  3996 W .gms.persisten: Long monitor contention with owner netscheduler-queue-handler (4023) at int aqtk.a(aqte, aauy)(:com.google.android.gms@202414023@20.24.14 (040800-319035315):88) waiters=0 in void aqtk.a(boolean, aeoe) for 168ms
-12-19 06:18:15.394  3872  4845 I Fitness : FitCleanupIntentOperation received Intent android.intent.action.PACKAGE_CHANGED [CONTEXT service_id=17 ]
-12-19 06:18:15.395  4768  4848 I uk.jj.pdfpro: Waiting for a blocking GC Alloc
-12-19 06:18:15.416  4768  4779 I uk.jj.pdfpro: Clamp target GC heap from 17MB to 16MB
-12-19 06:18:15.416  4768  4848 I uk.jj.pdfpro: WaitForGcToComplete blocked Alloc on HeapTrim for 21.311ms
-12-19 06:18:15.416  4768  4848 I uk.jj.pdfpro: Starting a blocking GC Alloc
-12-19 06:18:15.437  4768  4848 I chatty  : uid=10146(uk.jj.pdfpro) roidJUnitRunner identical 1 line
-12-19 06:18:15.437  4768  4848 I uk.jj.pdfpro: Starting a blocking GC Alloc
-12-19 06:18:15.442  4768  4848 I uk.jj.pdfpro: Alloc young concurrent copying GC freed 0(0B) AllocSpace objects, 0(0B) LOS objects, 0% free, 15MB/16MB, paused 989us total 5.030ms
-12-19 06:18:15.442  4768  4848 I uk.jj.pdfpro: Starting a blocking GC Alloc
-12-19 06:18:15.455  4768  4848 I uk.jj.pdfpro: Clamp target GC heap from 21MB to 16MB
-12-19 06:18:15.455  4768  4848 I uk.jj.pdfpro: Alloc concurrent copying GC freed 1(32B) AllocSpace objects, 0(0B) LOS objects, 0% free, 15MB/16MB, paused 1.118ms total 13.125ms
-12-19 06:18:15.455  4768  4848 I uk.jj.pdfpro: Forcing collection of SoftReferences for 128KB allocation
-12-19 06:18:15.455  4768  4848 I uk.jj.pdfpro: Starting a blocking GC Alloc
-12-19 06:18:15.495  4768  4848 I uk.jj.pdfpro: Clamp target GC heap from 21MB to 16MB
-12-19 06:18:15.495  4768  4848 I uk.jj.pdfpro: Alloc concurrent copying GC freed 474(30KB) AllocSpace objects, 0(0B) LOS objects, 0% free, 15MB/16MB, paused 2.181ms total 39.436ms
-12-19 06:18:15.496  4768  4848 I uk.jj.pdfpro: Starting a blocking GC Alloc
-12-19 06:18:15.496  4768  4848 I chatty  : uid=10146(uk.jj.pdfpro) identical 1 line
-12-19 06:18:15.501  4768  4848 I uk.jj.pdfpro: Starting a blocking GC Alloc
-12-19 06:18:15.511  4768  4848 I uk.jj.pdfpro: Clamp target GC heap from 19MB to 16MB
-12-19 06:18:15.512  4768  4848 I uk.jj.pdfpro: Alloc concurrent copying GC freed 46534(1244KB) AllocSpace objects, 4(856KB) LOS objects, 12% free, 13MB/16MB, paused 1.056ms total 10.709ms
-12-19 06:18:15.513  4768  4779 I uk.jj.pdfpro: WaitForGcToComplete blocked Background on HeapTrim for 9.481ms
-12-19 06:18:15.521  4768  4848 I uk.jj.pdfpro: Starting a blocking GC Alloc
-12-19 06:18:15.521  4768  4848 I uk.jj.pdfpro: Starting a blocking GC Alloc
-12-19 06:18:15.528  4768  4848 I uk.jj.pdfpro: Alloc young concurrent copying GC freed 0(15KB) AllocSpace objects, 0(0B) LOS objects, 0% free, 15MB/16MB, paused 3.502ms total 7.038ms
-12-19 06:18:15.528  4768  4779 I uk.jj.pdfpro: WaitForGcToComplete blocked Background on HeapTrim for 5.666ms
-12-19 06:18:15.534  4768  4848 I uk.jj.pdfpro: Waiting for a blocking GC Alloc
-12-19 06:18:15.543  2325  2472 I Icing   : updateResources: need to parse acek{com.google.android.gms}
-12-19 06:18:15.550  4768  4779 I uk.jj.pdfpro: Clamp target GC heap from 21MB to 16MB
-12-19 06:18:15.550  4768  4848 I uk.jj.pdfpro: WaitForGcToComplete blocked Alloc on HeapTrim for 16.076ms
-12-19 06:18:15.550  4768  4848 I uk.jj.pdfpro: Starting a blocking GC Alloc
-12-19 06:18:15.551  4768  4848 I uk.jj.pdfpro: Starting a blocking GC Alloc
-12-19 06:18:15.556  4768  4848 I uk.jj.pdfpro: Alloc young concurrent copying GC freed 0(0B) AllocSpace objects, 0(0B) LOS objects, 0% free, 15MB/16MB, paused 1.042ms total 5.109ms
-12-19 06:18:15.556  4768  4848 I uk.jj.pdfpro: Starting a blocking GC Alloc
-12-19 06:18:15.567  4768  4848 I uk.jj.pdfpro: Clamp target GC heap from 21MB to 16MB
-12-19 06:18:15.567  4768  4848 I uk.jj.pdfpro: Alloc concurrent copying GC freed 0(0B) AllocSpace objects, 0(0B) LOS objects, 0% free, 15MB/16MB, paused 1.063ms total 10.577ms
-12-19 06:18:15.567  4768  4848 I uk.jj.pdfpro: Forcing collection of SoftReferences for 128KB allocation
-12-19 06:18:15.567  4768  4848 I uk.jj.pdfpro: Starting a blocking GC Alloc
-12-19 06:18:15.579  4768  4848 I uk.jj.pdfpro: Clamp target GC heap from 21MB to 16MB
-12-19 06:18:15.579  4768  4848 I uk.jj.pdfpro: Alloc concurrent copying GC freed 2726(88KB) AllocSpace objects, 0(0B) LOS objects, 0% free, 15MB/16MB, paused 1.244ms total 12.677ms
-12-19 06:18:15.580  4768  4848 W uk.jj.pdfpro: Throwing OutOfMemoryError "Failed to allocate a 131084 byte allocation with 101104 free bytes and 98KB until OOM, target footprint 16777216, growth limit 16777216" (VmSize 3964456 kB)
-12-19 06:18:15.580  4768  4848 I uk.jj.pdfpro: Starting a blocking GC Alloc
-12-19 06:18:15.580  4768  4848 I chatty  : uid=10146(uk.jj.pdfpro) identical 1 line
-12-19 06:18:15.585  4768  4848 I uk.jj.pdfpro: Starting a blocking GC Alloc
-12-19 06:18:15.595  4768  4848 I uk.jj.pdfpro: Clamp target GC heap from 21MB to 16MB
-12-19 06:18:15.595  4768  4848 I uk.jj.pdfpro: Alloc concurrent copying GC freed 3(72B) AllocSpace objects, 0(0B) LOS objects, 0% free, 15MB/16MB, paused 1.273ms total 9.839ms
-12-19 06:18:15.595  4768  4848 I uk.jj.pdfpro: Forcing collection of SoftReferences for 128KB allocation
-12-19 06:18:15.595  4768  4848 I uk.jj.pdfpro: Starting a blocking GC Alloc
-12-19 06:18:15.609  4768  4848 I uk.jj.pdfpro: Clamp target GC heap from 21MB to 16MB
-12-19 06:18:15.609  4768  4848 I uk.jj.pdfpro: Alloc concurrent copying GC freed 6(144B) AllocSpace objects, 0(0B) LOS objects, 0% free, 15MB/16MB, paused 2.428ms total 13.576ms
-12-19 06:18:15.609  4768  4779 I uk.jj.pdfpro: WaitForGcToComplete blocked Background on HeapTrim for 35.886ms
-12-19 06:18:15.613  4768  4848 W uk.jj.pdfpro: Throwing OutOfMemoryError "Failed to allocate a 131088 byte allocation with 101104 free bytes and 98KB until OOM, target footprint 16777216, growth limit 16777216" (VmSize 3964456 kB)
-12-19 06:18:15.615  4768  4848 E TestRunner: failed: vaultSealsOpensAndSurvivesAStopPartWay(uk.jj.pdfpro.ProFeaturesTest)
-12-19 06:18:15.616  4768  4848 E TestRunner: ----- begin exception -----
-12-19 06:18:15.616  4768  4848 E TestRunner: java.lang.OutOfMemoryError: Failed to allocate a 131088 byte allocation with 101104 free bytes and 98KB until OOM, target footprint 16777216, growth limit 16777216
-12-19 06:18:15.616  4768  4848 E TestRunner: 	at org.bouncycastle.crypto.generators.SCrypt.SMix(Unknown Source:44)
-12-19 06:18:15.616  4768  4848 E TestRunner: 	at org.bouncycastle.crypto.generators.SCrypt.MFcrypt(Unknown Source:37)
-12-19 06:18:15.616  4768  4848 E TestRunner: 	at org.bouncycastle.crypto.generators.SCrypt.generate(Unknown Source:44)
-12-19 06:18:15.616  4768  4848 E TestRunner: 	at uk.jj.pdfpro.security.ProLock.derive(ProLock.kt:44)
-12-19 06:18:15.616  4768  4848 E TestRunner: 	at uk.jj.pdfpro.security.ProLock.setSecret(ProLock.kt:53)
-12-19 06:18:15.616  4768  4848 E TestRunner: 	at uk.jj.pdfpro.security.ProLock.setSecret$default(ProLock.kt:50)
-12-19 06:18:15.616  4768  4848 E TestRunner: 	at uk.jj.pdfpro.ProFeaturesTest.vaultSealsOpensAndSurvivesAStopPartWay(ProFeaturesTest.kt:150)
-12-19 06:18:15.616  4768  4848 E TestRunner: 	at java.lang.reflect.Method.invoke(Native Method)
-12-19 06:18:15.616  4768  4848 E TestRunner: 	at org.junit.runners.model.FrameworkMethod$1.runReflectiveCall(FrameworkMethod.java:59)
-12-19 06:18:15.616  4768  4848 E TestRunner: 	at org.junit.internal.runners.model.ReflectiveCallable.run(ReflectiveCallable.java:12)
-12-19 06:18:15.616  4768  4848 E TestRunner: 	at org.junit.runners.model.FrameworkMethod.invokeExplosively(FrameworkMethod.java:56)
-12-19 06:18:15.616  4768  4848 E TestRunner: 	at org.junit.internal.runners.statements.InvokeMethod.evaluate(InvokeMethod.java:17)
-12-19 06:18:15.616  4768  4848 E TestRunner: 	at org.junit.runners.ParentRunner$3.evaluate(ParentRunner.java:306)
-12-19 06:18:15.616  4768  4848 E TestRunner: 	at org.junit.runners.BlockJUnit4ClassRunner$1.evaluate(BlockJUnit4ClassRunner.java:100)
-12-19 06:18:15.616  4768  4848 E TestRunner: 	at org.junit.runners.ParentRunner.runLeaf(ParentRunner.java:366)
-12-19 06:18:15.616  4768  4848 E TestRunner: 	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:103)
-12-19 06:18:15.616  4768  4848 E TestRunner: 	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:63)
-12-19 06:18:15.616  4768  4848 E TestRunner: 	at org.junit.runners.ParentRunner$4.run(ParentRunner.java:331)
-12-19 06:18:15.616  4768  4848 E TestRunner: 	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:79)
-12-19 06:18:15.616  4768  4848 E TestRunner: 	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:329)
-12-19 06:18:15.616  4768  4848 E TestRunner: 	at org.junit.runners.ParentRunner.access$100(ParentRunner.java:66)
-12-19 06:18:15.616  4768  4848 E TestRunner: 	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:293)
-12-19 06:18:15.616  4768  4848 E TestRunner: 	at org.junit.runners.ParentRunner$3.evaluate(ParentRunner.java:306)
-12-19 06:18:15.616  4768  4848 E TestRunner: 	at org.junit.runners.ParentRunner.run(ParentRunner.java:413)
-12-19 06:18:15.616  4768  4848 E TestRunner: 	at androidx.test.ext.junit.runners.AndroidJUnit4.run(AndroidJUnit4.java:162)
-12-19 06:18:15.616  4768  4848 E TestRunner: 	at org.junit.runners.Suite.runChild(Suite.java:128)
-12-19 06:18:15.616  4768  4848 E TestRunner: 	at org.junit.runners.Suite.runChild(Suite.java:27)
-12-19 06:18:15.616  4768  4848 E TestRunner: 	at org.junit.runners.ParentRunner$4.run(ParentRunner.java:331)
-12-19 06:18:15.616  4768  4848 E TestRunner: 	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:79)
-12-19 06:18:15.616  4768  4848 E TestRunner: 	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:329)
-12-19 06:18:15.616  4768  4848 E TestRunner: 	at org.junit.runners.ParentRunner.access$100(ParentRunner.java:66)
-12-19 06:18:15.616  4768  4848 E TestRunner: 	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:293)
-12-19 06:18:15.616  4768  4848 E TestRunner: 	at org.junit.runners.ParentRunner$3.evaluate(ParentRunner.java:306)
-12-19 06:18:15.616  4768  4848 E TestRunner: 	at org.junit.runners.ParentRunner.run(ParentRunner.java:413)
-12-19 06:18:15.616  4768  4848 E TestRunner: 	at org.junit.runner.JUnitCore.run(JUnitCore.java:137)
-12-19 06:18:15.616  4768  4848 E TestRunner: 	at org.junit.runner.JUnitCore.run(JUnitCore.java:115)
-12-19 06:18:15.616  4768  4848 E TestRunner: 	at androidx.test.internal.runner.TestExecutor.execute(TestExecutor.java:68)
-12-19 06:18:15.616  4768  4848 E TestRunner: 	at androidx.test.internal.runner.TestExecutor.execute(TestExecutor.java:59)
-12-19 06:18:15.616  4768  4848 E TestRunner: 	at androidx.test.runner.AndroidJUnitRunner.onStart(AndroidJUnitRunner.java:463)
-12-19 06:18:15.616  4768  4848 E TestRunner: 	at android.app.Instrumentation$InstrumentationThread.run(Instrumentation.java:2189)
-12-19 06:18:15.616  4768  4848 E TestRunner: ----- end exception -----
-12-19 06:18:15.621  4768  4848 I TestRunner: finished: vaultSealsOpensAndSurvivesAStopPartWay(uk.jj.pdfpro.ProFeaturesTest)
+12-19 06:32:45.846  8163  8188 I TestRunner: started: vaultSealsOpensAndSurvivesAStopPartWay(uk.jj.pdfpro.ProFeaturesTest)
+12-19 06:32:45.850  1762  1762 I keystore: del USRPKEY_pdfpro-fingerprint 10146
+12-19 06:32:45.851  1762  1762 I keystore: del USRSKEY_pdfpro-fingerprint 10146
+12-19 06:32:45.851  1762  1762 I keystore: del USRCERT_pdfpro-fingerprint 10146
+12-19 06:32:45.851  1762  1762 I keystore: del CACERT_pdfpro-fingerprint 10146
+12-19 06:32:46.206  1762  1762 I keystore: del USRPKEY_pdfpro-fingerprint 10146
+12-19 06:32:46.207  1762  1762 I keystore: del USRSKEY_pdfpro-fingerprint 10146
+12-19 06:32:46.207  1762  1762 I keystore: del USRCERT_pdfpro-fingerprint 10146
+12-19 06:32:46.208  1762  1762 I keystore: del CACERT_pdfpro-fingerprint 10146
+12-19 06:32:47.023  2517  8198 I Vision  : Requesting optional module download of ocr.
+12-19 06:32:47.029  2517  8198 I Vision  : Checking for download completion for 363591 -- ocr
+12-19 06:32:47.061  8163  8175 I uk.jj.pdfpro: Background young concurrent copying GC freed 69(26KB) AllocSpace objects, 0(0B) LOS objects, 0% free, 50MB/50MB, paused 11us total 148.878ms
+12-19 06:32:47.613  8163  8175 I uk.jj.pdfpro: Background concurrent copying GC freed 76(37KB) AllocSpace objects, 258(33MB) LOS objects, 13% free, 37MB/43MB, paused 26us total 542.972ms
+12-19 06:32:47.935  1762  1762 I keystore: del USRPKEY_pdfpro-fingerprint 10146
+12-19 06:32:47.936  1762  1762 I keystore: del USRSKEY_pdfpro-fingerprint 10146
+12-19 06:32:47.936  1762  1762 I keystore: del USRCERT_pdfpro-fingerprint 10146
+12-19 06:32:47.937  1762  1762 I keystore: del CACERT_pdfpro-fingerprint 10146
+12-19 06:32:47.937  8163  8188 I ProTest : vault ok
+12-19 06:32:47.937  8163  8188 I TestRunner: finished: vaultSealsOpensAndSurvivesAStopPartWay(uk.jj.pdfpro.ProFeaturesTest)

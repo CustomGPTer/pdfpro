@@ -1,4 +1,3 @@
-12-19 06:18:15.160  4768  4848 I TestRunner: started: findAndRedactRemovesTheText(uk.jj.pdfpro.ProFeaturesTest)
-12-19 06:18:15.211  4768  4848 I ProTest : redact found 6: [jon@example.com, 07700 900123, jon@example.com, 07700 900123, jon@example.com, 07700 900123]
-12-19 06:18:15.237  4768  4781 W System  : A resource failed to call close.
-12-19 06:18:15.251  4768  4848 I TestRunner: finished: findAndRedactRemovesTheText(uk.jj.pdfpro.ProFeaturesTest)
+12-19 06:32:45.800  8163  8188 I TestRunner: started: findAndRedactRemovesTheText(uk.jj.pdfpro.ProFeaturesTest)
+12-19 06:32:45.825  8163  8188 I ProTest : redact found 6: [jon@example.com, 07700 900123, jon@example.com, 07700 900123, jon@example.com, 07700 900123]
+12-19 06:32:45.845  8163  8188 I TestRunner: finished: findAndRedactRemovesTheText(uk.jj.pdfpro.ProFeaturesTest)

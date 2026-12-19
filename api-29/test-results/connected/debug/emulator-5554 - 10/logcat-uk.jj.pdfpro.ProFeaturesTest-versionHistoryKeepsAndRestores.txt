@@ -1,6 +1,3 @@
-12-19 06:18:13.175  4768  4848 I TestRunner: started: versionHistoryKeepsAndRestores(uk.jj.pdfpro.ProFeaturesTest)
-12-19 06:18:13.233  1698  1698 I Zygote  : Process 3456 exited due to signal 9 (Killed)
-12-19 06:18:13.241  4768  4779 I uk.jj.pdfpro: Background concurrent copying GC freed 40434(1639KB) AllocSpace objects, 5(556KB) LOS objects, 49% free, 2349KB/4699KB, paused 1.090ms total 113.886ms
-12-19 06:18:13.274  4768  4848 I ProTest : versions: 1
-12-19 06:18:13.275  1913  1941 I libprocessgroup: Successfully killed process cgroup uid 10129 pid 3456 in 85ms
-12-19 06:18:13.285  4768  4848 I TestRunner: finished: versionHistoryKeepsAndRestores(uk.jj.pdfpro.ProFeaturesTest)
+12-19 06:32:44.297  8163  8188 I TestRunner: started: versionHistoryKeepsAndRestores(uk.jj.pdfpro.ProFeaturesTest)
+12-19 06:32:44.329  8163  8188 I ProTest : versions: 1
+12-19 06:32:44.340  8163  8188 I TestRunner: finished: versionHistoryKeepsAndRestores(uk.jj.pdfpro.ProFeaturesTest)

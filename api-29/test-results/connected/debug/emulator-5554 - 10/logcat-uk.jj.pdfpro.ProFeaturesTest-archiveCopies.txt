@@ -1,199 +1,41 @@
-12-19 06:18:13.289  4768  4848 I TestRunner: started: archiveCopies(uk.jj.pdfpro.ProFeaturesTest)
-12-19 06:18:13.300  3872  4665 I Fitness : FitCleanupIntentOperation received Intent android.intent.action.PACKAGE_CHANGED [CONTEXT service_id=17 ]
-12-19 06:18:13.324  1913  2476 I system_server: Starting a blocking GC Alloc
-12-19 06:18:13.324  1913  2476 I system_server: Starting a blocking GC Alloc
-12-19 06:18:13.375  1913  2086 I system_server: IncrementDisableThreadFlip blocked for 5.895ms
-12-19 06:18:13.375  1913  2086 I system_server: Waiting for a blocking GC Alloc
-12-19 06:18:13.375  1913  2708 I system_server: IncrementDisableThreadFlip blocked for 6.252ms
-12-19 06:18:13.375  1913  2708 I system_server: Waiting for a blocking GC Alloc
-12-19 06:18:13.375  1913  2189 I system_server: IncrementDisableThreadFlip blocked for 6.362ms
-12-19 06:18:13.375  1913  2189 I system_server: Waiting for a blocking GC Alloc
-12-19 06:18:13.376  1913  3032 I system_server: IncrementDisableThreadFlip blocked for 6.638ms
-12-19 06:18:13.376  1913  3032 I system_server: Waiting for a blocking GC Alloc
-12-19 06:18:13.394  1913  2476 I system_server: Alloc young concurrent copying GC freed 3049(448KB) AllocSpace objects, 2(40KB) LOS objects, 32% free, 10MB/16MB, paused 1.121ms total 70.509ms
-12-19 06:18:13.395  1913  2086 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 19.635ms
-12-19 06:18:13.395  1913  2086 I system_server: Starting a blocking GC Alloc
-12-19 06:18:13.395  1913  2708 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 19.670ms
-12-19 06:18:13.395  1913  2708 I system_server: Starting a blocking GC Alloc
-12-19 06:18:13.396  1913  2189 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 20.190ms
-12-19 06:18:13.396  1913  2189 I system_server: Starting a blocking GC Alloc
-12-19 06:18:13.397  1913  3032 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 20.532ms
-12-19 06:18:13.397  1913  3032 I system_server: Starting a blocking GC Alloc
-12-19 06:18:13.632  2325  4852 I Auth    : [SupervisedAccountIntentOperation] onHandleIntent(): android.intent.action.PACKAGE_ADDED
-12-19 06:18:13.632  2325  4852 I Auth    : [SupervisedAccountIntentOperation] This operation is disabled
-12-19 06:18:13.651  4879  4906 W native  : cpu_feature_guard.cc:35 The TensorFlow library was compiled to use SSE instructions, but these aren't available on your machine.
-12-19 06:18:13.651  4879  4906 W native  : cpu_feature_guard.cc:35 The TensorFlow library was compiled to use SSE2 instructions, but these aren't available on your machine.
-12-19 06:18:13.651  4879  4906 W native  : cpu_feature_guard.cc:35 The TensorFlow library was compiled to use SSE3 instructions, but these aren't available on your machine.
-12-19 06:18:13.652  4879  4906 W native  : commandlineflags.cc:976 Ignoring RegisterValidateFunction() for flag pointer 0xc2733c7c: no flag found at that address
-12-19 06:18:13.663  2325  4501 I ChromeSync: [Sync,SyncIntentOperation] Handling the intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package:uk.jj.pdfpro.test flg=0x4000010 cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }.
-12-19 06:18:13.673  2325  4978 I gle.android.gm: Starting a blocking GC Alloc
-12-19 06:18:13.673  2325  4978 I gle.android.gm: Starting a blocking GC Alloc
-12-19 06:18:13.693  2325  4204 I gle.android.gm: Waiting for a blocking GC Alloc
-12-19 06:18:13.693  2325  4562 I gle.android.gm: Waiting for a blocking GC Alloc
-12-19 06:18:13.694  2325  4501 I gle.android.gm: Waiting for a blocking GC Alloc
-12-19 06:18:13.698  2325  2666 I gle.android.gm: Waiting for a blocking GC Alloc
-12-19 06:18:13.702  2325  4978 I gle.android.gm: Alloc young concurrent copying GC freed 39783(2443KB) AllocSpace objects, 33(1620KB) LOS objects, 36% free, 7625KB/11MB, paused 788us total 29.008ms
-12-19 06:18:13.703  2325  4204 I gle.android.gm: WaitForGcToComplete blocked Alloc on HeapTrim for 10.018ms
-12-19 06:18:13.703  2325  4204 I gle.android.gm: Starting a blocking GC Alloc
-12-19 06:18:13.703  2325  4562 I gle.android.gm: WaitForGcToComplete blocked Alloc on HeapTrim for 10.426ms
-12-19 06:18:13.703  2325  4562 I gle.android.gm: Starting a blocking GC Alloc
-12-19 06:18:13.708  2325  4501 I gle.android.gm: WaitForGcToComplete blocked Alloc on HeapTrim for 13.527ms
-12-19 06:18:13.708  2325  4501 I gle.android.gm: Starting a blocking GC Alloc
-12-19 06:18:13.708  2325  2666 I gle.android.gm: WaitForGcToComplete blocked Alloc on HeapTrim for 10.173ms
-12-19 06:18:13.708  2325  2666 I gle.android.gm: Starting a blocking GC Alloc
-12-19 06:18:13.724  2325  4204 I FontLog : Package uk.jj.pdfpro.test has no metadata [CONTEXT service_id=132 ]
-12-19 06:18:13.735  3872  3872 I rcs     : [RcsBindingManager] Checking if we should rebind to previous service. Attempt 0
-12-19 06:18:13.758  4879  4906 W native  : commandlineflags.cc:976 Ignoring RegisterValidateFunction() for flag pointer 0xc1dee9ec: no flag found at that address
-12-19 06:18:13.759  3872  3872 I rcs     : [RcsBindingManager] No valid settings for binding.
-12-19 06:18:13.780  4768  4779 I uk.jj.pdfpro: Background young concurrent copying GC freed 31972(1239KB) AllocSpace objects, 9(372KB) LOS objects, 0% free, 4974KB/4974KB, paused 3.532ms total 288.726ms
-12-19 06:18:13.836  4768  4848 D PdfBox-Android: Type 4 GSUB lookup table is not supported and will be ignored
-12-19 06:18:13.836  4768  4848 D PdfBox-Android: Type 4 GSUB lookup table is not supported and will be ignored
-12-19 06:18:13.837  4768  4848 D PdfBox-Android: Type 6 GSUB lookup table is not supported and will be ignored
-12-19 06:18:13.837  4768  4848 D PdfBox-Android: Type 4 GSUB lookup table is not supported and will be ignored
-12-19 06:18:13.837  4768  4848 D PdfBox-Android: Type 4 GSUB lookup table is not supported and will be ignored
-12-19 06:18:13.852  4879  4906 W native  : commandlineflags.cc:976 Ignoring RegisterValidateFunction() for flag pointer 0xc1ce181c: no flag found at that address
-12-19 06:18:13.915  4768  4848 W PdfBox-Android: Using fallback font Roboto-Regular for base font Times-Italic
-12-19 06:18:13.921  1913  3058 W system_server: Long monitor contention with owner Binder:1913_A (2476) at android.content.ComponentName com.android.server.am.ActivityManagerService.startService(android.app.IApplicationThread, android.content.Intent, java.lang.String, boolean, java.lang.String, int)(ActivityManagerService.java:13909) waiters=2 in android.content.ComponentName com.android.server.am.ActivityManagerService.startService(android.app.IApplicationThread, android.content.Intent, java.lang.String, boolean, java.lang.String, int) for 131ms
-12-19 06:18:13.929  4768  4848 W PdfBox-Android: Using fallback font Roboto-Bold for base font Times-BoldItalic
-12-19 06:18:13.936  4768  4980 D ProfileInstaller: Installing profile for uk.jj.pdfpro
-12-19 06:18:13.941  1913  1913 I system_server: Starting a blocking GC Alloc
-12-19 06:18:13.941  1913  1913 I system_server: Starting a blocking GC Alloc
-12-19 06:18:13.948  2325  4503 V Backup  : [SettingsModuleInit] onInitRuntimeState
-12-19 06:18:13.971  4768  4848 W PdfBox-Android: Using fallback font Roboto-Regular for base font Helvetica-Oblique
-12-19 06:18:13.973  1913  2345 I system_server: Waiting for a blocking GC Alloc
-12-19 06:18:13.986  4879  4906 W native  : commandlineflags.cc:976 Ignoring RegisterValidateFunction() for flag pointer 0xc1b2d85c: no flag found at that address
-12-19 06:18:14.005  4768  4848 W PdfBox-Android: Using fallback font Roboto-Bold for base font Helvetica-BoldOblique
-12-19 06:18:14.014  1913  2915 I system_server: Waiting for a blocking GC Alloc
-12-19 06:18:14.022  4768  4848 W PdfBox-Android: Using fallback font Roboto-Regular for base font Symbol
-12-19 06:18:14.025  4768  4848 W PdfBox-Android: Using fallback font Roboto-Regular for base font ZapfDingbats
-12-19 06:18:14.060  4768  4848 D PdfBox-Android: Type 4 GSUB lookup table is not supported and will be ignored
-12-19 06:18:14.060  4768  4848 D PdfBox-Android: Type 4 GSUB lookup table is not supported and will be ignored
-12-19 06:18:14.060  4768  4848 D PdfBox-Android: Type 6 GSUB lookup table is not supported and will be ignored
-12-19 06:18:14.060  4768  4848 D PdfBox-Android: Type 4 GSUB lookup table is not supported and will be ignored
-12-19 06:18:14.060  4768  4848 D PdfBox-Android: Type 4 GSUB lookup table is not supported and will be ignored
-12-19 06:18:14.070  1913  2920 I system_server: Waiting for a blocking GC Alloc
-12-19 06:18:14.070  1913  2921 I system_server: Waiting for a blocking GC Alloc
-12-19 06:18:14.125  1913  3299 I system_server: Waiting for a blocking GC Alloc
-12-19 06:18:14.131  1913  3047 I system_server: Waiting for a blocking GC Alloc
-12-19 06:18:14.131  1913  2189 I system_server: IncrementDisableThreadFlip blocked for 8.422ms
-12-19 06:18:14.132  1913  2189 I system_server: Waiting for a blocking GC Alloc
-12-19 06:18:14.151  1913  1913 I system_server: Clamp target GC heap from 17MB to 16MB
-12-19 06:18:14.151  1913  1913 I system_server: Alloc concurrent copying GC freed 7495(864KB) AllocSpace objects, 6(400KB) LOS objects, 30% free, 11MB/16MB, paused 1.097ms total 208.980ms
-12-19 06:18:14.151  1913  2345 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 178.328ms
-12-19 06:18:14.151  1913  2345 I system_server: Starting a blocking GC Alloc
-12-19 06:18:14.151  1913  2915 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 137.401ms
-12-19 06:18:14.151  1913  2915 I system_server: Starting a blocking GC Alloc
-12-19 06:18:14.152  1913  2920 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 81.587ms
-12-19 06:18:14.152  1913  2920 I system_server: Starting a blocking GC Alloc
-12-19 06:18:14.152  1913  2921 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 81.516ms
-12-19 06:18:14.152  1913  2921 I system_server: Starting a blocking GC Alloc
-12-19 06:18:14.152  1913  3299 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 26.921ms
-12-19 06:18:14.152  1913  3299 I system_server: Starting a blocking GC Alloc
-12-19 06:18:14.152  1913  3047 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 21.559ms
-12-19 06:18:14.152  1913  3047 I system_server: Starting a blocking GC Alloc
-12-19 06:18:14.153  1913  2189 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 20.595ms
-12-19 06:18:14.153  1913  2189 I system_server: Starting a blocking GC Alloc
-12-19 06:18:14.166  1913  2341 W system_server: Long monitor contention with owner main (1913) at void com.android.server.pm.PackageManagerService.forEachInstalledPackage(java.util.function.Consumer, int)(PackageManagerService.java:25146) waiters=2 in android.content.pm.ApplicationInfo com.android.server.pm.PackageManagerService.getApplicationInfoInternal(java.lang.String, int, int, int) for 229ms
-12-19 06:18:14.180  1913  2086 W system_server: Long monitor contention with owner main (1913) at void com.android.server.pm.PackageManagerService.forEachInstalledPackage(java.util.function.Consumer, int)(PackageManagerService.java:25146) waiters=5 in android.content.pm.PackageInfo com.android.server.pm.PackageManagerService.getPackageInfoInternal(java.lang.String, long, int, int, int) for 213ms
-12-19 06:18:14.186  1913  2001 I InputReader: Reconfiguring input devices.  changes=0x00000010
-12-19 06:18:14.206  4768  4779 I uk.jj.pdfpro: Background young concurrent copying GC freed 87677(2615KB) AllocSpace objects, 0(0B) LOS objects, 0% free, 9049KB/9049KB, paused 1.437ms total 196.556ms
-12-19 06:18:14.282  1913  2372 W system_server: Long monitor contention with owner ActivityManager (1939) at void com.android.server.am.BroadcastQueue.processNextBroadcast(boolean)(BroadcastQueue.java:948) waiters=0 in void com.android.server.am.ActivityManagerService.serviceDoneExecuting(android.os.IBinder, int, int, int) for 346ms
-12-19 06:18:14.282  1913  3058 W system_server: Long monitor contention with owner ActivityManager (1939) at void com.android.server.am.BroadcastQueue.processNextBroadcast(boolean)(BroadcastQueue.java:948) waiters=4 in boolean com.android.server.am.ActivityManagerService.stopServiceToken(android.content.ComponentName, android.os.IBinder, int) for 335ms
-12-19 06:18:14.284  1913  2708 W system_server: Long monitor contention with owner ActivityManager (1939) at void com.android.server.am.BroadcastQueue.processNextBroadcast(boolean)(BroadcastQueue.java:948) waiters=2 in java.lang.String com.android.server.am.ActivityManagerService.checkContentProviderAccess(java.lang.String, int) for 348ms
-12-19 06:18:14.285  1913  2476 W system_server: Long monitor contention with owner ActivityManager (1939) at void com.android.server.am.BroadcastQueue.processNextBroadcast(boolean)(BroadcastQueue.java:948) waiters=3 in android.content.ComponentName com.android.server.am.ActivityManagerService.startService(android.app.IApplicationThread, android.content.Intent, java.lang.String, boolean, java.lang.String, int) for 349ms
-12-19 06:18:14.285  1913  3037 W system_server: Long monitor contention with owner ActivityManager (1939) at void com.android.server.am.BroadcastQueue.processNextBroadcast(boolean)(BroadcastQueue.java:948) waiters=5 in boolean com.android.server.am.ActivityManagerService.refContentProvider(android.os.IBinder, int, int) for 335ms
-12-19 06:18:14.343  1913  1913 W system_server: Long monitor contention with owner ActivityManager (1939) at void com.android.server.am.BroadcastQueue.processNextBroadcast(boolean)(BroadcastQueue.java:948) waiters=9 in boolean com.android.server.am.ActivityManagerService.isAppBad(android.content.pm.ApplicationInfo) for 174ms
-12-19 06:18:14.344  1913  1938 W system_server: Long monitor contention with owner ActivityManager (1939) at void com.android.server.am.BroadcastQueue.processNextBroadcast(boolean)(BroadcastQueue.java:948) waiters=10 in int com.android.server.am.ActivityManagerService.broadcastIntent(android.app.IApplicationThread, android.content.Intent, java.lang.String, android.content.IIntentReceiver, int, java.lang.String, android.os.Bundle, java.lang.String[], int, android.os.Bundle, boolean, boolean, int) for 164ms
-12-19 06:18:14.350  1913  1938 I system_server: Starting a blocking GC Alloc
-12-19 06:18:14.350  1913  1938 I system_server: Starting a blocking GC Alloc
-12-19 06:18:14.403  1913  3032 I system_server: Waiting for a blocking GC Alloc
-12-19 06:18:14.423  1913  3047 I system_server: Waiting for a blocking GC Alloc
-12-19 06:18:14.424  1913  1913 I system_server: Waiting for a blocking GC Alloc
-12-19 06:18:14.424  1913  2013 I system_server: Waiting for a blocking GC Alloc
-12-19 06:18:14.437  1913  1938 I system_server: Alloc young concurrent copying GC freed 12270(774KB) AllocSpace objects, 3(264KB) LOS objects, 29% free, 11MB/16MB, paused 1.061ms total 86.305ms
-12-19 06:18:14.438  1913  3032 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 34.630ms
-12-19 06:18:14.438  1913  3032 I system_server: Starting a blocking GC Alloc
-12-19 06:18:14.439  1913  3047 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 15.365ms
-12-19 06:18:14.439  1913  3047 I system_server: Starting a blocking GC Alloc
-12-19 06:18:14.451  1913  2708 W system_server: Long monitor contention with owner android.bg (1938) at int com.android.server.am.ActivityManagerService.broadcastIntent(android.app.IApplicationThread, android.content.Intent, java.lang.String, android.content.IIntentReceiver, int, java.lang.String, android.os.Bundle, java.lang.String[], int, android.os.Bundle, boolean, boolean, int)(ActivityManagerService.java:15557) waiters=10 in java.lang.String com.android.server.am.ActivityManagerService.checkContentProviderAccess(java.lang.String, int) for 106ms
-12-19 06:18:14.453  1913  2749 W system_server: Long monitor contention with owner android.bg (1938) at int com.android.server.am.ActivityManagerService.broadcastIntent(android.app.IApplicationThread, android.content.Intent, java.lang.String, android.content.IIntentReceiver, int, java.lang.String, android.os.Bundle, java.lang.String[], int, android.os.Bundle, boolean, boolean, int)(ActivityManagerService.java:15557) waiters=10 in boolean com.android.server.am.ActivityManagerService$LocalService.isUidActive(int) for 108ms
-12-19 06:18:14.458  1913  1913 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 34.508ms
-12-19 06:18:14.458  1913  1913 I system_server: Starting a blocking GC Alloc
-12-19 06:18:14.458  1913  2013 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 34.385ms
-12-19 06:18:14.458  1913  2013 I system_server: Starting a blocking GC Alloc
-12-19 06:18:14.483  4768  4848 W uk.jj.pdfpro: JNI critical lock held for 19.910ms on Thread[15,tid=4848,Runnable,Thread*=0x70f8b941d800,peer=0x12c80cd0,"Instr: androidx.test.runner.AndroidJUnitRunner"]
-12-19 06:18:14.505  2325  4501 I ChromeSync: [Persistence,AffiliationManager] One of affiliation or grouping data for android://Ef08RNsBbVj-2ce9o6gM6O1hAXloV9zutiKCkDKhWPkgeUwPgE_wwyeAnft-FqVmBzkHOrXgyzB7b5i-OKPm8w==@uk.jj.pdfpro.test/ was not found. Marking affiliation data as stale...
-12-19 06:18:14.512  1913  2341 W system_server: Long monitor contention with owner Binder:1913_1E (3058) at android.content.ComponentName com.android.server.am.ActivityManagerService.startService(android.app.IApplicationThread, android.content.Intent, java.lang.String, boolean, java.lang.String, int)(ActivityManagerService.java:13909) waiters=11 in boolean com.android.server.am.ActivityManagerService.stopServiceToken(android.content.ComponentName, android.os.IBinder, int) for 165ms
-12-19 06:18:14.513  1913  2749 I system_server: Starting a blocking GC Alloc
-12-19 06:18:14.513  1913  2749 I system_server: Starting a blocking GC Alloc
-12-19 06:18:14.521  1913  3035 I system_server: Waiting for a blocking GC Alloc
-12-19 06:18:14.534  1913  1938 E memtrack: Couldn't load memtrack module
-12-19 06:18:14.534  1913  1938 W android.os.Debug: failed to get memory consumption info: -1
-12-19 06:18:14.537  1913  1939 I system_server: Waiting for a blocking GC Alloc
-12-19 06:18:14.558  2325  2472 I Icing   : updateResources: need to parse acek{com.google.android.gms}
-12-19 06:18:14.581  4768  4848 D PdfBox-Android: Type 4 GSUB lookup table is not supported and will be ignored
-12-19 06:18:14.581  4768  4848 D PdfBox-Android: Type 4 GSUB lookup table is not supported and will be ignored
-12-19 06:18:14.581  4768  4848 D PdfBox-Android: Type 6 GSUB lookup table is not supported and will be ignored
-12-19 06:18:14.581  4768  4848 D PdfBox-Android: Type 4 GSUB lookup table is not supported and will be ignored
-12-19 06:18:14.581  4768  4848 D PdfBox-Android: Type 4 GSUB lookup table is not supported and will be ignored
-12-19 06:18:14.604  1913  1932 I system_server: Waiting for a blocking GC Alloc
-12-19 06:18:14.606  2325  4503 V Backup  : [NoBackupNotification] Disabled, not scheduling
-12-19 06:18:14.651  4879  4908 W s.messaging:rc: Long monitor contention with owner StartupThread#1 (4906) at boolean android.os.BinderProxy.transactNative(int, android.os.Parcel, android.os.Parcel, int)(BinderProxy.java:-2) waiters=0 in java.lang.Object vos.a() for 2.505s
-12-19 06:18:14.651  4879  4907 W s.messaging:rc: Long monitor contention with owner StartupThread#1 (4906) at boolean android.os.BinderProxy.transactNative(int, android.os.Parcel, android.os.Parcel, int)(BinderProxy.java:-2) waiters=1 in java.lang.Object vos.a() for 2.504s
-12-19 06:18:14.673  1913  2749 I system_server: ThreadFlipBegin blocked for 16.291ms
-12-19 06:18:14.675  1913  2920 I system_server: IncrementDisableThreadFlip blocked for 18.221ms
-12-19 06:18:14.676  1913  2920 I system_server: Waiting for a blocking GC Alloc
-12-19 06:18:14.676  1913  2476 I system_server: Waiting for a blocking GC Alloc
-12-19 06:18:14.676  1913  3058 I system_server: IncrementDisableThreadFlip blocked for 9.303ms
-12-19 06:18:14.677  1913  3058 I system_server: Waiting for a blocking GC Alloc
-12-19 06:18:14.677  1913  3047 I system_server: IncrementDisableThreadFlip blocked for 20.494ms
-12-19 06:18:14.681  1913  3047 I system_server: Waiting for a blocking GC Alloc
-12-19 06:18:14.681  1913  2921 I system_server: IncrementDisableThreadFlip blocked for 23.768ms
-12-19 06:18:14.681  1913  2921 I system_server: Waiting for a blocking GC Alloc
-12-19 06:18:14.681  1913  2372 I system_server: IncrementDisableThreadFlip blocked for 23.911ms
-12-19 06:18:14.710  1913  2052 I system_server: Waiting for a blocking GC Alloc
-12-19 06:18:14.716  1913  2345 I system_server: Waiting for a blocking GC Alloc
-12-19 06:18:14.727  1913  2372 I system_server: Waiting for a blocking GC Alloc
-12-19 06:18:14.731  1913  2749 I system_server: Clamp target GC heap from 16MB to 16MB
-12-19 06:18:14.731  1913  2749 I system_server: Alloc concurrent copying GC freed 13919(878KB) AllocSpace objects, 1(312KB) LOS objects, 31% free, 10MB/16MB, paused 1.446ms total 217.865ms
-12-19 06:18:14.731  1913  3035 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 209.958ms
-12-19 06:18:14.731  1913  3035 I system_server: Starting a blocking GC Alloc
-12-19 06:18:14.732  1913  1939 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 194.293ms
-12-19 06:18:14.732  1913  1939 I system_server: Starting a blocking GC Alloc
-12-19 06:18:14.732  1913  1932 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 127.314ms
-12-19 06:18:14.732  1913  1932 I system_server: Starting a blocking GC Alloc
-12-19 06:18:14.732  1913  2920 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 56.986ms
-12-19 06:18:14.735  1913  2920 I system_server: Starting a blocking GC Alloc
-12-19 06:18:14.735  1913  2476 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 59.179ms
-12-19 06:18:14.735  1913  2476 I system_server: Starting a blocking GC Alloc
-12-19 06:18:14.735  1913  3058 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 58.410ms
-12-19 06:18:14.736  1913  3058 I system_server: Starting a blocking GC Alloc
-12-19 06:18:14.736  1913  3047 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 55.258ms
-12-19 06:18:14.736  1913  3047 I system_server: Starting a blocking GC Alloc
-12-19 06:18:14.738  1913  2921 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 57.006ms
-12-19 06:18:14.738  1913  2921 I system_server: Starting a blocking GC Alloc
-12-19 06:18:14.773  4768  4848 D PdfBox-Android: Type 4 GSUB lookup table is not supported and will be ignored
-12-19 06:18:14.773  4768  4848 D PdfBox-Android: Type 4 GSUB lookup table is not supported and will be ignored
-12-19 06:18:14.773  4768  4848 D PdfBox-Android: Type 6 GSUB lookup table is not supported and will be ignored
-12-19 06:18:14.773  4768  4848 D PdfBox-Android: Type 4 GSUB lookup table is not supported and will be ignored
-12-19 06:18:14.773  4768  4848 D PdfBox-Android: Type 4 GSUB lookup table is not supported and will be ignored
-12-19 06:18:14.784  1913  2052 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 74.067ms
-12-19 06:18:14.785  1913  2052 I system_server: Starting a blocking GC Alloc
-12-19 06:18:14.786  1913  2345 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 69.982ms
-12-19 06:18:14.786  1913  2345 I system_server: Starting a blocking GC Alloc
-12-19 06:18:14.786  1913  2372 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 59.643ms
-12-19 06:18:14.786  1913  2372 I system_server: Starting a blocking GC Alloc
-12-19 06:18:14.803  4768  4848 D PdfBox-Android: Type 4 GSUB lookup table is not supported and will be ignored
-12-19 06:18:14.803  4768  4848 D PdfBox-Android: Type 4 GSUB lookup table is not supported and will be ignored
-12-19 06:18:14.803  4768  4848 D PdfBox-Android: Type 6 GSUB lookup table is not supported and will be ignored
-12-19 06:18:14.803  4768  4848 D PdfBox-Android: Type 4 GSUB lookup table is not supported and will be ignored
-12-19 06:18:14.804  4768  4848 D PdfBox-Android: Type 4 GSUB lookup table is not supported and will be ignored
-12-19 06:18:14.807  3872  4983 I .gms.persisten: Starting a blocking GC Alloc
-12-19 06:18:14.807  3872  4983 I .gms.persisten: Starting a blocking GC Alloc
-12-19 06:18:14.860  3872  3872 I .gms.persisten: Waiting for a blocking GC Alloc
-12-19 06:18:14.860  3872  4216 I Fitness : OnPackageChangedOperation got intent: Intent { act=android.intent.action.PACKAGE_CHANGED dat=package:com.google.android.gms flg=0x45000010 cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) } [CONTEXT service_id=17 ]
-12-19 06:18:14.861  3872  4037 I .gms.persisten: Waiting for a blocking GC Alloc
-12-19 06:18:14.878  4768  4848 D PdfBox-Android: trying to generate appearance streams for fields as NeedAppearances is true()
-12-19 06:18:14.911  4768  4848 W PdfBox-Android: Using fallback font Roboto-Regular for ZapfDingbats
-12-19 06:18:14.993  4768  4848 I ProTest : pdfa made: standard-pdfa.pdf 226389, fonts-pdfa.pdf 235571, marked-pdfa.pdf 449657, scan-pdfa.pdf 9160
-12-19 06:18:14.993  4768  4848 I TestRunner: finished: archiveCopies(uk.jj.pdfpro.ProFeaturesTest)
+12-19 06:32:44.342  8163  8188 I TestRunner: started: archiveCopies(uk.jj.pdfpro.ProFeaturesTest)
+12-19 06:32:44.462  8163  8188 D PdfBox-Android: Type 4 GSUB lookup table is not supported and will be ignored
+12-19 06:32:44.462  8163  8188 D PdfBox-Android: Type 4 GSUB lookup table is not supported and will be ignored
+12-19 06:32:44.462  8163  8188 D PdfBox-Android: Type 6 GSUB lookup table is not supported and will be ignored
+12-19 06:32:44.462  8163  8188 D PdfBox-Android: Type 4 GSUB lookup table is not supported and will be ignored
+12-19 06:32:44.462  8163  8188 D PdfBox-Android: Type 4 GSUB lookup table is not supported and will be ignored
+12-19 06:32:44.485  8163  8188 W PdfBox-Android: Using fallback font Roboto-Regular for base font Times-Italic
+12-19 06:32:44.492  8163  8188 W PdfBox-Android: Using fallback font Roboto-Bold for base font Times-BoldItalic
+12-19 06:32:44.500  8163  8188 W PdfBox-Android: Using fallback font Roboto-Regular for base font Helvetica-Oblique
+12-19 06:32:44.504  8163  8188 W PdfBox-Android: Using fallback font Roboto-Bold for base font Helvetica-BoldOblique
+12-19 06:32:44.518  8163  8188 W PdfBox-Android: Using fallback font Roboto-Regular for base font Symbol
+12-19 06:32:44.519  8163  8188 W PdfBox-Android: Using fallback font Roboto-Regular for base font ZapfDingbats
+12-19 06:32:44.536  8163  8188 D PdfBox-Android: Type 4 GSUB lookup table is not supported and will be ignored
+12-19 06:32:44.536  8163  8188 D PdfBox-Android: Type 4 GSUB lookup table is not supported and will be ignored
+12-19 06:32:44.536  8163  8188 D PdfBox-Android: Type 6 GSUB lookup table is not supported and will be ignored
+12-19 06:32:44.536  8163  8188 D PdfBox-Android: Type 4 GSUB lookup table is not supported and will be ignored
+12-19 06:32:44.536  8163  8188 D PdfBox-Android: Type 4 GSUB lookup table is not supported and will be ignored
+12-19 06:32:44.867  8163  8175 I uk.jj.pdfpro: Background young concurrent copying GC freed 22290(1106KB) AllocSpace objects, 0(0B) LOS objects, 12% free, 6893KB/7898KB, paused 3.721ms total 122.092ms
+12-19 06:32:44.956  8163  8175 I uk.jj.pdfpro: ThreadFlipBegin blocked for 13.458ms
+12-19 06:32:44.956  8163  8188 I uk.jj.pdfpro: IncrementDisableThreadFlip blocked for 13.475ms
+12-19 06:32:45.089  8163  8188 D PdfBox-Android: Type 4 GSUB lookup table is not supported and will be ignored
+12-19 06:32:45.089  8163  8188 D PdfBox-Android: Type 4 GSUB lookup table is not supported and will be ignored
+12-19 06:32:45.089  8163  8188 D PdfBox-Android: Type 6 GSUB lookup table is not supported and will be ignored
+12-19 06:32:45.089  8163  8188 D PdfBox-Android: Type 4 GSUB lookup table is not supported and will be ignored
+12-19 06:32:45.089  8163  8188 D PdfBox-Android: Type 4 GSUB lookup table is not supported and will be ignored
+12-19 06:32:45.303  8163  8188 D PdfBox-Android: trying to generate appearance streams for fields as NeedAppearances is true()
+12-19 06:32:45.430  8163  8195 D ProfileInstaller: Installing profile for uk.jj.pdfpro
+12-19 06:32:45.442  8163  8188 D PdfBox-Android: Type 4 GSUB lookup table is not supported and will be ignored
+12-19 06:32:45.442  8163  8188 D PdfBox-Android: Type 4 GSUB lookup table is not supported and will be ignored
+12-19 06:32:45.442  8163  8188 D PdfBox-Android: Type 6 GSUB lookup table is not supported and will be ignored
+12-19 06:32:45.442  8163  8188 D PdfBox-Android: Type 4 GSUB lookup table is not supported and will be ignored
+12-19 06:32:45.442  8163  8188 D PdfBox-Android: Type 4 GSUB lookup table is not supported and will be ignored
+12-19 06:32:45.568  8163  8175 I uk.jj.pdfpro: Background concurrent copying GC freed 8100(1007KB) AllocSpace objects, 5(484KB) LOS objects, 31% free, 13MB/19MB, paused 22us total 633.831ms
+12-19 06:32:45.577  8163  8188 W PdfBox-Android: Using fallback font Roboto-Regular for ZapfDingbats
+12-19 06:32:45.626  8163  8188 D PdfBox-Android: Type 4 GSUB lookup table is not supported and will be ignored
+12-19 06:32:45.626  8163  8188 D PdfBox-Android: Type 4 GSUB lookup table is not supported and will be ignored
+12-19 06:32:45.626  8163  8188 D PdfBox-Android: Type 6 GSUB lookup table is not supported and will be ignored
+12-19 06:32:45.626  8163  8188 D PdfBox-Android: Type 4 GSUB lookup table is not supported and will be ignored
+12-19 06:32:45.626  8163  8188 D PdfBox-Android: Type 4 GSUB lookup table is not supported and will be ignored
+12-19 06:32:45.678  8163  8188 I ProTest : pdfa made: standard-pdfa.pdf 226389, fonts-pdfa.pdf 235571, marked-pdfa.pdf 449539, scan-pdfa.pdf 9160
+12-19 06:32:45.678  8163  8188 I TestRunner: finished: archiveCopies(uk.jj.pdfpro.ProFeaturesTest)

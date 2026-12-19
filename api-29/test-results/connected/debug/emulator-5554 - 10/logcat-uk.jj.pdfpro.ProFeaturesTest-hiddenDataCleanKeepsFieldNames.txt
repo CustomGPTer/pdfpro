@@ -1,5 +1,5 @@
-12-19 06:18:15.008  4768  4848 I TestRunner: started: hiddenDataCleanKeepsFieldNames(uk.jj.pdfpro.ProFeaturesTest)
-12-19 06:18:15.047  3872  4845 I .gms.persisten: Waiting for a blocking GC Alloc
-12-19 06:18:15.052  4768  4848 I ProTest : clean removed []
-12-19 06:18:15.055  4768  4848 I ProTest : fields after clean: [Name, Date, Name, Date, Name, Date]
-12-19 06:18:15.056  4768  4848 I TestRunner: finished: hiddenDataCleanKeepsFieldNames(uk.jj.pdfpro.ProFeaturesTest)
+12-19 06:32:45.679  8163  8188 I TestRunner: started: hiddenDataCleanKeepsFieldNames(uk.jj.pdfpro.ProFeaturesTest)
+12-19 06:32:45.726  8163  8188 I ProTest : clean removed []
+12-19 06:32:45.729  8163  8188 I ProTest : fields after clean: [Name, Date, Name, Date, Name, Date]
+12-19 06:32:45.729  8163  8177 W System  : A resource failed to call close.
+12-19 06:32:45.729  8163  8188 I TestRunner: finished: hiddenDataCleanKeepsFieldNames(uk.jj.pdfpro.ProFeaturesTest)

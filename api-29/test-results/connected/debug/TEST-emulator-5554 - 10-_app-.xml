@@ -1,26 +1,16 @@
 <?xml version='1.0' encoding='UTF-8' ?>
-<testsuite name="uk.jj.pdfpro.EditSequenceTest" tests="8" failures="1" errors="0" skipped="0" time="7.884" timestamp="2026-12-19T06:18:17" hostname="localhost">
+<testsuite name="uk.jj.pdfpro.EditSequenceTest" tests="8" failures="0" errors="0" skipped="0" time="8.178" timestamp="2026-12-19T06:32:49" hostname="localhost">
   <properties>
     <property name="device" value="emulator-5554 - 10" />
     <property name="flavor" value="" />
     <property name="project" value=":app" />
   </properties>
-  <testcase name="sequences" classname="uk.jj.pdfpro.EditSequenceTest" time="4.349" />
-  <testcase name="conversionsMakeReadableFiles" classname="uk.jj.pdfpro.ProFeaturesTest" time="0.442" />
-  <testcase name="versionHistoryKeepsAndRestores" classname="uk.jj.pdfpro.ProFeaturesTest" time="0.104" />
-  <testcase name="archiveCopies" classname="uk.jj.pdfpro.ProFeaturesTest" time="1.714" />
-  <testcase name="hiddenDataCleanKeepsFieldNames" classname="uk.jj.pdfpro.ProFeaturesTest" time="0.028" />
-  <testcase name="starterWorkflowsRun" classname="uk.jj.pdfpro.ProFeaturesTest" time="0.105" />
-  <testcase name="findAndRedactRemovesTheText" classname="uk.jj.pdfpro.ProFeaturesTest" time="0.077" />
-  <testcase name="vaultSealsOpensAndSurvivesAStopPartWay" classname="uk.jj.pdfpro.ProFeaturesTest" time="0.361">
-    <failure>java.lang.OutOfMemoryError: Failed to allocate a 131088 byte allocation with 101104 free bytes and 98KB until OOM, target footprint 16777216, growth limit 16777216
-at org.bouncycastle.crypto.generators.SCrypt.SMix(Unknown Source:44)
-at org.bouncycastle.crypto.generators.SCrypt.MFcrypt(Unknown Source:37)
-at org.bouncycastle.crypto.generators.SCrypt.generate(Unknown Source:44)
-at uk.jj.pdfpro.security.ProLock.derive(ProLock.kt:44)
-at uk.jj.pdfpro.security.ProLock.setSecret(ProLock.kt:53)
-at uk.jj.pdfpro.security.ProLock.setSecret$default(ProLock.kt:50)
-at uk.jj.pdfpro.ProFeaturesTest.vaultSealsOpensAndSurvivesAStopPartWay(ProFeaturesTest.kt:150)
-</failure>
-  </testcase>
+  <testcase name="sequences" classname="uk.jj.pdfpro.EditSequenceTest" time="4.064" />
+  <testcase name="conversionsMakeReadableFiles" classname="uk.jj.pdfpro.ProFeaturesTest" time="0.164" />
+  <testcase name="versionHistoryKeepsAndRestores" classname="uk.jj.pdfpro.ProFeaturesTest" time="0.05" />
+  <testcase name="archiveCopies" classname="uk.jj.pdfpro.ProFeaturesTest" time="1.33" />
+  <testcase name="hiddenDataCleanKeepsFieldNames" classname="uk.jj.pdfpro.ProFeaturesTest" time="0.052" />
+  <testcase name="starterWorkflowsRun" classname="uk.jj.pdfpro.ProFeaturesTest" time="0.076" />
+  <testcase name="findAndRedactRemovesTheText" classname="uk.jj.pdfpro.ProFeaturesTest" time="0.051" />
+  <testcase name="vaultSealsOpensAndSurvivesAStopPartWay" classname="uk.jj.pdfpro.ProFeaturesTest" time="2.074" />
 </testsuite>
