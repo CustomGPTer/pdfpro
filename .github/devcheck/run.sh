@@ -81,6 +81,6 @@ tap_text "Set up the vault"; sleep 2; shot 28-vault-setup
 tap_text "~New PIN"; sleep 1; adb shell input text 482916; tap_text "~Type it again"; sleep 1; adb shell input text 482916; sleep 1; adb shell dumpsys input_method | grep -q "mInputShown=true" && adb shell input keyevent KEYCODE_BACK; sleep 1; shot 29-pin-entered
 tap_text Save; sleep 10; shot 30-vault-open
 adb shell am start -W -n $pkg/.MainActivity -a uk.jj.pdfpro.SCAN; sleep 3; shot 31-scan-shortcut
-adb logcat -d > "$out/logcat.txt"; adb logcat -d -s PdfProDbg:I > "$out/dbg.txt"
+adb logcat -d > "$out/logcat.txt"
 grep -n -A30 "FATAL EXCEPTION" "$out/logcat.txt" > "$out/crashes.txt" || echo "No crashes" > "$out/crashes.txt"
 echo "sdk $sdk" >> "$out/crashes.txt"

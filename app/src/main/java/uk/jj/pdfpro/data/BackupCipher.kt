@@ -8,7 +8,7 @@ import javax.crypto.spec.PBEKeySpec
 import javax.crypto.spec.SecretKeySpec
 
 internal object BackupCipher {
-    private val header = "PDFPLUS-B1".toByteArray(Charsets.US_ASCII)
+    private val header = "PDFPRO-B1".toByteArray(Charsets.US_ASCII)
     private const val SALT = 16
     private const val NONCE = 12
     const val LIMIT = 16 * 1024 * 1024
