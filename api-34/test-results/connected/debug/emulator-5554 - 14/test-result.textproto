@@ -1,7 +1,7 @@
 # proto-message: google.testing.platform.proto.api.core.TestSuiteResult
-# 2026-12-19T02:02:44.958993618Z:
+# 2026-12-19T05:44:11.447608549Z:
 test_suite_meta_data {
-  scheduled_test_case_count: 1
+  scheduled_test_case_count: 8
   device {
     id: "emulator-5554"
     friendly_name: "primary"
@@ -14,12 +14,12 @@ test_result {
     test_package: "uk.jj.pdfpro"
     test_method: "sequences"
     start_time {
-      seconds: 1797645760
-      nanos: 364000000
+      seconds: 1797659039
+      nanos: 919000000
     }
     end_time {
-      seconds: 1797645764
-      nanos: 39000000
+      seconds: 1797659044
+      nanos: 389000000
     }
     device {
       id: "emulator-5554"
@@ -34,6 +34,398 @@ test_result {
     }
     source_path {
       path: "/home/runner/work/pdfpro/pdfpro/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/logcat-uk.jj.pdfpro.EditSequenceTest-sequences.txt"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/pdfpro/pdfpro/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/device-info.pb"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.meminfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/pdfpro/pdfpro/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/meminfo"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.cpuinfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/pdfpro/pdfpro/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/cpuinfo"
+    }
+  }
+}
+test_result {
+  test_case {
+    test_class: "ProFeaturesTest"
+    test_package: "uk.jj.pdfpro"
+    test_method: "conversionsMakeReadableFiles"
+    start_time {
+      seconds: 1797659044
+      nanos: 414000000
+    }
+    end_time {
+      seconds: 1797659044
+      nanos: 617000000
+    }
+    device {
+      id: "emulator-5554"
+      friendly_name: "primary"
+    }
+  }
+  test_status: PASSED
+  output_artifact {
+    label {
+      label: "logcat"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/pdfpro/pdfpro/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/logcat-uk.jj.pdfpro.ProFeaturesTest-conversionsMakeReadableFiles.txt"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/pdfpro/pdfpro/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/device-info.pb"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.meminfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/pdfpro/pdfpro/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/meminfo"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.cpuinfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/pdfpro/pdfpro/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/cpuinfo"
+    }
+  }
+}
+test_result {
+  test_case {
+    test_class: "ProFeaturesTest"
+    test_package: "uk.jj.pdfpro"
+    test_method: "versionHistoryKeepsAndRestores"
+    start_time {
+      seconds: 1797659044
+      nanos: 620000000
+    }
+    end_time {
+      seconds: 1797659044
+      nanos: 670000000
+    }
+    device {
+      id: "emulator-5554"
+      friendly_name: "primary"
+    }
+  }
+  test_status: PASSED
+  output_artifact {
+    label {
+      label: "logcat"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/pdfpro/pdfpro/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/logcat-uk.jj.pdfpro.ProFeaturesTest-versionHistoryKeepsAndRestores.txt"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/pdfpro/pdfpro/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/device-info.pb"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.meminfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/pdfpro/pdfpro/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/meminfo"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.cpuinfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/pdfpro/pdfpro/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/cpuinfo"
+    }
+  }
+}
+test_result {
+  test_case {
+    test_class: "ProFeaturesTest"
+    test_package: "uk.jj.pdfpro"
+    test_method: "archiveCopies"
+    start_time {
+      seconds: 1797659044
+      nanos: 675000000
+    }
+    end_time {
+      seconds: 1797659046
+      nanos: 290000000
+    }
+    device {
+      id: "emulator-5554"
+      friendly_name: "primary"
+    }
+  }
+  test_status: PASSED
+  output_artifact {
+    label {
+      label: "logcat"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/pdfpro/pdfpro/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/logcat-uk.jj.pdfpro.ProFeaturesTest-archiveCopies.txt"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/pdfpro/pdfpro/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/device-info.pb"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.meminfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/pdfpro/pdfpro/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/meminfo"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.cpuinfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/pdfpro/pdfpro/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/cpuinfo"
+    }
+  }
+}
+test_result {
+  test_case {
+    test_class: "ProFeaturesTest"
+    test_package: "uk.jj.pdfpro"
+    test_method: "hiddenDataCleanKeepsFieldNames"
+    start_time {
+      seconds: 1797659046
+      nanos: 294000000
+    }
+    end_time {
+      seconds: 1797659046
+      nanos: 345000000
+    }
+    device {
+      id: "emulator-5554"
+      friendly_name: "primary"
+    }
+  }
+  test_status: PASSED
+  output_artifact {
+    label {
+      label: "logcat"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/pdfpro/pdfpro/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/logcat-uk.jj.pdfpro.ProFeaturesTest-hiddenDataCleanKeepsFieldNames.txt"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/pdfpro/pdfpro/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/device-info.pb"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.meminfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/pdfpro/pdfpro/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/meminfo"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.cpuinfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/pdfpro/pdfpro/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/cpuinfo"
+    }
+  }
+}
+test_result {
+  test_case {
+    test_class: "ProFeaturesTest"
+    test_package: "uk.jj.pdfpro"
+    test_method: "starterWorkflowsRun"
+    start_time {
+      seconds: 1797659046
+      nanos: 348000000
+    }
+    end_time {
+      seconds: 1797659046
+      nanos: 374000000
+    }
+    device {
+      id: "emulator-5554"
+      friendly_name: "primary"
+    }
+  }
+  test_status: PASSED
+  output_artifact {
+    label {
+      label: "logcat"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/pdfpro/pdfpro/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/logcat-uk.jj.pdfpro.ProFeaturesTest-starterWorkflowsRun.txt"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/pdfpro/pdfpro/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/device-info.pb"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.meminfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/pdfpro/pdfpro/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/meminfo"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.cpuinfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/pdfpro/pdfpro/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/cpuinfo"
+    }
+  }
+}
+test_result {
+  test_case {
+    test_class: "ProFeaturesTest"
+    test_package: "uk.jj.pdfpro"
+    test_method: "findAndRedactRemovesTheText"
+    start_time {
+      seconds: 1797659046
+      nanos: 376000000
+    }
+    end_time {
+      seconds: 1797659046
+      nanos: 454000000
+    }
+    device {
+      id: "emulator-5554"
+      friendly_name: "primary"
+    }
+  }
+  test_status: PASSED
+  output_artifact {
+    label {
+      label: "logcat"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/pdfpro/pdfpro/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/logcat-uk.jj.pdfpro.ProFeaturesTest-findAndRedactRemovesTheText.txt"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/pdfpro/pdfpro/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/device-info.pb"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.meminfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/pdfpro/pdfpro/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/meminfo"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.cpuinfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/pdfpro/pdfpro/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/cpuinfo"
+    }
+  }
+}
+test_result {
+  test_case {
+    test_class: "ProFeaturesTest"
+    test_package: "uk.jj.pdfpro"
+    test_method: "vaultSealsOpensAndSurvivesAStopPartWay"
+    start_time {
+      seconds: 1797659046
+      nanos: 456000000
+    }
+    end_time {
+      seconds: 1797659050
+      nanos: 450000000
+    }
+    device {
+      id: "emulator-5554"
+      friendly_name: "primary"
+    }
+  }
+  test_status: PASSED
+  output_artifact {
+    label {
+      label: "logcat"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/pdfpro/pdfpro/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/logcat-uk.jj.pdfpro.ProFeaturesTest-vaultSealsOpensAndSurvivesAStopPartWay.txt"
     }
   }
   output_artifact {

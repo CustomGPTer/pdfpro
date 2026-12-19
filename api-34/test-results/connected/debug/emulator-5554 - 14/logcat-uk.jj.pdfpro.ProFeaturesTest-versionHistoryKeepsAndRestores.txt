@@ -1,0 +1,29 @@
+12-19 05:44:04.397  5215  5238 I TestRunner: started: versionHistoryKeepsAndRestores(uk.jj.pdfpro.ProFeaturesTest)
+12-19 05:44:04.408  1482  5018 I Icing   : Indexing com.google.android.gms-apps from com.google.android.gms
+12-19 05:44:04.411  2011  5339 D TrafficStats: tagSocket(80) with statsTag=0xffffff01, statsUid=10129
+12-19 05:44:04.414  1430  5333 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-19 05:44:04.414  1430  5333 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-19 05:44:04.415  1430  5333 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-19 05:44:04.415  1430  5333 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-19 05:44:04.416  1430  5333 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
+12-19 05:44:04.416  1430  5333 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-19 05:44:04.416  1430  5333 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-19 05:44:04.416  1430  5333 I NamespaceManager: Package 1 name not found! Using module version.
+12-19 05:44:04.424  1430  5321 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-19 05:44:04.424  1430  5321 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-19 05:44:04.425  1430  5321 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-19 05:44:04.425  1430  5321 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-19 05:44:04.425  1430  5321 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
+12-19 05:44:04.426  1430  5321 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-19 05:44:04.426  1430  5321 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-19 05:44:04.427  1430  5321 I NamespaceManager: Package 1 name not found! Using module version.
+12-19 05:44:04.427  5215  5238 I ProTest : versions: 1
+12-19 05:44:04.436  1430  5003 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-19 05:44:04.436  1430  5003 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-19 05:44:04.437  1430  5003 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-19 05:44:04.437  1430  5003 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-19 05:44:04.438  1430  5003 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
+12-19 05:44:04.438  1430  5003 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-19 05:44:04.438  1430  5003 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-19 05:44:04.439  1430  5003 I NamespaceManager: Package 1 name not found! Using module version.
+12-19 05:44:04.448  5215  5238 I TestRunner: finished: versionHistoryKeepsAndRestores(uk.jj.pdfpro.ProFeaturesTest)

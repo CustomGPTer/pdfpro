@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<report>
+  <buildInformation>
+    <releaseDetails id="core" version="1.30.4" buildDate="2026-11-09T13:08:00Z"></releaseDetails>
+    <releaseDetails id="validation-model" version="1.30.4" buildDate="2026-11-09T13:11:00Z"></releaseDetails>
+    <releaseDetails id="apps" version="1.30.4" buildDate="2026-11-09T13:40:00Z"></releaseDetails>
+  </buildInformation>
+  <jobsDec 19, 2026 5:44:21 AM org.verapdf.processor.ProcessorImpl process
+WARNING: /data/fonts-pdfa.pdf doesn't appear to be a valid PDF.
+>
+    <job>
+      <item size="38">
+        <name>/data/fonts-pdfa.pdf</name>
+      </item>
+      <taskException type="PARSE" isExecuted="true" isSuccess="false">
+        <duration start="1797659061167" finish="1797659061199">00:00:00.032</duration>
+        <exceptionMessage>Exception: Couldn't parse stream caused by exception: End of file is reached</exceptionMessage>
+      </taskException>
+      <duration start="1797659061167" finish="1797659061199">00:00:00.032</duration>
+    </job>
+  </jobs>
+  <batchSummary totalJobs="1" failedToParse="1" encrypted="0" outOfMemory="0" veraExceptions="0">
+    <validationReports compliant="0" nonCompliant="0" failedJobs="1">1</validationReports>
+    <featureReports failedJobs="0">0</featureReports>
+    <repairReports failedJobs="0">0</repairReports>
+    <duration start="1797659061160" finish="1797659061206">00:00:00.046</duration>
+  </batchSummary>
+</report>

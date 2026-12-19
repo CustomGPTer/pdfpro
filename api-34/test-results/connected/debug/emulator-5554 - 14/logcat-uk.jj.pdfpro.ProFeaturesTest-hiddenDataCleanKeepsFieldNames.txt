@@ -1,0 +1,13 @@
+12-19 05:44:06.068  5215  5238 I TestRunner: started: hiddenDataCleanKeepsFieldNames(uk.jj.pdfpro.ProFeaturesTest)
+12-19 05:44:06.082  2949  2949 W binder:2949_3: type=1400 audit(0.0:191): avc:  denied  { read } for  name="u:object_r:system_adbd_prop:s0" dev="tmpfs" ino=292 scontext=u:r:gmscore_app:s0:c512,c768 tcontext=u:object_r:system_adbd_prop:s0 tclass=file permissive=0 app=com.google.android.gms
+12-19 05:44:06.087  2949  2975 W libc    : Access denied finding property "persist.adb.tls_server.enable"
+12-19 05:44:06.086  2949  2949 W binder:2949_3: type=1400 audit(0.0:192): avc:  denied  { read } for  name="u:object_r:adbd_prop:s0" dev="tmpfs" ino=60 scontext=u:r:gmscore_app:s0:c512,c768 tcontext=u:object_r:adbd_prop:s0 tclass=file permissive=0 app=com.google.android.gms
+12-19 05:44:06.096  2949  2975 W libc    : Access denied finding property "service.adb.tls.port"
+12-19 05:44:06.110  2011  5339 D DownloadManager: [11] Finished with status SUCCESS
+12-19 05:44:06.113   338  5399 I resolv  : GetAddrInfoHandler::run: {100 786532 100 983140 10131 0}
+12-19 05:44:06.114  2949  2975 D TrafficStats: tagSocket(119) with statsTag=0x1809, statsUid=-1
+12-19 05:44:06.115  2949  2975 D TrafficStats: tagSocket(119) with statsTag=0x1809, statsUid=-1
+12-19 05:44:06.116  2949  2975 D TrafficStats: tagSocket(119) with statsTag=0x1809, statsUid=-1
+12-19 05:44:06.123  5215  5238 I ProTest : clean removed []
+12-19 05:44:06.125  5215  5238 I ProTest : fields after clean: [Name, Name: ____________________   Date, Name, Name: ____________________   Date, Name, Name: ____________________   Date]
+12-19 05:44:06.125  5215  5238 I TestRunner: finished: hiddenDataCleanKeepsFieldNames(uk.jj.pdfpro.ProFeaturesTest)
