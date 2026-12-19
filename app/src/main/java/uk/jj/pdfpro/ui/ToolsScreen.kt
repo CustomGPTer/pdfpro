@@ -317,13 +317,12 @@ fun ToolsTab(shortcut: String? = null, consumed: () -> Unit = {}, scanHub: Boole
             contentPadding = androidx.compose.foundation.layout.PaddingValues(start = 16.dp, end = 16.dp, bottom = 24.dp),
             horizontalArrangement = Arrangement.spacedBy(12.dp), verticalArrangement = Arrangement.spacedBy(12.dp),
         ) {
-            val full = androidx.compose.foundation.lazy.grid.GridItemSpan(Int.MAX_VALUE)
-            item(span = { full }) { ProHeader("Tools", "${T.entries.size} tools, all included") }
-            item(span = { full }) { SearchField(filter, { filter = it }, "Find a tool") }
-            if (notificationsOff) item(span = { full }) { TextButton(onClick = openNotificationSettings) { Text("Turn on progress notifications for long jobs") } }
+            item(span = { androidx.compose.foundation.lazy.grid.GridItemSpan(maxLineSpan) }) { ProHeader("Tools", "${T.entries.size} tools, all included") }
+            item(span = { androidx.compose.foundation.lazy.grid.GridItemSpan(maxLineSpan) }) { SearchField(filter, { filter = it }, "Find a tool") }
+            if (notificationsOff) item(span = { androidx.compose.foundation.lazy.grid.GridItemSpan(maxLineSpan) }) { TextButton(onClick = openNotificationSettings) { Text("Turn on progress notifications for long jobs") } }
             if (filter.isBlank()) {
-                item(span = { full }) { ProSection("Workflows", Modifier.padding(start = 0.dp), action = { TextButton(onClick = { editWorkflow = -1 }) { Text("New") } }) }
-                item(span = { full }) {
+                item(span = { androidx.compose.foundation.lazy.grid.GridItemSpan(maxLineSpan) }) { ProSection("Workflows", Modifier.padding(start = 0.dp), action = { TextButton(onClick = { editWorkflow = -1 }) { Text("New") } }) }
+                item(span = { androidx.compose.foundation.lazy.grid.GridItemSpan(maxLineSpan) }) {
                     Row(Modifier.horizontalScroll(rememberScrollState()), horizontalArrangement = Arrangement.spacedBy(12.dp)) {
                         workflows.forEachIndexed { i, wf ->
                             GlassCard(Modifier.width(220.dp), padding = 14.dp) {
@@ -343,7 +342,7 @@ fun ToolsTab(shortcut: String? = null, consumed: () -> Unit = {}, scanHub: Boole
                 }
             }
             for (section in shown.map { it.section }.distinct()) {
-                item(span = { full }) { ProSection(section, Modifier.padding(start = 0.dp)) }
+                item(span = { androidx.compose.foundation.lazy.grid.GridItemSpan(maxLineSpan) }) { ProSection(section, Modifier.padding(start = 0.dp)) }
                 items(shown.filter { it.section == section }.size) { i ->
                     val t = shown.filter { it.section == section }[i]
                     ToolTile(t.icon, t.title, t.hue, Modifier.fillMaxWidth().height(150.dp), t.about) { start(t) }

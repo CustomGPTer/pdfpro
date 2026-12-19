@@ -51,3 +51,47 @@ class LookTest {
         }
     }
 }
+
+/** In-memory settings so screens that read preferences can be drawn in tests. */
+class MemPrefs : android.content.SharedPreferences {
+    val m = HashMap<String, Any?>()
+    override fun getAll(): MutableMap<String, *> = m
+    override fun getString(k: String?, d: String?) = m[k] as? String ?: d
+    override fun getStringSet(k: String?, d: MutableSet<String>?) = d
+    override fun getInt(k: String?, d: Int) = m[k] as? Int ?: d
+    override fun getLong(k: String?, d: Long) = m[k] as? Long ?: d
+    override fun getFloat(k: String?, d: Float) = m[k] as? Float ?: d
+    override fun getBoolean(k: String?, d: Boolean) = m[k] as? Boolean ?: d
+    override fun contains(k: String?) = m.containsKey(k)
+    override fun edit(): android.content.SharedPreferences.Editor = object : android.content.SharedPreferences.Editor {
+        override fun putString(k: String?, v: String?) = apply { m[k!!] = v }
+        override fun putStringSet(k: String?, v: MutableSet<String>?) = apply { m[k!!] = v }
+        override fun putInt(k: String?, v: Int) = apply { m[k!!] = v }
+        override fun putLong(k: String?, v: Long) = apply { m[k!!] = v }
+        override fun putFloat(k: String?, v: Float) = apply { m[k!!] = v }
+        override fun putBoolean(k: String?, v: Boolean) = apply { m[k!!] = v }
+        override fun remove(k: String?) = apply { m.remove(k) }
+        override fun clear() = apply { m.clear() }
+        override fun commit() = true
+        override fun apply() {}
+    }
+    override fun registerOnSharedPreferenceChangeListener(l: android.content.SharedPreferences.OnSharedPreferenceChangeListener?) {}
+    override fun unregisterOnSharedPreferenceChangeListener(l: android.content.SharedPreferences.OnSharedPreferenceChangeListener?) {}
+}
+
+class ToolsLookTest {
+    @get:Rule val paparazzi = Paparazzi(deviceConfig = DeviceConfig.PIXEL_6, maxPercentDifference = 100.0)
+    @Test fun tools() {
+        App.prefs = Prefs(MemPrefs())
+        val owner = object : androidx.activity.result.ActivityResultRegistryOwner {
+            override val activityResultRegistry = object : androidx.activity.result.ActivityResultRegistry() {
+                override fun <I, O> onLaunch(requestCode: Int, contract: androidx.activity.result.contract.ActivityResultContract<I, O>, input: I, options: androidx.core.app.ActivityOptionsCompat?) {}
+            }
+        }
+        paparazzi.snapshot("tools") {
+            androidx.compose.runtime.CompositionLocalProvider(androidx.activity.compose.LocalActivityResultRegistryOwner provides owner) {
+                ProThemeFor("signature", false) { ProBackground { uk.jj.pdfpro.ui.ToolsTab() } }
+            }
+        }
+    }
+}
