@@ -8,6 +8,16 @@
 
 <p align="center"><img src="screens/pdfpro-1.webp" width="220" alt="PDF Pro opening screen"> <img src="screens/pdfpro-2.webp" width="220" alt="PDF Pro welcome"> <img src="screens/pdfpro-3.webp" width="220" alt="PDF Pro tools"></p>
 
+## Security and privacy at a glance
+
+- **Encrypted vault.** Private documents are encrypted with AES-256-GCM, with the key kept in your phone's secure hardware (Android Keystore).
+- **App lock.** PIN, password or fingerprint. After 5 wrong tries the wait doubles each time.
+- **Encrypted backups.** Locked with your password, strengthened with 600,000 rounds of PBKDF2 so guessing it is slow.
+- **True redaction.** Redacted text is removed from the file, not just covered over, and Find and redact spots emails, phone numbers, NI numbers, card numbers and postcodes.
+- **Clean before you share.** Remove hidden properties, metadata, scripts and attachments in one step.
+- **Your details stay yours.** My details for form filling is kept encrypted on the phone. No account and nothing uploaded unless you choose to.
+- **Open for anyone to check.** The full source code is in this repository. No adverts, no trackers, and unencrypted traffic blocked. The [X-ray on torusapps.com](https://torusapps.com/pdfpro/) gives PDF Pro a privacy score of 83.
+
 ## What it does
 
 ### Read
