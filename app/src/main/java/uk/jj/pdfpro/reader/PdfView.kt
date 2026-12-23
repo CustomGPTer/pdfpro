@@ -470,7 +470,8 @@ class PdfView(context: Context, private val scope: CoroutineScope) : View(contex
                 val r = screenRect(i, annotDrag ?: a.rect)
                 r.inset(-3 * density, -3 * density)
                 c.drawRect(r, boxPaint)
-                if (a.resizable) for (p in corners(r)) c.drawCircle(p.x, p.y, 7 * density, handlePaint)
+                // Only the lower-right corner resizes, so only that handle is drawn.
+                if (a.resizable) c.drawCircle(r.right, r.bottom, 7 * density, handlePaint)
             }
         }
     }

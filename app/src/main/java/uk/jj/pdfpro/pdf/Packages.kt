@@ -115,9 +115,12 @@ object Packages {
 
     /** A chapter: one PDF page's heading and paragraphs. Paragraphs marked as headings start with "#". */
     class Chapter(val title: String, val paragraphs: List<String>)
+    /** Marks a heading paragraph; never part of extracted text. */
+    const val HEADING = "\u0001"
+    private fun langTag(lang: String) = lang.trim().takeIf { it.matches(Regex("[A-Za-z]{2,8}(-[A-Za-z0-9]{1,8})*")) } ?: "und"
 
     /** Writes a reflowable EPUB 3 book that any e-reader can open. */
-    fun writeEpub(out: File, title: String, chapters: List<Chapter>) {
+    fun writeEpub(out: File, title: String, chapters: List<Chapter>, language: String = "") {
         val id = "urn:uuid:" + java.util.UUID.randomUUID()
         ZipOutputStream(FileOutputStream(out)).use { z ->
             // The mimetype entry must be first and stored uncompressed.
@@ -127,17 +130,17 @@ object Packages {
             z.put("META-INF/container.xml", "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<container version=\"1.0\" xmlns=\"urn:oasis:names:tc:opendocument:xmlns:container\"><rootfiles><rootfile full-path=\"OEBPS/content.opf\" media-type=\"application/oebps-package+xml\"/></rootfiles></container>")
             val modified = java.text.SimpleDateFormat("yyyy-MM-dd'T'HH:mm:ss'Z'", java.util.Locale.UK).apply { timeZone = java.util.TimeZone.getTimeZone("UTC") }.format(java.util.Date())
             z.put("OEBPS/content.opf", "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<package xmlns=\"http://www.idpf.org/2007/opf\" version=\"3.0\" unique-identifier=\"bookid\">" +
-                "<metadata xmlns:dc=\"http://purl.org/dc/elements/1.1/\"><dc:identifier id=\"bookid\">$id</dc:identifier><dc:title>${esc(title)}</dc:title><dc:language>en</dc:language>" +
+                "<metadata xmlns:dc=\"http://purl.org/dc/elements/1.1/\"><dc:identifier id=\"bookid\">$id</dc:identifier><dc:title>${esc(title)}</dc:title><dc:language>${langTag(language)}</dc:language>" +
                 "<meta property=\"dcterms:modified\">$modified</meta></metadata><manifest>" +
                 "<item id=\"nav\" href=\"nav.xhtml\" media-type=\"application/xhtml+xml\" properties=\"nav\"/><item id=\"css\" href=\"style.css\" media-type=\"text/css\"/>" +
                 chapters.indices.joinToString("") { "<item id=\"c${it + 1}\" href=\"c${it + 1}.xhtml\" media-type=\"application/xhtml+xml\"/>" } +
                 "</manifest><spine>" + chapters.indices.joinToString("") { "<itemref idref=\"c${it + 1}\"/>" } + "</spine></package>")
             z.put("OEBPS/style.css", "body{font-family:serif;line-height:1.5;margin:0 5%}h1,h2{font-family:sans-serif;line-height:1.25}p{margin:0 0 .8em;text-align:left}")
-            z.put("OEBPS/nav.xhtml", "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<!DOCTYPE html>\n<html xmlns=\"http://www.w3.org/1999/xhtml\" xmlns:epub=\"http://www.idpf.org/2007/ops\" lang=\"en\"><head><title>${esc(title)}</title></head><body>" +
+            z.put("OEBPS/nav.xhtml", "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<!DOCTYPE html>\n<html xmlns=\"http://www.w3.org/1999/xhtml\" xmlns:epub=\"http://www.idpf.org/2007/ops\" lang=\"${langTag(language)}\"><head><title>${esc(title)}</title></head><body>" +
                 "<nav epub:type=\"toc\" id=\"toc\"><h1>Contents</h1><ol>" + chapters.mapIndexed { i, c -> "<li><a href=\"c${i + 1}.xhtml\">${esc(c.title)}</a></li>" }.joinToString("") + "</ol></nav></body></html>")
             chapters.forEachIndexed { i, c ->
-                val body = c.paragraphs.joinToString("\n") { if (it.startsWith("#")) "<h2>${esc(it.trimStart('#').trim())}</h2>" else "<p>${esc(it)}</p>" }
-                z.put("OEBPS/c${i + 1}.xhtml", "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<!DOCTYPE html>\n<html xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"en\"><head><title>${esc(c.title)}</title>" +
+                val body = c.paragraphs.joinToString("\n") { if (it.startsWith(HEADING)) "<h2>${esc(it.removePrefix(HEADING).trim())}</h2>" else "<p>${esc(it)}</p>" }
+                z.put("OEBPS/c${i + 1}.xhtml", "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<!DOCTYPE html>\n<html xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"${langTag(language)}\"><head><title>${esc(c.title)}</title>" +
                     "<link rel=\"stylesheet\" type=\"text/css\" href=\"style.css\"/></head><body><h1>${esc(c.title)}</h1>\n$body</body></html>")
             }
         }
@@ -146,11 +149,11 @@ object Packages {
     // ---------- Web page ----------
 
     /** A single self-contained web page with a section per PDF page. */
-    fun writeHtml(out: File, title: String, chapters: List<Chapter>) {
+    fun writeHtml(out: File, title: String, chapters: List<Chapter>, language: String = "") {
         val body = chapters.joinToString("\n") { c ->
-            "<section><h2 class=\"page\">${esc(c.title)}</h2>\n" + c.paragraphs.joinToString("\n") { if (it.startsWith("#")) "<h3>${esc(it.trimStart('#').trim())}</h3>" else "<p>${esc(it)}</p>" } + "</section>"
+            "<section><h2 class=\"page\">${esc(c.title)}</h2>\n" + c.paragraphs.joinToString("\n") { if (it.startsWith(HEADING)) "<h3>${esc(it.removePrefix(HEADING).trim())}</h3>" else "<p>${esc(it)}</p>" } + "</section>"
         }
-        out.writeText("<!DOCTYPE html>\n<html lang=\"en\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"><title>${esc(title)}</title>" +
+        out.writeText("<!DOCTYPE html>\n<html lang=\"${langTag(language)}\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"><title>${esc(title)}</title>" +
             "<style>body{font:17px/1.6 Georgia,serif;max-width:46em;margin:2em auto;padding:0 1em;color:#1b1b1f;background:#fbfaf7}h1,h2,h3{font-family:system-ui,sans-serif}" +
             "h2.page{font-size:.8em;letter-spacing:.12em;text-transform:uppercase;color:#888;border-top:1px solid #ddd;padding-top:1em;margin-top:2.5em}" +
             "@media(prefers-color-scheme:dark){body{background:#121316;color:#e8e6e1}h2.page{border-color:#333}}</style></head>" +

@@ -339,7 +339,7 @@ class PdfDoc private constructor(val path: String, private var doc: Document, pr
         val permission = when (name) {
             "Fill field", "Tick", "Choose" -> Document.PERMISSION_FORM
             "Arrange pages", "Insert page", "Insert pages", "Rotate pages" -> Document.PERMISSION_ASSEMBLE
-            "Crop pages", "Properties", "Redact", "Edit text", "Remove picture", "Add signature field", "Add text field", "Add tick box" -> Document.PERMISSION_EDIT
+            "Crop pages", "Properties", "Redact", "Edit text", "Add text", "Remove picture", "Make movable", "Add signature field", "Add text field", "Add tick box" -> Document.PERMISSION_EDIT
             else -> Document.PERMISSION_ANNOTATE
         }
         check(doc.hasPermission(permission)) { "The document owner restricted this action" }
@@ -481,6 +481,28 @@ class PdfDoc private constructor(val path: String, private var doc: Document, pr
         finish(pg, a)
     }
 
+    /** Lifts a picture off the page into a movable stamp as one undoable change; any failure leaves the page as it was. */
+    fun liftPicture(i: Int, rect: RectF, bytes: ByteArray): Boolean {
+        check(doc.hasPermission(Document.PERMISSION_EDIT) && doc.hasPermission(Document.PERMISSION_ANNOTATE)) { "The document owner restricted this action" }
+        return op("Make movable") {
+            val pg = pdfPage(i) ?: return@op false
+            check(pg.annotations.orEmpty().none { it.type == PDFAnnotation.TYPE_REDACT }) { "Apply or remove this page's redaction marks first" }
+            val mark = pg.createAnnotation(PDFAnnotation.TYPE_REDACT)
+            mark.rect = Rect(rect.left + 1f, rect.top + 1f, rect.right - 1f, rect.bottom - 1f); mark.update()
+            pg.applyRedactions(false, 1, 0, 1); pg.update()
+            val a = pg.createAnnotation(PDFAnnotation.TYPE_STAMP)
+            a.rect = rect.toMu()
+            val img = Image(bytes)
+            try { a.setStampImage(img) } finally { img.destroy() }
+            a.rect = rect.toMu()
+            finish(pg, a)
+            true
+        } == true
+    }
+
+    /** The document's declared language (catalog /Lang), or an empty string. */
+    val language: String get() = runCatching { pdf?.trailer?.get("Root")?.get("Lang")?.asString().orEmpty() }.getOrDefault("")
+
     /** Places an image (PNG or JPEG bytes) as a movable stamp: used for pictures and signatures. */
     fun addImageStamp(i: Int, rect: RectF, bytes: ByteArray, label: String) = op("Image") {
         val pg = pdfPage(i) ?: return@op
@@ -500,15 +522,37 @@ class PdfDoc private constructor(val path: String, private var doc: Document, pr
         finish(pg, a)
     }
 
+    /** Form fields whose values were cleared by the last [applyRedactions]. */
+    @Volatile var lastClearedFields = 0
+
     /** Permanently removes everything under the redaction marks. [pageNo] = -1 applies to all pages. */
     fun applyRedactions(pageNo: Int, blackBoxes: Boolean): Int {
         var n = 0
+        lastClearedFields = 0
         val applied = op("Redact") {
             val range = if (pageNo >= 0) pageNo..pageNo else 0 until pageCount
             for (i in range) {
                 val pg = pdfPage(i) ?: continue
                 val marks = pg.annotations?.count { it.type == PDFAnnotation.TYPE_REDACT } ?: 0
                 if (marks == 0) continue
+                // The engine's page redaction leaves form fields and their stored values alone, so any field under
+                // a mark has its value cleared and its widget removed first. A field that can't be cleared stops it.
+                val areas = pg.annotations.orEmpty().filter { it.type == PDFAnnotation.TYPE_REDACT }.map { m ->
+                    if (m.hasQuadPoints()) m.quadPoints.map { q -> q.toRect() } else listOf(m.rect)
+                }.flatten()
+                for (w in pg.widgets.orEmpty()) {
+                    val b = w.bounds
+                    if (areas.none { a -> a.x0 < b.x1 && a.x1 > b.x0 && a.y0 < b.y1 && a.y1 > b.y0 }) continue
+                    if (w.fieldType == PDFWidget.TYPE_SIGNATURE) throw IllegalStateException("A signature field lies under a redaction mark. Remove that mark or the signature first.")
+                    when (w.fieldType) {
+                        PDFWidget.TYPE_TEXT, PDFWidget.TYPE_COMBOBOX, PDFWidget.TYPE_LISTBOX -> { w.setValue(""); runCatching { w.getObject().delete("V") } }
+                        PDFWidget.TYPE_CHECKBOX, PDFWidget.TYPE_RADIOBUTTON -> runCatching { w.setValue("Off") }
+                    }
+                    w.update()
+                    check(w.value.isNullOrEmpty() || w.value == "Off") { "A form field under a mark could not be cleared" }
+                    pg.deleteAnnotation(w)
+                    lastClearedFields++
+                }
                 // image method 2 = blank out covered pixels, line art 2 = remove if touched, text 0 = remove
                 if (pg.applyRedactions(blackBoxes, 2, 2, 0)) n += marks
                 pg.update()
@@ -531,6 +575,8 @@ class PdfDoc private constructor(val path: String, private var doc: Document, pr
             a.hasLine() -> { val l = a.line; a.setLine(Point(l[0].x + dx, l[0].y + dy), Point(l[1].x + dx, l[1].y + dy)) }
             a.hasVertices() -> { val v = a.vertices; a.clearVertices(); for (p in v) a.addVertex(p.x + dx, p.y + dy) }
             a.hasQuadPoints() && a.type != PDFAnnotation.TYPE_REDACT -> return@op
+            // A text redaction keeps its character boxes, which take priority when applied, so they move too.
+            a.hasQuadPoints() -> { val q = a.quadPoints; a.setQuadPoints(q.map { com.artifex.mupdf.fitz.Quad(it.ul_x + dx, it.ul_y + dy, it.ur_x + dx, it.ur_y + dy, it.ll_x + dx, it.ll_y + dy, it.lr_x + dx, it.lr_y + dy) }.toTypedArray()) }
             a.hasRect() -> { val r = a.rect; a.rect = Rect(r.x0 + dx, r.y0 + dy, r.x1 + dx, r.y1 + dy) }
         }
         finish(pg, a)
@@ -538,6 +584,8 @@ class PdfDoc private constructor(val path: String, private var doc: Document, pr
 
     fun resizeAnnot(i: Int, index: Int, rect: RectF) = op("Resize") {
         val (pg, a) = annotAt(i, index) ?: return@op
+        // A resized text redaction becomes a plain rectangle, so what is removed matches what is shown.
+        if (a.type == PDFAnnotation.TYPE_REDACT && a.hasQuadPoints()) a.clearQuadPoints()
         if (a.hasRect()) a.rect = rect.toMu()
         finish(pg, a)
     }
@@ -620,11 +668,14 @@ class PdfDoc private constructor(val path: String, private var doc: Document, pr
         return pg to w
     }
 
-    fun setWidgetText(i: Int, index: Int, value: String) = op("Fill field") {
-        val (pg, w) = widgetAt(i, index) ?: return@op
-        w.setTextValue(value); w.update(); pg.update()
+    /** True only when the field accepted [value] and reads it back. */
+    fun setWidgetText(i: Int, index: Int, value: String): Boolean = op("Fill field") {
+        val (pg, w) = widgetAt(i, index) ?: return@op false
+        val accepted = w.setTextValue(value)
+        w.update(); pg.update()
         runCatching { it.calculate() }
-    }
+        accepted && w.value == value
+    } == true
 
     fun toggleWidget(i: Int, index: Int) = op("Tick") {
         val (pg, w) = widgetAt(i, index) ?: return@op

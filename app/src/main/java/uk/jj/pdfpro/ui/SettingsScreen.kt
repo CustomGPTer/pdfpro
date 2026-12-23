@@ -214,10 +214,11 @@ fun SettingsTab(onAuthenticate: (String, () -> Unit) -> Unit, onUpdate: (Updates
             Toggle("Summaries and questions", "Uses your own account with an AI provider. Off by default. Text is only sent when you press a button in a document.", p.aiEnabled) { p.aiEnabled = it }
             if (p.aiEnabled) {
                 ChipRow(Ai.PROVIDERS, p.aiProvider) { p.aiProvider = it; p.aiModel = "" }
-                Line("API key", if (p.aiKey.isBlank()) "Not set" else "Saved (ends ${p.aiKey.takeLast(4)})", "Change") { dialog = "aiKey" }
+                Line("API key for ${Ai.PROVIDERS.firstOrNull { it.first == p.aiProvider }?.second ?: p.aiProvider}", if (p.aiKey.isBlank()) "Not set" else "Saved (ends ${p.aiKey.takeLast(4)})", "Change") { dialog = "aiKey" }
                 Line("Model", p.aiModel.ifBlank { "Not chosen" }, "Choose") {
                     scope.launch {
-                        runCatching { Ai.models(p.aiProvider, p.aiKey) }.onSuccess { models = it; if (it.isEmpty()) ctx.toast("No models were returned for that key.") else dialog = "aiModel" }
+                        val provider = p.aiProvider
+                        runCatching { Ai.models(provider, p.aiKey) }.onSuccess { if (p.aiProvider != provider) return@onSuccess; models = it; if (it.isEmpty()) ctx.toast("No models were returned for that key.") else dialog = "aiModel" }
                             .onFailure { ctx.toast("Could not list models: ${it.message}") }
                     }
                 }
@@ -325,8 +326,12 @@ fun SettingsTab(onAuthenticate: (String, () -> Unit) -> Unit, onUpdate: (Updates
         "clearVersions" -> ConfirmDialog("Clear version history?", "All earlier versions of every document are deleted. Your documents themselves are not changed.", "Clear", close) {
             scope.launch { kotlinx.coroutines.withContext(kotlinx.coroutines.Dispatchers.IO) { uk.jj.pdfpro.pdf.VersionHistory.clearAll() }; ctx.toast("Version history cleared.") }
         }
-        "deleteVault" -> ConfirmDialog("Delete the vault?", "Every document in the vault is destroyed and cannot be recovered. Move anything you want to keep out of the vault first.", "Delete everything", close) {
-            Vault.destroy(); Library.scan(); ctx.toast("The vault was deleted.")
+        "deleteVault" -> ConfirmDialog("Delete the vault?", "Every document in the vault is destroyed and cannot be recovered. Move anything you want to keep out of the vault first. You'll be asked for your PIN or password.", "Delete everything", close) {
+            close()
+            askKey = { kek ->
+                if (!Vault.verify(kek)) ctx.toast("That PIN or password doesn't open the vault, so nothing was deleted.")
+                else { Vault.destroy(); Library.scan(); ctx.toast(if (Vault.exists || Vault.count() > 0) "The vault could not be fully deleted." else "The vault was deleted.") }
+            }
         }
         "deleteId" -> ConfirmDialog("Remove the digital ID?", "Documents you have already signed stay signed. You will not be able to sign new ones with this ID.", "Remove", close) { DigitalId.delete(); idTick++ }
     }

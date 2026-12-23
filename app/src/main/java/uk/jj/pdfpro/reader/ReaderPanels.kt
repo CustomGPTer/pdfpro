@@ -2,6 +2,8 @@
 
 package uk.jj.pdfpro.reader
 
+import androidx.compose.foundation.layout.imePadding
+
 import android.graphics.Bitmap
 import android.graphics.BitmapFactory
 import android.graphics.Canvas
@@ -130,7 +132,7 @@ private fun Sheet(onClose: () -> Unit, title: String, content: @Composable () ->
         return
     }
     ModalBottomSheet(onDismissRequest = onClose) {
-        Column(Modifier.padding(horizontal = 16.dp).navigationBarsPadding()) {
+        Column(Modifier.verticalScroll(rememberScrollState()).imePadding().padding(horizontal = 16.dp).navigationBarsPadding()) {
             Text(title, style = MaterialTheme.typography.titleLarge, modifier = Modifier.padding(bottom = 8.dp))
             content()
             Spacer(Modifier.height(16.dp))

@@ -43,9 +43,10 @@ object Office {
         try {
             require(d.copyAllowed) { "This PDF restricts copying" }
             val body = StringBuilder()
+            val allBlocks = pageBlocks(d)
             for (i in 0 until d.pageCount) {
                 progress(i, d.pageCount)
-                val blocks = runCatching { d.text(i).blocks }.getOrNull() ?: emptyArray()
+                val blocks = allBlocks[i]
                 for (b in blocks) {
                     val lines = b.lines ?: continue
                     val sb = StringBuilder()
@@ -93,15 +94,39 @@ object Office {
         return sb.toString()
     }
 
+    /**
+     * The value to store as a number, or null to keep the text as it is. Only unambiguous forms are converted:
+     * plain numbers and comma-grouped thousands with a full stop for decimals. Decimal commas, other groupings,
+     * identifiers with leading zeros and anything else stay text, so no value is changed.
+     */
+    fun numberCell(text: String): String? {
+        val t = text.trim().removePrefix("£").removePrefix("$").removePrefix("€").trim()
+        val plain = Regex("-?\\d+(\\.\\d+)?"); val grouped = Regex("-?\\d{1,3}(,\\d{3})+(\\.\\d+)?")
+        val n = when { t.matches(plain) -> t; t.matches(grouped) -> t.replace(",", ""); else -> return null }
+        val digits = n.removePrefix("-")
+        if (n.length >= 15 || (digits.length > 1 && digits.startsWith("0") && !digits.startsWith("0."))) return null
+        return n
+    }
+
+    /** Text blocks of every page; any page that can't be read stops the export instead of leaving it blank. */
+    private fun pageBlocks(d: PdfDoc): List<Array<com.artifex.mupdf.fitz.StructuredText.TextBlock>> {
+        val failed = ArrayList<Int>()
+        val pages = (0 until d.pageCount).map { i -> runCatching { d.text(i).blocks ?: emptyArray() }.getOrElse { failed.add(i + 1); emptyArray() } }
+        check(failed.isEmpty()) { "Text on page ${failed.joinToString()} couldn't be read, so nothing was saved" }
+        check(pages.any { p -> p.any { b -> b.lines?.any { l -> l.chars?.any { !Character.isWhitespace(it.c) } == true } == true } }) { "No text was found. This looks like a scan: use Make searchable first" }
+        return pages
+    }
+
     fun toXlsx(input: String, out: String, password: String? = null, progress: (Int, Int) -> Unit = { _, _ -> }) {
         val d = PdfDoc.open(input, password, trackRevision = false)
         try {
             require(d.copyAllowed) { "This PDF restricts copying" }
             val sheets = ArrayList<String>()
+            val allBlocks = pageBlocks(d)
             for (i in 0 until d.pageCount) {
                 progress(i, d.pageCount)
                 val cells = ArrayList<Cell>()
-                val blocks = runCatching { d.text(i).blocks }.getOrNull() ?: emptyArray()
+                val blocks = allBlocks[i]
                 for (b in blocks) for (line in b.lines ?: continue) {
                     val t = buildString { line.chars?.forEach { appendCodePoint(it.c) } }.trim()
                     if (t.isNotEmpty()) cells.add(Cell(line.bbox.x0, (line.bbox.y0 + line.bbox.y1) / 2f, line.bbox.y1 - line.bbox.y0, t))
@@ -125,8 +150,8 @@ object Office {
                         var ci = cols.indexOfLast { it <= c.x + 0.5f }.coerceAtLeast(0)
                         while (!used.add(ci)) ci++
                         val ref = colName(ci) + (r + 1)
-                        val num = c.text.replace(",", "").replace("£", "").replace("$", "").trim()
-                        if (num.matches(Regex("-?\\d+(\\.\\d+)?")) && num.length < 15 && !(num.length > 1 && num.startsWith("0") && !num.startsWith("0."))) {
+                        val num = numberCell(c.text)
+                        if (num != null) {
                             sb.append("<c r=\"$ref\"><v>$num</v></c>")
                         } else sb.append("<c r=\"$ref\" t=\"inlineStr\"><is><t xml:space=\"preserve\">").append(esc(c.text)).append("</t></is></c>")
                     }
@@ -162,10 +187,11 @@ object Office {
     private fun chapters(d: PdfDoc, progress: (Int, Int) -> Unit): List<Packages.Chapter> {
         val pages = ArrayList<List<Pair<String, Float>>>()
         val sizes = ArrayList<Float>()
+        val allBlocks = pageBlocks(d)
         for (i in 0 until d.pageCount) {
             progress(i, d.pageCount * 2)
             val paras = ArrayList<Pair<String, Float>>()
-            for (b in runCatching { d.text(i).blocks }.getOrNull() ?: emptyArray()) {
+            for (b in allBlocks[i]) {
                 val lines = b.lines ?: continue
                 val sb = StringBuilder(); var hs = 0f; var hn = 0
                 for (line in lines) {
@@ -183,7 +209,8 @@ object Office {
         }
         val body = sizes.sorted().getOrElse(sizes.size / 2) { 10f }
         return pages.mapIndexed { i, paras ->
-            Packages.Chapter("Page ${i + 1}", paras.map { (t, h) -> if (h > body * 1.3f && t.length < 140) "# $t" else t })
+            // Headings are flagged by a control character that can't occur in extracted text, so a literal "#" stays text.
+            Packages.Chapter("Page ${i + 1}", paras.map { (t, h) -> if (h > body * 1.3f && t.length < 140) Packages.HEADING + t else t })
         }
     }
 
@@ -191,7 +218,7 @@ object Office {
         val d = PdfDoc.open(input, password, trackRevision = false)
         try {
             require(d.copyAllowed) { "This PDF restricts copying" }
-            Packages.writeEpub(File(out), d.title.ifBlank { File(input).name.removeSuffix(".pdf") }, chapters(d, progress))
+            Packages.writeEpub(File(out), d.title.ifBlank { File(input).name.removeSuffix(".pdf") }, chapters(d, progress), d.language)
         } finally { d.close() }
     }
 
@@ -199,7 +226,7 @@ object Office {
         val d = PdfDoc.open(input, password, trackRevision = false)
         try {
             require(d.copyAllowed) { "This PDF restricts copying" }
-            Packages.writeHtml(File(out), d.title.ifBlank { File(input).name.removeSuffix(".pdf") }, chapters(d, progress))
+            Packages.writeHtml(File(out), d.title.ifBlank { File(input).name.removeSuffix(".pdf") }, chapters(d, progress), d.language)
         } finally { d.close() }
     }
 

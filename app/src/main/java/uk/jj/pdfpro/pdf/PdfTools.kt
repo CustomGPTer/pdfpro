@@ -74,7 +74,7 @@ object PdfTools {
             inputs.forEachIndexed { n, p ->
                 progress(n, inputs.size)
                 val src = openPdf(p, passwords[p], Document.PERMISSION_ASSEMBLE)
-                try { for (i in 0 until src.countPages()) { uk.jj.pdfpro.ui.ToolJobs.checkpoint(); dst.graftPage(-1, src, i) } } finally { src.destroy() }
+                try { uk.jj.pdfpro.ui.ToolJobs.checkpoint(); PageCopy.copy(src, (0 until src.countPages()).toList(), dst) } finally { src.destroy() }
             }
             dst.saveChecked(out)
         } finally { dst.destroy() }
@@ -85,7 +85,7 @@ object PdfTools {
         val src = openPdf(input, password, Document.PERMISSION_ASSEMBLE)
         val dst = PDFDocument()
         try {
-            for (i in pages) if (i in 0 until src.countPages()) dst.graftPage(-1, src, i)
+            PageCopy.copy(src, pages.filter { it in 0 until src.countPages() }, dst)
             dst.saveChecked(out)
         } finally { dst.destroy(); src.destroy() }
     }
@@ -103,7 +103,7 @@ object PdfTools {
                 val end = min(n, start + max(1, every))
                 val dst = PDFDocument()
                 try {
-                    for (i in start until end) { uk.jj.pdfpro.ui.ToolJobs.checkpoint(); dst.graftPage(-1, src, i) }
+                    uk.jj.pdfpro.ui.ToolJobs.checkpoint(); PageCopy.copy(src, (start until end).toList(), dst)
                     val f = uk.jj.pdfpro.data.Library.uniqueFile(outDir, "$baseName - part $part.pdf")
                     dst.saveChecked(f.absolutePath); out.add(f)
                 } finally { dst.destroy() }
@@ -141,7 +141,7 @@ object PdfTools {
                 src.insertPage(at, pg)
             } else {
                 val o = openPdf(other)
-                try { for (i in 0 until o.countPages()) src.graftPage(at + i, o, i) } finally { o.destroy() }
+                try { PageCopy.copy(o, (0 until o.countPages()).toList(), src, at) } finally { o.destroy() }
             }
             src.saveChecked(out)
         } finally { src.destroy() }
@@ -155,7 +155,8 @@ object PdfTools {
                 val pg = src.loadPage(i) as? PDFPage ?: continue
                 val b = pg.bounds
                 val r = Rect(b.x0 + left, b.y0 + top, b.x1 - right, b.y1 - bottom)
-                if (r.x1 - r.x0 > 20 && r.y1 - r.y0 > 20) pg.setCropBox(r.transform(Matrix.Inverted(pg.transform)).normalised())
+                // Passed as the upright box: the engine applies the page's own transform.
+                if (r.x1 - r.x0 > 20 && r.y1 - r.y0 > 20) pg.setCropBox(r)
                 pg.destroy()
             }
             src.saveChecked(out)
@@ -271,7 +272,9 @@ object PdfTools {
             for (i in 0 until n) {
                 uk.jj.pdfpro.ui.ToolJobs.checkpoint()
                 if (skipFirst && i == 0) continue
-                val label = format.replace("{n}", (start + i - if (skipFirst) 1 else 0).toString()).replace("{total}", (n - if (skipFirst) 1 else 0).toString())
+                val counted = n - if (skipFirst) 1 else 0
+                // {total} is the last number shown, so it follows the chosen start; {count} is how many pages are numbered.
+                val label = format.replace("{n}", (start + i - if (skipFirst) 1 else 0).toString()).replace("{total}", (start + counted - 1).toString()).replace("{count}", counted.toString())
                 stampEdge(doc, i, fo, font, label, size, position, floatArrayOf(0.2f, 0.2f, 0.2f))
             }
             doc.saveChecked(out)
@@ -470,7 +473,10 @@ object PdfTools {
     fun protect(input: String, out: String, openPw: String, ownerPw: String, print: Boolean, copy: Boolean, edit: Boolean, annotate: Boolean, password: String? = null) {
         require(openPw.isNotEmpty() || ownerPw.isNotEmpty()) { "Enter a password" }
         require(listOf(openPw, ownerPw).all { it.toByteArray(Charsets.UTF_8).size <= 127 }) { "PDF passwords are limited to 127 UTF-8 bytes" }
-        val owner = ownerPw.ifEmpty { openPw }
+        val restricted = !(print && copy && edit && annotate)
+        // Restrictions only mean something with a separate owner password: the opening password must not unlock them.
+        require(!restricted || (ownerPw.isNotEmpty() && ownerPw != openPw)) { "Restrictions need a separate password to change permissions, different from the password to open" }
+        val owner = ownerPw.ifEmpty { java.util.UUID.randomUUID().toString() + java.util.UUID.randomUUID().toString() }
         val policy = com.tom_roush.pdfbox.pdmodel.encryption.AccessPermission().apply {
             setCanPrint(print)
             setCanPrintFaithful(print)
@@ -490,7 +496,7 @@ object PdfTools {
             })
             pdf.save(out)
         }
-        com.tom_roush.pdfbox.pdmodel.PDDocument.load(File(out), openPw, memory).use { check(it.isEncrypted) }
+        com.tom_roush.pdfbox.pdmodel.PDDocument.load(File(out), openPw, memory).use { check(it.isEncrypted); if (restricted) check(!it.currentAccessPermission.isOwnerPermission) { "The opening password would also grant full rights" } }
         com.tom_roush.pdfbox.pdmodel.PDDocument.load(File(out), owner, memory).use { check(it.currentAccessPermission.isOwnerPermission) }
     }
 
@@ -507,8 +513,42 @@ object PdfTools {
         try { doc.bake(true, true); doc.saveChecked(out, "garbage=2,compress,encrypt=keep", password) } finally { doc.destroy() }
     }
 
-    /** What [sanitise] removed, for the summary shown afterwards. */
-    class Sanitised(val removed: List<String>)
+    /** What [sanitise] removed, and anything still found in the saved copy, for the summary shown afterwards. */
+    class Sanitised(val removed: List<String>, val retained: List<String> = emptyList())
+
+    private val RISKY_ACTIONS = setOf("JavaScript", "Launch", "ImportData", "SubmitForm", "ResetForm", "Rendition", "GoToE", "GoToR")
+    private fun risky(a: PDFObject?): Boolean = a != null && a.isDictionary && a.get("S").asName() in RISKY_ACTIONS
+
+    /** Removes actions and associated files from a form field and its parents. */
+    private fun cleanField(o: PDFObject, removed: MutableSet<String>, depth: Int = 0) {
+        if (depth > 32 || !o.isDictionary) return
+        if (o.get("AA").isDictionary) { o.delete("AA"); removed.add("Field and annotation actions") }
+        if (risky(o.get("A"))) { o.delete("A"); removed.add("Scripts and actions in links and fields") }
+        if (o.get("AF").let { it.isArray || it.isDictionary }) { o.delete("AF"); removed.add("Associated files") }
+        val kids = o.get("Kids"); if (kids.isArray) for (k in 0 until kids.size()) cleanField(kids.get(k).resolve(), removed, depth + 1)
+    }
+
+    /** Looks through a saved copy for anything the cleaner is meant to have removed. */
+    private fun leftovers(path: String, password: String?): List<String> {
+        val doc = openPdf(path, password)
+        val found = linkedSetOf<String>()
+        try {
+            val root = doc.trailer.get("Root")
+            if (root.get("Names").let { it.isDictionary && (it.get("EmbeddedFiles").isDictionary || it.get("JavaScript").isDictionary) }) found.add("Attached files or scripts")
+            if (root.get("AF").let { it.isArray || it.isDictionary }) found.add("Associated files")
+            for (i in 0 until doc.countPages()) {
+                val pg = doc.findPage(i)
+                if (pg.get("AF").let { it.isArray || it.isDictionary }) found.add("Associated files")
+                val annots = pg.get("Annots"); if (!annots.isArray) continue
+                for (k in 0 until annots.size()) { val a = annots.get(k).resolve()
+                    if (a.get("Subtype").asName() == "FileAttachment") found.add("File attachments on pages")
+                    if (a.get("AA").isDictionary || risky(a.get("A"))) found.add("Actions in links and fields")
+                    if (a.get("AF").let { it.isArray || it.isDictionary }) found.add("Associated files")
+                }
+            }
+        } finally { doc.destroy() }
+        return found.toList()
+    }
 
     /**
      * Strips hidden data: document properties, XMP metadata, JavaScript, embedded files, page
@@ -532,18 +572,27 @@ object PdfTools {
                 if (names.get("EmbeddedFiles").isDictionary) { names.delete("EmbeddedFiles"); removed.add("Attached files") }
             }
             if (root.get("PieceInfo").isDictionary) { root.delete("PieceInfo"); removed.add("Private application data") }
+            if (root.get("AF").let { it.isArray || it.isDictionary }) { root.delete("AF"); removed.add("Associated files") }
+            root.get("AcroForm").let { form -> if (form.isDictionary) { val fs = form.get("Fields"); if (fs.isArray) for (k in 0 until fs.size()) cleanField(fs.get(k).resolve(), removed) } }
             for (i in 0 until doc.countPages()) {
                 val pg = doc.findPage(i)
+                if (pg.get("AF").let { it.isArray || it.isDictionary }) { pg.delete("AF"); removed.add("Associated files") }
                 if (pg.get("Thumb").isStream) { pg.delete("Thumb"); removed.add("Page thumbnails") }
                 if (pg.get("PieceInfo").isDictionary) { pg.delete("PieceInfo"); removed.add("Private application data") }
                 if (pg.get("AA").isDictionary) { pg.delete("AA"); removed.add("Page actions") }
                 val annots = pg.get("Annots")
                 if (annots.isArray) {
+                    for (k in annots.size() - 1 downTo 0) {
+                        val a = annots.get(k).resolve()
+                        if (a.get("Subtype").asName() == "FileAttachment") { annots.delete(k); removed.add("File attachments on pages"); continue }
+                        cleanField(a, removed)
+                    }
                     if (removeComments) {
                         var kept = 0
                         for (k in annots.size() - 1 downTo 0) {
                             val a = annots.get(k)
-                            if (a.get("Subtype").asName() == "Widget") { kept++; continue }
+                            // Form fields and ordinary navigation links stay; comments and markup go.
+                            if (a.get("Subtype").asName() in setOf("Widget", "Link")) { kept++; continue }
                             annots.delete(k); removed.add("Comments and markup")
                         }
                         if (kept == 0) pg.delete("Annots")
@@ -556,7 +605,7 @@ object PdfTools {
             }
             doc.saveChecked(out, "garbage=4,compress,clean,encrypt=keep", password)
         } finally { doc.destroy() }
-        return Sanitised(removed.toList())
+        return Sanitised(removed.toList(), leftovers(out, password))
     }
 
     fun setMetadata(input: String, out: String, title: String, author: String, subject: String, keywords: String) {
@@ -694,7 +743,7 @@ object PdfTools {
     }
 
     /** fit: true = each page is A4 with the picture centred, false = page matches the picture. */
-    fun imagesToPdf(images: List<String>, out: String, fit: Boolean, quality: Int = 85, paper: String = "A4", dpi: Int = 220, colour: String = "Colour", progress: (Int, Int) -> Unit = { _, _ -> }) {
+    fun imagesToPdf(images: List<String>, out: String, fit: Boolean, quality: Int = 85, paper: String = "A4", dpi: Int = 220, colour: String = "Colour", progress: (Int, Int) -> Unit = { _, _ -> }, fullPage: Boolean = false) {
         require(images.isNotEmpty()) { "Choose at least one readable image" }
         val doc = PDFDocument()
         try {
@@ -722,7 +771,7 @@ object PdfTools {
                         val bytes = ByteArrayOutputStream()
                         val lossless = quality == 100 || adjusted.hasAlpha()
                         check(adjusted.compress(if (lossless) Bitmap.CompressFormat.PNG else Bitmap.CompressFormat.JPEG, quality, bytes))
-                        addImagePage(doc, bytes.toByteArray(), bmp.width, bmp.height, fit, paper)
+                        addImagePage(doc, bytes.toByteArray(), bmp.width, bmp.height, fit, paper, fullPage)
                     } finally { if (adjusted !== bmp) adjusted.recycle() }
                 } finally { bmp.recycle() }
             }
@@ -730,7 +779,7 @@ object PdfTools {
         } finally { doc.destroy() }
     }
 
-    fun addImagePage(doc: PDFDocument, jpeg: ByteArray, w: Int, h: Int, fit: Boolean, paper: String = "A4") {
+    fun addImagePage(doc: PDFDocument, jpeg: ByteArray, w: Int, h: Int, fit: Boolean, paper: String = "A4", fullPage: Boolean = false) {
         val img = Image(jpeg)
         try {
             val ref = doc.addImage(img)
@@ -739,7 +788,8 @@ object PdfTools {
                 val land = w > h
                 val (short, long) = when (paper) { "Letter" -> 612f to 792f; "A3" -> 842f to 1191f; else -> 595f to 842f }
                 pw = if (land) long else short; ph = if (land) short else long
-                val k = min((pw - 36f) / w, (ph - 36f) / h); dw = w * k; dh = h * k
+                val margin = if (fullPage) 0f else 36f
+                val k = min((pw - margin) / w, (ph - margin) / h); dw = w * k; dh = h * k
             } else {
                 val k = min(1f, 1440f / max(w, h)).let { if (max(w, h) * it < 400f) 400f / max(w, h) else it }
                 pw = w * k; ph = h * k; dw = pw; dh = ph
@@ -774,9 +824,11 @@ object PdfTools {
         val d = PdfDoc.open(input, password, trackRevision = false)
         try {
             require(d.copyAllowed) { "This PDF restricts copying" }
-            File(out).bufferedWriter().use { w ->
-                for (i in 0 until d.pageCount) { uk.jj.pdfpro.ui.ToolJobs.checkpoint(); w.write(d.pageText(i)); w.write("\n\u000C\n") }
-            }
+            val failed = ArrayList<Int>(); var any = false
+            val pages = (0 until d.pageCount).map { i -> uk.jj.pdfpro.ui.ToolJobs.checkpoint(); runCatching { d.text(i).asText() }.getOrElse { failed.add(i + 1); "" }.also { if (it.isNotBlank()) any = true } }
+            check(failed.isEmpty()) { "Text on page ${failed.joinToString()} couldn't be read, so nothing was saved" }
+            check(any) { "No text was found. This looks like a scan: use Make searchable first" }
+            File(out).bufferedWriter().use { w -> for (t in pages) { w.write(t); w.write("\n\u000C\n") } }
         } finally { d.close() }
     }
 }

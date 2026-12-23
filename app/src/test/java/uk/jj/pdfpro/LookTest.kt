@@ -39,11 +39,11 @@ class LookTest {
                 ProBackground {
                     Column {
                         Row(Modifier.padding(20.dp)) { Wordmark(28f) }
-                        ProHeader("Tools", "19 tools, all included")
+                        ProHeader("Tools", "${uk.jj.pdfpro.ui.T.entries.size} tools, all included")
                         ProSection("Create")
                         val items = listOf(Triple(ProIcons.Scan, "Scan to PDF", Hue.Gold), Triple(ProIcons.Edit, "Edit text", Hue.Blue), Triple(ProIcons.Shield, "Add a password", Hue.Coral), Triple(ProIcons.Word, "PDF to Word", Hue.Violet), Triple(ProIcons.Compress, "Compress", Hue.Green), Triple(ProIcons.Merge, "Merge", Hue.Blue))
                         for (row in items.chunked(2)) Row(Modifier.padding(horizontal = 16.dp, vertical = 6.dp), horizontalArrangement = Arrangement.spacedBy(12.dp)) {
-                            for ((i, t, h) in row) ToolTile(i, t, h, Modifier.weight(1f).height(140.dp), "A short line about what it does.") {}
+                            for ((i, t, h) in row) ToolTile(i, t, h, Modifier.weight(1f).height(140.dp), uk.jj.pdfpro.ui.T.entries.firstOrNull { it.title == t }?.about ?: "Change the words on a page, right in the reader.") {}
                         }
                     }
                 }

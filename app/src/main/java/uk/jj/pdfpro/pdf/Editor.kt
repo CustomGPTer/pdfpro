@@ -99,18 +99,39 @@ object Editor {
         else -> if (bold) "Helvetica-Bold" else "Helvetica"
     }
 
-    /** Breaks [text] into lines no wider than [width], keeping the writer's own line breaks. */
-    fun wrap(text: String, width: Float, size: Float, fontName: String): List<String> {
+    /** Breaks [text] into lines no wider than [width], keeping the writer's own line breaks. Words too long for a line are split. */
+    fun wrap(text: String, width: Float, size: Float, fontName: String): List<String> = wrap(text, width) { PdfTools.measure(it, size, fontName) }
+
+    /** Wrapping with any measure, so it can be checked without a font engine. */
+    fun wrap(text: String, width: Float, measure: (String) -> Float): List<String> {
         val out = ArrayList<String>()
+        fun pieces(word: String): List<String> {
+            if (measure(word) <= width) return listOf(word)
+            // Break by whole characters (never inside a surrogate pair) so no line is wider than the area.
+            val parts = ArrayList<String>(); var cur = StringBuilder(); var i = 0
+            while (i < word.length) {
+                val n = Character.charCount(word.codePointAt(i)); val ch = word.substring(i, i + n)
+                if (cur.isNotEmpty() && measure(cur.toString() + ch) > width) { parts.add(cur.toString()); cur = StringBuilder() }
+                cur.append(ch); i += n
+            }
+            if (cur.isNotEmpty()) parts.add(cur.toString())
+            return parts
+        }
         for (para in text.split('\n')) {
             var line = ""
-            for (word in para.split(' ').filter { it.isNotEmpty() }) {
+            for (word in para.split(' ').filter { it.isNotEmpty() }.flatMap(::pieces)) {
                 val trial = if (line.isEmpty()) word else "$line $word"
-                if (line.isNotEmpty() && PdfTools.measure(trial, size, fontName) > width) { out.add(line); line = word } else line = trial
+                if (line.isNotEmpty() && measure(trial) > width) { out.add(line); line = word } else line = trial
             }
             out.add(line)
         }
         return out
+    }
+
+    /** Edits that work through a temporary redaction must not consume the user's own marks on the page. */
+    private fun requireNoMarks(d: PdfDoc, page: Int) {
+        val marks = runCatching { d.pdfPage(page)?.annotations.orEmpty().count { it.type == PDFAnnotation.TYPE_REDACT } }.getOrDefault(0)
+        if (marks > 0) throw EditRefused("This page has redaction marks waiting. Apply or remove them first, then make this edit.")
     }
 
     /**
@@ -139,6 +160,7 @@ object Editor {
     fun replaceParagraph(d: PdfDoc, para: ParagraphInfo, newText: String, family: String, bold: Boolean, size: Float, color: Int, align: String): Boolean {
         val font = fontFor(family, bold)
         lastNote = null
+        requireNoMarks(d, para.page)
         val ok = d.operation("Edit text") { pdf ->
             val pg = d.pdfPage(para.page) ?: return@operation false
             val limit = roomBelow(d, para)
@@ -184,11 +206,14 @@ object Editor {
         return ok
     }
 
-    /** Adds new text to the page itself (not as a note), wrapped to [width], starting at the top-left corner given. */
-    fun addText(d: PdfDoc, page: Int, x: Float, top: Float, width: Float, text: String, family: String, bold: Boolean, size: Float, color: Int, align: String): Boolean {
+    /** Adds new text to the page itself (not as a note), wrapped to [width] inside [height], starting at the top-left corner given. */
+    fun addText(d: PdfDoc, page: Int, x: Float, top: Float, width: Float, text: String, family: String, bold: Boolean, size: Float, color: Int, align: String, height: Float = Float.MAX_VALUE): Boolean {
         val font = fontFor(family, bold)
+        val lines = wrap(text.trim(), width, size, font)
+        val needed = size * 0.9f + (lines.size - 1).coerceAtLeast(0) * size * 1.25f + size * 0.3f
+        val pageBottom = runCatching { d.pdfPage(page)?.bounds?.y1 }.getOrNull() ?: Float.MAX_VALUE
+        if (top + needed > minOf(top + height, pageBottom)) throw EditRefused("That text needs more room than the area you drew. Draw a bigger area or use smaller text.")
         return d.operation("Add text") { pdf ->
-            val lines = wrap(text.trim(), width, size, font)
             val placed = lines.mapIndexed { i, t ->
                 val w = PdfTools.measure(t, size, font)
                 val lx = when (align) { "centre" -> x + (width - w) / 2f; "right" -> x + width - w; else -> x }
@@ -206,6 +231,7 @@ object Editor {
             "mono" -> if (line.bold) "Courier-Bold" else "Courier"
             else -> if (line.bold) "Helvetica-Bold" else "Helvetica"
         }
+        requireNoMarks(d, line.page)
         val ok = d.operation("Edit text") { pdf ->
             val pg = d.pdfPage(line.page) ?: return@operation false
             val a = pg.createAnnotation(PDFAnnotation.TYPE_REDACT)
@@ -276,8 +302,16 @@ object Editor {
         return images(d, page, true).firstOrNull { abs(it.rect.left - hit.rect.left) < 0.5f && abs(it.rect.top - hit.rect.top) < 0.5f && abs(it.rect.width() - hit.rect.width()) < 0.5f }
     }
 
+    /** Removal works on an area, so it is refused when another picture overlaps the chosen one. */
+    fun requireAlone(d: PdfDoc, page: Int, rect: RectF) {
+        val others = images(d, page, false).filterNot { abs(it.rect.left - rect.left) < 0.5f && abs(it.rect.top - rect.top) < 0.5f && abs(it.rect.width() - rect.width()) < 0.5f && abs(it.rect.height() - rect.height()) < 0.5f }
+        if (others.any { RectF.intersects(it.rect, rect) }) throw EditRefused("This picture overlaps another picture, so it can't be removed or lifted on its own.")
+    }
+
     /** Deletes the picture inside [rect] from the page content (text and line art are kept). */
     fun removeImage(d: PdfDoc, page: Int, rect: RectF): Boolean {
+        requireNoMarks(d, page)
+        requireAlone(d, page, rect)
         val ok = d.operation("Remove picture") {
             val pg = d.pdfPage(page) ?: return@operation false
             val a = pg.createAnnotation(PDFAnnotation.TYPE_REDACT)
@@ -455,7 +489,7 @@ object PageOps {
 
     fun insertFrom(d: PdfDoc, at: Int, path: String, password: String? = null) = d.operation("Insert pages") { pdf ->
         val o = PdfTools.openPdf(path, password, Document.PERMISSION_ASSEMBLE)
-        try { for (i in 0 until o.countPages()) pdf.graftPage(at + i, o, i) } finally { o.destroy() }
+        try { PageCopy.copy(o, (0 until o.countPages()).toList(), pdf, at) } finally { o.destroy() }
     }
 
     fun crop(d: PdfDoc, pages: List<Int>, left: Float, top: Float, right: Float, bottom: Float) = d.operation("Crop pages") {
@@ -464,8 +498,8 @@ object PageOps {
             val b = pg.bounds
             val r = Rect(b.x0 + left, b.y0 + top, b.x1 - right, b.y1 - bottom)
             if (r.x1 - r.x0 < 20f || r.y1 - r.y0 < 20f) continue
-            val t = r.transform(Matrix.Inverted(pg.transform))
-            pg.setCropBox(Rect(min(t.x0, t.x1), min(t.y0, t.y1), max(t.x0, t.x1), max(t.y0, t.y1)))
+            // The engine converts from the upright page itself, so the box is passed as shown on screen.
+            pg.setCropBox(r)
         }
     }
 }

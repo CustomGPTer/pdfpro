@@ -10,6 +10,7 @@ import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
 import androidx.biometric.BiometricManager
 import androidx.biometric.BiometricPrompt
+import androidx.compose.foundation.horizontalScroll
 import androidx.compose.foundation.layout.BoxWithConstraints
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
@@ -131,6 +132,11 @@ class MainActivity : FragmentActivity() {
         val away = leftAt > 0 && System.currentTimeMillis() - leftAt > 60_000
         if (App.prefs.appLock && away && !locked) { locked = true; unlock() }
         if (away && (privateUnlocked || Vault.isOpen)) relockVault()
+        if (App.prefs.long("vaultSealError") > 0 && !Vault.isOpen) App.instance.scope.launch {
+            val sealed = withContext(Dispatchers.IO) { runCatching { Vault.seal() }.isSuccess }
+            if (sealed) App.prefs.remove("vaultSealError") else toast("Some vault documents still aren't encrypted. Free some space so PDF Pro can finish.")
+        }
+        App.prefs.str("vaultLostEdits").takeIf { it.isNotEmpty() }?.let { name -> App.prefs.remove("vaultLostEdits"); toast("The latest unsaved edits to $name couldn't be kept when the vault locked.") }
     }
 
     override fun onPause() { super.onPause(); leftAt = System.currentTimeMillis(); Reader.saveAll(); uk.jj.pdfpro.extras.Drive.sync(this) }
@@ -174,11 +180,18 @@ class MainActivity : FragmentActivity() {
             if (i < open.size) {
                 val s = open[i]
                 val close = { discard: Boolean -> Reader.closeTab(s, discard = discard) { next(i + 1) } }
+                // If a save fails, the edits are written as a separate document in the vault folder, so they
+                // are sealed with the vault rather than lost.
                 if (s.doc == null || s !in Reader.sessions) close(true)
-                else s.save(failed = { close(true) }, then = { close(false) })
+                else s.save(failed = { s.preserveEdits { kept -> if (!kept) App.prefs.set("vaultLostEdits", s.name); close(true) } }, then = { close(false) })
                 return
             }
-            App.instance.scope.launch { withContext(Dispatchers.IO) { runCatching { Vault.lock() } }; Library.scan() }
+            App.instance.scope.launch {
+                val sealed = withContext(Dispatchers.IO) { runCatching { Vault.lock() }.isSuccess }
+                if (sealed) App.prefs.remove("vaultSealError") else App.prefs.set("vaultSealError", System.currentTimeMillis())
+                Library.scan()
+                if (!sealed) toast("The vault is locked, but some documents couldn't be encrypted yet. Free some space; PDF Pro tries again next time.")
+            }
         }
         next(0)
     }
@@ -223,7 +236,7 @@ class MainActivity : FragmentActivity() {
             "uk.jj.pdfpro.SCAN", "uk.jj.pdfpro.SIGN" -> { launchAction = intent.action; Reader.hide(); return }
             "uk.jj.pdfpro.RECENT" -> {
                 val last = File(App.prefs.str("lastOpenedPath"))
-                if (last.isFile) Reader.open(last.path) else toast("No recent document yet.")
+                if (last.isFile && !uk.jj.pdfpro.pdf.VersionHistory.isPrivate(last.path)) Reader.open(last.path) else toast("No recent document yet.")
                 return
             }
         }
@@ -390,9 +403,13 @@ class MainActivity : FragmentActivity() {
     private fun OpenTabs() {
         val visible = Reader.sessions.filter { !it.isPrivate || privateUnlocked }
         if (visible.isEmpty()) return
-        Row(Modifier.padding(horizontal = 12.dp), verticalAlignment = Alignment.CenterVertically) {
-            Text("Open:", style = MaterialTheme.typography.labelMedium)
-            for (s in visible) TextButton(onClick = { Reader.current = s }) { Text(s.name.removeSuffix(".pdf").take(18), maxLines = 1) }
+        // Scrolls sideways so every tab is reachable on a narrow phone, and each can be closed from here.
+        Row(Modifier.horizontalScroll(androidx.compose.foundation.rememberScrollState()).padding(horizontal = 12.dp), verticalAlignment = Alignment.CenterVertically) {
+            Text("Open (${visible.size} of 6):", style = MaterialTheme.typography.labelMedium)
+            for (s in visible) {
+                TextButton(onClick = { Reader.current = s }) { Text(s.name.removeSuffix(".pdf").take(18), maxLines = 1) }
+                androidx.compose.material3.IconButton(onClick = { Reader.closeTab(s) }) { Text("✕") }
+            }
         }
     }
 }

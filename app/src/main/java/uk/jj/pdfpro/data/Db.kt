@@ -85,6 +85,21 @@ class Db(ctx: Context) : SQLiteOpenHelper(ctx, "library.db", null, 2) {
 
     private val cols = "path,name,size,mtime,pages,fav,lastOpened,lastPage,tags,source,driveId,indexed,colourMode,viewMode,zoom"
 
+    /** Vault paths are recognised by where they are, whatever a database row says about them. */
+    private val privatePrefix: String get() = uk.jj.pdfpro.App.privateDir().canonicalPath + java.io.File.separator
+    private fun isPrivatePath(path: String) = runCatching { java.io.File(path).canonicalPath.startsWith(privatePrefix) }.getOrDefault(false)
+
+    /** Marks any row inside the vault folder as private and removes its stored text. */
+    fun repairPrivate() {
+        val db = writableDatabase
+        db.beginTransaction()
+        try {
+            db.execSQL("UPDATE files SET source='private', indexed=0 WHERE path LIKE ? AND source<>'private'", arrayOf(privatePrefix + "%"))
+            db.execSQL("DELETE FROM pagetext WHERE path LIKE ?", arrayOf(privatePrefix + "%"))
+            db.setTransactionSuccessful()
+        } finally { db.endTransaction() }
+    }
+
     private fun query(where: String, args: Array<String> = emptyArray(), order: String = "name COLLATE NOCASE", limit: Int = 0): List<PdfFile> {
         val out = ArrayList<PdfFile>()
         val sql = "SELECT $cols FROM files WHERE $where ORDER BY $order" + if (limit > 0) " LIMIT $limit" else ""
@@ -97,7 +112,7 @@ class Db(ctx: Context) : SQLiteOpenHelper(ctx, "library.db", null, 2) {
     fun recent(limit: Int = 60): List<PdfFile> = query("lastOpened>0 AND source IN ('phone','drive')", order = "lastOpened DESC", limit = limit)
     fun favourites(): List<PdfFile> = query("fav=1 AND source IN ('phone','drive')")
     fun file(path: String): PdfFile? = query("path=?", arrayOf(path)).firstOrNull()
-    fun byName(q: String): List<PdfFile> = query("name LIKE ? AND source IN ('phone','drive')", arrayOf("%$q%"), limit = 200)
+    fun byName(q: String): List<PdfFile> = query("name LIKE ? AND source IN ('phone','drive') AND path NOT LIKE ?", arrayOf("%$q%", privatePrefix + "%"), limit = 200)
     fun withTag(tag: String): List<PdfFile> = query("(','||tags||',') LIKE ? AND source IN ('phone','drive')", arrayOf("%,$tag,%"))
     fun unindexed(limit: Int): List<PdfFile> = query("indexed=0 AND source='phone'", order = "lastOpened DESC, mtime DESC", limit = limit)
     fun withoutPageCount(limit: Int): List<PdfFile> = query("pages=0 AND source IN ('phone','private','drive')", order = "lastOpened DESC, mtime DESC", limit = limit)
@@ -403,7 +418,7 @@ class Db(ctx: Context) : SQLiteOpenHelper(ctx, "library.db", null, 2) {
         db.beginTransaction()
         try {
             val current = file(path)
-            if (current == null || current.source != "phone" || current.mtime != expectedMtime) return
+            if (current == null || current.source != "phone" || current.mtime != expectedMtime || isPrivatePath(path)) return
             db.delete("pagetext", "path=?", arrayOf(path))
             val st = db.compileStatement("INSERT INTO pagetext(path,page,body) VALUES(?,?,?)")
             for ((page, body) in pages) {
@@ -425,7 +440,7 @@ class Db(ctx: Context) : SQLiteOpenHelper(ctx, "library.db", null, 2) {
         try {
             readableDatabase.rawQuery(
                 "SELECT t.path, t.page, snippet(pagetext, '', '', '…', -1, 14), f.name FROM pagetext t JOIN files f ON f.path=t.path " +
-                    "WHERE pagetext MATCH ? AND f.source IN ('phone','drive') LIMIT $limit", arrayOf(match)
+                    "WHERE pagetext MATCH ? AND f.source IN ('phone','drive') AND t.path NOT LIKE ? LIMIT $limit", arrayOf(match, privatePrefix + "%")
             ).use { c ->
                 while (c.moveToNext()) out.add(TextHit(c.getString(0), c.getString(3), c.getInt(1), c.getString(2).replace('\n', ' ')))
             }

@@ -63,11 +63,15 @@ object VersionHistory {
      */
     fun restore(path: String, version: Version) {
         val target = File(path)
-        keep(target, "Before restoring an earlier version")
         val tmp = File(target.parentFile, ".pdfpro-restore-${System.currentTimeMillis()}.part")
         try {
+            // Stage the chosen version first: keeping the current file can prune the oldest copy, which may be this one.
             version.file.copyTo(tmp, overwrite = true)
-            check(tmp.length() > 0) { "The saved version is empty" }
+            check(tmp.length() > 0 && tmp.length() == version.size) { "The saved version could not be copied" }
+            java.io.RandomAccessFile(tmp, "rw").use { it.fd.sync() }
+            keep(target, "Before restoring an earlier version")
+            if (enabled && !isPrivate(target.path) && list(path).none { it.size == target.length() && sameBytes(it.file, target) })
+                throw IllegalStateException("The current version could not be kept, so nothing was changed")
             Files.move(tmp.toPath(), target.toPath(), StandardCopyOption.ATOMIC_MOVE, StandardCopyOption.REPLACE_EXISTING)
         } finally { tmp.delete() }
     }

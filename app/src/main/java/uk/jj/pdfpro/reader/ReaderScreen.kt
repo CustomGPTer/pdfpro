@@ -182,7 +182,7 @@ fun ReaderScreen(s: Session, speaker: Speaker, onBack: () -> Unit) {
                         IconButton(onClick = onBack) { Icon(Icons.AutoMirrored.Filled.ArrowBack, "Back") }
                         Column(Modifier.weight(1f)) {
                             Text(s.name.removeSuffix(".pdf"), maxLines = 1, overflow = TextOverflow.Ellipsis, style = MaterialTheme.typography.titleMedium)
-                            Text("Page ${s.page + 1} of ${s.pageCount}" + if (s.unsaved) "  ·  not saved" else "", style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                            Text(when { s.pageCount > 0 -> "Page ${s.page + 1} of ${s.pageCount}" + if (s.unsaved) "  ·  not saved" else ""; s.loading -> "Opening…"; s.error != null -> "Couldn't open"; else -> "Locked" }, style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
                         }
                         IconButton(onClick = { searching = true }) { Icon(Icons.Default.Search, "Search") }
                         IconButton(onClick = { panel = Panel.CONTENTS }) { Icon(Icons.Default.Menu, "Contents") }
@@ -298,11 +298,16 @@ fun ReaderScreen(s: Session, speaker: Speaker, onBack: () -> Unit) {
         ChoiceDialog("Show beside this document", others.map { it.name }, -1, { sideBySide = false }) { i -> Reader.split = others[i] }
     }
     if (versions) uk.jj.pdfpro.ui.VersionsDialog(s.path, s.name, true) { versions = false }
-    if (confirmRedact) ConfirmDialog("Apply redactions?", "Everything under the redaction marks in this document is removed for good and replaced with black boxes. This cannot be undone after you save.", "Redact", { confirmRedact = false }) {
+    if (confirmRedact) ConfirmDialog("Apply redactions?", "Everything under the redaction marks is removed and replaced with black boxes, and form fields under the marks are cleared. This cannot be undone after you save.\n\nEarlier copies in Version history still contain the original, and so does the file until you save. To share, use Save a copy after applying, and delete earlier versions in Version history if they shouldn't be kept.", "Redact", { confirmRedact = false }) {
         scope.launch {
-            val n = s.read { it.applyRedactions(-1, true) } ?: 0
+            val outcome = s.read { d -> runCatching { d.applyRedactions(-1, true) to d.lastClearedFields } }
             s.afterChange(-1)
-            ctx.toast(if (n > 0) "$n redaction${if (n == 1) "" else "s"} applied. Save to make it permanent." else "There are no redaction marks to apply.")
+            val result = outcome?.getOrNull()
+            ctx.toast(when {
+                outcome == null || result == null -> "The redactions could not be applied: ${outcome?.exceptionOrNull()?.message ?: "the document couldn't be changed"}. Nothing was removed."
+                result.first > 0 -> "${result.first} redaction${if (result.first == 1) "" else "s"} applied${if (result.second > 0) ", ${result.second} form field${if (result.second == 1) "" else "s"} cleared" else ""}. Save to make it permanent, then check the copy you share."
+                else -> "There are no redaction marks to apply."
+            })
         }
     }
 
@@ -514,7 +519,7 @@ private fun ReaderDialogs(s: Session, onPanel: (Panel) -> Unit) {
             "The paragraph is reset in a standard font, wrapped to its original width.", close,
         ) { text, family, bold, size, color, align -> close(); s.edit(d.para.page) { if (uk.jj.pdfpro.pdf.Editor.replaceParagraph(it, d.para, text, family, bold, size, color, align)) uk.jj.pdfpro.pdf.Editor.lastNote?.let { n -> s.toast = n } } }
         is RDialog.AddText -> TextStyleDialog("Add text", "", "sans", false, 11f, android.graphics.Color.BLACK, "left", "Add", "The text becomes part of the page, not a note.", close) { text, family, bold, size, color, align ->
-            close(); if (text.isNotBlank()) s.edit(d.page) { uk.jj.pdfpro.pdf.Editor.addText(it, d.page, d.rect.left, d.rect.top, d.rect.width().coerceAtLeast(40f), text, family, bold, size, color, align) }
+            close(); if (text.isNotBlank()) s.edit(d.page) { uk.jj.pdfpro.pdf.Editor.addText(it, d.page, d.rect.left, d.rect.top, d.rect.width().coerceAtLeast(40f), text, family, bold, size, color, align, if (d.rect.height() >= 20f) d.rect.height() else Float.MAX_VALUE) }
         }
         is RDialog.EditLine -> {
             val f = remember(d) { Field("Text", d.line.text, lines = 2) }
@@ -530,7 +535,8 @@ private fun ReaderDialogs(s: Session, onPanel: (Panel) -> Unit) {
                 val full = s.read { Editor.imageAt(it, h.page, h.rect.centerX(), h.rect.centerY(), true) }
                 val png = full?.png
                 if (png == null) ctx.toast("That picture could not be lifted.") else {
-                    s.edit(h.page) { if (Editor.removeImage(it, h.page, h.rect)) it.addImageStamp(h.page, h.rect, png, "") }
+                    // One change: if the stamp can't be made, the picture stays where it was.
+                    s.edit(h.page) { Editor.requireAlone(it, h.page, h.rect); check(it.liftPicture(h.page, h.rect, png)) { "The picture could not be lifted" } }
                     s.pickTool(s.tool); ctx.toast("Tap the picture, then drag it or pull its corner.")
                 }
             }

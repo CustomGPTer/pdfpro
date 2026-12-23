@@ -63,7 +63,7 @@ import java.text.SimpleDateFormat
 import java.util.Date
 import java.util.Locale
 
-private enum class T(val title: String, val about: String, val section: String) {
+internal enum class T(val title: String, val about: String, val section: String) {
     BLANK("Blank PDF", "Choose a paper size, orientation and page count.", "Create"),
     SCAN("Scan to PDF", "Photograph paper with the camera. Edges are found and straightened, and the text is made searchable.", "Create"),
     IMG2PDF("Pictures to PDF", "Turn photos or screenshots into one PDF.", "Create"),
@@ -183,7 +183,7 @@ fun ToolsTab(shortcut: String? = null, consumed: () -> Unit = {}, scanHub: Boole
                 val pagesIn = if (scanMode == "ID card") listOf(withContext(kotlinx.coroutines.Dispatchers.Default) { composeIdCard(images, File(dir, "card.jpg")) }) else images
                 // An ID card page is already drawn at real size on A4, so it goes in as A4 whatever paper is chosen.
                 val idCard = scanMode == "ID card"
-                withContext(MuBg) { PdfTools.imagesToPdf(pagesIn.map { it.path }, raw.path, idCard || paper != "Image size", quality, if (idCard) "A4" else paper, dpi, colour, progress) }
+                withContext(MuBg) { PdfTools.imagesToPdf(pagesIn.map { it.path }, raw.path, idCard || paper != "Image size", quality, if (idCard) "A4" else paper, dpi, colour, progress, fullPage = idCard) }
                 val target = Library.uniqueFile(out, "Scan " + (if (scanMode == "Document") "" else "$scanMode ") + SimpleDateFormat("yyyy-MM-dd HHmm", Locale.UK).format(Date()) + ".pdf")
                 val message = if (scanScript == "Off") {
                     raw.copyTo(target)
@@ -248,7 +248,8 @@ fun ToolsTab(shortcut: String? = null, consumed: () -> Unit = {}, scanHub: Boole
             when (it) { "Receipt" -> { paper = "Image size"; colour = "Greyscale" }; "Whiteboard" -> { paper = "Image size"; colour = "Colour" }; else -> paper = "A4" }
         }
         if (scanMode == "ID card") Text("Scan the front, then the back. Both sides go on one A4 page at their real size.", style = MaterialTheme.typography.bodySmall)
-        options("Paper", listOf("A4", "A3", "Letter", "Image size"), paper) { paper = it }
+        // ID cards are always laid out at real size on A4, so the paper choice doesn't apply to them.
+        if (scanMode != "ID card") options("Paper", listOf("A4", "A3", "Letter", "Image size"), paper) { paper = it }
         options("Colour", listOf("Colour", "Greyscale", "Black and white"), colour) { colour = it }
         options("Resolution limit (dpi)", listOf("150", "200", "300"), dpi.toString()) { dpi = it.toInt() }
         options("Image quality (%)", listOf("65", "85", "100"), quality.toString()) { quality = it.toInt() }
@@ -407,13 +408,12 @@ fun ToolsTab(shortcut: String? = null, consumed: () -> Unit = {}, scanHub: Boole
                     else -> params = Triple(t, files, passwords)
                 }
             }
-            if (t == T.UNLOCK) proceed(emptyMap()) else {
-                inputRequest = PdfInputRequest(
-                    files.map { File(it.path) },
-                    warnSigned = t in setOf(T.MERGE, T.FLATTEN, T.OCR, T.SPLIT, T.COMPRESS, T.PROTECT, T.NUMBERS, T.HEADFOOT, T.WATERMARK),
-                    ready = proceed,
-                )
-            }
+            // Every tool that rewrites a PDF warns about signed input, including cleaning and removing a password.
+            inputRequest = PdfInputRequest(
+                files.map { File(it.path) },
+                warnSigned = t in setOf(T.MERGE, T.FLATTEN, T.OCR, T.SPLIT, T.COMPRESS, T.PROTECT, T.NUMBERS, T.HEADFOOT, T.WATERMARK, T.SANITISE, T.UNLOCK),
+                ready = proceed,
+            )
         }
     }
 
@@ -469,7 +469,9 @@ fun ToolsTab(shortcut: String? = null, consumed: () -> Unit = {}, scanHub: Boole
                     for ((l, v, set) in listOf(Triple("Allow printing", print) { b: Boolean -> print = b }, Triple("Allow copying text", copy) { b: Boolean -> copy = b }, Triple("Allow editing pages", edit) { b: Boolean -> edit = b }, Triple("Allow notes and form filling", annotate) { b: Boolean -> annotate = b }))
                         Row(verticalAlignment = Alignment.CenterVertically) { Text(l, Modifier.weight(1f)); Switch(v, set) }
                 }) {
+                    val restricted = !(print && copy && edit && annotate)
                     if (open.value.isEmpty() && owner.value.isEmpty()) ctx.toast("Enter at least one password.")
+                    else if (restricted && (owner.value.isEmpty() || owner.value == open.value)) ctx.toast("To restrict printing, copying or editing, enter a different password to change permissions. Anyone with that password can change everything.")
                     else { close(); run("Protecting") { p -> batch(files, "protected", progress = p) { input, target -> PdfTools.protect(input.path, target.path, open.value, owner.value, print, copy, edit, annotate, passwords[input.path]) } } }
                 }
             }
@@ -481,18 +483,20 @@ fun ToolsTab(shortcut: String? = null, consumed: () -> Unit = {}, scanHub: Boole
                     close(); run("Removing hidden data") {
                         val target = named(f, "cleaned")
                         val r = withContext(MuBg) { PdfTools.sanitise(f.path, target.absolutePath, passwords[f.path], comments) }
-                        Result(listOf(target), if (r.removed.isEmpty()) "Nothing hidden was found. A clean copy was saved anyway." else "Removed: " + r.removed.joinToString(", ") + ".")
+                        val removedText = if (r.removed.isEmpty()) "Nothing hidden was found." else "Removed: " + r.removed.joinToString(", ") + "."
+                        Result(listOf(target), if (r.retained.isEmpty()) "$removedText The saved copy was checked again." else "$removedText Still present, so not a clean copy: " + r.retained.joinToString(", ") + ". Check it before sharing.")
                     }
                 }
             }
             T.UNLOCK -> {
                 val pw = remember { Field("Current password", password = true) }
-                FormDialog("Remove a password", listOf(pw), "Unlock", onDismiss = close) {
+                if (pw.value.isEmpty()) passwords[f.path]?.let { pw.value = it }
+                FormDialog("Remove a password", listOf(pw), "Unlock", "The copy saved is no longer signed: any digital signature on the original won't apply to it.", onDismiss = close) {
                     close(); run("Unlocking") { val target = named(f, "unlocked"); withContext(MuBg) { PdfTools.unlock(f.path, pw.value, target.absolutePath) }; Result(listOf(target), "Unlocked copy saved.") }
                 }
             }
             T.NUMBERS -> {
-                val fmt = remember { Field("Text ({n} = number, {total} = last page)", "Page {n} of {total}") }
+                val fmt = remember { Field("Text ({n} = number, {total} = last number, {count} = pages numbered)", "Page {n} of {total}") }
                 val start = remember { Field("Start counting at", "1", number = true) }
                 var pos by remember { mutableIntStateOf(0) }; var skip by remember { mutableStateOf(false) }
                 FormDialog("Page numbers", listOf(fmt, start), "Add", onDismiss = close, extra = {
@@ -606,7 +610,8 @@ private fun ScanHub(paper: String, colour: String, script: String, onScan: () ->
 @Composable
 private fun WorkflowEditor(start: uk.jj.pdfpro.pdf.Workflows.Workflow?, onDismiss: () -> Unit, onDelete: (() -> Unit)?, onSave: (uk.jj.pdfpro.pdf.Workflows.Workflow) -> Unit) {
     var name by remember { mutableStateOf(start?.name ?: "") }
-    val steps = remember { androidx.compose.runtime.mutableStateListOf<uk.jj.pdfpro.pdf.Workflows.Step>().apply { start?.steps?.let(::addAll) } }
+    // Edits work on copies of each step, so Cancel leaves the saved workflow exactly as it was.
+    val steps = remember { androidx.compose.runtime.mutableStateListOf<uk.jj.pdfpro.pdf.Workflows.Step>().apply { start?.steps?.map { uk.jj.pdfpro.pdf.Workflows.Step(it.kind, org.json.JSONObject(it.params.toString())) }?.let(::addAll) } }
     var tick by remember { mutableIntStateOf(0) }
     androidx.compose.material3.AlertDialog(
         onDismissRequest = onDismiss, title = { Text(if (start == null) "New workflow" else "Edit workflow") },
@@ -637,7 +642,7 @@ private fun WorkflowEditor(start: uk.jj.pdfpro.pdf.Workflows.Workflow?, onDismis
                                 }
                                 "clean" -> Row(verticalAlignment = Alignment.CenterVertically) { Text("Remove comments too", Modifier.weight(1f)); Switch(p.optBoolean("comments"), { p.put("comments", it); tick++ }) }
                                 "protect" -> androidx.compose.material3.OutlinedTextField(p.optString("password"), { p.put("password", it); tick++ }, Modifier.fillMaxWidth(), singleLine = true,
-                                    label = { Text("Password for the result") }, visualTransformation = androidx.compose.ui.text.input.PasswordVisualTransformation())
+                                    label = { Text(if (p.optString("secret").isNotEmpty() && p.optString("password").isEmpty()) "Password for the result (kept; type to change)" else "Password for the result") }, visualTransformation = androidx.compose.ui.text.input.PasswordVisualTransformation())
                             }
                         }
                     }
@@ -649,7 +654,7 @@ private fun WorkflowEditor(start: uk.jj.pdfpro.pdf.Workflows.Workflow?, onDismis
             }
         },
         confirmButton = {
-            TextButton(enabled = name.isNotBlank() && steps.isNotEmpty() && steps.none { it.kind == "protect" && it.params.optString("password").length < 4 }, onClick = {
+            TextButton(enabled = name.isNotBlank() && steps.isNotEmpty() && steps.none { it.kind == "protect" && it.params.optString("password").length < 4 && it.params.optString("secret").isEmpty() }, onClick = {
                 onSave(uk.jj.pdfpro.pdf.Workflows.Workflow(name.trim(), steps.map { uk.jj.pdfpro.pdf.Workflows.Step(it.kind, org.json.JSONObject(it.params.toString())) }))
             }) { Text("Save") }
         },

@@ -125,7 +125,7 @@ class FileActions(private val ctx: android.content.Context, private val scope: k
     var dialog by mutableStateOf<FileDialog?>(null)
     private fun io(block: () -> Unit) { scope.launch { withContext(Dispatchers.IO) { block() }; Library.changed() } }
     fun favourite(f: PdfFile) = io { App.db.setFavourite(f.path, !f.favourite) }
-    fun clearRecent(f: PdfFile) = io { App.db.clearRecent(f.path) }
+    fun clearRecent(f: PdfFile) = io { App.db.clearRecent(f.path); uk.jj.pdfpro.QuickWidget.fileChanged(f.path, null) }
     fun share(f: PdfFile) = ctx.shareFiles(listOf(File(f.path)))
     fun setPrivate(f: PdfFile, private: Boolean, confirmed: Boolean = false) {
         if (private && !uk.jj.pdfpro.security.Vault.exists) { ctx.toast("Set up the vault first: open Files, then Vault."); return }
@@ -135,16 +135,19 @@ class FileActions(private val ctx: android.content.Context, private val scope: k
             return
         }
         Reader.prepareFileOperation(f.path) { scope.launch {
+        var sealed = true
         val ok = withContext(Dispatchers.IO) {
             val moved = if (private) Drive.leaveSynced(File(f.path)) { Library.setPrivate(f, true) } else Library.setPrivate(f, false)
-            // A document moved into a locked vault is encrypted straight away.
-            if (moved && private && !uk.jj.pdfpro.security.Vault.isOpen) runCatching { uk.jj.pdfpro.security.Vault.seal() }
+            // A document moved into a locked vault is encrypted straight away; a failure is reported, not hidden.
+            sealed = !(moved && private && !uk.jj.pdfpro.security.Vault.isOpen) || runCatching { uk.jj.pdfpro.security.Vault.seal() }.isSuccess
+            if (!sealed) App.prefs.set("vaultSealError", System.currentTimeMillis())
             moved
         }
         if (private && !uk.jj.pdfpro.security.Vault.isOpen) Library.scan()
         ctx.toast(when {
             !ok -> "Could not move the file."
             private && wasSynced -> "Moved to the vault and removed from sync on this device. Existing copies in Drive and on other devices are still there."
+            private && !sealed -> "Moved to the vault, but it couldn't be encrypted yet. Free some space; PDF Pro tries again when you return."
             private -> "Moved to the vault and encrypted."
             else -> "Moved to ${App.outputDir().absolutePath}."
         })
@@ -256,7 +259,8 @@ fun HomeTab(needsAccess: Boolean, onGrant: () -> Unit, onFiles: () -> Unit, onTo
     val recent by produceState(emptyList<PdfFile>(), rev) { value = withContext(Dispatchers.IO) { App.db.recent(40) } }
     val total by produceState(0, rev) { value = withContext(Dispatchers.IO) { App.db.allFiles().size } }
     val openPdf = rememberLauncherForActivityResult(ActivityResultContracts.OpenDocument()) { uri ->
-        if (uri != null) scope.launch {
+        if (uri != null && !Reader.canOpen(null)) ctx.toast("Close a document tab before opening another (maximum six).")
+        else if (uri != null) scope.launch {
             val file = withContext(Dispatchers.IO) { ctx.importUri(uri, File(App.outputDir(), "Opened"), "pdf") }
             if (file != null) {
                 val writable = runCatching { ctx.contentResolver.takePersistableUriPermission(uri, android.content.Intent.FLAG_GRANT_READ_URI_PERMISSION or android.content.Intent.FLAG_GRANT_WRITE_URI_PERMISSION) }.isSuccess

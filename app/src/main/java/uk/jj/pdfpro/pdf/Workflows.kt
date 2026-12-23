@@ -47,6 +47,12 @@ object Workflows {
     fun all(): List<Workflow> {
         val raw = App.prefs.str("workflows")
         if (raw.isBlank()) return STARTERS
+        // Older versions kept the password inside the workflow; move it into protected storage once.
+        if (raw.contains("\"password\"")) runCatching { save(parse(raw)) }
+        return parse(App.prefs.str("workflows"))
+    }
+
+    private fun parse(raw: String): List<Workflow> {
         return runCatching {
             val a = JSONArray(raw)
             (0 until a.length()).map { i ->
@@ -56,7 +62,21 @@ object Workflows {
         }.getOrDefault(STARTERS)
     }
 
-    fun save(list: List<Workflow>) = App.prefs.set("workflows", JSONArray(list.map { it.toJson() }).toString())
+    /** Saves workflows; a remembered password goes to Keystore-protected storage, never into the workflow itself. */
+    fun save(list: List<Workflow>) {
+        for (wf in list) for (step in wf.steps) if (step.kind == "protect") {
+            val pw = step.params.optString("password")
+            if (pw.isNotEmpty()) {
+                val id = step.params.optString("secret").ifEmpty { java.util.UUID.randomUUID().toString() }
+                uk.jj.pdfpro.security.SecretBox.put("workflow:$id", pw)
+                step.params.put("secret", id)
+            }
+            step.params.remove("password")
+        }
+        App.prefs.set("workflows", JSONArray(list.map { it.toJson() }).toString())
+    }
+
+    fun passwordFor(step: Step): String = step.params.optString("password").ifEmpty { step.params.optString("secret").takeIf { it.isNotEmpty() }?.let { uk.jj.pdfpro.security.SecretBox.get("workflow:$it") }.orEmpty() }
 
     /** Runs [wf] on [input] and writes the finished PDF to [output]. [progress] gets (step, steps). */
     suspend fun run(wf: Workflow, input: File, output: File, password: String?, progress: (Int, Int) -> Unit) {
@@ -77,7 +97,7 @@ object Workflows {
                     "headerfooter" -> PdfTools.headerFooter(current.path, next.path, p.optString("header"), p.optString("footer"), 9f, pw)
                     "clean" -> PdfTools.sanitise(current.path, next.path, pw, p.optBoolean("comments"))
                     "flatten" -> PdfTools.flatten(current.path, next.path, pw)
-                    "protect" -> { val newPw = p.optString("password"); PdfTools.protect(current.path, next.path, newPw, newPw, true, true, false, true, pw); pw = newPw }
+                    "protect" -> { val newPw = passwordFor(step); check(newPw.length >= 4) { "Enter the password for this workflow's Add a password step again" }; PdfTools.protect(current.path, next.path, newPw, "", true, true, true, true, pw); pw = newPw }
                     else -> current.copyTo(next, overwrite = true)
                 }
                 check(next.isFile && next.length() > 0) { "${step.title} did not produce a file" }

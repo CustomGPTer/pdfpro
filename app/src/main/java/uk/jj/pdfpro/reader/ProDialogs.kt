@@ -66,11 +66,21 @@ fun FindRedactDialog(s: Session, onDismiss: () -> Unit) {
                 val keys = chosen.filterValues { it }.keys.toSet()
                 val list = words.split(',').map { it.trim() }.filter { it.isNotEmpty() }
                 scope.launch {
-                    val found = s.read { d -> (0 until d.pageCount).map { p -> p to Redactor.find(d, p, keys, list) } } ?: emptyList()
-                    val total = found.sumOf { it.second.size }
-                    if (total > 0) s.edit { d -> for ((p, hits) in found) for ((_, quads) in hits) d.addRedactMark(p, null, quads) }
+                    // Each page is searched on its own, so a page that can't be read is named instead of looking like "no matches".
+                    val found = s.read { d -> (0 until d.pageCount).map { p -> p to runCatching { Redactor.find(d, p, keys, list) }.getOrNull() } }
+                    val failed = found.orEmpty().filter { it.second == null }.map { it.first + 1 }
+                    val hits = found.orEmpty().mapNotNull { (p, h) -> h?.let { p to it } }
+                    val total = hits.sumOf { it.second.size }
+                    val error = if (total > 0) s.editAwait { d -> for ((p, list2) in hits) for ((_, quads) in list2) d.addRedactMark(p, null, quads) } else null
                     busy = false; onDismiss()
-                    ctx.toast(if (total == 0) "Nothing matching was found." else "$total found and marked. Check them, then press Apply redactions.")
+                    ctx.toast(when {
+                        found == null -> "This document couldn't be searched, so nothing was marked."
+                        error != null -> "Matches were found but couldn't be marked: ${error.message ?: "the document couldn't be changed"}."
+                        total == 0 && failed.isEmpty() -> "Nothing matching was found."
+                        total == 0 -> "Nothing matching was found on the pages that could be read. Page ${failed.joinToString()} couldn't be read: check it yourself."
+                        failed.isEmpty() -> "$total found and marked. Check them, then press Apply redactions."
+                        else -> "$total found and marked. Page ${failed.joinToString()} couldn't be read: check it yourself."
+                    })
                 }
             }) { Text("Find") }
         },
@@ -115,7 +125,16 @@ fun FillDetailsDialog(s: Session, onDismiss: () -> Unit, onEditDetails: () -> Un
             if (list.isEmpty()) TextButton(onClick = { onDismiss(); onEditDetails() }) { Text("My details") }
             else TextButton(onClick = {
                 val use = list.filterIndexed { i, _ -> i !in off }
-                scope.launch { s.edit { d -> for (p in use) d.setWidgetText(p.page, p.index, p.value) }; ctx.toast("${use.size} field${if (use.size == 1) "" else "s"} filled.") }
+                scope.launch {
+                    val rejected = ArrayList<String>()
+                    val error = s.editAwait { d -> for (p in use) if (!d.setWidgetText(p.page, p.index, p.value)) rejected.add("${p.label} (page ${p.page + 1})") }
+                    val filled = use.size - rejected.size
+                    ctx.toast(when {
+                        error != null -> "The fields couldn't be filled: ${error.message ?: "the document couldn't be changed"}."
+                        rejected.isEmpty() -> "$filled field${if (filled == 1) "" else "s"} filled."
+                        else -> "$filled field${if (filled == 1) "" else "s"} filled. Not accepted: ${rejected.joinToString()}."
+                    })
+                }
                 onDismiss()
             }) { Text("Fill") }
         },
@@ -144,7 +163,11 @@ fun FindBlanksDialog(s: Session, onDismiss: () -> Unit) {
             val list = blanks.orEmpty()
             TextButton(enabled = list.isNotEmpty(), onClick = {
                 onDismiss()
-                scope.launch { s.edit { d -> Autofill.addFields(d, list) }; s.view?.let { it.formHighlight = true; it.invalidate() }; ctx.toast("${list.size} field${if (list.size == 1) "" else "s"} added.") }
+                scope.launch {
+                    val error = s.editAwait { d -> Autofill.addFields(d, list) }
+                    s.view?.let { it.formHighlight = true; it.invalidate() }
+                    ctx.toast(if (error == null) "${list.size} field${if (list.size == 1) "" else "s"} added." else "The fields couldn't be added: ${error.message ?: "the document couldn't be changed"}.")
+                }
             }) { Text("Add fields") }
         },
         dismissButton = { TextButton(onClick = onDismiss) { Text("Cancel") } },

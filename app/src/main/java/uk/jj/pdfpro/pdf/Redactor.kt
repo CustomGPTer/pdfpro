@@ -15,7 +15,7 @@ object Redactor {
         Pattern("card", "Bank card numbers", Regex("""(?<!\d)(?:\d[ -]?){12,18}\d(?!\d)"""), ::luhn),
         Pattern("sortcode", "Sort codes and account numbers", Regex("""\b\d{2}-\d{2}-\d{2}\b|\b(?<!\d)\d{8}(?!\d)\b""")),
         Pattern("date", "Dates", Regex("""\b\d{1,2}[/.-]\d{1,2}[/.-]\d{2,4}\b|\b\d{1,2}(?:st|nd|rd|th)? (?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Sept|Oct|Nov|Dec)[a-z]* \d{4}\b""", RegexOption.IGNORE_CASE)),
-        Pattern("money", "Amounts of money", Regex("""[£$€]\s?\d[\d,]*(?:\.\d{2})?""")),
+        Pattern("money", "Amounts of money", Regex("""[£$€][ \u00A0]?\d{1,3}(?:[,\u00A0\u202F ]\d{3})+(?:\.\d+)?(?!\d)|[£$€][ \u00A0]?\d+(?:\.\d+)?(?!\d)""")),
         Pattern("url", "Web addresses", Regex("""\bhttps?://\S+|\bwww\.\S+""", RegexOption.IGNORE_CASE)),
     )
 
@@ -47,9 +47,16 @@ object Redactor {
             if (quads.isNotEmpty()) out.add(text.substring(range) to quads)
         }
         for (p in PATTERNS.filter { it.key in keys }) for (m in p.regex.findAll(text)) if (p.check(m.value)) add(m.range)
-        for (w in words.map { it.trim() }.filter { it.length >= 2 }) {
+        for (w in words.map { it.trim() }.filter { it.isNotEmpty() }) {
+            // A single letter in an alphabetic script only matches as a whole word; other single characters (such as 王) match anywhere.
+            val whole = w.codePointCount(0, w.length) == 1 && Character.isLetterOrDigit(w.codePointAt(0)) && Character.UnicodeScript.of(w.codePointAt(0)) in setOf(Character.UnicodeScript.LATIN, Character.UnicodeScript.CYRILLIC, Character.UnicodeScript.GREEK, Character.UnicodeScript.COMMON)
             var at = text.indexOf(w, ignoreCase = true)
-            while (at >= 0) { add(at until at + w.length); at = text.indexOf(w, at + w.length, ignoreCase = true) }
+            while (at >= 0) {
+                val end = at + w.length
+                val alone = !whole || ((at == 0 || !Character.isLetterOrDigit(text[at - 1])) && (end >= text.length || !Character.isLetterOrDigit(text[end])))
+                if (alone) add(at until end)
+                at = text.indexOf(w, end, ignoreCase = true)
+            }
         }
         return out
     }

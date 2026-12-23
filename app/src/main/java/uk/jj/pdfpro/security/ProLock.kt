@@ -32,7 +32,7 @@ object ProLock {
     /** How the app itself locks: "off", "device" (phone screen lock) or "own" (this PIN or password). */
     var appLock: String
         get() = p.str("appLockKind", if (p.appLock) "device" else "off")
-        set(v) { p.set("appLockKind", v); p.appLock = v != "off" }
+        set(v) { p.set("appLockKind", v); p.appLock = v != "off"; runCatching { uk.jj.pdfpro.QuickWidget.refresh(uk.jj.pdfpro.App.instance) } }
 
     val fingerprintOn: Boolean get() = p.str("bioWrapped").isNotEmpty()
 

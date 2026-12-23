@@ -310,7 +310,14 @@ object Drive {
 
     // ---- Files ----
 
+    /** The account the phone's Synced folder was last synced with. Files are never uploaded to another account unasked. */
+    fun syncOwner(): String = App.prefs.str("syncOwner")
+    fun adoptSyncedFolder() { App.prefs.set("syncOwner", App.prefs.driveAccount) }
+    fun ownerMismatch(): Boolean = syncOwner().isNotEmpty() && syncOwner() != App.prefs.driveAccount && syncedDir().listFiles().orEmpty().any { it.isFile }
+
     private fun syncFiles(t: String): String {
+        if (syncOwner().isEmpty()) adoptSyncedFolder()
+        if (ownerMismatch()) return "The Synced folder on this phone was synced with ${syncOwner()}. Nothing was uploaded to ${App.prefs.driveAccount}. Choose Use with this account in Settings, Google Drive, or move the files out first."
         var folder = list(t, "name='${esc(SYNC_FOLDER)}' and mimeType='$FOLDER' and trashed=false").firstOrNull()?.id
         if (folder == null) {
             val c = open("$API/files", t, "POST"); c.doOutput = true; c.setRequestProperty("Content-Type", "application/json; charset=UTF-8")

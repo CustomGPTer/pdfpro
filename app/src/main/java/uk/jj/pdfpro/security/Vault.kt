@@ -41,16 +41,25 @@ object Vault {
 
     @Volatile private var privateKey: PrivateKey? = null
 
-    val exists: Boolean get() = p.str("vaultPublic").isNotEmpty()
+    // Test hooks: a folder and public key standing in for the app's storage, and a fault injected before a file is sealed.
+    internal var testRoot: File? = null
+    internal var testPublic: PublicKey? = null
+    internal var testFailBefore: ((File) -> Unit)? = null
+
+    val exists: Boolean get() = testPublic != null || p.str("vaultPublic").isNotEmpty()
     val isOpen: Boolean get() = privateKey != null
 
-    private fun store() = File(App.instance.filesDir, "vault").apply { mkdirs() }
-    private fun open() = App.privateDir()
-    private fun mapFile() = File(App.instance.noBackupFilesDir, "vault-map.json")
+    private fun store() = (testRoot?.let { File(it, "vault") } ?: File(App.instance.filesDir, "vault")).apply { mkdirs() }
+    private fun open() = testRoot?.let { File(it, "private").apply { mkdirs() } } ?: App.privateDir()
+    private fun mapFile() = testRoot?.let { File(it, "vault-map.json") } ?: File(App.instance.noBackupFilesDir, "vault-map.json")
+    /** Present while a seal has encrypted everything and is removing the open copies. */
+    private fun commitFile() = testRoot?.let { File(it, "vault-commit") } ?: File(App.instance.noBackupFilesDir, "vault-commit")
+    /** Files that are part-written by a save or move, never documents in their own right. */
+    private fun transient(f: File) = f.name.endsWith(".part") || f.name.endsWith(".saving.pdf")
 
     fun count(): Int = store().listFiles { f -> f.name.endsWith(".pdfv") }?.size ?: 0
 
-    private fun publicKey(): PublicKey = KeyFactory.getInstance("RSA").generatePublic(X509EncodedKeySpec(ProLock.unb64(p.str("vaultPublic"))))
+    private fun publicKey(): PublicKey = testPublic ?: KeyFactory.getInstance("RSA").generatePublic(X509EncodedKeySpec(ProLock.unb64(p.str("vaultPublic"))))
 
     /** Makes a new vault whose private key is sealed under [kek]. */
     fun create(kek: ByteArray) {
@@ -71,7 +80,9 @@ object Vault {
     @Synchronized
     fun unlock(kek: ByteArray, progress: (Int, Int) -> Unit = { _, _ -> }) {
         val key = KeyFactory.getInstance("RSA").generatePrivate(PKCS8EncodedKeySpec(gcmOpen(kek, ProLock.unb64(p.str("vaultPrivate")))))
-        seal() // anything still unencrypted from before goes back in first
+        // Anything still unencrypted from before goes back in first. If that can't finish (for example the
+        // phone is full), the open copies are still the working documents, so carry on using them.
+        if (runCatching { seal() }.isFailure && open().listFiles { f -> f.isFile && !transient(f) }.orEmpty().isNotEmpty()) { privateKey = key; return }
         val files = store().listFiles { f -> f.name.endsWith(".pdfv") }.orEmpty().sortedBy { it.name }
         val map = JSONObject()
         files.forEachIndexed { i, f ->
@@ -93,9 +104,15 @@ object Vault {
         privateKey = key
     }
 
-    /** Seals the private folder back into the vault and forgets the key. */
+    /** True when [kek] opens this vault. Used to confirm the PIN or password before destructive actions. */
+    fun verify(kek: ByteArray): Boolean = runCatching { gcmOpen(kek, ProLock.unb64(p.str("vaultPrivate"))); true }.getOrDefault(false)
+
+    /**
+     * Forgets the key first, so the vault always needs the PIN again, then seals the private folder.
+     * If sealing fails the open copies are kept and sealing is retried later; the error is passed on.
+     */
     @Synchronized
-    fun lock() { seal(); privateKey = null }
+    fun lock() { privateKey = null; seal() }
 
     /**
      * Encrypts anything new or changed in the private folder, removes sealed copies of documents
@@ -104,29 +121,64 @@ object Vault {
     @Synchronized
     fun seal() {
         if (!exists) return
-        val plain = open().listFiles { f -> f.isFile && !f.name.startsWith(".") }.orEmpty()
+        // Every document is sealed and checked before any open copy is removed, and each step is
+        // recorded, so a failed or interrupted lock can be retried without losing a document.
+        val plain = open().listFiles { f -> f.isFile && !transient(f) }.orEmpty()
         val map = readMap()
+        val finishing = commitFile().isFile
         val pub = publicKey()
-        val seen = HashSet<String>()
+        val working = JSONObject(map.toString())
+        val sealedNow = JSONObject()
         for (f in plain) {
-            val id = map.keys().asSequence().firstOrNull { map.getJSONObject(it).optString("name") == f.name }
-            val known = id?.let { map.getJSONObject(it) }
+            val id = working.keys().asSequence().firstOrNull { working.getJSONObject(it).optString("name") == f.name }
+            val known = id?.let { working.getJSONObject(it) }
             val unchanged = known != null && known.optLong("size") == f.length() && known.optLong("mtime") == f.lastModified() && File(store(), "$id.pdfv").isFile
             val target = id ?: newId()
             if (!unchanged) {
+                testFailBefore?.invoke(f)
+                val size = f.length(); val mtime = f.lastModified()
                 val tmp = File(store(), "$target.part")
-                tmp.outputStream().buffered().use { o -> f.inputStream().buffered().use { i -> encrypt(i, o, pub, JSONObject().put("name", f.name).put("added", System.currentTimeMillis())) } }
-                check(tmp.length() > 0)
-                java.nio.file.Files.move(tmp.toPath(), File(store(), "$target.pdfv").toPath(), java.nio.file.StandardCopyOption.ATOMIC_MOVE, java.nio.file.StandardCopyOption.REPLACE_EXISTING)
+                try {
+                    java.io.FileOutputStream(tmp).use { fo -> val o = fo.buffered(); f.inputStream().buffered().use { i -> encrypt(i, o, pub, JSONObject().put("name", f.name).put("added", System.currentTimeMillis())) }; o.flush(); fo.fd.sync() }
+                    check(f.length() == size && f.lastModified() == mtime) { "${f.name} changed while it was being sealed" }
+                    verifySealed(tmp, size)
+                    java.nio.file.Files.move(tmp.toPath(), File(store(), "$target.pdfv").toPath(), java.nio.file.StandardCopyOption.ATOMIC_MOVE, java.nio.file.StandardCopyOption.REPLACE_EXISTING)
+                } finally { tmp.delete() }
             }
-            seen.add(target)
-            f.delete()
+            val entry = JSONObject().put("name", f.name).put("size", f.length()).put("mtime", f.lastModified())
+            working.put(target, entry); sealedNow.put(target, entry)
+            writeMap(working)
         }
-        // Documents that were open last time but are gone now were moved out or deleted by the user.
-        for (id in map.keys().asSequence().toList()) if (id !in seen) File(store(), "$id.pdfv").delete()
+        // Everything open is sealed. Only documents missing before this seal began were moved out or deleted
+        // by the user; when finishing an interrupted seal, missing copies were removed by that seal instead.
+        val removed = if (finishing) emptyList() else map.keys().asSequence().filter { !sealedNow.has(it) }.toList()
+        writeMap(sealedNow)
+        java.io.FileOutputStream(commitFile()).use { it.write(1); it.fd.sync() }
+        for (id in removed) File(store(), "$id.pdfv").delete()
+        for (f in plain) f.delete()
         open().listFiles()?.forEach { it.deleteRecursively() }
         writeMap(JSONObject())
+        commitFile().delete()
         store().listFiles { f -> f.name.endsWith(".part") }?.forEach { it.delete() }
+    }
+
+    /** Reads back a sealed file's structure and checks it holds exactly [plainSize] bytes in complete chunks. */
+    private fun verifySealed(file: File, plainSize: Long) {
+        DataInputStream(file.inputStream().buffered()).use { inp ->
+            val magic = ByteArray(8).also { inp.readFully(it) }
+            check(String(magic, Charsets.US_ASCII) == MAGIC) { "Sealed file check failed" }
+            inp.skipBytes(inp.readUnsignedShort()); inp.skipBytes(12)
+            var index = 0L; var total = 0L
+            while (true) {
+                val len = inp.readInt(); val last = inp.readBoolean()
+                check(len in 16..(CHUNK + 16)) { "Sealed file check failed" }
+                check(inp.skipBytes(len) == len) { "Sealed file check failed" }
+                if (index > 0) total += len - 16
+                index++
+                if (last) break
+            }
+            check(inp.read() == -1 && index >= 2 && total == plainSize) { "Sealed file check failed" }
+        }
     }
 
     /** Seals leftovers after the app restarted, unless the vault has since been opened. */
@@ -227,6 +279,21 @@ object Vault {
     }
     private fun readMap(): JSONObject = runCatching { JSONObject(mapFile().readText()) }.getOrDefault(JSONObject())
     private fun writeMap(m: JSONObject) { mapFile().writeText(m.toString()) }
+
+    /** For tests: every sealed document's name and bytes, opened with [key]. */
+    internal fun testContents(key: PrivateKey): Map<String, ByteArray> = store().listFiles { f -> f.name.endsWith(".pdfv") }.orEmpty().associate { f ->
+        val meta = f.inputStream().buffered().use { decrypt(it, key, null) }
+        meta.optString("name") to java.io.ByteArrayOutputStream().also { o -> f.inputStream().buffered().use { decrypt(it, key, o) } }.toByteArray()
+    }
+    internal fun testUnlockInto(key: PrivateKey) {
+        val map = JSONObject()
+        for (f in store().listFiles { x -> x.name.endsWith(".pdfv") }.orEmpty()) {
+            val meta = f.inputStream().buffered().use { decrypt(it, key, null) }
+            val out = File(open(), meta.optString("name")); f.inputStream().buffered().use { i -> out.outputStream().use { o -> decrypt(i, key, o) } }
+            map.put(f.name.removeSuffix(".pdfv"), JSONObject().put("name", out.name).put("size", out.length()).put("mtime", out.lastModified()))
+        }
+        writeMap(map)
+    }
 
     /** For tests: round-trips data through the file format. */
     internal fun selfTest(data: ByteArray): Boolean {

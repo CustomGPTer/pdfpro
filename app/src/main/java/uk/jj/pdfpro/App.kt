@@ -28,6 +28,7 @@ class App : Application() {
         com.tom_roush.pdfbox.android.PDFBoxResourceLoader.init(this)
         prefs = Prefs(getSharedPreferences("settings", Context.MODE_PRIVATE))
         db = Db(this)
+        runCatching { prefs.migrateAiKey() }
         scope.launch(kotlinx.coroutines.Dispatchers.IO) {
             // Only reclaim abandoned output after a grace period, never an active job.
             val cutoff = System.currentTimeMillis() - 24 * 60 * 60 * 1000L
@@ -109,7 +110,9 @@ class Prefs(private val sp: SharedPreferences) {
     var ttsRate: Float get() = float("ttsRate", 1f); set(v) = set("ttsRate", v)
     var aiEnabled: Boolean get() = bool("aiEnabled", false); set(v) = set("aiEnabled", v)
     var aiProvider: String get() = str("aiProvider", "openai"); set(v) = set("aiProvider", v)
-    var aiKey: String get() = str("aiKey", ""); set(v) = set("aiKey", v)
+    /** Each provider has its own key, kept encrypted; a key is never sent to a different provider. */
+    var aiKey: String get() = uk.jj.pdfpro.security.SecretBox.get("aiKey:$aiProvider"); set(v) = uk.jj.pdfpro.security.SecretBox.put("aiKey:$aiProvider", v)
+    fun migrateAiKey() { val old = str("aiKey"); if (old.isNotEmpty()) { runCatching { aiKey = old }; remove("aiKey") } }
     var aiModel: String get() = str("aiModel", ""); set(v) = set("aiModel", v)
     var driveAccount: String get() = str("driveAccount", ""); set(v) = set("driveAccount", v)
     var driveFolders: String get() = str("driveFolders", ""); set(v) = set("driveFolders", v)

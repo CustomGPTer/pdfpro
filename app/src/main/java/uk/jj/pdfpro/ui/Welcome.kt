@@ -1,5 +1,9 @@
 package uk.jj.pdfpro.ui
 
+import androidx.compose.foundation.rememberScrollState
+
+import androidx.compose.foundation.verticalScroll
+
 import androidx.compose.animation.core.animateFloatAsState
 import androidx.compose.animation.core.tween
 import androidx.compose.foundation.Canvas
@@ -67,9 +71,12 @@ fun Welcome(onDone: () -> Unit, startPage: Int = 0) {
             HorizontalPager(pager, Modifier.weight(1f)) { page ->
                 val c = cards[page]
                 val shown by animateFloatAsState(if (pager.currentPage == page) 1f else 0f, tween(500), label = "card")
-                Column(Modifier.fillMaxSize().padding(horizontal = 28.dp), horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.Center) {
-                    Box(Modifier.size(260.dp).graphicsLayer { alpha = 0.4f + 0.6f * shown; val s = 0.92f + 0.08f * shown; scaleX = s; scaleY = s }) { Art(c.art, shown) }
-                    Spacer(Modifier.height(28.dp))
+                // Short windows get smaller artwork (none when very short), and the card scrolls so every line is reachable.
+                val tall = androidx.compose.ui.platform.LocalConfiguration.current.screenHeightDp
+                val art = when { tall < 420 -> 0; tall < 600 -> 140; else -> 260 }
+                Column(Modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(horizontal = 28.dp), horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.Center) {
+                    if (art > 0) Box(Modifier.size(art.dp).graphicsLayer { alpha = 0.4f + 0.6f * shown; val s = 0.92f + 0.08f * shown; scaleX = s; scaleY = s }) { Art(c.art, shown) }
+                    Spacer(Modifier.height(if (art > 0) 28.dp else 8.dp))
                     Text(c.title, style = MaterialTheme.typography.headlineMedium, textAlign = TextAlign.Center)
                     Spacer(Modifier.height(12.dp))
                     Text(c.body, style = MaterialTheme.typography.bodyLarge, color = MaterialTheme.colorScheme.onSurfaceVariant, textAlign = TextAlign.Center)

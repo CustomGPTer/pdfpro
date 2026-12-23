@@ -50,6 +50,7 @@ object Library {
                     App.db.upsertScanned(found, "phone", hasAllFilesAccess())
                     val priv = App.privateDir().listFiles()?.filter { it.isFile }?.map { PdfFile(it.absolutePath, it.name, it.length(), it.lastModified()) } ?: emptyList()
                     App.db.upsertScanned(priv, "private")
+                    App.db.repairPrivate()
                 }
                 changed()
             } finally {
@@ -174,7 +175,10 @@ object Library {
     }
 
     fun register(file: File, source: String = "phone") {
-        App.db.ensure(file.absolutePath, file.name, file.length(), file.lastModified(), source)
+        // A file saved into the vault folder is private however it was created.
+        val where = if (uk.jj.pdfpro.pdf.VersionHistory.isPrivate(file.path)) "private" else source
+        App.db.ensure(file.absolutePath, file.name, file.length(), file.lastModified(), where)
+        if (where == "private") App.db.repairPrivate()
         changed()
         startIndexing()
     }
@@ -191,6 +195,7 @@ object Library {
             App.db.remove(f.path)
             uk.jj.pdfpro.pdf.VersionHistory.forget(f.path)
             uk.jj.pdfpro.extras.WriteBack.forget(f.path)
+            uk.jj.pdfpro.QuickWidget.fileChanged(f.path, null)
             changed()
         }
         return ok
@@ -236,6 +241,7 @@ object Library {
             } finally { db.endTransaction() }
             uk.jj.pdfpro.pdf.VersionHistory.moved(f.path, destination.path)
             uk.jj.pdfpro.extras.WriteBack.forget(f.path)
+            uk.jj.pdfpro.QuickWidget.fileChanged(f.path, destination.path)
             changed()
             true
         } catch (_: Exception) {

@@ -46,6 +46,8 @@ class Speaker(ctx: Context, private val scope: CoroutineScope) {
     private var chunkStart = 0
     private var paras: List<Para> = emptyList()
     private var stopped = true
+    /** Bumped whenever reading starts or stops, so callbacks from an earlier run are ignored. */
+    private var run = 0
 
     private val tts: TextToSpeech = TextToSpeech(ctx.applicationContext) { status ->
         ready = status == TextToSpeech.SUCCESS
@@ -56,15 +58,23 @@ class Speaker(ctx: Context, private val scope: CoroutineScope) {
         tts.setOnUtteranceProgressListener(object : UtteranceProgressListener() {
             override fun onStart(id: String?) {}
             override fun onDone(id: String?) { scope.launch {
-                if (!stopped && id == "p$page-$index-$chunkStart") {
+                if (!stopped && id == "r$run-p$page-$index-$chunkStart") {
                     chunkStart = chunkEnd
                     if (chunkStart >= (paras.getOrNull(index)?.text?.length ?: 0)) { index++; chunkStart = 0 }
                     speakCurrent()
                 }
             } }
-            @Deprecated("Deprecated in Java") override fun onError(id: String?) { scope.launch { speaking = false } }
+            @Deprecated("Deprecated in Java") override fun onError(id: String?) { failed(id) }
+            override fun onError(id: String?, errorCode: Int) { failed(id) }
         })
     }
+
+    private fun failed(id: String?) { scope.launch {
+        if (id == null || !id.startsWith("r$run-")) return@launch
+        val s = session
+        stopped = true; speaking = false; s?.view?.speakRect = null
+        s?.toast = "Reading aloud stopped because the speech engine reported an error. Check the voice in Settings, then try again."
+    } }
 
     fun voices(): List<VoiceItem> {
         val all = runCatching { tts.voices?.toList() }.getOrNull() ?: return emptyList()
@@ -89,7 +99,7 @@ class Speaker(ctx: Context, private val scope: CoroutineScope) {
 
     fun start(s: Session, fromPage: Int) {
         if (!ready) { s.toast = "The Android speech engine is unavailable. Check the text-to-speech settings on this device."; return }
-        session = s; page = fromPage; index = 0; chunkStart = 0; stopped = false; speaking = true
+        run++; session = s; page = fromPage; index = 0; chunkStart = 0; stopped = false; speaking = true
         scope.launch { loadPage(); speakCurrent() }
     }
 
@@ -103,9 +113,10 @@ class Speaker(ctx: Context, private val scope: CoroutineScope) {
             if (page >= s.pageCount || guard++ > 400) return stop()
             loadPage()
         }
+        // Going back skips blank pages, just as going forward does.
         while (index < 0) {
             page--; if (page < 0) { page = 0; index = 0; loadPage(); break }
-            loadPage(); index = max(0, paras.size - 1)
+            loadPage(); if (paras.isNotEmpty()) index = paras.size - 1
         }
         if (paras.isEmpty()) return stop()
         val p = paras[index]
@@ -118,14 +129,18 @@ class Speaker(ctx: Context, private val scope: CoroutineScope) {
             if (space > chunkStart) chunkEnd = space + 1
             else if (Character.isHighSurrogate(p.text[chunkEnd - 1])) chunkEnd--
         }
-        tts.speak(p.text.substring(chunkStart, chunkEnd), TextToSpeech.QUEUE_FLUSH, null, "p$page-$index-$chunkStart")
+        val result = tts.speak(p.text.substring(chunkStart, chunkEnd), TextToSpeech.QUEUE_FLUSH, null, "r$run-p$page-$index-$chunkStart")
+        if (result != TextToSpeech.SUCCESS) {
+            s.toast = "The speech engine couldn't read this. Check the voice in Settings, then try again."
+            return stop()
+        }
         speaking = true
     }
 
     fun pause() { stopped = true; speaking = false; tts.stop() }
     fun resume() { stopped = false; scope.launch { speakCurrent() } }
     fun skip(delta: Int) { tts.stop(); index += delta; chunkStart = 0; stopped = false; scope.launch { speakCurrent() } }
-    fun stop() { stopped = true; speaking = false; tts.stop(); session?.view?.speakRect = null; session = null }
+    fun stop() { run++; stopped = true; speaking = false; tts.stop(); session?.view?.speakRect = null; session = null }
     fun shutdown() { runCatching { tts.stop(); tts.shutdown() } }
 }
 
@@ -266,8 +281,16 @@ object Ai {
         }
     }
 
-    suspend fun ask(system: String, user: String): String = withContext(Dispatchers.IO) {
-        val p = App.prefs.aiProvider; val key = App.prefs.aiKey; val model = App.prefs.aiModel
+    /** Asks the provider chosen now; an answer that arrives after the provider was changed is discarded. */
+    suspend fun ask(system: String, user: String): String {
+        val provider = App.prefs.aiProvider
+        val answer = askNow(system, user, provider)
+        if (App.prefs.aiProvider != provider) throw RuntimeException("The AI provider was changed. Ask again.")
+        return answer
+    }
+
+    private suspend fun askNow(system: String, user: String, p: String): String = withContext(Dispatchers.IO) {
+        val key = App.prefs.aiKey; val model = App.prefs.aiModel
         if (key.isBlank() || model.isBlank()) throw RuntimeException("Add your AI key and pick a model in Settings first.")
         when (p) {
             "anthropic" -> {

@@ -69,7 +69,9 @@ internal object LibraryBackup {
                 if (record.has("viewMode")) db.saveViewPrefs(file.path, record.optString("colourMode"), record.getInt("viewMode"))
                 db.setFavourite(file.path, record.getBoolean("fav"))
                 db.setTags(file.path, record.getString("tags").split(',').filter(String::isNotBlank))
-                db.savePosition(file.path, record.getInt("page").coerceIn(0, maxOf(0, file.pages - 1)), record.getDouble("zoom").toFloat().coerceIn(1f, 16f))
+                // A page count that isn't known yet (0 or -1) keeps the saved page; it is checked again when the document opens.
+                val savedPage = record.getInt("page").coerceAtLeast(0)
+                db.savePosition(file.path, if (file.pages > 0) savedPage.coerceAtMost(file.pages - 1) else savedPage, record.getDouble("zoom").toFloat().coerceIn(1f, 16f))
                 val existing = db.bookmarks(file.path).map { it.page to it.label }.toMutableSet()
                 val marks = record.getJSONArray("marks")
                 for (j in 0 until marks.length()) {

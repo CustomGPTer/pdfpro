@@ -118,7 +118,8 @@ object Archive {
 
             doc.version = 1.7f
             val tmp = File("$out.part")
-            try { doc.save(tmp); check(tmp.length() > 0); java.nio.file.Files.move(tmp.toPath(), File(out).toPath()) } finally { tmp.delete() }
+            // [out] may be a staging file the caller already created, so replace it rather than fail.
+            try { doc.save(tmp); check(tmp.length() > 0); java.nio.file.Files.move(tmp.toPath(), File(out).toPath(), java.nio.file.StandardCopyOption.REPLACE_EXISTING) } finally { tmp.delete() }
         }
     }
 

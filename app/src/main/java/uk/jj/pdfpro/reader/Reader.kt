@@ -29,6 +29,7 @@ import uk.jj.pdfpro.pdf.PdfDoc
 import uk.jj.pdfpro.pdf.TextLineInfo
 import uk.jj.pdfpro.pdf.WidgetInfo
 import uk.jj.pdfpro.ui.printPdf
+import uk.jj.pdfpro.ui.toast
 import java.io.File
 import java.util.Locale
 import kotlin.math.abs
@@ -221,7 +222,9 @@ class Session(val path: String, private val scope: CoroutineScope) : PdfViewList
         val d = doc ?: return
         v.mode = viewMode
         applyColours()
-        if (v.doc !== d) { v.setDocument(d, page); savedViewport?.takeIf { it[0].toInt() == page }?.let { v.restoreViewport(it) } }
+        val wanted = pendingPage.takeIf { it >= 0 }?.coerceIn(0, maxOf(0, pageCount - 1)); pendingPage = -1
+        if (v.doc !== d) { if (wanted != null) { page = wanted; savedViewport = null }; v.setDocument(d, page); savedViewport?.takeIf { it[0].toInt() == page }?.let { v.restoreViewport(it) } }
+        else if (wanted != null) v.scrollToPage(wanted)
         applyTool()
     }
 
@@ -266,9 +269,17 @@ class Session(val path: String, private val scope: CoroutineScope) : PdfViewList
         val d = doc ?: return
         scope.launch {
             val result = withContext(Mu) { runCatching { block(d) } }
-            if (result.isFailure) toast = "The document could not be edited. Your existing changes have been kept."
+            if (result.isFailure) toast = (result.exceptionOrNull() as? uk.jj.pdfpro.pdf.EditRefused)?.message ?: "The document could not be edited. Your existing changes have been kept."
             afterChange(page, structure)
         }
+    }
+
+    /** Like [edit], but waits for the change and returns its error, so results can be reported truthfully. */
+    suspend fun editAwait(page: Int = -1, structure: Boolean = false, block: (PdfDoc) -> Unit): Throwable? {
+        val d = doc ?: return IllegalStateException("The document isn't open")
+        val result = withContext(Mu) { runCatching { block(d) } }
+        afterChange(page, structure)
+        return result.exceptionOrNull()
     }
 
     suspend fun <T> read(block: (PdfDoc) -> T): T? {
@@ -355,6 +366,23 @@ class Session(val path: String, private val scope: CoroutineScope) : PdfViewList
         }
     }
 
+    /** Writes the open edits beside the document as "<name> (unsaved edits).pdf", for when a normal save failed. */
+    fun preserveEdits(done: (Boolean) -> Unit) {
+        val d = doc ?: return done(false)
+        view?.commitInk()
+        scope.launch {
+            val ok = withContext(Mu) {
+                runCatching {
+                    val source = File(path)
+                    val target = Library.uniqueFile(source.parentFile!!, source.name.removeSuffix(".pdf") + " (unsaved edits).pdf")
+                    d.writeRecoveryCopy(target, false)
+                    target.isFile && target.length() > 0
+                }.getOrDefault(false)
+            }
+            done(ok)
+        }
+    }
+
     fun saveCopy(target: File, flatten: Boolean, done: (Boolean) -> Unit) {
         val d = doc ?: return done(false)
         view?.commitInk()
@@ -401,7 +429,9 @@ class Session(val path: String, private val scope: CoroutineScope) : PdfViewList
         scope.launch(Dispatchers.IO) { App.db.savePosition(path, p, z) }
     }
 
-    fun goTo(p: Int) { view?.scrollToPage(p.coerceIn(0, maxOf(0, pageCount - 1))) }
+    /** A page asked for while the document has no view (for example a hidden tab); applied when it attaches. */
+    internal var pendingPage = -1
+    fun goTo(p: Int) { val v = view; if (v == null || doc == null) pendingPage = p else v.scrollToPage(p.coerceIn(0, maxOf(0, pageCount - 1))) }
 
     fun printFrom(context: android.content.Context) {
         if (doc?.printAllowed == true) context.printPdf(File(path), password, pageCount)
@@ -617,6 +647,9 @@ object Reader {
 
     private val activePaths = mutableSetOf<String>()
 
+    /** False when six tabs are open and [path] isn't one of them, so nothing needs importing first. */
+    fun canOpen(path: String?): Boolean = sessions.size < 6 || (path != null && sessions.any { it.path == runCatching { File(path).canonicalPath }.getOrDefault(path) })
+
     internal fun hasOpenFile(file: File): Boolean = synchronized(activePaths) { file.canonicalPath in activePaths }
 
     internal fun replaceIfClosed(file: File, replace: () -> Unit): Boolean = synchronized(activePaths) {
@@ -626,8 +659,8 @@ object Reader {
     fun open(path: String, page: Int = -1) {
         val canonical = File(path).canonicalPath
         val existing = sessions.firstOrNull { it.path == canonical }
-        if (existing != null) { current = existing; if (page >= 0) existing.goTo(page); return }
-        if (sessions.size >= 6) { current?.toast = "Close a document tab before opening another (maximum six)."; return }
+        if (existing != null) { if (page >= 0) { if (current === existing) existing.goTo(page) else existing.pendingPage = page }; current = existing; return }
+        if (sessions.size >= 6) { val msg = "Close a document tab before opening another (maximum six)."; current?.let { it.toast = msg } ?: App.instance.toast(msg); return }
         val s = Session(canonical, App.instance.scope)
         synchronized(activePaths) { activePaths.add(canonical) }
         sessions.add(s); current = s

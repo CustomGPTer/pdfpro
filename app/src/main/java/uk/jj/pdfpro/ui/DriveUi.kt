@@ -75,6 +75,10 @@ fun DriveSettings() {
         Text("Connected as ${p.driveAccount}", Modifier.weight(1f))
         TextButton(onClick = { Drive.signOut() }) { Text("Disconnect") }
     }
+    if (Drive.ownerMismatch()) Row(Modifier.fillMaxWidth().padding(horizontal = 16.dp, vertical = 6.dp), verticalAlignment = Alignment.CenterVertically) {
+        Text("This phone's Synced folder was synced with ${Drive.syncOwner()}. Its files won't be uploaded to ${p.driveAccount} unless you choose to.", Modifier.weight(1f), style = MaterialTheme.typography.bodySmall)
+        TextButton(onClick = { Drive.adoptSyncedFolder(); p.version.value++ }) { Text("Use with this account") }
+    }
     Row(Modifier.fillMaxWidth().padding(horizontal = 16.dp, vertical = 6.dp), verticalAlignment = Alignment.CenterVertically) {
         Column(Modifier.weight(1f)) {
             Text("Drive folders to show")
